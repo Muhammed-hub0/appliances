@@ -3430,13 +3430,14 @@
     "price": 10970,
     "img": "https://m.media-amazon.com/images/I/41bDzgfacUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091C2PRCH?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": "pressure-washer-not-laundry",
+    "blocked": true
   },
   {
     "asin": "B0FS4GPH8Y",

@@ -295,7 +295,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "electric"
   },
   {
     "asin": "B085GJPBL3",
@@ -362,7 +363,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "electric"
   },
   {
     "asin": "B09RWQFNMN",
@@ -1057,7 +1059,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "electric"
   },
   {
     "asin": "B09RWQ7F2Z",
