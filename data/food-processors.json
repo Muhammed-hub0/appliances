@@ -11,7 +11,7 @@
     "title": "SOKANY Stainless Steel Food Processor 8.0L, 1800W - SK-7088N",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2220,
+    "price": 2250,
     "img": "https://m.media-amazon.com/images/I/31oZ6-LVKoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DYD5BG3Q?tag=fineartslab-21",
     "active": true,
@@ -148,7 +148,7 @@
     "title": "Braun PureEase Food Processor, 800 Watts, Black – International Warranty – FP3132BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4658,
+    "price": 4450,
     "img": "https://m.media-amazon.com/images/I/410glWp-TJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086Q435F4?tag=fineartslab-21",
     "active": true,
@@ -265,7 +265,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-29"
@@ -423,7 +423,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -494,8 +494,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B0DJF7TNRZ",
@@ -864,7 +866,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -1117,7 +1119,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-29"
@@ -1241,7 +1243,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29",
     "reason": "out-of-stock"

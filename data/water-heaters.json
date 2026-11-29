@@ -19,9 +19,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B0HFGBMD1W",
@@ -43,8 +44,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B0C9XJ471P",
@@ -104,7 +107,7 @@
     "title": "Fresh Electric Water Heater Relax 30 Liters",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2699,
+    "price": 2799,
     "img": "https://m.media-amazon.com/images/I/313LtFKwc3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B12MZ2VD?tag=fineartslab-21",
     "active": true,
@@ -158,7 +161,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-27"
@@ -205,7 +208,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -274,7 +277,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -335,7 +338,7 @@
     "title": "Panasonic Electric Tankless Water Heater 5 liters - DH-3RL1",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4499,
+    "price": 5999,
     "img": "https://m.media-amazon.com/images/I/314hSa9y3pL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098TW4739?tag=fineartslab-21",
     "active": true,
@@ -389,7 +392,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -427,7 +430,7 @@
     "title": "Ariston Speed 10 Gas Instantaneous Water Heater, 10 Liters/min, Natural Gas, Wall-Hung, White - DGI 10L CF NG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5950,
+    "price": 6417,
     "img": "https://m.media-amazon.com/images/I/21QUyA9O69L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YXZTVZS?tag=fineartslab-21",
     "active": true,
@@ -567,7 +570,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -647,7 +650,7 @@
     "title": "Fresh Electric Water Heater Venus 50 Litre",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3079,
+    "price": 3190,
     "img": "https://m.media-amazon.com/images/I/31x3+gp05YL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KVAXF6O?tag=fineartslab-21",
     "active": true,
@@ -668,7 +671,7 @@
     "title": "Tornado EWH-S45CSE-S Electric Water Heater with Digital Screen",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12599,
+    "price": 12980,
     "img": "https://m.media-amazon.com/images/I/31B0t5TrtQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYHRZ6?tag=fineartslab-21",
     "active": true,
@@ -778,7 +781,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-28"
@@ -846,7 +849,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -939,7 +942,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -977,7 +980,7 @@
     "title": "THOMSON Gas Water Heater 16L/min High Capacity Digital Constant Temperature Instant LPG/NG Geyser with Shower Kit Flame Failure Protection",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 28000,
+    "price": 28840,
     "img": "https://m.media-amazon.com/images/I/11yD4ZKgu5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G3PWP99F?tag=fineartslab-21",
     "active": true,
@@ -1052,7 +1055,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -1652,7 +1655,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -1766,7 +1769,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -1810,7 +1813,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -1852,7 +1855,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -1954,7 +1957,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-26"
@@ -1968,7 +1971,7 @@
     "title": "Nardi-Instant Electric Water Heater-7 kw",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5244,
+    "price": 5401.76,
     "img": "https://m.media-amazon.com/images/I/31239pebmjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CSZ1BJXJ?tag=fineartslab-21",
     "active": true,
@@ -2537,7 +2540,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -2553,7 +2556,7 @@
     "title": "Fresh Electric Water Heater Relax 50 Liters",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2999,
+    "price": 3199,
     "img": "https://m.media-amazon.com/images/I/313LtFKwc3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KVAXKAU?tag=fineartslab-21",
     "active": true,
@@ -2860,7 +2863,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -3130,7 +3133,7 @@
     "title": "Fresh natural Gas Water Heater 6 liter - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4545,
+    "price": 4576,
     "img": "https://m.media-amazon.com/images/I/31wZu1GrSCL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HL2KZSN?tag=fineartslab-21",
     "active": true,
@@ -3446,7 +3449,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -3528,7 +3531,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -3612,7 +3615,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -3760,7 +3763,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -3806,7 +3809,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -3828,7 +3831,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -4311,7 +4314,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -4355,7 +4358,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
