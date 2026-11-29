@@ -22,7 +22,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "type": "grill"
   },
   {
     "asin": "B0DNN47VCT",
@@ -520,7 +521,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0CQYWLVKJ",
@@ -799,7 +801,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0FRHXWHFW",
@@ -845,7 +848,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0HGSB78XR",
@@ -1194,7 +1198,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0HR67VVQP",
@@ -1754,7 +1759,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0B1YRH6G5",
@@ -3014,7 +3020,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0HS8KGR26",
@@ -3731,7 +3738,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B07ZH1H8P6",
@@ -3777,7 +3785,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "grill"
   },
   {
     "asin": "B0CLYQ8PHS",

@@ -2089,7 +2089,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "ventilation"
   },
   {
     "asin": "B0FR2JT91B",
@@ -2373,13 +2374,14 @@
     "price": 495,
     "img": "https://m.media-amazon.com/images/I/31jvddXBmuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HLDHC1DV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-27",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": "extractor-duct-accessory",
+    "blocked": true
   },
   {
     "asin": "B0DXBZ434R",

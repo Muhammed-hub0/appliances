@@ -221,7 +221,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "slow"
   },
   {
     "asin": "B0957HW86D",
@@ -305,7 +306,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0036DDGLI",
@@ -325,7 +327,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0CF2GLPZW",
@@ -526,7 +529,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0873D13ZQ",
@@ -566,7 +570,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B09V1JWHWP",
@@ -586,7 +591,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0D9PK8GP2",
@@ -606,7 +612,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0HF3T5BFT",
@@ -695,7 +702,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0CNNVX36F",
@@ -717,7 +725,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B08YY1WY9T",
@@ -827,7 +836,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0FGXMYNPR",
@@ -847,7 +857,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0BDFM3L27",
@@ -1601,7 +1612,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0CLN7SNHB",
@@ -1623,7 +1635,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0F1QH4Z8J",
@@ -1683,7 +1696,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0CZG2TYSM",
@@ -1703,7 +1717,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "citrus"
   },
   {
     "asin": "B0HJ9RYCJF",

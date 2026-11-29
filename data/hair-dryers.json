@@ -629,7 +629,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "travel"
   },
   {
     "asin": "B098XSQC9H",
@@ -2197,7 +2198,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "travel"
   },
   {
     "asin": "B09H336NF6",
