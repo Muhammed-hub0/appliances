@@ -624,11 +624,11 @@ export const CATEGORY_TYPES = {
     { id: 'grill', title: 'ميكروويف بشواية', emoji: '🍗', re: /gril|شواية|جريل/i },
     { id: 'solo', title: 'ميكروويف عادي (سولو)', emoji: '📡', re: /solo|سولو|microwave|مايكروويف|ميكروويف/i },
   ],
+  // القلايات: ثلاثة أقسام بس. درج واحد ليوه قسمين فرعيين بالسعة (أقل / 6 لتر وأكبر).
   airfryers: [
-    { id: 'dual', title: 'قلايات هوائية منطقتين', emoji: '🍟', re: /dual|double\s*zone|2\s*basket|منطقتين|مزدوج/i },
-    { id: 'large', title: 'قلايات هوائية عائلية كبيرة', emoji: '🍟', re: /xxl|xxxl|[6-9](?:\.\d)?\s*(?:l\b|ltr|liter|litre|لتر)|large|عائلي/i },
-    { id: 'compact', title: 'قلايات هوائية صغيرة', emoji: '🍟', re: /compact|mini|small|[2-3](?:\.\d)?\s*(?:l\b|ltr|liter|litre|لتر)|صغير/i },
-    { id: 'standard', title: 'قلايات هوائية عادية', emoji: '🍟', re: /air\s*fryer|قلاية/i },
+    { id: 'single-drawer', title: 'قلايات درج واحد', emoji: '🍟', re: /air\s*fryer|قلاية/i },
+    { id: 'dual-drawer', title: 'قلايات درجين', emoji: '🍟', re: /\bdual\s*(?:basket|drawer|zone|tech|cook)\b|dual\s*[- ]?\s*zone|\bdouble\s*(?:basket|drawer|zone)\b|\btwo\s*(?:basket|drawer|zone)s?\b|\b2\s*(?:basket|drawer|zone)s?\b|duo\s*[- ]?\s*stack|منطقتين|درجين|قلايتين|مزدوج/i },
+    { id: 'oven', title: 'قلايات فرن', emoji: '🍟', re: /air\s*fryer\s*(?:oven|toaster)|\btoaster\s*oven\b|oven\s*air\s*fryer|convection\s*oven|قلاية\s*(?:فرن|هوائية\s*فرن)|فرن\s*(?:قلاية|هوائي)/i },
   ],
   ovens: [
     { id: 'built-in', title: 'أفران مدمجة', emoji: '🔥', re: /built\s*in|مدمج/i },
@@ -769,6 +769,68 @@ export function shaverSubtypeIds(offer) {
   return ids.length ? ids : ['beard'];
 }
 
+// القلايات: قسم فرن / درجين قبل درج واحد، وبعدين السعة: أقل من 6 لتر أو 6 لتر وأكبر.
+export const AIRFRYER_CAP_RE = /(\d+(?:\.\d+)?)\s*(?:l|ltr|liter|litre|لتر)/i;
+export const AIRFRYER_LARGE_HINT = /\bxl\b|\bxxl\b|\bxxxl\b|large|عائلي|كبير|x-?large|extra\s*large|\bmax\b/i;
+export const AIRFRYER_SMALL_HINT = /mini|compact|small|صغير/i;
+
+export const AIRFRYER_SINGLE_SUBTYPES = [
+  { id: 'small', title: 'قلايات صغيرة', emoji: '🍟', max: 6 },
+  { id: 'large', title: 'قلايات كبيرة', emoji: '🍟', min: 6 },
+];
+
+export function airfryerTypeIds(offer) {
+  const text = String(offer?.title || offer?.name || '');
+  const top = CATEGORY_TYPES.airfryers.find((t) => t.id !== 'single-drawer' && t.re.test(text));
+  return [top?.id || 'single-drawer'];
+}
+
+export function airfryerCapacityId(offer) {
+  const text = String(offer?.title || offer?.name || '');
+  const specCap = Number(offer?.specs?.cap);
+  const titleCap = Number((text.match(AIRFRYER_CAP_RE) || [])[1]);
+  const cap = Number.isFinite(specCap) && specCap > 0 ? specCap : titleCap;
+  if (Number.isFinite(cap) && cap > 0) return cap < 6 ? 'small' : 'large';
+  if (AIRFRYER_LARGE_HINT.test(text)) return 'large';
+  return 'small';
+}
+
+// أقسام ليها كروت فرعية جوه كرت رئيسي. المكن المتعدد يقدر يظهر في أكتر من كرت.
+export const NESTED_TYPE_CONFIG = {
+  shavers: {
+    topIds: shaverGenderIds,
+    subsByTop: { men: SHAVER_MEN_SUBTYPES },
+    subIds: (offer, topId) => (topId === 'men' ? shaverSubtypeIds(offer) : []),
+    allLabels: { men: 'كل الرجالي' },
+  },
+  airfryers: {
+    topIds: airfryerTypeIds,
+    subsByTop: { 'single-drawer': AIRFRYER_SINGLE_SUBTYPES },
+    subIds: (offer, topId) => (topId === 'single-drawer' ? [airfryerCapacityId(offer)] : []),
+    allLabels: { 'single-drawer': 'كل قلايات درج واحد' },
+  },
+};
+
+export function hasNestedTypes(categoryId) {
+  return Boolean(NESTED_TYPE_CONFIG[categoryId]);
+}
+
+export function topTypeIds(categoryId, offer) {
+  return NESTED_TYPE_CONFIG[categoryId]?.topIds(offer) || [];
+}
+
+export function subTypesFor(categoryId, topId) {
+  return NESTED_TYPE_CONFIG[categoryId]?.subsByTop[topId] || [];
+}
+
+export function subTypeIds(categoryId, topId, offer) {
+  return NESTED_TYPE_CONFIG[categoryId]?.subIds(offer, topId) || [];
+}
+
+export function nestedAllLabel(categoryId, topId) {
+  return NESTED_TYPE_CONFIG[categoryId]?.allLabels[topId] || `كل ${topId}`;
+}
+
 // أقسام بتتقسّم للشراء حسب السعر بدل النوع: كل منتج يروح فئة سعرية واحدة بس.
 export const PRICE_TYPES = {
   'hair-dryers': [
@@ -787,13 +849,15 @@ export const OTHER_TYPE = { id: 'other', title: 'أنواع أخرى', emoji: '�
 
 export function typesOf(categoryId) {
   if (PRICE_TYPES[categoryId]) return PRICE_TYPES[categoryId];
-  // ماكينات الحلاقة ليها قسمان بس؛ مفيش «أنواع أخرى» بعد التقسيم الجديد.
-  if (categoryId === 'shavers') return CATEGORY_TYPES.shavers || [];
+  // الأقسام المتداخلة ليها كروتها الرئيسية بس؛ مفيش «أنواع أخرى» بعد التقسيم الجديد.
+  if (hasNestedTypes(categoryId)) return CATEGORY_TYPES[categoryId] || [];
   return [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
 }
 
 export function typeOf(category, offer) {
-  if (category?.id === 'shavers') return shaverGenderIds(offer)[0] || 'men';
+  if (hasNestedTypes(category?.id)) {
+    return topTypeIds(category.id, offer)[0] || CATEGORY_TYPES[category.id][0].id;
+  }
   const priceTypes = PRICE_TYPES[category?.id];
   if (priceTypes) {
     const price = Number(offer?.price);
