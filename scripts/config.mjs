@@ -735,13 +735,39 @@ export const CATEGORY_TYPES = {
     { id: 'electric', title: 'قدور ضغط كهربائية', emoji: '🍲', re: /electric|كهربائي/i },
     { id: 'stovetop', title: 'قدور ضغط للموقد', emoji: '🍲', re: /stovetop|stove|موقد|غاز|pressure\s*cooker|قدر\s*ضغط|حلة/i },
   ],
+  // قسمان بس في ماكينات الحلاقة: رجالي ونسائي. التقسيم الفرعي للرجالي في SHAVER_MEN_SUBTYPES.
   shavers: [
-    { id: 'men', title: 'ماكينات حلاقة رجالي', emoji: '🧔', re: /\bmen\b|\bman\b|male|رجالي|للرجال|beard|ذقن|لحية|شارب/i },
-    { id: 'women', title: 'ماكينات حلاقة نسائي', emoji: '👩', re: /\bwomen\b|\bwoman\b|lady|ladies|female|نسائي|للنساء|حريمي/i },
-    { id: 'body', title: 'تشذيب جسم / متعدد', emoji: '🪒', re: /body|groom|multigroom|جسم|تشذيب/i },
-    { id: 'clipper', title: 'ماكينات شعر وتشذيب', emoji: '💈', re: /clipper|trimmer|hair\s*cut|قص\s*شعر|epilat/i },
+    { id: 'men', title: 'ماكينات حلاقة رجالي', emoji: '🧔', re: /\bmen(?:'s|s)?\b|\bman\b|male|رجال|رجالي|للرجال|beard|moustache|mustache|ذقن|دقن|لحية|شارب|multigroom/i },
+    { id: 'women', title: 'ماكينات حلاقة نسائي', emoji: '👩', re: /\bwomen(?:'s)?\b|\bwoman\b|ladies|\blady\b|female|نسائ|حريمي|للنساء|بنات|bikini|epilat|إزالة\s*شعر|hair\s*removal|شعر\s*زائد/i },
   ],
 };
+
+// ماكينات الحلاقة: المكن الواحد ممكن يظهر في أكتر من قسم (رجالي ونسائي، أو أكتر من قسم فرعي)،
+// فبنحسب الانتماء كمصفوفة بدل قيمة واحدة. أي مكن مش نسائي صريح بيروح الرجالي.
+export const SHAVER_MEN_RE = /\bmen(?:'s|s)?\b|\bman\b|male|رجال|رجالي|للرجال|beard|moustache|mustache|ذقن|دقن|لحية|شارب|multigroom/i;
+export const SHAVER_WOMEN_RE = /\bwomen(?:'s)?\b|\bwoman\b|ladies|\blady\b|female|نسائ|حريمي|للنساء|بنات|bikini|epilat|إزالة\s*شعر|hair\s*removal|شعر\s*زائد/i;
+
+export const SHAVER_MEN_SUBTYPES = [
+  { id: 'beard', title: 'دقن', emoji: '🧔', re: /beard|moustache|mustache|ذقن|دقن|لحية|شارب|حلاقة\s*وجه|stubble|\bface\b/i },
+  { id: 'hair', title: 'شعر', emoji: '💈', re: /\bhair\s*(?:clipper|cutting|cutter|trimmer|shears|scissors)\b|\bclipper\b|cortadora|قص\s*شعر|مقص\s*شعر|حلاقة\s*شعر|شعر\s*الراس|head\s*shaver|bald\s*head|\bhair\s*shaver\b/i },
+  { id: 'body-sensitive', title: 'جسم ومناطق حساسة', emoji: '🪒', re: /\bbody\b|multigroom|\bchest\b|\bback\b|arms?|legs?|groin|pubic|intimate|sensitive|bikini|underarm|إبط|جسم|مناطق\s*حساسة|حساس|صدر|ظهر|ساق|ذراع|عانة/i },
+];
+
+export function shaverGenderIds(offer) {
+  const text = String(offer?.title || offer?.name || '');
+  const spec = String(offer?.specs?.gender || '');
+  const ids = [];
+  if (spec === 'نسائي' || SHAVER_WOMEN_RE.test(text)) ids.push('women');
+  if (spec === 'رجالي' || SHAVER_MEN_RE.test(text) || !ids.length) ids.push('men');
+  return ids;
+}
+
+export function shaverSubtypeIds(offer) {
+  const text = String(offer?.title || offer?.name || '');
+  const ids = SHAVER_MEN_SUBTYPES.filter((t) => t.re.test(text)).map((t) => t.id);
+  if (offer?.type && SHAVER_MEN_SUBTYPES.some((t) => t.id === offer.type) && !ids.includes(offer.type)) ids.push(offer.type);
+  return ids.length ? ids : ['beard'];
+}
 
 // أقسام بتتقسّم للشراء حسب السعر بدل النوع: كل منتج يروح فئة سعرية واحدة بس.
 export const PRICE_TYPES = {
@@ -760,10 +786,14 @@ export function hasPriceTypes(categoryId) {
 export const OTHER_TYPE = { id: 'other', title: 'أنواع أخرى', emoji: '📦' };
 
 export function typesOf(categoryId) {
-  return PRICE_TYPES[categoryId] || [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
+  if (PRICE_TYPES[categoryId]) return PRICE_TYPES[categoryId];
+  // ماكينات الحلاقة ليها قسمان بس؛ مفيش «أنواع أخرى» بعد التقسيم الجديد.
+  if (categoryId === 'shavers') return CATEGORY_TYPES.shavers || [];
+  return [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
 }
 
 export function typeOf(category, offer) {
+  if (category?.id === 'shavers') return shaverGenderIds(offer)[0] || 'men';
   const priceTypes = PRICE_TYPES[category?.id];
   if (priceTypes) {
     const price = Number(offer?.price);

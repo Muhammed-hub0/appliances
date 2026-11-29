@@ -18,6 +18,9 @@ import {
   typesOf,
   typeOf,
   hasPriceTypes,
+  SHAVER_MEN_SUBTYPES,
+  shaverGenderIds,
+  shaverSubtypeIds,
 } from './config.mjs';
 import { productKey } from './naming.mjs';
 
@@ -574,9 +577,76 @@ function renderTypeCard(type, count, href, image = '') {
   </a>`;
 }
 
+// قالب كروت مشترك لصفحات ماكينات الحلاقة (الصفحة الرئيسية للقسم + صفحة الرجالي).
+function shaverHubShell({ category, group, meta, assetBase, categoryHref = '', tail = '', heading, lead, cards, count }) {
+  const groupLink = group ? `<a href="${assetBase}groups/${group.id}/index.html">${esc(group.title)}</a> ← ` : '';
+  const categoryLink = categoryHref ? `<a href="${categoryHref}">${esc(category.title)}</a> ← ` : esc(category.title);
+  return `<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(heading)} | مشترياتك صح</title>
+<meta name="description" content="${esc(lead)}">
+<meta name="theme-color" content="#0f253d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(heading)} في مصر | مشترياتك صح">
+<meta property="og:image" content="${assetBase}assets/og-image.jpg">
+<link rel="icon" href="${assetBase}assets/logo.jpg">
+${tracker()}
+<style>${BASE_CSS}${HUB_CSS}</style></head><body>
+${siteHeader(assetBase)}
+<main class="wrap">
+<div class="breadcrumb"><a href="${assetBase}index.html">كل الأجهزة</a> ← ${groupLink}${categoryLink}${esc(tail)}</div>
+<h1>${esc(category.emoji)} ${esc(heading)}</h1>
+<p class="lead">${esc(lead)}</p>
+<div class="grid">
+${cards}
+</div>
+${footer(count, meta)}
+</main>
+<script>${themeScript()}</script>
+</body></html>`;
+}
+
+// ماكينات الحلاقة: كرتين بس (رجالي / نسائي)، والمكن المتعدد يظهر في الاتنين.
+function renderShaverHub(category, offers, meta, group = null, cover = '') {
+  const rows = visibleOffers(offers, category);
+  const byGender = { men: [], women: [] };
+  for (const o of rows) {
+    for (const id of shaverGenderIds(o)) byGender[id].push(o);
+  }
+  const cards = typesOf(category.id)
+    .map((t) => renderTypeCard(t, byGender[t.id]?.length || 0, `t/${t.id}.html`, TYPE_COVERS[`shavers/${t.id}`] || pickTypeImage(byGender[t.id])))
+    .join('\n');
+  return shaverHubShell({
+    category, group, meta, assetBase: '../../', heading: category.title,
+    tail: '',
+    lead: `${rows.length} منتج متوفر — اختر الرجالي أو النسائي عشان تشوف مقارنة الأسعار الكاملة.`,
+    cards, count: rows.length,
+  });
+}
+
+// صفحة الرجالي كروت فرعية: دقن / شعر / جسم ومناطق حساسة. نفس المكن ممكن يظهر في أكتر من كرت.
+function renderShaverMenHub(category, offers, meta, group = null, menRows = []) {
+  const bySub = {};
+  for (const o of menRows) {
+    for (const id of shaverSubtypeIds(o)) (bySub[id] ||= []).push(o);
+  }
+  const cards = [
+    renderTypeCard({ emoji: '🧔', title: 'كل الرجالي' }, menRows.length, 'men-all.html', pickTypeImage(menRows)),
+    ...SHAVER_MEN_SUBTYPES.map((t) => renderTypeCard(t, bySub[t.id]?.length || 0, `men/${t.id}.html`, TYPE_COVERS[`shavers/${t.id}`] || pickTypeImage(bySub[t.id]))),
+  ].join('\n');
+  return shaverHubShell({
+    category, group, meta, assetBase: '../../../', categoryHref: '../index.html', tail: 'رجالي',
+    heading: 'ماكينات حلاقة رجالي',
+    lead: `${menRows.length} منتج رجالي — اختر دقن أو شعر أو جسم ومناطق حساسة.`,
+    cards, count: menRows.length,
+  });
+}
+
 // صفحة القسم بقت بتفتح كروت الأنواع (زي الصفحة الرئيسية)، وكل نوع بيفتح جدوله
 export function renderCategoryHub(category, offers, meta, group = null, byType = {}, cover = '') {
   const rows = visibleOffers(offers, category);
+  if (category.id === 'shavers') return renderShaverHub(category, offers, meta, group, cover);
   const counts = {};
   for (const o of rows) {
     const t = typeOf(category, o);
@@ -688,7 +758,15 @@ function renderSitemap(stats, typeCounts = {}) {
       `${SITE_URL}/c/${c.id}/all.html`,
       ...Object.entries(typeCounts[c.id] || {})
         .filter(([, n]) => n > 0)
-        .map(([tid]) => `${SITE_URL}/c/${c.id}/t/${tid}.html`),
+        .flatMap(([tid]) => [
+          `${SITE_URL}/c/${c.id}/t/${tid}.html`,
+          ...(c.id === 'shavers' && tid === 'men'
+            ? [
+              `${SITE_URL}/c/${c.id}/t/men-all.html`,
+              ...SHAVER_MEN_SUBTYPES.map((t) => `${SITE_URL}/c/${c.id}/t/men/${t.id}.html`),
+            ]
+            : []),
+        ]),
     ]),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -725,33 +803,78 @@ export async function writePublic(allData, meta = {}) {
     await mkdir(join(dir, 't'), { recursive: true });
 
     // صفحة القسم = كروت الأنواع (زي الرئيسية)، وكل نوع له جدول مستقل
-    const counts = {};
-    const byType = {};
-    for (const o of rows) {
-      const t = typeOf(category, o);
-      counts[t] = (counts[t] || 0) + 1;
-      (byType[t] ||= []).push(o);
-    }
-    typeCounts[category.id] = counts;
+    if (category.id === 'shavers') {
+      const byGender = { men: [], women: [] };
+      for (const o of rows) {
+        for (const id of shaverGenderIds(o)) byGender[id].push(o);
+      }
+      typeCounts[category.id] = Object.fromEntries(typesOf(category.id).map((t) => [t.id, byGender[t.id]?.length || 0]));
 
-    await writeFile(join(dir, 'index.html'), renderCategoryHub(category, offers, meta, group, byType, covers[category.id]), 'utf8');
-    await writeFile(join(dir, 'all.html'), renderListPage(category, offers, meta, group, {
-      tail: 'كل المنتجات',
-      heading: `${category.emoji} كل ${esc(category.title)} على أمازون مصر`,
-      pageTitle: `كل ${category.title}`,
-    }), 'utf8');
-    await Promise.all(
-      typesOf(category.id)
-        .filter((t) => counts[t.id] > 0)
-        .map((t) => writeFile(join(dir, 't', `${t.id}.html`), renderListPage(category, byType[t.id], meta, group, {
-          assetBase: '../../../',
-          detailPrefix: '../p/',
-          categoryHref: '../index.html',
-          tail: t.title,
+      await writeFile(join(dir, 'index.html'), renderCategoryHub(category, offers, meta, group, {}, covers[category.id]), 'utf8');
+      await writeFile(join(dir, 'all.html'), renderListPage(category, offers, meta, group, {
+        tail: 'كل المنتجات',
+        heading: `${category.emoji} كل ${esc(category.title)} على أمازون مصر`,
+        pageTitle: `كل ${category.title}`,
+      }), 'utf8');
+
+      const listOpts = { assetBase: '../../../', detailPrefix: '../p/', categoryHref: '../index.html' };
+      await writeFile(join(dir, 't', 'men.html'), renderShaverMenHub(category, offers, meta, group, byGender.men), 'utf8');
+      await Promise.all([
+        writeFile(join(dir, 't', 'women.html'), renderListPage(category, byGender.women, meta, group, {
+          ...listOpts,
+          tail: 'ماكينات حلاقة نسائي',
+          heading: '👩 ماكينات حلاقة نسائي على أمازون مصر',
+          pageTitle: 'ماكينات حلاقة نسائي | ماكينات الحلاقة',
+        }), 'utf8'),
+        writeFile(join(dir, 't', 'men-all.html'), renderListPage(category, byGender.men, meta, group, {
+          ...listOpts,
+          tail: 'ماكينات حلاقة رجالي',
+          heading: '🧔 ماكينات حلاقة رجالي على أمازون مصر',
+          pageTitle: 'ماكينات حلاقة رجالي | ماكينات الحلاقة',
+        }), 'utf8'),
+      ]);
+
+      await mkdir(join(dir, 't', 'men'), { recursive: true });
+      await Promise.all(SHAVER_MEN_SUBTYPES.map((t) => {
+        const subRows = byGender.men.filter((o) => shaverSubtypeIds(o).includes(t.id));
+        return writeFile(join(dir, 't', 'men', `${t.id}.html`), renderListPage(category, subRows, meta, group, {
+          assetBase: '../../../../',
+          detailPrefix: '../../p/',
+          categoryHref: '../../index.html',
+          tail: `رجالي ← ${t.title}`,
           heading: `${t.emoji} ${esc(t.title)}`,
-          pageTitle: `${t.title} | ${category.title}`,
-        }), 'utf8')),
-    );
+          pageTitle: `${t.title} | ماكينات حلاقة رجالي`,
+        }), 'utf8');
+      }));
+    } else {
+      const counts = {};
+      const byType = {};
+      for (const o of rows) {
+        const t = typeOf(category, o);
+        counts[t] = (counts[t] || 0) + 1;
+        (byType[t] ||= []).push(o);
+      }
+      typeCounts[category.id] = counts;
+
+      await writeFile(join(dir, 'index.html'), renderCategoryHub(category, offers, meta, group, byType, covers[category.id]), 'utf8');
+      await writeFile(join(dir, 'all.html'), renderListPage(category, offers, meta, group, {
+        tail: 'كل المنتجات',
+        heading: `${category.emoji} كل ${esc(category.title)} على أمازون مصر`,
+        pageTitle: `كل ${category.title}`,
+      }), 'utf8');
+      await Promise.all(
+        typesOf(category.id)
+          .filter((t) => counts[t.id] > 0)
+          .map((t) => writeFile(join(dir, 't', `${t.id}.html`), renderListPage(category, byType[t.id], meta, group, {
+            assetBase: '../../../',
+            detailPrefix: '../p/',
+            categoryHref: '../index.html',
+            tail: t.title,
+            heading: `${t.emoji} ${esc(t.title)}`,
+            pageTitle: `${t.title} | ${category.title}`,
+          }), 'utf8')),
+      );
+    }
     await writeFile(join(dir, `all-${category.id}.csv`), renderCsv(offers, category), 'utf8');
     await Promise.all(
       rows.map((offer) =>
