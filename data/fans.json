@@ -2332,13 +2332,14 @@
     "price": 194.4,
     "img": "https://m.media-amazon.com/images/I/419xj-qvmXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H689958X?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": "phone-cooler-accessory",
+    "blocked": true
   },
   {
     "asin": "B0HP2B3H85",
@@ -2443,13 +2444,14 @@
     "price": 585,
     "img": "https://m.media-amazon.com/images/I/41tFo5wfP4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDKTW42B?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": "ps5-cooler-accessory",
+    "blocked": true
   },
   {
     "asin": "B098TYY4V3",
@@ -6565,13 +6567,14 @@
     "price": 4410,
     "img": "https://m.media-amazon.com/images/I/5174SCc1e7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B4DKHMMX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": "fly-fan-pest-control",
+    "blocked": true
   },
   {
     "asin": "B0CJ813KDZ",

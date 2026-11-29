@@ -1849,7 +1849,8 @@
     "name": "بيكو ثلاجة 565لتر إنفرتر",
     "specs": {
       "cap": "565",
-      "type": "إنفرتر"
+      "type": "إنفرتر",
+      "door": "فريزر سفلي"
     },
     "model": "GNE134626ZXH",
     "title": "Beko 4 Doors Inverter Refrigerator - 565 Litres - Stainless Steel - HARVEST FRESH TECHNOLOGY - Dispenser - Touch Digital Control Screen - GNE134626ZXH",
@@ -1865,7 +1866,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-27"
+    "lastSeenOut": "2026-11-27",
+    "type": "bottom-mount"
   },
   {
     "asin": "B0GZHF4WJB",
