@@ -583,7 +583,7 @@ export const CATEGORY_TYPES = {
     { id: 'mini', title: 'ثلاجات ميني / سيارة / محمول', emoji: '🧊', re: /mini\s*bar|minibar|\bmini\b|car\b|portable|travel|camping|صغير|سيارة|محمول|ميني|(?:^|[\s,(-])(?:\d{1,2}(?:\.\d+)?|100)\s*(?:l\b|ltr|liter|litre|لتر)/i },
     { id: 'french-door', title: 'ثلاجات French Door', emoji: '🚪', re: /french\s*door|فرنش\s*دور/i },
     { id: 'side-by-side', title: 'ثلاجات سايد باي سايد', emoji: '🚪', re: /side\s*by\s*side|سايد\s*باي/i },
-    { id: 'bottom-mount', title: 'ثلاجات فريزر تحت', emoji: '⬇️', re: /bottom\s*mount|bottom\s*freezer|فريزر\s*تحت/i },
+    { id: 'bottom-mount', title: 'ثلاجات فريزر تحت', emoji: '⬇️', re: /bottom\s*mount|bottom\s*freezer|freezer[\s-]*on[\s-]*bottom|freezer\s*bottom|فريزر\s*تحت/i },
     { id: 'top-mount', title: 'ثلاجات بابين / فريزر فوق', emoji: '⬆️', re: /top\s*mount|top\s*freezer|double\s*door|two\s*door|2\s*door|بابين|فريزر\s*فوق/i },
     { id: 'single-door', title: 'ثلاجات باب واحد', emoji: '🚪', re: /single\s*door|1\s*door|one\s*door|باب\s*واحد/i },
   ],
@@ -634,7 +634,7 @@ export const CATEGORY_TYPES = {
     { id: 'electric', title: 'سخانات كهرباء تخزين', emoji: '⚡', re: /electric|كهربائي|storage|تخزين|water\s*heater|سخان|\bboiler\b/i },
   ],
   'air-conditioners': [
-    { id: 'split', title: 'تكييف سبليت', emoji: '❄️', re: /split|سبليت|منفصل|\bac\b|\d(?:\.\d)?\s*hp|حصان/i },
+    { id: 'split', title: 'تكييف سبليت', emoji: '❄️', re: /split|spilit|سبليت|منفصل|\bac\b|\d(?:\.\d)?\s*(?:hp|ph)\b|horse\s*power|حصان/i },
     { id: 'window', title: 'تكييف شباك', emoji: '🪟', re: /window|شباك/i },
     { id: 'portable', title: 'تكييف محمول', emoji: '❄️', re: /portable|محمول|متنقل/i },
     { id: 'central', title: 'تكييف مركزي / كاسيت', emoji: '🏢', re: /cassette|central|مركزي|كاسيت/i },
@@ -653,7 +653,7 @@ export const CATEGORY_TYPES = {
   hoods: [
     { id: 'wall', title: 'شفاطات حائط', emoji: '💨', re: /wall|حائط|جدار/i },
     { id: 'ceiling', title: 'شفاطات سقف', emoji: '💨', re: /ceiling|سقف/i },
-    { id: 'ventilation', title: 'شفاطات تهوية / حمام', emoji: '💨', re: /ventilat|exhaust|bathroom|toilet|حمام|تهوية/i },
+    { id: 'ventilation', title: 'شفاطات تهوية / حمام', emoji: '💨', re: /ventilat|exhaust|extractor|bathroom|toilet|حمام|تهوية/i },
     { id: 'kitchen', title: 'شفاطات مطبخ / فوق البوتاجاز', emoji: '💨', re: /hood|شفاط|مطبخ/i },
   ],
   irons: [
