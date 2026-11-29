@@ -17,6 +17,7 @@ import {
   isAccessoryTitle,
   typesOf,
   typeOf,
+  hasPriceTypes,
 } from './config.mjs';
 import { productKey } from './naming.mjs';
 
@@ -604,7 +605,7 @@ ${siteHeader('../../')}
 <main class="wrap">
 <div class="breadcrumb"><a href="../../index.html">كل الأجهزة</a> ← ${group ? `<a href="../../groups/${group.id}/index.html">${esc(group.title)}</a> ← ` : ''}${esc(category.title)}</div>
 <h1>${category.emoji} ${esc(category.title)}</h1>
-<p class="lead">${rows.length} منتج متوفر — اختر النوع عشان تشوف مقارنة الأسعار الكاملة.</p>
+<p class="lead">${rows.length} منتج متوفر — ${hasPriceTypes(category.id) ? 'اختر الفئة السعرية' : 'اختر النوع'} عشان تشوف مقارنة الأسعار الكاملة.</p>
 <div class="grid">
 ${cards}
 </div>

@@ -303,7 +303,7 @@ export const CATEGORIES = [
     id: 'hair-dryers', title: 'مجففات الشعر', short: 'مجفف شعر', emoji: '💨',
     queries: ['hair dryer', 'مجفف شعر', 'سيشوار'],
     include: /hair\s*dryer|blow\s*dryer|مجفف\s*شعر|سيشوار/i,
-    exclude: /hair\s*brush|round\s*brush|فرشاة\s*شعر/i,
+    exclude: /hair\s*brush|dryer\s*brush|brush\s*(?:dryer|volumizer|styler)|hot\s*air\s*(?:brush|comb|styler)|volumiz|one[-\s]?step|\bstyler\b|air\s*wand|rotating\s+hair\s*dryer|straighten(?:er)?\s*brush|\bcurler\b|round\s*brush|فرشاة\s*شعر/i,
     specs: [
       n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|وات)/i, 500, 3500, ''),
       n('speed', 'السرعات', /(\d{1,2})\s*(?:speed|سرعة)/i, 1, 10, ''),
@@ -587,6 +587,10 @@ export const TYPE_COVERS = {
   'dishwashers/built-in': 'https://m.media-amazon.com/images/I/41QTVeCWYyL._SL500_.jpg',
   'fans/ceiling': 'https://m.media-amazon.com/images/I/218rtU8jxOL._SL500_.jpg',
   'fans/wall': 'https://m.media-amazon.com/images/I/415lnl4WVrL._SL500_.jpg',
+  'hair-dryers/budget': 'https://m.media-amazon.com/images/I/31Ka+y-r34S._SL500_.jpg',
+  'hair-dryers/mid': 'https://m.media-amazon.com/images/I/415IQ8oD9GL._SL500_.jpg',
+  'hair-dryers/power': 'https://m.media-amazon.com/images/I/31NBsr9uNZL._SL500_.jpg',
+  'hair-dryers/premium': 'https://m.media-amazon.com/images/I/41gJPfInysL._SL500_.jpg',
 };
 
 // أنواع فرعية داخل كل قسم: صفحة القسم بتفتح كروت الأنواع زي الصفحة الرئيسية،
@@ -737,21 +741,34 @@ export const CATEGORY_TYPES = {
     { id: 'body', title: 'تشذيب جسم / متعدد', emoji: '🪒', re: /body|groom|multigroom|جسم|تشذيب/i },
     { id: 'clipper', title: 'ماكينات شعر وتشذيب', emoji: '💈', re: /clipper|trimmer|hair\s*cut|قص\s*شعر|epilat/i },
   ],
+};
+
+// أقسام بتتقسّم للشراء حسب السعر بدل النوع: كل منتج يروح فئة سعرية واحدة بس.
+export const PRICE_TYPES = {
   'hair-dryers': [
-    { id: 'travel', title: 'سيشوار سفر / قابل للطي', emoji: '🧳', re: /travel|compact|foldable|سفر|قابل\s*للطي|صغير/i },
-    { id: 'professional', title: 'سيشوار احترافي / صالون', emoji: '💇', re: /professional|salon|احترافي|صالون/i },
-    { id: 'high-power', title: 'سيشوار قوي', emoji: '💨', re: /[2-9][0-9]{3}\s*(?:w\b|watt|وات)|2200|2400|قوي/i },
-    { id: 'standard', title: 'سيشوار عادي', emoji: '💨', re: /hair\s*dryer|blow\s*dryer|سيشوار|مجفف/i },
+    { id: 'budget', title: 'أقل من 500 ج.م', emoji: '💨', min: 0, max: 500 },
+    { id: 'mid', title: '500 - 1500 ج.م', emoji: '💨', min: 500, max: 1500 },
+    { id: 'power', title: '1500 - 3000 ج.م', emoji: '💨', min: 1500, max: 3000 },
+    { id: 'premium', title: 'أكثر من 3000 ج.م', emoji: '✨', min: 3000, max: Infinity },
   ],
 };
+
+export function hasPriceTypes(categoryId) {
+  return Boolean(PRICE_TYPES[categoryId]);
+}
 
 export const OTHER_TYPE = { id: 'other', title: 'أنواع أخرى', emoji: '📦' };
 
 export function typesOf(categoryId) {
-  return [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
+  return PRICE_TYPES[categoryId] || [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
 }
 
 export function typeOf(category, offer) {
+  const priceTypes = PRICE_TYPES[category?.id];
+  if (priceTypes) {
+    const price = Number(offer?.price);
+    return priceTypes.find((t) => price >= t.min && price < t.max)?.id || priceTypes[priceTypes.length - 1].id;
+  }
   // لو المراجعة العميقة لصفحة أمازون حدّدت نوع دقيق (offer.type) بنقدّمه على العنوان
   const valid = new Set((CATEGORY_TYPES[category?.id] || []).map((t) => t.id));
   if (offer?.type && valid.has(offer.type)) return offer.type;
