@@ -587,6 +587,7 @@ export const TYPE_COVERS = {
   'dishwashers/built-in': 'https://m.media-amazon.com/images/I/41QTVeCWYyL._SL500_.jpg',
   'fans/ceiling': 'https://m.media-amazon.com/images/I/218rtU8jxOL._SL500_.jpg',
   'fans/wall': 'https://m.media-amazon.com/images/I/415lnl4WVrL._SL500_.jpg',
+  'airfryers/single-drawer': 'https://m.media-amazon.com/images/I/41ptUlLhXUL._SL500_.jpg',
   'hair-dryers/budget': 'https://m.media-amazon.com/images/I/31Ka+y-r34S._SL500_.jpg',
   'hair-dryers/mid': 'https://m.media-amazon.com/images/I/414ekNYtgsL._SL500_.jpg',
   'hair-dryers/power': 'https://m.media-amazon.com/images/I/31NBsr9uNZL._SL500_.jpg',
