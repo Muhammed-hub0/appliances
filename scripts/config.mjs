@@ -377,7 +377,7 @@ export const CATEGORIES = [
     exclude: /cover|غلاف|heater|سخان|\btoy\b|لعبة/i,
     specs: [
       n('size', 'المقاس (بوصة)', /(\d{1,2})\s*(?:inch|بوصة|")/i, 8, 30, ''),
-      e('type', 'النوع', [[/ceiling|سقف/i, 'سقف'], [/\b(?:handheld|neck|usb|personal|mini|pocket|foldable|clip[-\s]?on)\b|\bportable\s+(?:fan|desk)\b|يدوي|رقبة|شخصي|محمول/i, 'شخصية'], [/tower|برج/i, 'برج'], [/stand|أرضية/i, 'أرضية'], [/table|طاولة/i, 'طاولة']]),
+      e('type', 'النوع', [[/ngsf[-\s]*014/i, 'حائط'], [/ceiling|سقف/i, 'سقف'], [/\b(?:handheld|neck|usb|personal|mini|pocket|foldable|clip[-\s]?on)\b|\bportable\s+(?:fan|desk)\b|يدوي|رقبة|شخصي|محمول/i, 'شخصية'], [/tower|برج/i, 'برج'], [/stand|أرضية/i, 'أرضية'], [/table|طاولة/i, 'طاولة']]),
     ],
   },
   {
@@ -586,6 +586,7 @@ export const TYPE_COVERS = {
   'dishwashers/compact': 'https://m.media-amazon.com/images/I/41AWb3bB0oL._SL500_.jpg',
   'dishwashers/built-in': 'https://m.media-amazon.com/images/I/41QTVeCWYyL._SL500_.jpg',
   'fans/ceiling': 'https://m.media-amazon.com/images/I/218rtU8jxOL._SL500_.jpg',
+  'fans/wall': 'https://m.media-amazon.com/images/I/415lnl4WVrL._SL500_.jpg',
 };
 
 // أنواع فرعية داخل كل قسم: صفحة القسم بتفتح كروت الأنواع زي الصفحة الرئيسية،
@@ -659,7 +660,7 @@ export const CATEGORY_TYPES = {
     { id: 'stand', title: 'مراوح أرضية / قائمة', emoji: '🌀', re: /\bstand\s*fan\b|\bpedestal\b|\bshaft\b|\bbox(?:er)?\s*fan\b|أرضية|قائم/i },
     { id: 'table', title: 'مراوح طاولة / مكتب', emoji: '🌀', re: /\btable\s*fan\b|\bdesk\s*fan\b|طاولة|مكتب/i },
     { id: 'ceiling', title: 'مراوح سقف', emoji: '🌀', re: /ceiling|سقف/i },
-    { id: 'wall', title: 'مراوح حائط', emoji: '🌀', re: /wall|حائط|جدار/i },
+    { id: 'wall', title: 'مراوح حائط', emoji: '🌀', re: /ngsf[-\s]*014|wall|حائط|جدار/i },
     { id: 'tower', title: 'مراوح برج', emoji: '🗼', re: /tower|برج/i },
   ],
   hoods: [
