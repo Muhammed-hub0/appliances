@@ -185,7 +185,7 @@
   {
     "asin": "B0DJN6C9L7",
     "brand": "سوكاني",
-    "name": "سوكاني سيشوار 2600وات",
+    "name": "SK-8808 سيشوار 2600وات",
     "specs": {
       "watt": "2600"
     },
@@ -218,13 +218,14 @@
     "price": 766.5,
     "img": "https://m.media-amazon.com/images/I/51fg0eKC0iL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FJY75VFC?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B098QLSRP2",
@@ -284,13 +285,14 @@
     "price": 395.01,
     "img": "https://m.media-amazon.com/images/I/41I1b4Kwd+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HH4M5H7W?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B0992X7RJT",
@@ -681,7 +683,7 @@
   {
     "asin": "B0979HCZJ4",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2100وات 2سرعة",
+    "name": "Babyliss سيشوار 2100وات 2سرعة",
     "specs": {
       "watt": "2100",
       "speed": "2"
@@ -771,7 +773,7 @@
   {
     "asin": "B0DJ7HGP8J",
     "brand": "Rush Brush",
-    "name": "Rush Brush سيشوار 2500وات",
+    "name": "Rush سيشوار 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -795,7 +797,7 @@
   {
     "asin": "B091J45TB9",
     "brand": "MAX",
-    "name": "MAX سيشوار 3000وات",
+    "name": "Max سيشوار 3000وات",
     "specs": {
       "watt": "3000"
     },
@@ -839,7 +841,7 @@
   {
     "asin": "B0BT51CTPG",
     "brand": "ENZO PROFESSIONAL",
-    "name": "ENZO PROFESSIONAL سيشوار 1500وات",
+    "name": "Enzo سيشوار 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -861,7 +863,7 @@
   {
     "asin": "B07YMPM4T6",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2100وات",
+    "name": "Babyliss سيشوار 2100وات",
     "specs": {
       "watt": "2100"
     },
@@ -951,7 +953,7 @@
   {
     "asin": "B09H64Q28X",
     "brand": "politun",
-    "name": "POLITUN سيشوار",
+    "name": "politun سيشوار",
     "specs": {},
     "model": "PT-V5",
     "title": "politun Professional 4-IN-1 Hair Dryer (PT-V5)",
@@ -971,7 +973,7 @@
   {
     "asin": "B0HG7T2WL1",
     "brand": "عام",
-    "name": "عام سيشوار",
+    "name": "Mo-hair سيشوار",
     "specs": {},
     "model": "",
     "title": "Mo-hair Professional MO-7165 Hair Dryer - Superior Drying Performance with Multiple Settings, Ionic Care and Overheat Protection",
@@ -991,7 +993,7 @@
   {
     "asin": "B0HG7WH8GQ",
     "brand": "عام",
-    "name": "عام سيشوار",
+    "name": "Mo-ehair سيشوار",
     "specs": {},
     "model": "",
     "title": "Mo-ehair MO-7192 is a hair dryer model designed for fast drying and comfortable styling of hair with its strong airflow and professional design. Suitable for both daily use and salon - 9600 Watt power",
@@ -1031,7 +1033,7 @@
   {
     "asin": "B0H15XY9N1",
     "brand": "غير محدد",
-    "name": "سيشوار",
+    "name": "MO-7170 سيشوار",
     "specs": {},
     "model": "",
     "title": "MO-7170 Professional Hair Dryer, Ionic Technology, Quick Drying, Hot and Cold Air Settings, Detachable Nozzle, Overheat Protection, Suitable for Home and Salon Use",
@@ -1053,7 +1055,7 @@
   {
     "asin": "B0HG7PG96T",
     "brand": "عام",
-    "name": "عام سيشوار",
+    "name": "MOHAIR سيشوار",
     "specs": {},
     "model": "",
     "title": "MOHAIR MO-7184 Hair Dryer - Superior drying performance and fast styling with reduced frizz and flyaways, multiple settings, ionic care, and overheat protection - 5000W",
@@ -1119,7 +1121,7 @@
   {
     "asin": "B0FY363JXB",
     "brand": "سوكاني",
-    "name": "سوكاني سيشوار 2400وات 2سرعة",
+    "name": "Hair سيشوار 2400وات 2سرعة",
     "specs": {
       "watt": "2400",
       "speed": "2"
@@ -1142,7 +1144,7 @@
   {
     "asin": "B0GCSXH3TH",
     "brand": "سوكاني",
-    "name": "سوكاني سيشوار 2000وات 2سرعة",
+    "name": "Hair سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -1297,7 +1299,7 @@
   {
     "asin": "B097C6H8HY",
     "brand": "شاومي",
-    "name": "شاومي سيشوار",
+    "name": "Mi سيشوار",
     "specs": {},
     "model": "H300",
     "title": "Mi Ionic Hair Dryer H300 EU",
@@ -1337,7 +1339,7 @@
   {
     "asin": "B0BWFR1SDN",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2000وات 2سرعة",
+    "name": "Babyliss سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -1418,18 +1420,19 @@
     "price": 4198,
     "img": "https://m.media-amazon.com/images/I/41zp3kFnkTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08F4Y4L36?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B0HG7Q6G7Y",
     "brand": "عام",
-    "name": "عام سيشوار 2سرعة",
+    "name": "Mo-Hair سيشوار 2سرعة",
     "specs": {
       "speed": "2"
     },
@@ -1481,18 +1484,19 @@
     "price": 6200,
     "img": "https://m.media-amazon.com/images/I/41DvOkQOfwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D98PWHXN?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B0DNN9XRJP",
     "brand": "غير محدد",
-    "name": "سيشوار",
+    "name": "hair سيشوار",
     "specs": {},
     "model": "",
     "title": "hair diffuser, Universal attachment fits almost all hair dryers, for curly or wavy hair styling, dry and gain maximum volume without frizz",
@@ -1512,7 +1516,7 @@
   {
     "asin": "B096FMHSHL",
     "brand": "MAX",
-    "name": "MAX سيشوار",
+    "name": "Max سيشوار",
     "specs": {},
     "model": "",
     "title": "Max Hair Dryer 803-4000W",
@@ -1541,13 +1545,14 @@
     "price": 448.1,
     "img": "https://m.media-amazon.com/images/I/415IQ8oD9GL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DTHR8JZZ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B0C4C9G5KN",
@@ -1582,19 +1587,20 @@
     "price": 719.1,
     "img": "https://m.media-amazon.com/images/I/51z3ZmkcejL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09LQRMPSG?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "reason": "hot-air-styler-not-dryer",
+    "lastSeenOut": "2026-11-28",
+    "blocked": true
   },
   {
     "asin": "B0FQPDK8S1",
     "brand": "غير محدد",
-    "name": "سيشوار",
+    "name": "HG-700 سيشوار",
     "specs": {},
     "model": "",
     "title": "HG-700 Professional Wall Mounted Electric Hair Dryer",
@@ -1616,7 +1622,7 @@
   {
     "asin": "B07YBH4166",
     "brand": "PROFI CARE",
-    "name": "PROFI CARE سيشوار",
+    "name": "Profi-Care سيشوار",
     "specs": {},
     "model": "",
     "title": "Profi-Care PC-HT 3044 Hair Dryer White",
@@ -1975,13 +1981,14 @@
     "price": 450,
     "img": "https://m.media-amazon.com/images/I/41kmxVHljuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQJK3YMT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B098TZHLT9",
@@ -2226,7 +2233,7 @@
   {
     "asin": "B09H634XYJ",
     "brand": "POLITUN",
-    "name": "POLITUN سيشوار 2سرعة",
+    "name": "POLLITUN سيشوار 2سرعة",
     "specs": {
       "speed": "2"
     },
@@ -2248,7 +2255,7 @@
   {
     "asin": "B0CQXZ3SM2",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2000وات 2سرعة",
+    "name": "Babyliss سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -2344,13 +2351,14 @@
     "price": 4857,
     "img": "https://m.media-amazon.com/images/I/31zrRIk1eyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B013HJEA4C?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B00EETJKF4",
@@ -2399,7 +2407,7 @@
   {
     "asin": "B0CGK1RQZF",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2000وات 2سرعة",
+    "name": "Babyliss سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -2455,14 +2463,15 @@
     "price": 5999,
     "img": "https://m.media-amazon.com/images/I/31RSiYuMgtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9YGG9QY?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "reason": "hot-air-styler-not-dryer",
+    "lastSeenOut": "2026-11-28",
+    "blocked": true
   },
   {
     "asin": "B0FTC8VCW3",
@@ -2478,18 +2487,19 @@
     "price": 1499,
     "img": "https://m.media-amazon.com/images/I/41s0MNfghtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FTC8VCW3?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B0FYGJ6N3K",
     "brand": "سوكاني",
-    "name": "سوكاني سيشوار 2000وات 2سرعة",
+    "name": "Hair سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -2523,18 +2533,19 @@
     "price": 4999,
     "img": "https://m.media-amazon.com/images/I/41erPTaEtdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C34CSKXX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B07HKK4Q4K",
     "brand": "PROFI CARE",
-    "name": "PROFI CARE سيشوار",
+    "name": "Profi-Care سيشوار",
     "specs": {},
     "model": "",
     "title": "Profi-Care Professional Hair dryer black PC-HT 3017",
@@ -2588,13 +2599,14 @@
     "price": 2890,
     "img": "https://m.media-amazon.com/images/I/41IWca1EbeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D6W7JD74?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B08P2Y14G5",
@@ -2663,7 +2675,7 @@
   {
     "asin": "B07P9V2MW2",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2000وات 2سرعة",
+    "name": "Babyliss سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -2730,7 +2742,7 @@
   {
     "asin": "B0GXBP1HTL",
     "brand": "Cronier Professional",
-    "name": "Cronier Professional سيشوار 2600وات",
+    "name": "Professional سيشوار 2600وات",
     "specs": {
       "watt": "2600"
     },
@@ -2826,14 +2838,15 @@
     "price": 2799,
     "img": "https://m.media-amazon.com/images/I/215vPH4T8vL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HM6C5VVD?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "reason": "hot-air-styler-not-dryer",
+    "lastSeenOut": "2026-11-28",
+    "blocked": true
   },
   {
     "asin": "B0F48PVL45",
@@ -2858,7 +2871,7 @@
   {
     "asin": "B0H18PTLVY",
     "brand": "Homagator",
-    "name": "Homagator سيشوار 4سرعة",
+    "name": "Winning سيشوار 4سرعة",
     "specs": {
       "speed": "4"
     },
@@ -2920,7 +2933,7 @@
   {
     "asin": "B083T2WW67",
     "brand": "BaByliss",
-    "name": "BaByliss سيشوار 2000وات 2سرعة",
+    "name": "Babyliss سيشوار 2000وات 2سرعة",
     "specs": {
       "watt": "2000",
       "speed": "2"
@@ -2943,7 +2956,7 @@
   {
     "asin": "B0F28748HC",
     "brand": "SN MAX BRA",
-    "name": "SN MAX BRA سيشوار",
+    "name": "SNMAX سيشوار",
     "specs": {},
     "model": "NO709",
     "title": "SNMAX BRA NO709 Hair Dryer 5000 Watt",
@@ -3018,18 +3031,19 @@
     "price": 3199,
     "img": "https://m.media-amazon.com/images/I/31WyFh0Jv5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY36NSHH?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "hot-air-styler-not-dryer",
+    "blocked": true
   },
   {
     "asin": "B09H63GCLX",
     "brand": "MAX",
-    "name": "MAX سيشوار",
+    "name": "Max سيشوار",
     "specs": {},
     "model": "",
     "title": "Max Hair Dryer 5000W",
@@ -3051,7 +3065,7 @@
   {
     "asin": "B097LZPTJN",
     "brand": "RBrown",
-    "name": "RBrown سيشوار 3000وات",
+    "name": "A سيشوار 3000وات",
     "specs": {
       "watt": "3000"
     },
@@ -3073,7 +3087,7 @@
   {
     "asin": "B0D8JHF7H2",
     "brand": "Rush Brush",
-    "name": "Rush Brush سيشوار 2400وات",
+    "name": "Rush سيشوار 2400وات",
     "specs": {
       "watt": "2400"
     },
@@ -3095,7 +3109,7 @@
   {
     "asin": "B09JGSW6T2",
     "brand": "BRAOUAS",
-    "name": "BRAOUAS سيشوار",
+    "name": "Braouas سيشوار",
     "specs": {},
     "model": "",
     "title": "Braouas Hair Dryer",
@@ -3200,7 +3214,7 @@
   {
     "asin": "B0DSWHNQ8K",
     "brand": "Home Gold",
-    "name": "Home Gold سيشوار",
+    "name": "سيشوار",
     "specs": {},
     "model": "",
     "title": "Home Gold Hair Dryer 4000W - HG-801",
@@ -3243,7 +3257,7 @@
   {
     "asin": "B0DR7PPKLW",
     "brand": "Home Gold",
-    "name": "Home Gold سيشوار",
+    "name": "سيشوار",
     "specs": {},
     "model": "",
     "title": "Home Gold Hair Dryer 4000W - Superior Drying Performance With 5 Attachments HG-681",
@@ -3263,7 +3277,7 @@
   {
     "asin": "B0FY6KNT6W",
     "brand": "سوكاني",
-    "name": "سوكاني سيشوار 2600وات 2سرعة",
+    "name": "Hair سيشوار 2600وات 2سرعة",
     "specs": {
       "watt": "2600",
       "speed": "2"
@@ -3286,7 +3300,7 @@
   {
     "asin": "B0CPYKYD8C",
     "brand": "Home Gold",
-    "name": "Home Gold سيشوار",
+    "name": "سيشوار",
     "specs": {},
     "model": "",
     "title": "Home Gold Hair Dryer 3800",
@@ -3366,7 +3380,7 @@
   {
     "asin": "B09H64KGZS",
     "brand": "POLITUN",
-    "name": "POLITUN سيشوار",
+    "name": "Politun سيشوار",
     "specs": {},
     "model": "V12-4IN1",
     "title": "Politun salon pt-v12-4in1 hair dryer - 5000",
@@ -3406,7 +3420,7 @@
   {
     "asin": "B0HHNLZBM7",
     "brand": "عام",
-    "name": "عام سيشوار 2سرعة",
+    "name": "Hair سيشوار 2سرعة",
     "specs": {
       "speed": "2"
     },
@@ -3448,7 +3462,7 @@
   {
     "asin": "B0DS9WMP9D",
     "brand": "Home Gold",
-    "name": "Home Gold سيشوار",
+    "name": "سيشوار",
     "specs": {},
     "model": "",
     "title": "Home Gold Hair Dryer 4000W - HG-803",
@@ -3490,7 +3504,7 @@
   {
     "asin": "B0D5HWW9QQ",
     "brand": "TElborak",
-    "name": "TElborak سيشوار",
+    "name": "T-EB سيشوار",
     "specs": {},
     "model": "",
     "title": "T-EB Spark Hot Dryer - Professional Hair Dryer & Styling",
