@@ -591,6 +591,13 @@ export const TYPE_COVERS = {
   'hair-dryers/mid': 'https://m.media-amazon.com/images/I/414ekNYtgsL._SL500_.jpg',
   'hair-dryers/power': 'https://m.media-amazon.com/images/I/31NBsr9uNZL._SL500_.jpg',
   'hair-dryers/premium': 'https://m.media-amazon.com/images/I/41gJPfInysL._SL500_.jpg',
+  // ماكينات الحلاقة: صورة منتج حقيقية ومستقرة لكل كرت (رجالي / نسائي + كروت الرجالي الفرعية).
+  'shavers/men': 'https://m.media-amazon.com/images/I/51UzvSk3TxL._SL500_.jpg',
+  'shavers/women': 'https://m.media-amazon.com/images/I/31U8Z2IjkaL._SL500_.jpg',
+  'shavers/men/all': 'https://m.media-amazon.com/images/I/41NPZy6MPpL._SL500_.jpg',
+  'shavers/men/beard': 'https://m.media-amazon.com/images/I/41ogDfXtIUL._SL500_.jpg',
+  'shavers/men/hair': 'https://m.media-amazon.com/images/I/41Go+FJYQFL._SL500_.jpg',
+  'shavers/men/body-sensitive': 'https://m.media-amazon.com/images/I/41IJL-Gr9YL._SL500_.jpg',
 };
 
 // أنواع فرعية داخل كل قسم: صفحة القسم بتفتح كروت الأنواع زي الصفحة الرئيسية،

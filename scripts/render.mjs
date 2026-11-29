@@ -634,7 +634,7 @@ function renderNestedSubHub(category, offers, meta, group = null, top, topRows) 
   }
   const subs = subTypesFor(category.id, top.id);
   const cards = [
-    renderTypeCard({ emoji: top.emoji, title: nestedAllLabel(category.id, top.id) }, topRows.length, `${top.id}-all.html`, pickTypeImage(topRows)),
+    renderTypeCard({ emoji: top.emoji, title: nestedAllLabel(category.id, top.id) }, topRows.length, `${top.id}-all.html`, TYPE_COVERS[`${category.id}/${top.id}/all`] || pickTypeImage(topRows)),
     ...subs.map((t) => renderTypeCard(t, bySub[t.id]?.length || 0, `${top.id}/${t.id}.html`, TYPE_COVERS[`${category.id}/${top.id}/${t.id}`] || pickTypeImage(bySub[t.id]))),
   ].join('\n');
   return nestedHubShell({
