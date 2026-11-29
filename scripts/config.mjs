@@ -576,6 +576,12 @@ export const CATEGORY_COVERS = {
   juicers: 'https://m.media-amazon.com/images/I/31Acqychf+L._SL500_.jpg',
 };
 
+// صور ثامبنيل ثابتة لأنواع معينة لما الصورة التلقائية تطلع من نوع غلط
+// (مثال: فريزر رأسي اعتبر «صدري» لأن عنوانه فيه Deep Freezer).
+export const TYPE_COVERS = {
+  'freezers/chest': 'https://m.media-amazon.com/images/I/31wRbfYOcNL._SL500_.jpg',
+};
+
 // أنواع فرعية داخل كل قسم: صفحة القسم بتفتح كروت الأنواع زي الصفحة الرئيسية،
 // وكل نوع بيفتح جدول منتجاته. أول نمط مطابق يكسب، والباقي "أنواع أخرى".
 export const CATEGORY_TYPES = {

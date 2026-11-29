@@ -8,6 +8,7 @@ import {
   EXCLUDED_BRANDS,
   GROUPS,
   CATEGORY_COVERS,
+  TYPE_COVERS,
   MARKETPLACE,
   MAX_PRICE,
   MIN_PRICE,
@@ -583,7 +584,7 @@ export function renderCategoryHub(category, offers, meta, group = null, byType =
     renderTypeCard({ emoji: category.emoji, title: `كل ${category.title}` }, rows.length, 'all.html', cover || pickTypeImage(rows)),
     ...typesOf(category.id)
       .filter((t) => (counts[t.id] || 0) > 0)
-      .map((t) => renderTypeCard(t, counts[t.id], `t/${t.id}.html`, pickTypeImage(byType[t.id]))),
+      .map((t) => renderTypeCard(t, counts[t.id], `t/${t.id}.html`, TYPE_COVERS[`${category.id}/${t.id}`] || pickTypeImage(byType[t.id]))),
   ].join('\n');
 
   return `<!doctype html>
