@@ -5664,9 +5664,10 @@
   {
     "asin": "B01KZO9TBQ",
     "brand": "فريش",
-    "name": "فريش مروحة شخصية",
+    "name": "فريش مروحة سقف",
     "specs": {
-      "type": "سقف"
+      "type": "سقف",
+      "blades": "4"
     },
     "model": "",
     "title": "Fresh Foldable Blade ceiling fan",
