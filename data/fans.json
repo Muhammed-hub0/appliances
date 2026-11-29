@@ -2581,11 +2581,11 @@
   {
     "asin": "B091C7H7YT",
     "brand": "JAC",
-    "name": "JAC مروحة",
+    "name": "JAC مروحة حائط",
     "specs": {
-      "type": "سقف"
+      "type": "حائط"
     },
-    "model": "",
+    "model": "NGSF-014",
     "title": "JAC Fan 30 NGSF-014",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
@@ -2599,7 +2599,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "ceiling"
+    "type": "wall"
   },
   {
     "asin": "B0HKTJDRV9",
