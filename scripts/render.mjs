@@ -8,6 +8,7 @@ import {
   EXCLUDED_BRANDS,
   GROUPS,
   CATEGORY_COVERS,
+  FIXED_CATEGORY_COVERS,
   TYPE_COVERS,
   MARKETPLACE,
   MAX_PRICE,
@@ -708,8 +709,9 @@ export async function writePublic(allData, meta = {}) {
     const offers = allData[category.id] || [];
     const rows = visibleOffers(offers, category);
     stats[category.id] = rows.length;
-    // صورة القسم = موديل حديث من LG / Samsung / Toshiba لو موجود، وإلا الصورة المعزولة المختارة مسبقًا.
-    covers[category.id] = pickBrandedImage(rows)
+    // صورة القسم = موديل حديث من LG / Samsung / Toshiba لو موجود، إلا لو لدينا صورة ثابتة مختارة (زي الفريزر الصدري).
+    covers[category.id] = (FIXED_CATEGORY_COVERS.has(category.id) && CATEGORY_COVERS[category.id])
+      || pickBrandedImage(rows)
       || CATEGORY_COVERS[category.id]
       || rows.find((o) => typeof o.img === 'string' && /^https:\/\//.test(o.img))?.img
       || '';

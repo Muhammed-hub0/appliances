@@ -576,6 +576,9 @@ export const CATEGORY_COVERS = {
   juicers: 'https://m.media-amazon.com/images/I/31Acqychf+L._SL500_.jpg',
 };
 
+// صورة قسم ثابتة ما يتجاوزها اختيار البراند التلقائي (الفريزر الصدري مش الرأسي).
+export const FIXED_CATEGORY_COVERS = new Set(['freezers']);
+
 // صور ثامبنيل ثابتة لأنواع معينة لما الصورة التلقائية تطلع من نوع غلط
 // (مثال: فريزر رأسي اعتبر «صدري» لأن عنوانه فيه Deep Freezer).
 export const TYPE_COVERS = {
