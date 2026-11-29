@@ -377,7 +377,7 @@ export const CATEGORIES = [
     exclude: /cover|غلاف|heater|سخان|\btoy\b|لعبة/i,
     specs: [
       n('size', 'المقاس (بوصة)', /(\d{1,2})\s*(?:inch|بوصة|")/i, 8, 30, ''),
-      e('type', 'النوع', [[/\b(?:handheld|neck|usb|personal|mini|pocket|foldable|clip[-\s]?on)\b|\bportable\s+(?:fan|desk)\b|يدوي|رقبة|شخصي|محمول/i, 'شخصية'], [/tower|برج/i, 'برج'], [/ceiling|سقف/i, 'سقف'], [/stand|أرضية/i, 'أرضية'], [/table|طاولة/i, 'طاولة']]),
+      e('type', 'النوع', [[/ceiling|سقف/i, 'سقف'], [/\b(?:handheld|neck|usb|personal|mini|pocket|foldable|clip[-\s]?on)\b|\bportable\s+(?:fan|desk)\b|يدوي|رقبة|شخصي|محمول/i, 'شخصية'], [/tower|برج/i, 'برج'], [/stand|أرضية/i, 'أرضية'], [/table|طاولة/i, 'طاولة']]),
     ],
   },
   {
@@ -585,6 +585,7 @@ export const TYPE_COVERS = {
   'freezers/chest': 'https://m.media-amazon.com/images/I/31wRbfYOcNL._SL500_.jpg',
   'dishwashers/compact': 'https://m.media-amazon.com/images/I/41AWb3bB0oL._SL500_.jpg',
   'dishwashers/built-in': 'https://m.media-amazon.com/images/I/41QTVeCWYyL._SL500_.jpg',
+  'fans/ceiling': 'https://m.media-amazon.com/images/I/218rtU8jxOL._SL500_.jpg',
 };
 
 // أنواع فرعية داخل كل قسم: صفحة القسم بتفتح كروت الأنواع زي الصفحة الرئيسية،
