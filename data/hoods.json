@@ -180,7 +180,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-29"
@@ -197,7 +197,7 @@
     "title": "Kumtel Ventilating Fan 25cm 30 Watt - Brown",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 542.22,
+    "price": 750,
     "img": "https://m.media-amazon.com/images/I/51svEhYQlNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BPYFYHML?tag=fineartslab-21",
     "active": true,
@@ -252,9 +252,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B09YYY9WWV",
@@ -300,7 +301,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -455,7 +456,7 @@
     "title": "Fresh HFT 60CM. /UN Wall Mount Range Hood",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4488,
+    "price": 4379,
     "img": "https://m.media-amazon.com/images/I/21LbXC15oKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KXFKSAS?tag=fineartslab-21",
     "active": true,
@@ -486,7 +487,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -557,7 +558,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -1086,7 +1087,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -1249,7 +1250,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -1496,7 +1497,7 @@
     "title": "Turbo Air Certosa Stainless Steel Range Hood 90 CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9799.9,
+    "price": 9699.9,
     "img": "https://m.media-amazon.com/images/I/211XjkVCWVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0994X169V?tag=fineartslab-21",
     "active": true,
@@ -1565,7 +1566,7 @@
     "title": "Purity101 Wall-Mounted Kitchen Hood - 650 m³/h Suction Power, 3-Speed Button Control - FLATO (Silver, 60 CM)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6170,
+    "price": 6165,
     "img": "https://m.media-amazon.com/images/I/21LumJr9+PL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4H711Z3?tag=fineartslab-21",
     "active": true,
@@ -2126,14 +2127,14 @@
     "price": 2199,
     "img": "https://m.media-amazon.com/images/I/31OIxaR5pAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09YZ212FB?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-27",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "lastSeenOut": "2026-11-29",
-    "reason": null,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29"
   },
   {
@@ -2752,7 +2753,7 @@
     "title": "Toshiba Kitchen Ventilating Fan, Multi-Color, 30 x 30 Cm, VRH30J10C",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2099,
+    "price": 2093,
     "img": "https://m.media-amazon.com/images/I/31J9yILlqnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09YYWZXGZ?tag=fineartslab-21",
     "active": true,
@@ -2888,7 +2889,7 @@
     "title": "TORNADO Bathroom Ventilating Fan Diameter 30 cm, Installing Frame Dimensions35 x35 cm, Privacy Grid, 2 Directions, Silent Action, Body Metal (5 Years Full Free Warranty) Creamy TVS-30CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1649,
+    "price": 1699,
     "img": "https://m.media-amazon.com/images/I/51SND7qw5rL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PPT3BY?tag=fineartslab-21",
     "active": true,
@@ -2896,7 +2897,8 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   },
   {
     "asin": "B091NXGF41",
@@ -2917,12 +2919,13 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   },
   {
     "asin": "B0HN1WQ5JT",
     "brand": "غير محدد",
-    "name": "غير محدد شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -2936,6 +2939,50 @@
     "active": true,
     "firstSeen": "2026-11-29",
     "lastGood": "2026-11-29",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0,
+    "reason": null
+  },
+  {
+    "asin": "B09DQ1NW7G",
+    "brand": "Sonai",
+    "name": "Sonai شفاط 15بوصة تهوية/حمام",
+    "specs": {
+      "size": "15",
+      "type": "تهوية / حمام"
+    },
+    "model": "",
+    "title": "Sonai Ventilation Fan ,15 cm ,10 Watt,White, MAR-60GL",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 649,
+    "img": "https://m.media-amazon.com/images/I/31OuQJ8ImBL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B09DQ1NW7G?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-11-30",
+    "lastGood": "2026-11-30",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0FVY6Y87Y",
+    "brand": "غير محدد",
+    "name": "غير محدد شفاط تهوية/حمام",
+    "specs": {
+      "type": "تهوية / حمام"
+    },
+    "model": "",
+    "title": "شفاط هواء للمطبخ و للحمام",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 1074,
+    "img": "https://m.media-amazon.com/images/I/312imIVRvrL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0FVY6Y87Y?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-11-30",
+    "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
     "oosCount": 0

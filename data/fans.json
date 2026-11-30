@@ -19,7 +19,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "stand",
     "outOfStockSince": "2026-11-29",
@@ -92,7 +92,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-27"
@@ -232,9 +232,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B088QGQ3WJ",
@@ -315,7 +316,7 @@
     "title": "Philips Tower Fan 5000 Series - 40W, 3 Speeds, Sleep Mode, Armotherapy Diffuser, Remote Controller, Child Lock, Slim Design, Dark Grey - CX5535/11",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7049,
+    "price": 7299,
     "img": "https://m.media-amazon.com/images/I/212uK-uWI6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BXSNR5M5?tag=fineartslab-21",
     "active": true,
@@ -480,8 +481,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B07MWG4PW2",
@@ -709,7 +712,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -794,7 +797,7 @@
     "title": "LEVOIT Silent Standing Fan with Remote Control",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9243,
+    "price": 9238,
     "img": "https://m.media-amazon.com/images/I/31W624M1kHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CTMNNNFD?tag=fineartslab-21",
     "active": true,
@@ -891,7 +894,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -1202,7 +1205,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -1311,8 +1314,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B0H18NKSG6",
@@ -1482,7 +1487,7 @@
     "title": "Tornado Wall Fan 18 Inch 4 Blades Black TWF-18",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2624,
+    "price": 2849,
     "img": "https://m.media-amazon.com/images/I/31Al2x8l32L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYGLBK?tag=fineartslab-21",
     "active": true,
@@ -2156,7 +2161,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -3245,7 +3250,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -5119,8 +5124,10 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B01KZO8Y2Q",
@@ -5164,7 +5171,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -5212,7 +5219,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -5349,7 +5356,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -5611,7 +5618,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -6036,7 +6043,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29",
     "reason": "out-of-stock"
@@ -6060,7 +6067,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-29"
@@ -6077,7 +6084,7 @@
     "title": "Jiawu Modern Enclosed Ceiling Fan with Lights and Aromatherapy Tablet, LED Dimmable 3 Speeds, 9.8 Inch E27 Socket, White, Suitable for Bedroom, Kitchen, Bathroom, Storage Room",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 424,
+    "price": 481.73,
     "img": "https://m.media-amazon.com/images/I/41p6B6g5kQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C8P87W2W?tag=fineartslab-21",
     "active": true,
@@ -6153,9 +6160,10 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B08Y8ZXF89",
@@ -6521,7 +6529,7 @@
     "title": "USHOP 50W Portable Bladeless Neck Fan USB Rechargeable with 3 Adjustable Speeds Working for 6 Hours in Charge, Permanent Freshness (PINK)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 342,
+    "price": 383.17,
     "img": "https://m.media-amazon.com/images/I/417VCZWRqKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9PC7BDL?tag=fineartslab-21",
     "active": true,
@@ -6551,8 +6559,10 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B0B4DKHMMX",
@@ -6767,7 +6777,7 @@
     "title": "2 x All Direction Rotating Fans - 2 Wind Speed Powered by Car Lighter Portable Cooling Fan for Car by YOSHOP",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 323.35,
+    "price": 500.76,
     "img": "https://m.media-amazon.com/images/I/51jarb0mQML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5DVN325?tag=fineartslab-21",
     "active": true,

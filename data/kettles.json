@@ -66,7 +66,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -160,7 +160,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-27"
@@ -208,7 +208,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -225,7 +225,7 @@
     "title": "Braun WK300 MultiQuick 3 Kettle, 2280 Watts, 1.7 Liters, Black – International Warranty – WK300 BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2400,
+    "price": 2328,
     "img": "https://m.media-amazon.com/images/I/21c88KNsdwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B005013GYQ?tag=fineartslab-21",
     "active": true,
@@ -503,14 +503,13 @@
     "price": 1560,
     "img": "https://m.media-amazon.com/images/I/41Eu-bUfZ4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6MBKTSZ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-28",
+    "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-29",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-11-29"
   },
   {
@@ -533,7 +532,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-28"
@@ -572,7 +571,7 @@
     "title": "Black & Decker 1.7L Concealed Coil Kettle, Jc70-B5, White, Plastic Material",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1550,
+    "price": 1545,
     "img": "https://m.media-amazon.com/images/I/21TlEb985jL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MVSTKCV?tag=fineartslab-21",
     "active": true,
@@ -646,7 +645,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-11-29"
@@ -709,14 +708,13 @@
     "price": 1699,
     "img": "https://m.media-amazon.com/images/I/511BgNkTr6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HK3Q99ZQ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-23",
+    "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-23",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-11-29"
   },
   {
@@ -779,7 +777,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -850,7 +848,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -1298,7 +1296,7 @@
     "title": "Sokany Electric Kettle with Temperature Display, 1.7L Capacity, 2200W, White, SK-09111",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2006,
+    "price": 2090,
     "img": "https://m.media-amazon.com/images/I/31EGGezvEbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H29XVPT7?tag=fineartslab-21",
     "active": true,
@@ -1375,9 +1373,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B0BCK4375T",
@@ -1444,7 +1443,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -1468,7 +1467,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"
@@ -1884,7 +1883,7 @@
     "title": "TECHZONE Premium Glass Electric Kettle with Digital Temperature Display – 1.5 L Fast Boil Water Kettle for Tea & Coffee, Precise Temperature Control, Safe & Stylish Kitchen Essential",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 966.5,
+    "price": 958,
     "img": "https://m.media-amazon.com/images/I/41DNyHuHZtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G6FNQKC6?tag=fineartslab-21",
     "active": true,
@@ -2218,7 +2217,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-29"
@@ -2404,7 +2403,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -2451,9 +2450,10 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B0C19HMH71",
@@ -2466,7 +2466,7 @@
     "title": "Fresh Kettle Glass 1.7 Liters - Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 799,
+    "price": 794,
     "img": "https://m.media-amazon.com/images/I/31H-SlIGoBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C19HMH71?tag=fineartslab-21",
     "active": true,
@@ -2492,13 +2492,13 @@
     "price": 1539,
     "img": "https://m.media-amazon.com/images/I/41Et0TbZqbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJJF8K5?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-11-29",
     "outOfStockSince": "2026-11-29"
   },
@@ -2847,7 +2847,7 @@
     "title": "Travel Kettle Electric Small Foldable Portable Kettle,Silicone Collapsible Heating Water Boiler Tea Pot for Camping,Easy for Storage with Separable Power Cord (Pink)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 245,
+    "price": 244.1,
     "img": "https://m.media-amazon.com/images/I/31h66r40HlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BNP12RYR?tag=fineartslab-21",
     "active": true,
@@ -3013,7 +3013,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -3335,8 +3335,10 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-11-29",
+    "lastSeenOut": "2026-11-29"
   },
   {
     "asin": "B0G14TJRSQ",
@@ -3487,7 +3489,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -3578,7 +3580,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -3828,7 +3830,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -4254,7 +4256,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -4520,7 +4522,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -4634,7 +4636,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -4770,7 +4772,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-29"
@@ -5090,7 +5092,7 @@
     "title": "El Dahan stainless steel kettle with handle & heat insulator - 16 cm",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 399.34,
+    "price": 502.02,
     "img": "https://m.media-amazon.com/images/I/31X8BMROJWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08X5Z7QWM?tag=fineartslab-21",
     "active": true,
@@ -5144,7 +5146,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-29"
@@ -5169,7 +5171,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-29"

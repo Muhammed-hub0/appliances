@@ -19,9 +19,10 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-29",
+    "outOfStockSince": "2026-11-29"
   },
   {
     "asin": "B08V11HCW8",
@@ -265,7 +266,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-29"
@@ -423,7 +424,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29"
@@ -489,13 +490,13 @@
     "price": 14200,
     "img": "https://m.media-amazon.com/images/I/41nhVDe9KUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07C335CKW?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-11-29"
   },
@@ -772,7 +773,7 @@
     "title": "Dollar for Improt City Stainless Steel 8L 1500W Meat Chopper - Food Processor with Safety Lock - Silver - 1 Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1499,
+    "price": 1595.8,
     "img": "https://m.media-amazon.com/images/I/41uyXD1-nXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CK4FYMS5?tag=fineartslab-21",
     "active": true,
@@ -866,7 +867,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-29"
@@ -1119,7 +1120,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-29"
@@ -1243,7 +1244,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-11-29",
     "reason": "out-of-stock"
