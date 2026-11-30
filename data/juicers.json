@@ -19,7 +19,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-30"
@@ -769,7 +769,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-11-30"
@@ -805,18 +805,17 @@
     "title": "Jamaki Stainless Steel Electric Fruit Juicer 4000W Stainless Steel | 2 Speeds with Pulse, 550 ml Juice Capacity, 1.0 L Core Capacity, 18000 RPM, Drip Resistant",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1699,
+    "price": 1680.45,
     "img": "https://m.media-amazon.com/images/I/31U-dNTRXRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HDS1MRZP?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-28",
+    "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-11-30",
-    "outOfStockSince": "2026-11-28"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-11-30"
   },
   {
     "asin": "B0HJ5TL15J",
@@ -869,7 +868,7 @@
     "title": "FMQSHOP Electric Juicer, Hands-Free Portable USB Charging Powerful Cordless Fruit Juicer, Multifunctional 1-Button Easy Press Lemon Orange Squeezer Machine for Kitchen",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 342,
+    "price": 385.9,
     "img": "https://m.media-amazon.com/images/I/4188r-tNRXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BDFM3L27?tag=fineartslab-21",
     "active": true,
@@ -1079,9 +1078,10 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-11-30",
+    "outOfStockSince": "2026-11-30"
   },
   {
     "asin": "B0DJ727SG4",
@@ -1140,7 +1140,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-30"
@@ -1183,7 +1183,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-30"
@@ -1367,7 +1367,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-30"
@@ -1389,7 +1389,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-11-30"
@@ -1411,7 +1411,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "lastSeenOut": "2026-11-30",
     "outOfStockSince": "2026-11-30"
@@ -1453,7 +1453,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "lastSeenOut": "2026-11-30",
     "outOfStockSince": "2026-11-26"
@@ -1490,7 +1490,7 @@
     "title": "Sokany Slow Juicer 800W 1.8L SK-01015",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4479,
+    "price": 4703,
     "img": "https://m.media-amazon.com/images/I/31F4ADQ0uGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLQT3Y4K?tag=fineartslab-21",
     "active": true,
@@ -1564,7 +1564,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-11-30"
@@ -1776,7 +1776,7 @@
     "title": "Rekix Lemon Squeezer, Heavy Duty Lemon Juicer, Lime Squeezer, Manual Citrus Press, Orange Juicer Handheld, Hand Press Fruit Juicer, Exprimidor De Limones",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 230.44,
+    "price": 226.76,
     "img": "https://m.media-amazon.com/images/I/41g7wrWIjWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CFXB35C3?tag=fineartslab-21",
     "active": true,
@@ -2254,7 +2254,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-11-30"
@@ -2356,7 +2356,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-30"
@@ -2458,7 +2458,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-11-30"
@@ -2472,7 +2472,7 @@
     "title": "Manual Water/juice Dispenser, holder for all gallons and bottles sizes",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 174.02,
+    "price": 173.97,
     "img": "https://m.media-amazon.com/images/I/31xEeASt9eL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BVGK4P8R?tag=fineartslab-21",
     "active": false,
@@ -2796,7 +2796,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-30"
@@ -2876,7 +2876,7 @@
     "title": "Winning Star 4 In 1 Multifunctional Juicer St-5376",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3009,
+    "price": 3264.65,
     "img": "https://m.media-amazon.com/images/I/41zhNMrpijL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DVRLHJ9N?tag=fineartslab-21",
     "active": true,
@@ -3814,7 +3814,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-11-30"
@@ -3936,7 +3936,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-11-30"
