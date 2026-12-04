@@ -14,13 +14,13 @@
     "price": 32885,
     "img": "https://m.media-amazon.com/images/I/41sc0OI9F6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01J5KSPM0?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -67,7 +67,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -161,7 +161,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -208,7 +208,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-26"
@@ -232,7 +232,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -256,7 +256,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -275,13 +275,13 @@
     "price": 12087,
     "img": "https://m.media-amazon.com/images/I/316ICF5glqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FCXWLWNC?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -299,13 +299,13 @@
     "price": 20999,
     "img": "https://m.media-amazon.com/images/I/31cTU1znCJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HHF73KX3?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -440,7 +440,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -515,7 +515,7 @@
     "title": "Sokany SK-07073 3500W Digital Cooker, Black/silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1520.9,
+    "price": 1519.9,
     "img": "https://m.media-amazon.com/images/I/41M5Krj7u8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DV79JT55?tag=fineartslab-21",
     "active": true,
@@ -616,7 +616,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -780,7 +780,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -864,7 +864,7 @@
     "title": "ATA 3 Flame Stainless Steel Gas Stove",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 900,
+    "price": 940,
     "img": "https://m.media-amazon.com/images/I/41pmgyOJeqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B099C1F7GN?tag=fineartslab-21",
     "active": true,
@@ -894,7 +894,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -1160,7 +1160,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -1420,14 +1420,13 @@
     "price": 5590,
     "img": "https://m.media-amazon.com/images/I/41UTw3YnFPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJFX1VJH?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-23",
+    "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-24",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-04"
   },
   {
@@ -1447,7 +1446,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -1662,13 +1661,13 @@
     "price": 21100,
     "img": "https://m.media-amazon.com/images/I/41i-OnY4TPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CG3NZ8QJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
   },
@@ -1837,7 +1836,7 @@
     "title": "Zanussi Cooker Free Standing, 90 Cool Max, (Hot & Cooling Fan + Digital Timer + cast iron pan support + Full Safety + Brushed Stainless Steel) ZCG94396XA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18475,
+    "price": 18199,
     "img": "https://m.media-amazon.com/images/I/41hjuh+6LFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BBRQR4S9?tag=fineartslab-21",
     "active": true,
@@ -1866,7 +1865,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -1954,7 +1953,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -2072,7 +2071,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-29"
@@ -2354,7 +2353,7 @@
     "title": "Royal Gloria 90 Gas Cooker with Cast Iron, Digital Display, and Full Safety",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17899,
+    "price": 18810,
     "img": "https://m.media-amazon.com/images/I/41csQSvyHIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C866WV27?tag=fineartslab-21",
     "active": true,
@@ -2384,8 +2383,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B085W7W9QW",
@@ -2863,7 +2864,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -2911,7 +2912,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -2979,9 +2980,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0FJ5VNSSX",
@@ -3048,7 +3050,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -3095,7 +3097,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -3164,7 +3166,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -3210,7 +3212,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -3293,7 +3295,7 @@
     "title": "Fresh Hummer 90x60 Gas Cooker -Silver-Full Safty-Digital Stainless",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19490,
+    "price": 19290,
     "img": "https://m.media-amazon.com/images/I/31bYthoyJmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KXFL4N8?tag=fineartslab-21",
     "active": true,
@@ -3324,9 +3326,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0CXJBLJPB",
@@ -3371,7 +3374,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -3523,7 +3526,7 @@
     "title": "Fresh Rock Mirror Gas Cooker, 90x60, 5 Burners, Mechanical,5 Burners, 60×90 cm, Full Safety, Oven Fan, Hydraulic Door, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18790,
+    "price": 18590,
     "img": "https://m.media-amazon.com/images/I/31dbFUN2OtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DSRC3W8Z?tag=fineartslab-21",
     "active": true,
@@ -3554,7 +3557,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -3623,7 +3626,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -3670,7 +3673,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -3763,7 +3766,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -3810,7 +3813,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04",
     "reason": "out-of-stock"
@@ -3882,7 +3885,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -3906,7 +3909,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -3974,7 +3977,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -4062,7 +4065,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -4109,7 +4112,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -4291,7 +4294,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -4316,7 +4319,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -4491,8 +4494,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0GXT5W4QY",
@@ -4599,7 +4604,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -4842,7 +4847,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -4864,7 +4869,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -5035,7 +5040,7 @@
     "title": "Aluminum Espresso Moka Pot for Gas Stove or Electric Oven, Silver - 3 Cups",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 330,
+    "price": 300,
     "img": "https://m.media-amazon.com/images/I/41xO59fQvSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DK7QCJF7?tag=fineartslab-21",
     "active": false,
@@ -5187,7 +5192,7 @@
     "title": "GiPP Egg Pan Omelette Pan, 4-Cup Nonstick Granite Omelette Skillet - Pancake Pan Suitable for Gas Stove & Induction Cookware, Grey",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 323,
+    "price": 321.25,
     "img": "https://m.media-amazon.com/images/I/5192q9LpeFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJVS7K9Z?tag=fineartslab-21",
     "active": true,
@@ -5239,7 +5244,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-11-29",
@@ -5331,7 +5336,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -5680,7 +5685,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04",
     "reason": "out-of-stock"
@@ -5725,7 +5730,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
@@ -5963,8 +5968,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0HQZNCVP8",

@@ -14,13 +14,13 @@
     "price": 5499,
     "img": "https://m.media-amazon.com/images/I/21x4FFE0MVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B9NT1KJ5?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -44,7 +44,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -84,7 +84,7 @@
     "title": "Fresh Venus Electric Digital Water Heater, 50 Liter Capacity,",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5199,
+    "price": 5399,
     "img": "https://m.media-amazon.com/images/I/21mONXyr+QL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJ963QF6?tag=fineartslab-21",
     "active": true,
@@ -107,7 +107,7 @@
     "title": "Fresh Electric Water Heater Relax 30 Liters",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2890,
+    "price": 2899,
     "img": "https://m.media-amazon.com/images/I/313LtFKwc3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B12MZ2VD?tag=fineartslab-21",
     "active": true,
@@ -130,7 +130,7 @@
     "title": "Ariston Electric Water Heater, 50 Liters,White - RUBIS PRO 50 V EG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3918.7,
+    "price": 3820,
     "img": "https://m.media-amazon.com/images/I/31nSBYcKeNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DWT49H2Z?tag=fineartslab-21",
     "active": true,
@@ -161,7 +161,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-27"
@@ -208,7 +208,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -247,7 +247,7 @@
     "title": "Ariston Electric Tankless Water Heater 7 liters - AURES 7 SASO",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7499,
+    "price": 7445,
     "img": "https://m.media-amazon.com/images/I/31Px8HOPUIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B089W4STPT?tag=fineartslab-21",
     "active": true,
@@ -277,9 +277,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0101S9HMW",
@@ -391,7 +392,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -415,7 +416,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -571,7 +572,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -675,13 +676,13 @@
     "price": 12699,
     "img": "https://m.media-amazon.com/images/I/31B0t5TrtQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYHRZ6?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -783,7 +784,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-28"
@@ -800,13 +801,13 @@
     "price": 3295,
     "img": "https://m.media-amazon.com/images/I/21YW78+FuLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CJ7YY6KV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
   },
@@ -853,7 +854,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -901,7 +902,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -917,7 +918,7 @@
     "title": "Atlantic Electric Water Heater 50 Litre Ego - 1500 Watt - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4299,
+    "price": 3999,
     "img": "https://m.media-amazon.com/images/I/21kQlq58CjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C3DZTDH1?tag=fineartslab-21",
     "active": true,
@@ -936,10 +937,10 @@
       "cap": "15"
     },
     "model": "",
-    "title": "GMC instant water heater 15 liters white",
+    "title": "GMC Electric Water Heater 15 Liter, Vertical Tank, White, 5-Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3312.5,
+    "price": 2949,
     "img": "https://m.media-amazon.com/images/I/31aaHxin6xL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GHN7X5D6?tag=fineartslab-21",
     "active": true,
@@ -1025,10 +1026,10 @@
       "cap": "50"
     },
     "model": "",
-    "title": "GMC instant water heater 50 liters white",
+    "title": "GMC Electric Water Heater 50 Liter, Vertical Tank, White, 5-Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3687.5,
+    "price": 3899,
     "img": "https://m.media-amazon.com/images/I/31P91QTUV-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GHNPX4Z9?tag=fineartslab-21",
     "active": true,
@@ -1082,9 +1083,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0HN94Y21J",
@@ -1304,13 +1306,13 @@
     "price": 6499,
     "img": "https://m.media-amazon.com/images/I/21Fzg4P4+hL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DWXTKSWX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -1333,9 +1335,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-03"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0GS79LBDF",
@@ -1379,7 +1382,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -1395,7 +1398,7 @@
     "title": "TORNADO Gas Water Heater 6 L Petroleum Gas White GHE-C06CTE-W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5599,
+    "price": 5805.69,
     "img": "https://m.media-amazon.com/images/I/21p8RsHlsJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S5CAS?tag=fineartslab-21",
     "active": true,
@@ -1438,13 +1441,13 @@
     "price": 7895,
     "img": "https://m.media-amazon.com/images/I/31UGorSI+2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09234NMY1?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
   },
@@ -1465,8 +1468,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0957GN7Z6",
@@ -1664,7 +1669,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04"
@@ -1688,9 +1693,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0119IVTOC",
@@ -1755,9 +1761,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0CN9LZPSX",
@@ -1778,7 +1785,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -1791,10 +1798,10 @@
       "cap": "30"
     },
     "model": "",
-    "title": "GMC instant water heater 30 liters white",
+    "title": "GMC Electric Water Heater 30 Liter, Vertical Tank, White, 5-Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3437.5,
+    "price": 3349,
     "img": "https://m.media-amazon.com/images/I/31xVrF65XuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GHP2FYTK?tag=fineartslab-21",
     "active": true,
@@ -1822,7 +1829,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -1864,7 +1871,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -1906,7 +1913,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -1928,7 +1935,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -1970,7 +1977,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-26"
@@ -2012,7 +2019,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2054,7 +2061,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -2556,7 +2563,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -2617,7 +2624,7 @@
     "title": "TORNADO Electric Water Heater 30 L Enamel LED lamp Silver TEEE-30MS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5199,
+    "price": 5349,
     "img": "https://m.media-amazon.com/images/I/41r9uVliz5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S995W?tag=fineartslab-21",
     "active": true,
@@ -2647,7 +2654,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-02"
@@ -2839,7 +2846,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2881,7 +2888,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04"
@@ -3224,7 +3231,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -3469,7 +3476,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -3551,7 +3558,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -3805,7 +3812,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -3850,7 +3857,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -3994,7 +4001,7 @@
     "title": "Atlantic Electric Water Heater Vertical or Horizontal installation, Convenient for all spaces, modern design & Full Safety - VERTIGO Model (40 Liter)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14000,
+    "price": 13950,
     "img": "https://m.media-amazon.com/images/I/315liA44lXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CV2QHB3T?tag=fineartslab-21",
     "active": true,
@@ -4231,7 +4238,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -4314,8 +4321,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0CNVLX9Z4",
@@ -4379,7 +4388,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"

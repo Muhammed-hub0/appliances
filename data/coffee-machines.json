@@ -19,7 +19,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-27"
@@ -80,17 +80,16 @@
     "title": "Oraimo BrewSemi OCF-262A Italian Quality Espresso Maker with Touch Control",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6095,
+    "price": 6710.45,
     "img": "https://m.media-amazon.com/images/I/311NZIes8-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY5S915F?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-25",
+    "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-26",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-04"
   },
   {
@@ -267,7 +266,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -291,8 +290,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B019AW2OY8",
@@ -462,7 +463,7 @@
     "title": "TORNADO Automatic Turkish Coffee Maker 330ml, 535 Watt, 4 Cups, LuminaSense Technology, Light and Sound Alarm, Black TCME-100-ESBL",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2699,
+    "price": 3029,
     "img": "https://m.media-amazon.com/images/I/310YaVmyzQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FF6HC2SY?tag=fineartslab-21",
     "active": true,
@@ -559,7 +560,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-04"
@@ -605,7 +606,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -707,7 +708,7 @@
     "title": "SOKANY SK-214 500ml Stainless Steel Coffee Machine Greek Turkish Coffee Maker Portable Waterproof Electric Hot Boiled Pot Home (Assorted Colors)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 372.95,
+    "price": 412.43,
     "img": "https://m.media-amazon.com/images/I/41ATEZ7iWQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKYF2L8J?tag=fineartslab-21",
     "active": true,
@@ -747,17 +748,16 @@
     "title": "Arzum Okka - Turkish Coffee Machine - Black/Copper - OK001",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13779,
+    "price": 14726,
     "img": "https://m.media-amazon.com/images/I/41sZVCigSiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0799CLLHX?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-29",
+    "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-30",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-04"
   },
   {
@@ -842,7 +842,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04"
@@ -867,7 +867,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "filtered",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -906,7 +906,7 @@
     "title": "Zulay Kitchen Classic Stovetop Espresso Maker for Strong Espresso with Great Flavor, Classic Italian Style Moka Pot, Delicious Coffee, Easy to Operate and Quick Clean (Silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 331,
+    "price": 291.7,
     "img": "https://m.media-amazon.com/images/I/41pms4UZCML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08PL2V27C?tag=fineartslab-21",
     "active": true,
@@ -995,7 +995,7 @@
     "title": "Espresso Mini Portable Hand Made Coffee Maker, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 607.4,
+    "price": 603.5,
     "img": "https://m.media-amazon.com/images/I/31Lp7orplJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091D5QTML?tag=fineartslab-21",
     "active": true,
@@ -1053,7 +1053,7 @@
   {
     "asin": "B0HMFG37V2",
     "brand": "غير محدد",
-    "name": "قهوة 600وات",
+    "name": "Turkish قهوة 600وات",
     "specs": {
       "watt": "600"
     },
@@ -1068,7 +1068,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-04",
     "source": "search",
-    "missCount": 0,
+    "missCount": 1,
     "oosCount": 0,
     "reason": null,
     "lastSeenOut": "2026-11-25"
@@ -1151,7 +1151,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -1355,7 +1355,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -1525,7 +1525,7 @@
     "title": "Espresso Pro M Fully Automatic Machine OK0028-05 Black-Chrome",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 26264,
+    "price": 26229,
     "img": "https://m.media-amazon.com/images/I/41OyXOme4yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPDF2KDL?tag=fineartslab-21",
     "active": true,
@@ -1687,7 +1687,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -1747,7 +1747,7 @@
     "title": "Espresso Pro M Fully Automatic Machine OK0028-04 Black-Copper",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 26799,
+    "price": 28499,
     "img": "https://m.media-amazon.com/images/I/41+1ZwhOKcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPDDY64M?tag=fineartslab-21",
     "active": true,
@@ -1769,7 +1769,7 @@
     "title": "AKANE A.82702 Turkish Coffee Maker 600W 300ml, Electric Coffee Pot, Fast Heating Multi-Use Brewer for Coffee, Milk & Water, Compact Design, Easy to Clean Kitchen Appliance",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1528.17,
+    "price": 1450,
     "img": "https://m.media-amazon.com/images/I/21SkEv5-yuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY9DQ7L6?tag=fineartslab-21",
     "active": true,
@@ -1789,7 +1789,7 @@
     "title": "Mienta - American Coffee Maker - To-Go - CM31716A - 1 Cups",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1599,
+    "price": 1499,
     "img": "https://m.media-amazon.com/images/I/31BU2oF-U0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09FLYML96?tag=fineartslab-21",
     "active": true,
@@ -1829,7 +1829,7 @@
     "title": "Sokany Electric Turkish Coffee Maker, SK-214 (Silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 389,
+    "price": 399,
     "img": "https://m.media-amazon.com/images/I/41z1XZ1JNQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09SHW23CW?tag=fineartslab-21",
     "active": true,
@@ -1860,7 +1860,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -1928,13 +1928,12 @@
     "url": "https://www.amazon.eg/dp/B0GVGRLNFR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-03",
+    "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-04",
-    "outOfStockSince": "2026-12-04"
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B09FYCYLP6",
@@ -1978,7 +1977,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-04",
     "reason": "out-of-stock"
@@ -2016,18 +2015,17 @@
     "title": "Turkish Coffee Maker, Electric Coffee Maker, Stainless Steel Electric Pot with Separate Base, Coffee Maker 600ml and Power 1000W, Water Kettle and Quick Preparation Drinks Easy to Use for Daily Use",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 292.5,
+    "price": 335,
     "img": "https://m.media-amazon.com/images/I/41B6wYe5TtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HKB673F7?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-30",
+    "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-04",
-    "outOfStockSince": "2026-12-01"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B07NRYL69V",
@@ -2062,7 +2060,7 @@
     "title": "De'Longhi BCO431.S Dual Function Coffee Machine Espresso And Drip Coffee,Espresso Machine,Silver/Black (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13530,
+    "price": 13525,
     "img": "https://m.media-amazon.com/images/I/51NMe94qd-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C8ZSJD5F?tag=fineartslab-21",
     "active": true,
@@ -2396,9 +2394,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-02"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B09FM1QCBB",
@@ -2463,7 +2462,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2523,7 +2522,7 @@
     "title": "Versuni Philips EP5547/90 Fully Automatic LatteGo Espresso Machine 5500 Series SilentBrew Technology Quick Start Aromatic Coffee from Freshly Ground Beans 20 Hot and Cold Drinks Black Chrome",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 44300,
+    "price": 44999,
     "img": "https://m.media-amazon.com/images/I/41X85R2MKUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZ7D5DTQ?tag=fineartslab-21",
     "active": true,
@@ -2595,7 +2594,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2634,13 +2633,13 @@
     "price": 7990,
     "img": "https://m.media-amazon.com/images/I/41EjiXt3IsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0839PBRNL?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
   },
@@ -2663,7 +2662,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2687,7 +2686,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2793,9 +2792,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-01"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B076DR3SW8",
@@ -2838,7 +2838,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -2968,7 +2968,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -2992,7 +2992,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -3072,7 +3072,7 @@
     "title": "Bosch Series 4 Fully Automatic Coffee Machine VeroCafe, OneTouch Function, 15 Bar Pump, Integrated Milk System - TPE40307",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 38599,
+    "price": 40880,
     "img": "https://m.media-amazon.com/images/I/41OvBKPZHdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GM8BL42F?tag=fineartslab-21",
     "active": true,
@@ -3094,7 +3094,7 @@
     "title": "iCafilas Portable Electric Espresso Machine 2-in-1 for Ground Coffee & Capsules, USB-C Rechargeable Travel Coffee Maker for Car, Office & Camping (ME-2604) (Black)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5000,
+    "price": 4000,
     "img": "https://m.media-amazon.com/images/I/21dYHmB0UVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HK28ZCH9?tag=fineartslab-21",
     "active": true,
@@ -3169,7 +3169,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -3254,7 +3254,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -3480,7 +3480,7 @@
     "title": "ARZUM OKKA COFFEE MACHINE ARZUM OKKA ELIT - Sliver OK0040-23",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15235,
+    "price": 16977,
     "img": "https://m.media-amazon.com/images/I/41xOzYe3WiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FV8M959N?tag=fineartslab-21",
     "active": true,
@@ -3528,7 +3528,7 @@
     "title": "Braun Breakfast1 KF1100WH Filter Coffee Maker, AromaCafe, OptiBrew System, Automatic Shut Off, Coffee Maker for up to 10 Cups, Dishwasher Safe, 1000W, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3299,
+    "price": 3294,
     "img": "https://m.media-amazon.com/images/I/31SF0cI96xL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093ZW533Y?tag=fineartslab-21",
     "active": false,
@@ -3665,7 +3665,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -3794,7 +3794,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -4064,7 +4064,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-04"
@@ -4174,8 +4174,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0HL6B3D4W",
@@ -4460,7 +4462,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -4573,8 +4575,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0GJT2G9HN",
@@ -4640,7 +4644,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -4684,7 +4688,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-29"
@@ -4709,7 +4713,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -4755,8 +4759,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0GNH6LXCH",

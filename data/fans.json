@@ -19,10 +19,11 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "stand",
-    "lastSeenOut": "2026-12-03"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B08X69XYLH",
@@ -91,7 +92,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -231,9 +232,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-01"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B088QGQ3WJ",
@@ -246,7 +248,7 @@
     "title": "Fresh Boxer Fan 12 Inch",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 884,
+    "price": 975,
     "img": "https://m.media-amazon.com/images/I/41k2EhSzsrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B088QGQ3WJ?tag=fineartslab-21",
     "active": true,
@@ -323,7 +325,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-30"
@@ -339,7 +341,7 @@
     "title": "Fresh Electric Table Fan, 0166-04",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 885,
+    "price": 1039,
     "img": "https://m.media-amazon.com/images/I/515B-aMxRyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09231GFK5?tag=fineartslab-21",
     "active": true,
@@ -362,7 +364,7 @@
     "title": "SOKANY Stand Fan with Remote Control, 18 Inch, Silver - SK-19063",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2681.56,
+    "price": 2651,
     "img": "https://m.media-amazon.com/images/I/21MzBgjJK5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FTXNWV9R?tag=fineartslab-21",
     "active": true,
@@ -407,7 +409,7 @@
     "title": "TORNADO Wall Fan 16 Inch 4 Blades Remote Black EPS-16R",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2234.97,
+    "price": 2392,
     "img": "https://m.media-amazon.com/images/I/411gu3eNSfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Y8Z5P5F?tag=fineartslab-21",
     "active": true,
@@ -473,7 +475,7 @@
     "title": "Fresh shabah wall fan 18 inch black/red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1747,
+    "price": 1790,
     "img": "https://m.media-amazon.com/images/I/51v8FhHg+UL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08XJNS7CD?tag=fineartslab-21",
     "active": true,
@@ -711,7 +713,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-04"
@@ -893,7 +895,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-03"
@@ -961,8 +963,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0BS6PZD2B",
@@ -1022,13 +1026,13 @@
     "price": 1099,
     "img": "https://m.media-amazon.com/images/I/312b+abaiNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9VX1TFW?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -1205,7 +1209,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-04"
@@ -1267,9 +1271,10 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-04",
+    "outOfStockSince": "2026-12-04"
   },
   {
     "asin": "B0B2B26RMR",
@@ -1961,7 +1966,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-04",
     "source": "search",
-    "missCount": 0,
+    "missCount": 1,
     "oosCount": 0,
     "reason": "filtered"
   },
@@ -2160,7 +2165,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -2184,7 +2189,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -2246,7 +2251,7 @@
     "title": "Prime Tech Metal Fan 26 Inch Vertical Electric Multifunctional Soft Wind Experience",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3510.37,
+    "price": 3509.97,
     "img": "https://m.media-amazon.com/images/I/31gzCEVUJsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRW2TVC6?tag=fineartslab-21",
     "active": true,
@@ -2299,7 +2304,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -2369,7 +2374,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -2869,7 +2874,7 @@
     "title": "Fresh Stand Fan Smart Remote 16\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1798,
+    "price": 1773.9,
     "img": "https://m.media-amazon.com/images/I/31Gt8Nd5blL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NXVHL7?tag=fineartslab-21",
     "active": true,
@@ -3094,13 +3099,13 @@
     "price": 151.81,
     "img": "https://m.media-amazon.com/images/I/41O8iCV10+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B092M6QP4P?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-04"
   },
@@ -3190,7 +3195,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
@@ -3258,7 +3263,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -3722,7 +3727,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -4107,8 +4112,10 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-04",
+    "lastSeenOut": "2026-12-04"
   },
   {
     "asin": "B0H74V76DH",
@@ -4397,7 +4404,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-04"
@@ -4501,7 +4508,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -4798,7 +4805,7 @@
     "title": "Portable Hanging Neck Fan, Bladeless Mini Neck Fan with 360° Airflow, 3-Speed Hands-Free Personal Fan Rechargeable Wearable Fan Cooling Quiet for Home Office Travel Sports Outdoor, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 199.74,
+    "price": 199.65,
     "img": "https://m.media-amazon.com/images/I/41tLvhixTJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BPBZH4WN?tag=fineartslab-21",
     "active": true,
@@ -5006,7 +5013,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -5140,7 +5147,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
@@ -5187,7 +5194,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-01"
@@ -5235,7 +5242,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -5260,7 +5267,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -5374,7 +5381,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-04"
@@ -5460,7 +5467,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -5638,7 +5645,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-04"
@@ -5775,7 +5782,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-12-02"
@@ -6020,7 +6027,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-04"
@@ -6089,7 +6096,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-04"
@@ -6182,7 +6189,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-04",
     "outOfStockSince": "2026-11-29"
@@ -6206,7 +6213,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-04"
@@ -6313,13 +6320,13 @@
     "price": 2440,
     "img": "https://m.media-amazon.com/images/I/4122P-suwZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0993RQDV6?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-04"
   },
@@ -6585,7 +6592,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-04"
