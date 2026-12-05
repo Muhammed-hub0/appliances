@@ -19,7 +19,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-04"
@@ -59,17 +59,16 @@
     "title": "Beko Built-in Gas Hob Multi Cooking Range - Black Glass Cooker - 90cm - 5 Burners - Cast Iron Holders - HISW 95226 SEL",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17649,
+    "price": 17069,
     "img": "https://m.media-amazon.com/images/I/31aMZH6xxML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BYTHN8LY?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-27",
+    "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-28",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-05"
   },
   {
@@ -161,7 +160,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -208,7 +207,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-11-26"
@@ -232,7 +231,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -279,7 +278,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-04"
@@ -303,7 +302,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-04"
@@ -344,13 +343,13 @@
     "price": 12680,
     "img": "https://m.media-amazon.com/images/I/413VZQLkG7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FD8L33BB?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-05"
   },
@@ -440,7 +439,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-05"
@@ -538,7 +537,7 @@
     "title": "Chef Cook Gas Cooker 60 x 60 cm 4 Burners Full Stainless Steel Range with Self Ignition Separate Oven and Grill Controls Grill Light and Spacious Oven for Home Cooking Baking and Roasting",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4999,
+    "price": 5200,
     "img": "https://m.media-amazon.com/images/I/41wgSRB5zHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HKMXVCZH?tag=fineartslab-21",
     "active": true,
@@ -585,7 +584,7 @@
     "title": "Universal Stand Gas Cooker, Stainless Steel, 5 Burners, Built-in Oven, Glass Cover, Fan",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10899,
+    "price": 10849,
     "img": "https://m.media-amazon.com/images/I/41DxpZCqC2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GCGRX6WW?tag=fineartslab-21",
     "active": true,
@@ -611,14 +610,13 @@
     "price": 4899,
     "img": "https://m.media-amazon.com/images/I/41IxD43-qYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HMM28D5L?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-01",
+    "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-02",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-05"
   },
   {
@@ -780,7 +778,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-05"
@@ -894,7 +892,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -1072,8 +1070,10 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-05",
+    "lastSeenOut": "2026-12-05"
   },
   {
     "asin": "B096L7NTCM",
@@ -1160,7 +1160,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -1446,7 +1446,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -1666,7 +1666,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -1865,7 +1865,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -1953,7 +1953,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -2071,7 +2071,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-11-29"
@@ -2383,7 +2383,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -2686,7 +2686,7 @@
     "title": "Gas Stove Burner Covers, Non-Stick, Reusable, Easy to Clean, Made of Durable Food Grade Materials, Protects Stove Top from Dirt and Scratches, Stylish and Stylish Design, Fits Most Gas Stoves,",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 335,
+    "price": 413,
     "img": "https://m.media-amazon.com/images/I/31mn1TJWC-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DLWR5JCY?tag=fineartslab-21",
     "active": false,
@@ -2864,7 +2864,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-03"
@@ -2995,7 +2995,7 @@
     "title": "Beko Gas Cooker - 90 cm - 5 Burners - Cast Iron Holders - Cooling and Cooking Fans - Full Safety - Stainless Steel - BGGR 11125 GB",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17790,
+    "price": 17699.99,
     "img": "https://m.media-amazon.com/images/I/41KF5E3SjlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FJ5VNSSX?tag=fineartslab-21",
     "active": true,
@@ -3048,7 +3048,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-05"
@@ -3095,7 +3095,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -3164,7 +3164,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -3210,7 +3210,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -3324,7 +3324,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-04"
@@ -3372,7 +3372,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-05"
@@ -3442,8 +3442,10 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-05",
+    "lastSeenOut": "2026-12-05"
   },
   {
     "asin": "B0C5C4ZFNT",
@@ -3555,7 +3557,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -3594,7 +3596,7 @@
     "title": "Beko HIAW 64225 SX Built-in Gas Stove with Iron holders",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10990,
+    "price": 11065,
     "img": "https://m.media-amazon.com/images/I/41agJfI1ioL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0882VLFP9?tag=fineartslab-21",
     "active": true,
@@ -3624,7 +3626,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-05"
@@ -3671,7 +3673,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -3764,7 +3766,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -3811,7 +3813,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-05",
     "reason": "out-of-stock"
@@ -3883,7 +3885,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-05"
@@ -3907,7 +3909,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-05"
@@ -3944,7 +3946,7 @@
     "title": "Royal Caesar Cooker 90 Cast Digital Fan",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17149,
+    "price": 17000,
     "img": "https://m.media-amazon.com/images/I/41k8ucJBSYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C866N3TL?tag=fineartslab-21",
     "active": true,
@@ -3975,7 +3977,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-03"
@@ -4063,7 +4065,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -4110,7 +4112,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-05"
@@ -4292,7 +4294,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-05"
@@ -4317,7 +4319,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-03"
@@ -4492,7 +4494,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -4602,7 +4604,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -4845,7 +4847,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-05"
@@ -4867,7 +4869,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -5190,7 +5192,7 @@
     "title": "GiPP Egg Pan Omelette Pan, 4-Cup Nonstick Granite Omelette Skillet - Pancake Pan Suitable for Gas Stove & Induction Cookware, Grey",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 328.25,
+    "price": 326.5,
     "img": "https://m.media-amazon.com/images/I/5192q9LpeFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJVS7K9Z?tag=fineartslab-21",
     "active": true,
@@ -5242,7 +5244,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-11-29",
@@ -5334,7 +5336,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -5358,8 +5360,10 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-05",
+    "lastSeenOut": "2026-12-05"
   },
   {
     "asin": "B0CMX6CJHN",
@@ -5460,7 +5464,7 @@
     "title": "Beko Electric Cooker - 60 cm - Ceramic - 4 Heating Zones - Touch Control - 19 Heating Levels - Turkish - Black - HIC 64503 TX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13249,
+    "price": 13449,
     "img": "https://m.media-amazon.com/images/I/41kmZP2DCfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CB4R8GBZ?tag=fineartslab-21",
     "active": true,
@@ -5683,7 +5687,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-05",
     "reason": "out-of-stock"
@@ -5728,7 +5732,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -5966,7 +5970,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -5988,9 +5992,10 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-27"
+    "lastSeenOut": "2026-12-05",
+    "outOfStockSince": "2026-12-05"
   },
   {
     "asin": "B0H591HD7X",

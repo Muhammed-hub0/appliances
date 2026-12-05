@@ -248,7 +248,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-05"
@@ -286,7 +286,7 @@
     "title": "Arshia Digital Pressure Cooker, 6L, Ep118-2372, Black\"Min 1 year manufacturer warranty\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5132.39,
+    "price": 5248.95,
     "img": "https://m.media-amazon.com/images/I/31LQ-DfvfSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MCQB72N?tag=fineartslab-21",
     "active": true,
@@ -309,7 +309,7 @@
     "title": "Tefal pressure cooker clipso plus, 8 l, stainless steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5698.48,
+    "price": 5899,
     "img": "https://m.media-amazon.com/images/I/41w+8b6V3bL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B085GJPBL3?tag=fineartslab-21",
     "active": true,
@@ -717,17 +717,16 @@
     "title": "ALSAIF Traditional Stainless Steel Pressure Cooker Size 11 Liter, Silver, K96011, 5 Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4200,
+    "price": 4500,
     "img": "https://m.media-amazon.com/images/I/41lWeziNEhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09KN18QGW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-04",
+    "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-05"
   },
   {
@@ -763,7 +762,7 @@
     "title": "AL SAIF Traditional Stainless Steel Pressure Cooker Size: 9 Liter Color: Stainless Steel Model: K96009, 5 Years warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4200,
+    "price": 4174,
     "img": "https://m.media-amazon.com/images/I/41Y-YkutrpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09KN17PYR?tag=fineartslab-21",
     "active": true,
@@ -829,7 +828,7 @@
     "title": "Al Saif Pressure Cooker, 7 Liter, Stainless Steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3638.75,
+    "price": 3613.25,
     "img": "https://m.media-amazon.com/images/I/21UNFsWri+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQGKXPRC?tag=fineartslab-21",
     "active": true,
@@ -949,7 +948,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-05"
@@ -1281,8 +1280,10 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-05",
+    "lastSeenOut": "2026-12-05"
   },
   {
     "asin": "B0HDKH96RH",
@@ -1461,7 +1462,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-05"
@@ -2091,7 +2092,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-05"
@@ -2115,7 +2116,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2204,7 +2205,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-05"
@@ -2226,7 +2227,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2250,7 +2251,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2272,7 +2273,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2296,7 +2297,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2318,7 +2319,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2340,7 +2341,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2362,7 +2363,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2384,7 +2385,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2406,7 +2407,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2430,7 +2431,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-05"
@@ -2454,7 +2455,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-05"
@@ -2624,7 +2625,7 @@
     "title": "Nouval Presso Pressure Cooker - 8 Liter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6356.28,
+    "price": 6431.95,
     "img": "https://m.media-amazon.com/images/I/41ThCSTLf4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0924N1S98?tag=fineartslab-21",
     "active": true,
@@ -2676,7 +2677,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-05"
@@ -2742,7 +2743,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "lastSeenOut": "2026-12-05",
     "outOfStockSince": "2026-12-04"
@@ -2766,7 +2767,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-05"
@@ -2828,7 +2829,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-05"
@@ -2864,7 +2865,7 @@
     "title": "Nutricook Smart Pot 2,6 Liters,9 In 1 Electric Pressure Cooker, Slow Cooker,Rice Cooker, Steamer, Sauté Pot, Yogurt Maker & More, 12 Smart Programs With New Smart Lid\"Min 1 year manufacturer warranty\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6556.88,
+    "price": 5750.45,
     "img": "https://m.media-amazon.com/images/I/41YZ5rvls4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08W8QQLWD?tag=fineartslab-21",
     "active": true,
