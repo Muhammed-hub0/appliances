@@ -567,6 +567,12 @@ function pickBrandedImage(list) {
   return branded.length ? branded.sort(rankImages)[0].img : '';
 }
 
+const BABYLISS_TYPE = { id: 'babyliss', title: 'سيشوار بيبي ليس', emoji: '💨' };
+const BABYLISS_RE = /babyliss|babylis/i;
+function isBabyliss(offer) {
+  return BABYLISS_RE.test([offer?.title, offer?.name, offer?.brand].filter(Boolean).join(' '));
+}
+
 function renderTypeCard(type, count, href, image = '') {
   const visual = image
     ? `<img class="cat-img" src="${esc(image)}" loading="lazy" alt="${esc(type.title)}">`
@@ -654,11 +660,15 @@ export function renderCategoryHub(category, offers, meta, group = null, byType =
     const t = typeOf(category, o);
     counts[t] = (counts[t] || 0) + 1;
   }
+  const babylissRows = category.id === 'hair-dryers' ? rows.filter(isBabyliss) : [];
   const cards = [
     renderTypeCard({ emoji: category.emoji, title: `كل ${category.title}` }, rows.length, 'all.html', cover || pickTypeImage(rows)),
     ...typesOf(category.id)
       .filter((t) => (counts[t.id] || 0) > 0)
       .map((t) => renderTypeCard(t, counts[t.id], `t/${t.id}.html`, TYPE_COVERS[`${category.id}/${t.id}`] || pickTypeImage(byType[t.id]))),
+    ...(babylissRows.length
+      ? [renderTypeCard(BABYLISS_TYPE, babylissRows.length, 't/babyliss.html', TYPE_COVERS[`${category.id}/${BABYLISS_TYPE.id}`] || pickTypeImage(babylissRows))]
+      : []),
   ].join('\n');
 
   return `<!doctype html>
@@ -881,6 +891,20 @@ export async function writePublic(allData, meta = {}) {
             pageTitle: `${t.title} | ${category.title}`,
           }), 'utf8')),
       );
+      if (category.id === 'hair-dryers') {
+        const babylissRows = rows.filter(isBabyliss);
+        if (babylissRows.length) {
+          counts[BABYLISS_TYPE.id] = babylissRows.length;
+          await writeFile(join(dir, 't', 'babyliss.html'), renderListPage(category, babylissRows, meta, group, {
+            assetBase: '../../../',
+            detailPrefix: '../p/',
+            categoryHref: '../index.html',
+            tail: BABYLISS_TYPE.title,
+            heading: `${BABYLISS_TYPE.emoji} ${esc(BABYLISS_TYPE.title)}`,
+            pageTitle: `${BABYLISS_TYPE.title} | ${category.title}`,
+          }), 'utf8');
+        }
+      }
     }
     await writeFile(join(dir, `all-${category.id}.csv`), renderCsv(offers, category), 'utf8');
     await Promise.all(

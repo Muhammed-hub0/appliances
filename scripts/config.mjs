@@ -593,6 +593,7 @@ export const TYPE_COVERS = {
   'hair-dryers/mid': 'https://m.media-amazon.com/images/I/414ekNYtgsL._SL500_.jpg',
   'hair-dryers/power': 'https://m.media-amazon.com/images/I/31NBsr9uNZL._SL500_.jpg',
   'hair-dryers/premium': 'https://m.media-amazon.com/images/I/41gJPfInysL._SL500_.jpg',
+  'hair-dryers/babyliss': 'https://m.media-amazon.com/images/I/31mPG9EDGUL._SL500_.jpg',
   // ماكينات الحلاقة: صورة منتج حقيقية ومستقرة لكل كرت (رجالي / نسائي + كروت الرجالي الفرعية).
   'shavers/men': 'https://m.media-amazon.com/images/I/51UzvSk3TxL._SL500_.jpg',
   'shavers/women': 'https://m.media-amazon.com/images/I/31U8Z2IjkaL._SL500_.jpg',
