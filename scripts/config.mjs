@@ -436,7 +436,7 @@ export const GROUPS = [
     ids: ['airfryers', 'microwaves', 'coffee-machines', 'blenders', 'food-processors', 'vacuum-cleaners', 'irons', 'kettles', 'toasters', 'mixers', 'fans', 'hoods', 'rice-cookers', 'pressure-cookers', 'juicers'],
   },
   {
-    id: 'personal', title: 'العناية الشخصية', emoji: '🪒', image: 'assets/group-personal.jpg',
+    id: 'personal', title: 'العناية الشخصية', emoji: '🪒', image: 'assets/group-personal.png',
     ids: ['shavers', 'hair-dryers'],
   },
 ];
