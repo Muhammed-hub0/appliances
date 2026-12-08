@@ -237,6 +237,11 @@ export function buildName({ brand, specs, model, category, fallback = '' }) {
   }
 
   const wordCount = () => parts.join(' ').trim().split(/\s+/).filter(Boolean).length;
+  // الشاشات: لو الاسم لسه عام (براند + "شاشة" بس) نضيف كود الموديل عشان يبقى مميز
+  if (category?.id === 'screens' && model && parts.length < 3) {
+    const m = String(model).replace(/\s+/g, ' ').trim().slice(0, 14);
+    if (m && !parts.some((p) => p.toLowerCase().includes(m.toLowerCase()))) parts.push(m);
+  }
   while (wordCount() > 4 && parts.length > 2) parts.pop();
 
   return parts.join(' ').replace(/\s+/g, ' ').trim().slice(0, 105);

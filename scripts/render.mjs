@@ -377,19 +377,30 @@ function renderHubCard(cat, stats, covers, base = '') {
   </a>`;
 }
 
+// رابط صفحة المجموعة — المجموعة ذات القسم الواحد بتفتح القسم نفسه
+function groupPageHref(group, base) {
+  return group && group.ids.length === 1 ? `${base}c/${group.ids[0]}/index.html` : `${base}groups/${group.id}/index.html`;
+}
+
 // المستوى 1: الصفحة الرئيسية — 3 أقسام كبيرة بس
-export function renderHub(stats, meta) {
+export function renderHub(stats, meta, typeCounts = {}) {
   const cards = GROUPS.map((group) => {
     const cats = group.ids.map((id) => CATEGORY_BY_ID.get(id)).filter(Boolean);
     const total = cats.reduce((sum, c) => sum + (stats[c.id] || 0), 0);
+    const single = group.ids.length === 1;
+    // مجموعة ذات قسم واحد: العدد المعروض = عدد الأنواع اللي جوه القسم
+    const innerTypes = single
+      ? Object.values(typeCounts[group.ids[0]] || {}).filter((n) => n > 0).length
+      : 0;
+    const sections = single ? Math.max(innerTypes, 1) : cats.length;
     const visual = group.image
       ? `<img class="big-img" src="${esc(group.image)}" loading="lazy" alt="">`
       : `<span class="big-emoji">${group.emoji}</span>`;
-    return `<a class="big-group" href="groups/${group.id}/index.html">
+    return `<a class="big-group" href="${single ? `c/${group.ids[0]}/index.html` : `groups/${group.id}/index.html`}">
   ${visual}
   <b>${esc(group.title)}</b>
-  <span class="meta">${cats.length} أقسام · ${total} منتج</span>
-  <span class="go">اعرض الأقسام ←</span>
+  <span class="meta">${sections} ${sections >= 2 ? 'أقسام' : 'قسم'} · ${total} منتج</span>
+  <span class="go">${single ? 'اعرض القسم ←' : 'اعرض الأقسام ←'}</span>
 </a>`;
   }).join('\n');
 
@@ -513,7 +524,7 @@ ${tracker()}
 <style>${BASE_CSS}${TABLE_CSS}</style></head><body>
 ${siteHeader(assetBase)}
 <main class="wrap">
-<div class="breadcrumb"><a href="${assetBase}index.html">كل الأجهزة</a> ← ${group ? `<a href="${assetBase}groups/${group.id}/index.html">${esc(group.title)}</a> ← ` : ''}<a href="${categoryHref}">${esc(category.title)}</a> ← ${esc(tail)}</div>
+<div class="breadcrumb"><a href="${assetBase}index.html">كل الأجهزة</a> ← ${group && group.ids.length > 1 ? `<a href="${groupPageHref(group, assetBase)}">${esc(group.title)}</a> ← ` : ''}<a href="${categoryHref}">${esc(category.title)}</a> ← ${esc(tail)}</div>
 <h1>${heading}</h1>
 <p class="lead">${rows.length} منتج متوفر حاليًا — الأسعار بتتحدث تلقائيًا كل 6 ساعات.</p>
 <img class="banner" src="${assetBase}assets/banner.jpg" alt="مشترياتك صح" style="width:100%;border-radius:16px;border:1px solid var(--line)">
@@ -587,7 +598,7 @@ function renderTypeCard(type, count, href, image = '') {
 
 // قالب كروت مشترك للأقسام المتداخلة (الصفحة الرئيسية + كرت له كروت فرعية).
 function nestedHubShell({ category, group, meta, assetBase, categoryHref = '', tail = '', heading, lead, cards, count }) {
-  const groupLink = group ? `<a href="${assetBase}groups/${group.id}/index.html">${esc(group.title)}</a> ← ` : '';
+  const groupLink = group && group.ids.length > 1 ? `<a href="${groupPageHref(group, assetBase)}">${esc(group.title)}</a> ← ` : '';
   const categoryLink = categoryHref ? `<a href="${categoryHref}">${esc(category.title)}</a> ← ` : esc(category.title);
   return `<!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
@@ -685,7 +696,7 @@ ${tracker()}
 <style>${BASE_CSS}${HUB_CSS}</style></head><body>
 ${siteHeader('../../')}
 <main class="wrap">
-<div class="breadcrumb"><a href="../../index.html">كل الأجهزة</a> ← ${group ? `<a href="../../groups/${group.id}/index.html">${esc(group.title)}</a> ← ` : ''}${esc(category.title)}</div>
+<div class="breadcrumb"><a href="../../index.html">كل الأجهزة</a> ← ${group && group.ids.length > 1 ? `<a href="${groupPageHref(group, '../../')}">${esc(group.title)}</a> ← ` : ''}${esc(category.title)}</div>
 <h1>${category.emoji} ${esc(category.title)}</h1>
 <p class="lead">${rows.length} منتج متوفر — ${hasPriceTypes(category.id) ? 'اختر الفئة السعرية' : 'اختر النوع'} عشان تشوف مقارنة الأسعار الكاملة.</p>
 <div class="grid">
@@ -764,7 +775,7 @@ export function renderCsv(offers, category) {
 function renderSitemap(stats, typeCounts = {}) {
   const urls = [
     `${SITE_URL}/`,
-    ...GROUPS.map((g) => `${SITE_URL}/groups/${g.id}/index.html`),
+    ...GROUPS.filter((g) => g.ids.length > 1).map((g) => `${SITE_URL}/groups/${g.id}/index.html`),
     ...CATEGORIES.filter((c) => stats[c.id] > 0).flatMap((c) => [
       `${SITE_URL}/c/${c.id}/index.html`,
       `${SITE_URL}/c/${c.id}/all.html`,
@@ -916,11 +927,16 @@ export async function writePublic(allData, meta = {}) {
 
   for (const group of GROUPS) {
     const dir = join(OUT_DIR, 'groups', group.id);
+    // مجموعة فيها قسم واحد بس = مستوى زيادة ماله لازمة، الكارت بيفتح القسم على طول
+    if (group.ids.length === 1) {
+      await rm(dir, { recursive: true, force: true });
+      continue;
+    }
     await mkdir(dir, { recursive: true });
     await writeFile(join(dir, 'index.html'), renderGroup(group, stats, covers, meta), 'utf8');
   }
 
-  await writeFile(join(OUT_DIR, 'index.html'), renderHub(stats, meta), 'utf8');
+  await writeFile(join(OUT_DIR, 'index.html'), renderHub(stats, meta, typeCounts), 'utf8');
   await writeFile(join(OUT_DIR, 'sitemap.xml'), renderSitemap(stats, typeCounts), 'utf8');
   return stats;
 }
