@@ -68,7 +68,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-04"
@@ -88,15 +88,14 @@
     "price": 3599,
     "img": "https://m.media-amazon.com/images/I/315VL8lB+fL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07QP3TDM8?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-29",
+    "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-08",
-    "outOfStockSince": "2026-11-29"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B0H5KZNVPX",
@@ -281,7 +280,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-08"
@@ -329,7 +328,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-08"
@@ -393,7 +392,7 @@
     "title": "Fresh Oven 65L Silver with Grill and Fan",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4230,
+    "price": 4262,
     "img": "https://m.media-amazon.com/images/I/31JDOsQfYpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09VC6P1MQ?tag=fineartslab-21",
     "active": true,
@@ -468,7 +467,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "lastSeenOut": "2026-12-08",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24"
@@ -514,7 +513,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-02"
@@ -575,7 +574,7 @@
     "title": "SOKANY Electric Pizza Oven, Electric Pizza Maker, Pizza Oven for Home, 220 °C, 1000 Watt, Plate Made of Fireproof Stone with 23 cm, Red-08013",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1208.9,
+    "price": 1207.9,
     "img": "https://m.media-amazon.com/images/I/41ZrZLqOT6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZLF8NT1?tag=fineartslab-21",
     "active": true,
@@ -711,7 +710,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-08"
@@ -831,7 +830,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-08"
@@ -903,7 +902,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -927,7 +926,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-05"
@@ -951,7 +950,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -989,7 +988,7 @@
     "title": "Purity Built-in Electric Oven 60cm, 60L Capacity, 8 Cooking Functions, Mechanical Timer with Cut-Off, Black (Made in Turkey) – KPT606EEBL",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 11399,
+    "price": 11390,
     "img": "https://m.media-amazon.com/images/I/31drQFWWELL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FSWWNB6N?tag=fineartslab-21",
     "active": true,
@@ -1063,7 +1062,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -1121,7 +1120,7 @@
     "title": "nuovva Copper Crisper Tray Non-Stick Oven Baking Tray with Elevated Mesh Crisping Grill Basket 2 Piece Set –",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 248,
+    "price": 256.25,
     "img": "https://m.media-amazon.com/images/I/41qa86gOuML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B077XFYDGB?tag=fineartslab-21",
     "active": false,
@@ -1153,7 +1152,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-04"
@@ -1178,7 +1177,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-05"
@@ -1226,7 +1225,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -1251,7 +1250,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-08"
@@ -1435,7 +1434,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
@@ -1451,7 +1450,7 @@
     "title": "Rafal Electric Oven 45 Litres (Lamp + Grill + fan) Black | 45L electric oven featuring internal lamp, grill, and fan functions for versatile, even, and efficient baking.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3092.41,
+    "price": 3033.1,
     "img": "https://m.media-amazon.com/images/I/31mSY9qSE7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZD6TCFF?tag=fineartslab-21",
     "active": true,
@@ -1564,7 +1563,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-01"
@@ -1666,7 +1665,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-08"
@@ -1688,7 +1687,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-02"
@@ -1710,9 +1709,10 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-08",
+    "outOfStockSince": "2026-12-08"
   },
   {
     "asin": "B0GDMMP5Q4",
@@ -1865,18 +1865,17 @@
     "title": "Purity Built-in Gas Oven 60cm with Gas Grill, 65L Capacity, Digital Timer, Soft Close Doors, Black (Made in Turkey) – OPT602GGD",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15599,
+    "price": 15590,
     "img": "https://m.media-amazon.com/images/I/31oXrhkTdyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FL7YBY3Y?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-26",
+    "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 0,
     "lastSeenOut": "2026-12-08",
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-27"
+    "reason": null
   },
   {
     "asin": "B0FL82YJN9",
@@ -1944,7 +1943,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-03"
@@ -2049,7 +2048,7 @@
     "title": "Beinear BBQ Grill Mats - 5 Pack 40 x 33 cm Heavy Duty Non Stick Reusable Teflon Barbecue Mats for Charcoal, Gas or Electric Grill Sheets, Universal Liners for Oven, Baking Mat",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 328,
+    "price": 310,
     "img": "https://m.media-amazon.com/images/I/416lcCd+xaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09P5DQ5F7?tag=fineartslab-21",
     "active": false,
@@ -2101,7 +2100,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-08"
@@ -2125,7 +2124,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -2231,7 +2230,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -2345,7 +2344,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -2408,7 +2407,7 @@
     "title": "iHome Electric Oven KI-7125 45 Liter 1200W,Timer 90m,Thermostat,Black (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1540,
+    "price": 1899,
     "img": "https://m.media-amazon.com/images/I/41GSVY42+hL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CFQV3Q5J?tag=fineartslab-21",
     "active": true,
@@ -2482,7 +2481,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "lastSeenOut": "2026-12-08",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01"
@@ -2507,8 +2506,10 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-08",
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B097DK3CYD",
@@ -2549,7 +2550,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-08"
@@ -2640,7 +2641,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-04"
@@ -2665,7 +2666,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-08"
@@ -2734,7 +2735,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-08"
@@ -2804,7 +2805,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-03"
@@ -2829,7 +2830,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-03"
@@ -2843,17 +2844,16 @@
     "title": "Whirlpool AKZ9 6230 IX Built-In Electric Digital Oven with 6th Sense Technology - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 24999,
+    "price": 34990,
     "img": "https://m.media-amazon.com/images/I/41uporKMdzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07GKW2DPZ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-30",
+    "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-01",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-08"
   },
   {
@@ -2875,7 +2875,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-08"
@@ -2900,7 +2900,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
@@ -2945,7 +2945,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-08"
@@ -3055,7 +3055,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -3355,13 +3355,13 @@
     "price": 18605,
     "img": "https://m.media-amazon.com/images/I/31HyTAT-cuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FV8K7YJN?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-08"
   },
@@ -3608,7 +3608,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -3732,7 +3732,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-08"
@@ -3967,7 +3967,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
@@ -4287,9 +4287,10 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-05"
+    "lastSeenOut": "2026-12-08",
+    "outOfStockSince": "2026-12-08"
   },
   {
     "asin": "B09Q66VPS4",
@@ -4308,7 +4309,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -4478,7 +4479,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -4709,7 +4710,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-04"
@@ -4743,7 +4744,7 @@
     "title": "Trueval oblong oven tray dark red 25 cm",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 364.51,
+    "price": 328.06,
     "img": "https://m.media-amazon.com/images/I/31qToPqjp5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJNF5KG?tag=fineartslab-21",
     "active": false,
@@ -4791,7 +4792,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-08"
@@ -4953,7 +4954,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-08"
@@ -5095,7 +5096,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-11-27"
@@ -5177,7 +5178,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-08"
@@ -5219,7 +5220,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-08"
@@ -5317,7 +5318,7 @@
     "title": "Toshiba Gas Cooker Freestanding - 60 Cm - Full Safety - Oven Fan, RT2-60MG4GE(MG)-EM, Convection Fans,Duoble Glass Door, Iron Cast, Oven Light,Full Automatic Ignition, Morandi Grey Color.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12499,
+    "price": 11999,
     "img": "https://m.media-amazon.com/images/I/31zZuX9EUtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HLXV4TXW?tag=fineartslab-21",
     "active": true,

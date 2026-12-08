@@ -66,9 +66,10 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-08",
+    "outOfStockSince": "2026-12-08"
   },
   {
     "asin": "B093G3HPV7",
@@ -112,7 +113,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -183,7 +184,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-11-29"
@@ -226,13 +227,13 @@
     "price": 1750,
     "img": "https://m.media-amazon.com/images/I/41V5oR9wG5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BLZ8ZG7S?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-26",
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-08"
   },
@@ -256,9 +257,10 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-08",
+    "outOfStockSince": "2026-12-08"
   },
   {
     "asin": "B09YYY9WWV",
@@ -280,7 +282,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-04"
@@ -305,7 +307,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-06"
@@ -491,7 +493,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -516,7 +518,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
@@ -762,7 +764,7 @@
     "title": "Castle VF4020/B Wall Mounted Extractor Fan, 20 cm Diameter, Beige",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1273,
+    "price": 1325,
     "img": "https://m.media-amazon.com/images/I/31mHUrEsMxL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C8P6795K?tag=fineartslab-21",
     "active": true,
@@ -862,7 +864,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -957,7 +959,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -1075,7 +1077,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -1100,7 +1102,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -1140,7 +1142,7 @@
     "title": "Nouval venty Kitchen Ventilating Fan 30 cm",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1228.96,
+    "price": 1729,
     "img": "https://m.media-amazon.com/images/I/312EF3iKyOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GPWW4JGW?tag=fineartslab-21",
     "active": true,
@@ -1232,7 +1234,7 @@
     "title": "Purity Kitchen Cooker Hood, 60 cm Wall-Mount, 450 m³/h Suction Power, 3-Speed Flat Design, LED Lighting, Black (PTSLIM 60 BL)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3550,
+    "price": 3500,
     "img": "https://m.media-amazon.com/images/I/41jajsUWSkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FSX5QTZT?tag=fineartslab-21",
     "active": true,
@@ -1263,7 +1265,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -1326,18 +1328,17 @@
     "title": "Purity101 TBL PRO PLUS Range Hood, 90 cm, 1000 m3/h, Touch Control, Remote, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10999,
+    "price": 10998,
     "img": "https://m.media-amazon.com/images/I/2121HBEZN5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DS1KVQ89?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-11-26",
-    "lastGood": "2026-12-07",
+    "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-08",
-    "outOfStockSince": "2026-12-08"
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B0HBRFDKK4",
@@ -1405,7 +1406,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -1514,7 +1515,7 @@
     "title": "Turbo Air Certosa Stainless Steel Range Hood 90 CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8999.9,
+    "price": 8900,
     "img": "https://m.media-amazon.com/images/I/211XjkVCWVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0994X169V?tag=fineartslab-21",
     "active": true,
@@ -1672,19 +1673,19 @@
       "type": "تهوية / حمام"
     },
     "model": "",
-    "title": "شفاط حديد تصميم قوي لراحة وتتهوية أفضل مقاس 40سم داخل / 54سم خارجى ، 1400 رول 180 وات",
+    "title": "غطاء حديد قوي لراحة وتتهوية أفضل مقاس 40 سم داخلي / 54 سم خارجي ، 1400 رول ، 180 وات",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 3250,
     "img": "https://m.media-amazon.com/images/I/41rTziAKVIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJBTP8HQ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-26",
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "filtered"
   },
   {
     "asin": "B0DJBV2WFR",
@@ -1729,7 +1730,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -1800,7 +1801,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -1824,7 +1825,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -1959,7 +1960,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -2157,7 +2158,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "lastSeenOut": "2026-12-08",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05"
@@ -2228,7 +2229,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -2253,7 +2254,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-06"
@@ -2345,7 +2346,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
@@ -2480,7 +2481,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -2606,7 +2607,7 @@
     "title": "TORNADO Bathroom Ventilating Fan 30 cm Privacy Grid Black x Grey TVS-30BG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1766,
+    "price": 1990,
     "img": "https://m.media-amazon.com/images/I/51VShZa3SeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BLZ9Q59H?tag=fineartslab-21",
     "active": true,
@@ -2794,9 +2795,10 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-06"
+    "lastSeenOut": "2026-12-08",
+    "outOfStockSince": "2026-12-08"
   },
   {
     "asin": "B0F4PN8MTJ",
@@ -2810,7 +2812,7 @@
     "title": "TORNADO Kitchen Ventilating Fan Diameter 25 cm, Oil Drawer, Installing Frame Dimensions 30 x 30 cm, 2 Directions, Silent Action, Body Metal (5 Years Full Free Warranty) Creamy TVH-25CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2075,
+    "price": 2149,
     "img": "https://m.media-amazon.com/images/I/41ylZPdnUvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PN8MTJ?tag=fineartslab-21",
     "active": true,
@@ -2836,13 +2838,13 @@
     "price": 975,
     "img": "https://m.media-amazon.com/images/I/31CRAhSA8xL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HGS2XDQV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-29",
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-08"
   },
@@ -2934,7 +2936,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-08"
@@ -2958,7 +2960,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -3005,7 +3007,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-08",
     "reason": "out-of-stock"
@@ -3052,7 +3054,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -3099,7 +3101,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -3138,7 +3140,7 @@
     "title": "TORNADO Bathroom Ventilating Fan 30 cm Privacy Grid Brown TVS-30NM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1999,
+    "price": 1949,
     "img": "https://m.media-amazon.com/images/I/518INtzzEtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PR8H3R?tag=fineartslab-21",
     "active": true,
@@ -3192,7 +3194,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-08"
@@ -3394,12 +3396,13 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   },
   {
     "asin": "B0HV4JJK4W",
     "brand": "غير محدد",
-    "name": "غير محدد شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3410,6 +3413,29 @@
     "price": 899,
     "img": "https://m.media-amazon.com/images/I/5120L5kTH5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HV4JJK4W?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-08",
+    "lastGood": "2026-12-08",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0,
+    "reason": null
+  },
+  {
+    "asin": "B0HQ1G9HXT",
+    "brand": "غير محدد",
+    "name": "غير محدد شفاط 90بوصة",
+    "specs": {
+      "size": "90",
+      "type": "مطبخ"
+    },
+    "model": "",
+    "title": "Purity ETO Plus BL Smart Cooker Hood 90 cm Stainless Steel - silver | 1000 m3/h Suction, 5 Speed Settings, Touch & Remote Control, LED Lighting, 12-Year Warranty",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 9465,
+    "img": "https://m.media-amazon.com/images/I/21oq80taa6L._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HQ1G9HXT?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",

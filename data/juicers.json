@@ -38,13 +38,13 @@
     "price": 1859,
     "img": "https://m.media-amazon.com/images/I/41iDjCijsIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HF654NB7?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-08"
   },
@@ -59,7 +59,7 @@
     "title": "Black & Decker Citrus juicer 600 ML CJ675-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1050,
+    "price": 1048,
     "img": "https://m.media-amazon.com/images/I/31hS5gG4mpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B31V9L4Y?tag=fineartslab-21",
     "active": true,
@@ -89,8 +89,10 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-08",
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B07XJLWJCD",
@@ -177,7 +179,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -238,7 +240,7 @@
     "title": "TORNADO Citrus Juicer 30 Watt 0.8 Liter Black x Silver CJ-30TL",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1188,
+    "price": 1190,
     "img": "https://m.media-amazon.com/images/I/41276CB8hoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0957HW86D?tag=fineartslab-21",
     "active": true,
@@ -300,7 +302,7 @@
     "title": "SOKANY (Sk-623D) Electric Juicer with Lid 0.7L 45W Orange Juice Machine for Oranges and Lemons (Black)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 748.4,
+    "price": 748.5,
     "img": "https://m.media-amazon.com/images/I/41SlFKl0nGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09SZDB22D?tag=fineartslab-21",
     "active": true,
@@ -421,7 +423,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -489,7 +491,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -642,7 +644,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -710,7 +712,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "type": "citrus",
     "outOfStockSince": "2026-12-06",
@@ -735,7 +737,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "type": "citrus",
     "outOfStockSince": "2026-12-06",
@@ -760,7 +762,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -827,7 +829,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-06"
@@ -903,7 +905,7 @@
     "title": "Aslan juice Apple, 200 ml - set of 27",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 218.32,
+    "price": 237,
     "img": "https://m.media-amazon.com/images/I/41TkMjyOZNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D991498B?tag=fineartslab-21",
     "active": false,
@@ -1032,7 +1034,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-05"
@@ -1279,7 +1281,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-02"
@@ -1381,7 +1383,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-08"
@@ -1403,7 +1405,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-05"
@@ -1425,7 +1427,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-12-08"
@@ -1447,8 +1449,10 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-08",
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B0GQNXQRYB",
@@ -1467,7 +1471,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "filtered",
     "lastSeenOut": "2026-12-08",
     "outOfStockSince": "2026-11-26"
@@ -1578,7 +1582,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-08"
@@ -2242,15 +2246,14 @@
     "price": 229.99,
     "img": "https://m.media-amazon.com/images/I/61yPbKkwuHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GPKWY9TX?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-03",
+    "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-08",
-    "outOfStockSince": "2026-12-04"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-08"
   },
   {
     "asin": "B0FGWTVN2Q",
@@ -2371,7 +2374,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-08"
@@ -2473,7 +2476,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-08"
@@ -2595,7 +2598,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -2813,7 +2816,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-08"
@@ -2881,7 +2884,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -2967,7 +2970,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-08"
@@ -3033,7 +3036,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -3317,7 +3320,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-08"
@@ -3444,7 +3447,7 @@
     "title": "Lemon squeezer stainless steel manual fruit squeezer, citrus squeezer orange juicer fruit juice reamer fast handle press tool, manual juicer perfect for juicing oranges, pomegranate, lemons & limes",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 194.86,
+    "price": 175.37,
     "img": "https://m.media-amazon.com/images/I/41ihK-+csDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09KGX8DXX?tag=fineartslab-21",
     "active": true,
@@ -3474,7 +3477,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -3518,7 +3521,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-08"
@@ -3673,7 +3676,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-08"
@@ -3846,7 +3849,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-08"
@@ -3968,7 +3971,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-08"
@@ -4010,7 +4013,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-08"
