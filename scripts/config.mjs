@@ -200,6 +200,15 @@ export const CATEGORIES = [
     ],
   },
   {
+    id: 'screens', title: 'الشاشات', short: 'شاشة', emoji: '📺',
+    queries: ['smart tv', 'television', 'computer monitor', 'portable monitor', 'شاشة كمبيوتر', 'تلفزيون ذكي', 'شاشة'],
+    include: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|computer\s*monitor|\bmonitor\b|portable\s*(?:monitor|display|screen)|computer\s*(?:screen|display)|pc\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]|شاشات|تلفزيون|تلفاز|مانيتور/i,
+    exclude: /screen\s*protector|screen\s*guard|screen\s*film|screen\s*mirror|screen\s*saver|screen\s*share|screen\s*cleaner|screen\s*cover|tempered\s*glass|replacement\s*screen|replacement\s*display|repair\s*screen|digitizer|phone\s*screen|mobile\s*screen|smartphone\s*screen|projection\s*screen|projector\s*screen|wall\s*mount|mount\s*bracket|\bbracket\b|\bstand\b|\bmount\b|\bcable\b|\bhdmi\b|remote\s*control|glass\s*protector|cover|غطاء|غلاف|حامل|قاعدة|وصلة|كابل|حماية/i,
+    specs: [
+      n('size', 'الحجم (بوصة)', /(\d{1,3}(?:\.\d+)?)\s*(?:inch|inches|in\b|"|بوصة|انش|إنش)/i, 1, 120, ''),
+    ],
+  },
+  {
     id: 'shavers', title: 'ماكينات الحلاقة', short: 'ماكينة حلاقة', emoji: '🪒',
     // بحث شامل للرجالي والنسائي في قسم واحد، والتمييز بينهم عن طريق فلتر «النوع»
     queries: [
@@ -433,7 +442,7 @@ export const GROUPS = [
   },
   {
     id: 'small', title: 'أجهزة منزلية صغيرة', emoji: '🍳', image: 'assets/group-small.jpg',
-    ids: ['airfryers', 'microwaves', 'coffee-machines', 'blenders', 'food-processors', 'vacuum-cleaners', 'irons', 'kettles', 'toasters', 'mixers', 'fans', 'hoods', 'rice-cookers', 'pressure-cookers', 'juicers'],
+    ids: ['airfryers', 'microwaves', 'screens', 'coffee-machines', 'blenders', 'food-processors', 'vacuum-cleaners', 'irons', 'kettles', 'toasters', 'mixers', 'fans', 'hoods', 'rice-cookers', 'pressure-cookers', 'juicers'],
   },
   {
     id: 'personal', title: 'العناية الشخصية', emoji: '🪒', image: 'assets/group-personal.png',
@@ -524,6 +533,10 @@ export const CATEGORY_FILTERS = {
     device: /air\s*conditioner|\bac\b|split\s*ac|تكييف|مكيف/i,
     accessory: /^(?:[^,]{0,45}\b)?(?:air\s*conditioner\s+)?(?:diffuser|deflector|diverter|air\s+blocker)\b|\b(?:diffuser|deflector|diverter)\s+for\s+(?:air\s*conditioner|ac)\b|\bair\s+conditioner\s+(?:diffuser|deflector|diverter|vent\s+cover)\b|موزع\s+تكييف|غطاء\s+تكييف/i,
   },
+  screens: {
+    device: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|computer\s*monitor|\bmonitor\b|portable\s*(?:monitor|display|screen)|computer\s*(?:screen|display)|pc\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]|شاشات|تلفزيون|تلفاز|مانيتور/i,
+    accessory: /screen\s*protector|screen\s*guard|screen\s*film|screen\s*mirror|screen\s*saver|screen\s*share|screen\s*cleaner|screen\s*cover|tempered\s*glass|replacement\s*screen|replacement\s*display|repair\s*screen|digitizer|phone\s*screen|mobile\s*screen|smartphone\s*screen|projection\s*screen|projector\s*screen|wall\s*mount|mount\s*bracket|\bbracket\b|\bstand\b|\bmount\b|\bcable\b|\bhdmi\b|remote\s*control|glass\s*protector|cover|غطاء|غلاف|حامل|قاعدة|وصلة|كابل|حماية/i,
+  },
   fans: {
     device: /\bfan\b|مروح/i,
     accessory: /\bfan\s+(?:cover|grill|blade|motor|regulator|capacitor)\b|\b(?:cover|grill|blade|motor)\s+for\s+fan\b|غطاء\s*مروحة|ريش\s*مروحة\s*بديل/i,
@@ -551,6 +564,7 @@ export const CATEGORY_FILTERS = {
 export const CATEGORY_COVERS = {
   airfryers: 'https://m.media-amazon.com/images/I/41Ry94z9PBL._SL500_.jpg',
   microwaves: 'https://m.media-amazon.com/images/I/31rWru0HBkL._SL500_.jpg',
+  screens: 'https://m.media-amazon.com/images/I/71o2-xjLJDL._SL500_.jpg',
   fridges: 'https://m.media-amazon.com/images/I/31ciWYFAtCL._SL500_.jpg',
   freezers: 'https://m.media-amazon.com/images/I/31BnXBhWViL._SL500_.jpg',
   shavers: 'https://m.media-amazon.com/images/I/31BX4sR7h2L._SL500_.jpg',
@@ -577,7 +591,7 @@ export const CATEGORY_COVERS = {
 };
 
 // صورة قسم ثابتة ما يتجاوزها اختيار البراند التلقائي (الفريزر الصدري مش الرأسي).
-export const FIXED_CATEGORY_COVERS = new Set(['freezers']);
+export const FIXED_CATEGORY_COVERS = new Set(['freezers', 'screens']);
 
 // صور ثامبنيل ثابتة لأنواع معينة لما الصورة التلقائية تطلع من نوع غلط
 // (مثال: فريزر رأسي اعتبر «صدري» لأن عنوانه فيه Deep Freezer).
@@ -667,6 +681,12 @@ export const CATEGORY_TYPES = {
     { id: 'window', title: 'تكييف شباك', emoji: '🪟', re: /window|شباك/i },
     { id: 'central', title: 'تكييف مركزي / كاسيت', emoji: '🏢', re: /cassette|central|مركزي|كاسيت/i },
     { id: 'other-split', title: 'تكييفات أخرى', emoji: '❄️', re: /air\s*conditioner|تكييف|مكيف|\bac\b/i },
+  ],
+  screens: [
+    { id: 'portable', title: 'شاشات محمولة', emoji: '📱', re: /portable\s*(?:monitor|display|screen)|mobile\s*monitor|portable\s*tv|شاش[ةه]\s*محمول[ةه]?|شاش[ةه]\s*متنقل[ةه]?/i },
+    { id: 'monitor', title: 'شاشات كمبيوتر', emoji: '🖥️', re: /computer\s*monitor|\bmonitor\b|pc\s*(?:screen|display)|computer\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]\s*(?:كمبيوتر|حاسب|مانيتور)|مانيتور/i },
+    { id: 'tv', title: 'تلفزيونات', emoji: '📺', re: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|تلفزيون|تلفاز|شاش[ةه]\s*تلفزيون/i },
+    { id: 'screen', title: 'شاشات أخرى', emoji: '📺', re: /screen|display|شاش[ةه]|شاشات/i },
   ],
   fans: [
     // المراوح المحمولة/اليدوية ليها أولوية، عشان كلمات زي "Base Stand" أو "Phone Stand"
