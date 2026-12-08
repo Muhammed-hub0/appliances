@@ -661,9 +661,10 @@ export const CATEGORY_TYPES = {
     { id: 'electric', title: 'سخانات كهرباء تخزين', emoji: '⚡', re: /electric|كهربائي|storage|تخزين|water\s*heater|سخان|\bboiler\b/i },
   ],
   'air-conditioners': [
+    // التكييفات المتنقلة اولًا: كتير منها فيه «HP / Portable» من غير كلمة Split.
+    { id: 'portable', title: 'تكييف محمول', emoji: '❄️', re: /portable|محمول|متنقل/i },
     { id: 'split', title: 'تكييف سبليت', emoji: '❄️', re: /split|spilit|سبليت|منفصل|\bac\b|\d(?:\.\d)?\s*(?:hp|ph)\b|horse\s*power|حصان/i },
     { id: 'window', title: 'تكييف شباك', emoji: '🪟', re: /window|شباك/i },
-    { id: 'portable', title: 'تكييف محمول', emoji: '❄️', re: /portable|محمول|متنقل/i },
     { id: 'central', title: 'تكييف مركزي / كاسيت', emoji: '🏢', re: /cassette|central|مركزي|كاسيت/i },
     { id: 'other-split', title: 'تكييفات أخرى', emoji: '❄️', re: /air\s*conditioner|تكييف|مكيف|\bac\b/i },
   ],
@@ -883,6 +884,39 @@ export function typeOf(category, offer) {
   return OTHER_TYPE.id;
 }
 
+// تكييفات متنقلة كاذبة: مراوح / مبردات / مرطبات / mini coolers مافيهاش ضغط تبريد حقيقي.
+// كتير منها بيدخل لأن العنوان فيه AC أو Air Conditioner أو Portable + HP/Fan.
+const NON_AC_ROOM_COOLER_RE = new RegExp([
+  '\\bevaporative\\s+(?:air\\s+)?cooler\\b',
+  '\\bmist(?:ing)?\\b.*\\b(?:fan|cooler)\\b',
+  '\\b(?:fan|cooler)\\b.*\\bmist(?:ing)?\\b',
+  '\\bcooling\\s+fan\\b',
+  '\\bcooler\\s+fan\\b',
+  '\\bmini\\s+cooler\\s+fan\\b',
+  '\\bair\\s+condition(?:er|ing)\\s+fan\\b',
+  '\\bportable\\s+air\\s+condition(?:er|ing)\\s+fan\\b',
+  '\\bmini\\s+air\\s+condition(?:er|ing)\\s+fan\\b',
+  '\\bpersonal\\s+(?:air\\s+)?condition(?:er|ing)\\s+fan\\b',
+  '\\bpersonal\\s+(?:air\\s+)?cooler\\b',
+  '\\bmini\\s+(?:air\\s+)?cooler\\b',
+  '\\bwater\\s+(?:tank|fan)\\b.*\\b(?:fan|cooler)\\b',
+  '\\b(?:fan|cooler)\\b.*\\bwater\\s+(?:tank|fan)\\b',
+  '\\bhumidifier\\b.*\\bfan\\b',
+  '\\bfan\\b.*\\bhumidifier\\b',
+  '\\bhumidifier\\b.*\\bcooler\\b',
+  '\\bcooler\\b.*\\bhumidifier\\b',
+  '\\bice\\s+tray\\b.*\\bfan\\b',
+  '\\bfan\\b.*\\bice\\s+tray\\b',
+  '\\bspray\\b.*\\bfan\\b',
+  '\\bfan\\b.*\\bspray\\b',
+  '\\busb\\s+(?:desk(?:top)?\\s+)?fan\\b',
+  '\\bdesk(?:top)?\\s+fan\\b',
+  '\\bneck\\s+fan\\b',
+  '\\bhanging\\s+neck\\s+fan\\b',
+  '\\bmisting\\s+fan\\b',
+  '\\bmist\\s+fan\\b',
+].join('|'), 'i');
+
 // حاجات مش أجهزة أصلًا (إكسسوارات/أدوات/كتب/قطع غيار) بتتسلل لأن اسم الجهاز
 // موجود في العنوان كوصف (dishwasher safe / oven thermometer / AC remote...).
 export const JUNK_RE =
@@ -896,6 +930,7 @@ export function isAccessoryTitle(category, title) {
   if (ACCESSORY_RE.test(text)) return true;
   if (JUNK_RE.test(text)) return true;
   if (category?.exclude?.test(text)) return true;
+  if (category?.id === 'air-conditioners' && NON_AC_ROOM_COOLER_RE.test(text)) return true;
   if (rules.accessory?.test(text)) return true;
   if (rules.device && !rules.device.test(text)) return true;
   return false;
