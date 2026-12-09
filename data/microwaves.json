@@ -20,10 +20,11 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-08",
-    "type": "grill"
+    "lastSeenOut": "2026-12-09",
+    "type": "grill",
+    "outOfStockSince": "2026-12-09"
   },
   {
     "asin": "B0DNN47VCT",
@@ -38,7 +39,7 @@
     "title": "SHARP Microwave With Grill 25 Liter 900 Watt, Digital Touch Control, ECO Energy, Defrost Function, 6 Menus, 11 Levels Power Black R-250MGR-BK2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8899,
+    "price": 8939,
     "img": "https://m.media-amazon.com/images/I/31yn8Am4-FL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DNN47VCT?tag=fineartslab-21",
     "active": true,
@@ -71,7 +72,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-04"
@@ -122,9 +123,10 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-04"
+    "lastSeenOut": "2026-12-09",
+    "outOfStockSince": "2026-12-09"
   },
   {
     "asin": "B0FQC2R6HS",
@@ -147,7 +149,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-08"
@@ -155,7 +157,7 @@
   {
     "asin": "B00WU9XF7Y",
     "brand": "شارب",
-    "name": "ميكروويف 34لتر جريل 1100وات",
+    "name": "شارب ميكروويف 34لتر جريل",
     "specs": {
       "cap": "34",
       "watt": "1100",
@@ -173,7 +175,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-07"
@@ -199,7 +201,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -207,7 +209,7 @@
   {
     "asin": "B01LSOACNG",
     "brand": "فريش",
-    "name": "ميكروويف 25لتر رقمي",
+    "name": "فريش ميكروويف 25لتر رقمي",
     "specs": {
       "cap": "25",
       "type": "رقمي"
@@ -216,7 +218,7 @@
     "title": "Fresh Microwave Digital 25 L silver/FMW-25KC-SW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5999,
+    "price": 5699,
     "img": "https://m.media-amazon.com/images/I/31oVTzn1bqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LSOACNG?tag=fineartslab-21",
     "active": true,
@@ -231,7 +233,7 @@
   {
     "asin": "B093FT4SHL",
     "brand": "فريش",
-    "name": "ميكروويف 20لتر 700وات",
+    "name": "فريش ميكروويف 20لتر 700وات",
     "specs": {
       "cap": "20",
       "watt": "700"
@@ -240,7 +242,7 @@
     "title": "Fresh FMW-20MC-S Microwave Oven, 700 W, 20 Liters - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4049,
+    "price": 3974,
     "img": "https://m.media-amazon.com/images/I/31rqBpoVV4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093FT4SHL?tag=fineartslab-21",
     "active": true,
@@ -255,7 +257,7 @@
   {
     "asin": "B01LSOAE1Q",
     "brand": "فريش",
-    "name": "ميكروويف 25لتر جريل",
+    "name": "فريش ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "type": "جريل"
@@ -278,7 +280,7 @@
   {
     "asin": "B0FY69JDQ9",
     "brand": "ميديا",
-    "name": "توشيبا ميكروويف 36لتر 1200وات",
+    "name": "ميديا ميكروويف 36لتر 1200وات",
     "specs": {
       "cap": "36",
       "watt": "1200"
@@ -295,7 +297,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -320,7 +322,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-04"
@@ -344,7 +346,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -388,7 +390,7 @@
     "lastGood": "2026-12-08",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "lastSeenOut": "2026-12-09",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08"
@@ -456,7 +458,7 @@
     "lastGood": "2026-12-04",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-05"
@@ -558,7 +560,7 @@
   {
     "asin": "B091P6LJJN",
     "brand": "Castle",
-    "name": "Castle ميكروويف 20لتر",
+    "name": "ميكروويف 20لتر",
     "specs": {
       "cap": "20"
     },
@@ -604,7 +606,7 @@
   {
     "asin": "B0GD7XWJKS",
     "brand": "سيلفر",
-    "name": "ميكروويف 25لتر 850وات",
+    "name": "فريش ميكروويف 25لتر 850وات",
     "specs": {
       "cap": "25",
       "watt": "850"
@@ -628,7 +630,7 @@
   {
     "asin": "B0FY3G89GQ",
     "brand": "سيلفر",
-    "name": "ميكروويف 25لتر",
+    "name": "فريش ميكروويف 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -683,7 +685,7 @@
     "title": "oraimo InfiWave Lite 23L Energy-Saving Touchscreen Microwave Oven (OMO-521A) Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5554,
+    "price": 5299,
     "img": "https://m.media-amazon.com/images/I/31rWru0HBkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY33YNG1?tag=fineartslab-21",
     "active": true,
@@ -714,7 +716,7 @@
     "lastGood": "2026-12-02",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-09"
@@ -809,7 +811,7 @@
     "lastGood": "2026-12-07",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-08",
@@ -907,7 +909,7 @@
     "lastGood": "2026-12-02",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-09"
@@ -1007,7 +1009,7 @@
   {
     "asin": "B0HR6MFP98",
     "brand": "BLACK",
-    "name": "ميكروويف 25لتر رقمي 1320وات",
+    "name": "Black stone ميكروويف 25لتر",
     "specs": {
       "cap": "25",
       "watt": "1320",
@@ -1031,7 +1033,7 @@
   {
     "asin": "B09GNWPH6D",
     "brand": "NGM300m2",
-    "name": "NGM300m2 ميكروويف 34لتر جريل",
+    "name": "ميكروويف 34لتر جريل",
     "specs": {
       "cap": "34",
       "type": "جريل"
@@ -1140,7 +1142,7 @@
     "lastGood": "2026-11-23",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-09"
@@ -1218,7 +1220,7 @@
   {
     "asin": "B0HR67VVQP",
     "brand": "BLACK",
-    "name": "ميكروويف 30لتر رقمي 1440وات",
+    "name": "Black stone ميكروويف 30لتر",
     "specs": {
       "cap": "30",
       "watt": "1440",
@@ -1289,7 +1291,7 @@
   {
     "asin": "B0HR6Q8PN8",
     "brand": "BLACK",
-    "name": "ميكروويف 34لتر رقمي 1500وات",
+    "name": "Black stone ميكروويف 34لتر",
     "specs": {
       "cap": "34",
       "watt": "1500",
@@ -1353,7 +1355,7 @@
     "lastGood": "2026-11-29",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-11-29"
@@ -1409,7 +1411,7 @@
   {
     "asin": "B0FLWXLS2F",
     "brand": "Tesla",
-    "name": "Tesla ميكروويف 34لتر رقمي",
+    "name": "ميكروويف 34لتر رقمي 1560وات",
     "specs": {
       "cap": "34",
       "watt": "1560",
@@ -1497,7 +1499,7 @@
     "lastGood": "2026-12-04",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -1525,7 +1527,7 @@
   {
     "asin": "B0HR6KXRHL",
     "brand": "BLACK",
-    "name": "ميكروويف 42لتر جريل 1600وات",
+    "name": "Black stone ميكروويف 42لتر",
     "specs": {
       "cap": "42",
       "watt": "1600",
@@ -1567,7 +1569,7 @@
     "lastGood": "2026-11-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-09",
     "reason": "out-of-stock"
@@ -1597,7 +1599,7 @@
   {
     "asin": "B08YY2Y5SJ",
     "brand": "سيلفر",
-    "name": "ميكروويف 20لتر 800وات",
+    "name": "شارب ميكروويف 20لتر 800وات",
     "specs": {
       "cap": "20",
       "watt": "800"
@@ -1659,7 +1661,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -1774,7 +1776,7 @@
     "lastGood": "2026-12-03",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-04",
@@ -1849,7 +1851,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -1937,7 +1939,7 @@
     "title": "Fresh Solo Microwave Oven 20L 700W Mechanical Control with Defrost Function, Black – FMW-20MC-BM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4074,
+    "price": 3974,
     "img": "https://m.media-amazon.com/images/I/21aby7-I7yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H971ZP4L?tag=fineartslab-21",
     "active": true,
@@ -1951,7 +1953,7 @@
   {
     "asin": "B0DNN26TN1",
     "brand": "شارب",
-    "name": "ميكروويف 25لتر جريل 900وات",
+    "name": "شارب ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "watt": "900",
@@ -1969,7 +1971,7 @@
     "lastGood": "2026-12-08",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "lastSeenOut": "2026-12-09",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08"
@@ -1986,7 +1988,7 @@
     "title": "Fresh Microwave Digital Grill 25 L black/FMW-25KCG-BW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6275.05,
+    "price": 6155,
     "img": "https://m.media-amazon.com/images/I/31OcjqRl1pL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY3JCNH4?tag=fineartslab-21",
     "active": true,
@@ -2000,7 +2002,7 @@
   {
     "asin": "B0119JLVNU",
     "brand": "Jac",
-    "name": "Jac ميكروويف 20لتر",
+    "name": "JAC ميكروويف 20لتر",
     "specs": {
       "cap": "20"
     },
@@ -2008,7 +2010,7 @@
     "title": "Jac 2002 Microwave 20 Liters Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3699.9,
+    "price": 3699.8,
     "img": "https://m.media-amazon.com/images/I/41q31kjmvML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119JLVNU?tag=fineartslab-21",
     "active": true,
@@ -2022,7 +2024,7 @@
   {
     "asin": "B0FMQD7D7R",
     "brand": "توشيبا",
-    "name": "توشيبا ميكروويف 45لتر",
+    "name": "ميديا ميكروويف 45لتر",
     "specs": {
       "cap": "45"
     },
@@ -2089,7 +2091,7 @@
   {
     "asin": "B0CGV6WRKR",
     "brand": "سيلفر",
-    "name": "ميكروويف 25لتر",
+    "name": "فريش ميكروويف 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -2105,7 +2107,7 @@
     "lastGood": "2026-11-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-09",
     "reason": "out-of-stock"
@@ -2113,7 +2115,7 @@
   {
     "asin": "B097F3LZS2",
     "brand": "Jac",
-    "name": "Jac ميكروويف 25لتر",
+    "name": "JAC ميكروويف 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -2136,7 +2138,7 @@
   {
     "asin": "B0FWKMFHLB",
     "brand": "HELLER",
-    "name": "HELLER ميكروويف 25لتر جريل",
+    "name": "Heller ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "watt": "900",
@@ -2206,7 +2208,7 @@
   {
     "asin": "B0GJMWKTTW",
     "brand": "HELLER",
-    "name": "HELLER ميكروويف 34لتر رقمي",
+    "name": "Heller ميكروويف 34لتر رقمي",
     "specs": {
       "cap": "34",
       "watt": "1000",
@@ -2231,7 +2233,7 @@
   {
     "asin": "B0HR6GQG8P",
     "brand": "BLACK",
-    "name": "ميكروويف 20لتر 1100وات",
+    "name": "Black stone ميكروويف 20لتر",
     "specs": {
       "cap": "20",
       "watt": "1100"
@@ -2362,7 +2364,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -2415,7 +2417,7 @@
   {
     "asin": "B0DRLJ5QCB",
     "brand": "ATA",
-    "name": "ATA ميكروويف 20لتر 1200وات",
+    "name": "ميكروويف 20لتر 1200وات",
     "specs": {
       "cap": "20",
       "watt": "1200"
@@ -2460,7 +2462,7 @@
   {
     "asin": "B0H6FGKLJR",
     "brand": "Winning",
-    "name": "Winning ميكروويف 20لتر",
+    "name": "Homagator ميكروويف 20لتر",
     "specs": {
       "cap": "20"
     },
@@ -2522,7 +2524,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-08"
@@ -2573,7 +2575,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -2623,7 +2625,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-09"
@@ -2631,7 +2633,7 @@
   {
     "asin": "B0CHFTPM8W",
     "brand": "جاك",
-    "name": "Jack ميكروويف 20لتر",
+    "name": "ميكروويف 20لتر",
     "specs": {
       "cap": "20"
     },
@@ -2654,7 +2656,7 @@
   {
     "asin": "B09KVH2GNC",
     "brand": "JAC",
-    "name": "Jack ميكروويف 25لتر",
+    "name": "JAC ميكروويف 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -2662,7 +2664,7 @@
     "title": "Jack Microwave 25L Black Manual Fast Heating",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4473.9,
+    "price": 4470.8,
     "img": "https://m.media-amazon.com/images/I/31uEEOrX8VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09KVH2GNC?tag=fineartslab-21",
     "active": true,
@@ -2739,7 +2741,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-09"
@@ -2897,7 +2899,7 @@
     "title": "Ssmart Silver Touch Microwave Oven, 25 L",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6389.9,
+    "price": 5998.9,
     "img": "https://m.media-amazon.com/images/I/31R3ohzr1mL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096931V96?tag=fineartslab-21",
     "active": true,
@@ -2934,7 +2936,7 @@
   {
     "asin": "B0H586M5G2",
     "brand": "Homagator",
-    "name": "Winning ميكروويف 25لتر 900وات",
+    "name": "Homagator ميكروويف 25لتر 900وات",
     "specs": {
       "cap": "25",
       "watt": "900"
@@ -2997,7 +2999,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-09"
@@ -3027,7 +3029,7 @@
   {
     "asin": "B0DST9BTT9",
     "brand": "carnival",
-    "name": "ميكروويف 20لتر",
+    "name": "carnival ميكروويف 20لتر",
     "specs": {
       "cap": "20"
     },
@@ -3113,7 +3115,7 @@
   {
     "asin": "B0B6151VMH",
     "brand": "Menaka",
-    "name": "ميكروويف",
+    "name": "Menaka ميكروويف",
     "specs": {},
     "model": "",
     "title": "2 Tier Microwave Oven Rack, Baker's Storage Shelf for Desk Countertop, Home Office Desk Printer Shelf, Freestanding Metal Shelf with",
@@ -3174,7 +3176,7 @@
   {
     "asin": "B01M5I5BBJ",
     "brand": "Discount Seller",
-    "name": "Discount ميكروويف",
+    "name": "Discount Seller ميكروويف",
     "specs": {},
     "model": "",
     "title": "Discount Seller Stainless Steel Extendable Chrome 2 Shelf Microwave Oven Storage Rack with Hanging Hooks",
@@ -3228,7 +3230,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "misclassified-audit-2026-12-09",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09",
@@ -3270,7 +3272,7 @@
     "title": "Fresh FMW-20MC-B Microwave Oven, 700 W, 20 Liters - Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3975,
+    "price": 3918,
     "img": "https://m.media-amazon.com/images/I/41ivsuoCRLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B094HJS4PX?tag=fineartslab-21",
     "active": true,
@@ -3301,7 +3303,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-09"
@@ -3396,7 +3398,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-03"
@@ -3419,13 +3421,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B09QK6HSJ7",
     "brand": "THE PACK",
-    "name": "THE ميكروويف",
+    "name": "THE PACK ميكروويف",
     "specs": {},
     "model": "",
     "title": "THE PACK Microwave Boxes Meal Prep Containers, [10 Pack] Plastic Storage Food Containers with Lids, Disposable Bento Box Reuse, Refrigerator Safe, Microwave, Dishwasher Safe (750ML- 26 OZ) (10)",
@@ -3451,7 +3453,7 @@
     "title": "IKEA Microwave cover, pack of 1, gray",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 225,
+    "price": 210,
     "img": "https://m.media-amazon.com/images/I/31WF2VFtdhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00UBVUBEI?tag=fineartslab-21",
     "active": false,
@@ -3460,7 +3462,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "lastSeenOut": "2026-11-27",
     "blocked": true
   },
@@ -3502,7 +3504,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3514,7 +3516,7 @@
     "title": "DLK - Heat Resistant Multifunction Refrigerator Microwave Shelf - Plastic Refrigerator Shelf - Oven Organizing Rack - Microwave Plate Stacker",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 182,
+    "price": 179,
     "img": "https://m.media-amazon.com/images/I/41Zo7rR0inS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B097LXDF4J?tag=fineartslab-21",
     "active": false,
@@ -3523,14 +3525,14 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "lastSeenOut": "2026-12-07",
     "blocked": true
   },
   {
     "asin": "B0HJHY2HYH",
     "brand": "غير محدد",
-    "name": "Eye ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Eye Mask for Cold & Warm Compresses - Freezer & Microwave Use - Flexible Easy to Wear - Block Light and Covers Ear to Help Create a More Calming Environment - Suitable for Sleeping and Travel",
@@ -3565,7 +3567,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3586,7 +3588,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3606,7 +3608,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-09"
@@ -3628,7 +3630,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-09"
@@ -3636,7 +3638,7 @@
   {
     "asin": "B0918KCW41",
     "brand": "Peniogar",
-    "name": "BENYOGAR ميكروويف",
+    "name": "Peniogar ميكروويف",
     "specs": {},
     "model": "",
     "title": "BENYOGAR Microwave Rack 2-Tier Expandable Height Adjustable Countertop Oven with 3 Hooks Black Carbon Steel",
@@ -3657,7 +3659,7 @@
   {
     "asin": "B0H8LRCZB5",
     "brand": "غير محدد",
-    "name": "Silicone ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Silicone Foldable Microwave Popcorn Bowl, Red | Foldable And Storage,Microwave-friendly, Easy To Use, Innovative Geometry Design, Reusable",
@@ -3692,7 +3694,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3754,7 +3756,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -3825,7 +3827,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-05",
@@ -3834,7 +3836,7 @@
   {
     "asin": "B0CLYQ8PHS",
     "brand": "Zeroway",
-    "name": "VersLife ميكروويف",
+    "name": "Zeroway ميكروويف",
     "specs": {},
     "model": "",
     "title": "VersLife Zeroway Microwave Oven Stand Wall Mount Heavy Load Shelf Stand Adjustable Baker's Rack 8 Hooks Kitchen Counter Storage Organiser Printer Shelf Fax Rack Black(1 Tier) Metal",
@@ -3861,7 +3863,7 @@
     "title": "Sasoiky Bakers Rack for Kitchen,4-Tier Kitchen Storage Shelf Rack,Microwave Cart Coffee Bar Microwave Stand Rack with 4 Hooks,Bakers Racks for Kitchens with Storage(Rustic Brown)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2074.69,
+    "price": 1888.33,
     "img": "https://m.media-amazon.com/images/I/41CLu3uHXzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HGZWMPJ?tag=fineartslab-21",
     "active": false,
@@ -3875,13 +3877,13 @@
   {
     "asin": "B0BZ7TM43T",
     "brand": "A to Z Hub",
-    "name": "A ميكروويف",
+    "name": "A to Z Hub ميكروويف",
     "specs": {},
     "model": "",
     "title": "A to Z Hub Wall Mounted Stand with 4 Hooks, Decorative and for Kitchen, Microwave Oven Stand for Kitchen, Oven Holder, Wall Mount",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 876.04,
+    "price": 850,
     "img": "https://m.media-amazon.com/images/I/51GpIOKWc2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BZ7TM43T?tag=fineartslab-21",
     "active": false,
@@ -3910,7 +3912,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3931,7 +3933,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3954,7 +3956,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -3980,7 +3982,7 @@
   {
     "asin": "B0HP5DN2LP",
     "brand": "غير محدد",
-    "name": "Square ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Square Thermal Glass Cooking Pot with Glass Lid - Elegant Design Helps Keep Food Heat Retention, Microwave Oven (1 Piece)",
@@ -4122,7 +4124,7 @@
   {
     "asin": "B08ZXS52QC",
     "brand": "Spaceshoop",
-    "name": "ميكروويف",
+    "name": "Spaceshoop ميكروويف",
     "specs": {},
     "model": "",
     "title": "Generic Stainless Steel Microwave Oven Rack, 2 Tier, Tan, 30 x 8 x 6 cm, Kitchenware, Dining Room",
@@ -4184,7 +4186,7 @@
   {
     "asin": "B0D9YQTP7B",
     "brand": "غير محدد",
-    "name": "Piece ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "PURPLE",
     "title": "Piece Glass Food Storage Containers Cup Round with Lids (oven, microwave, fridge, and freezer safe) set of 6 pcs (purple)",
@@ -4204,7 +4206,7 @@
   {
     "asin": "B0HJ6KJ864",
     "brand": "غير محدد",
-    "name": "Glass ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Glass bowl, large microwave oven, special for high-temperature household kneading noodles, transparent salad bowl, egg beating 23cm (Bowl 23cm)",
@@ -4224,7 +4226,7 @@
   {
     "asin": "B0DLPFM8JY",
     "brand": "غير محدد",
-    "name": "Silicone ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Silicone Microwave Oven Gloves, Heat Resistant Oven Mitts with Thick Cotton Lining, Waterproof and High Temperature Resistant for Baking and Cooking, Single Size 27.7 x 19.5cm",
@@ -4244,7 +4246,7 @@
   {
     "asin": "B0GCV1TK9P",
     "brand": "غير محدد",
-    "name": "Premium ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "",
     "title": "Premium Borosilicate Glass Food Storage Bowls Set Of 3 With Airtight Lids Microwave Oven Dishwasher Safe Meal Prep Kitchen Containers (3, Rectangular)",
@@ -4359,7 +4361,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -4425,7 +4427,7 @@
   {
     "asin": "B0H75242SG",
     "brand": "غير محدد",
-    "name": "Porcelain ميكروويف",
+    "name": "ميكروويف",
     "specs": {},
     "model": "MAROON",
     "title": "Porcelain Oven Bowl Set of 4 pieces (Maroon). | Oven Safe, Heat Retention, Non-Porous Surface, Versatile Usage, Microwave Safe, Dishwasher Safe, Freezer Safe",
@@ -4472,7 +4474,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 550,
-    "img": "https://m.media-amazon.com/images/I/61tciLBYBkL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41ivNXSqG8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HMZ3YW4T?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -4480,7 +4482,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -4513,7 +4515,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2520,
-    "img": "https://m.media-amazon.com/images/I/716nW5RrqyL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/51U4dGl2W6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B099SDP47V?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4526,7 +4528,7 @@
   {
     "asin": "B0HNVZ892Q",
     "brand": "سيلفر",
-    "name": "ميكروويف 20لتر 700وات",
+    "name": "فريش ميكروويف 20لتر 700وات",
     "specs": {
       "cap": "20",
       "watt": "700"
@@ -4535,8 +4537,8 @@
     "title": "Fresh Microwave Oven, 20 Liters, 700W, Mechanical Control, 5 Power Levels, 35-Minute Timer, Glass Turntable, Countertop, Silver, 500023231",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4199,
-    "img": "https://m.media-amazon.com/images/I/71taFHqd0QL._SL500_.jpg",
+    "price": 4049,
+    "img": "https://m.media-amazon.com/images/I/41RS8e5vo1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNVZ892Q?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4558,8 +4560,8 @@
     "title": "Fresh Microwave Oven, 20 Liters, 700W, Mechanical Control, 5 Power Levels, 35-Minute Timer, Glass Turntable, Countertop, Black, 500023232",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4199,
-    "img": "https://m.media-amazon.com/images/I/71yKfcVkzoL._SL500_.jpg",
+    "price": 3974,
+    "img": "https://m.media-amazon.com/images/I/41TXzTCcxPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNW4BGD7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4582,7 +4584,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 4496,
-    "img": "https://m.media-amazon.com/images/I/61DVHI0hZeL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31AuIx4-StL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DV4NKXJG?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4603,8 +4605,8 @@
     "title": "Fresh Microwave 25L mechanical Black FMW-25MC-BW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5358,
-    "img": "https://m.media-amazon.com/images/I/61CAqArHRNL._SL500_.jpg",
+    "price": 4999,
+    "img": "https://m.media-amazon.com/images/I/31hNxek1uEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FY3DYTPC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4628,7 +4630,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 5440,
-    "img": "https://m.media-amazon.com/images/I/71wJFFHJbzL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/314tKdqLZDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CHJV2B81?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4647,11 +4649,11 @@
       "watt": "800"
     },
     "model": "",
-    "title": "ST-90501 800W Microwave Oven, 23 Liter Capacity, Silver/White",
+    "title": "Winning Star ST-90501 800W Microwave Oven, 23 Liter Capacity, Silver/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6207.69,
-    "img": "https://m.media-amazon.com/images/I/51WzrJjcHML._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31kDISEJyML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1HH48MS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4664,17 +4666,17 @@
   {
     "asin": "B08XQC3HFS",
     "brand": "20L",
-    "name": "20L ميكروويف 20لتر 700وات",
+    "name": "كينوود ميكروويف 20لتر 700وات",
     "specs": {
       "cap": "20",
       "watt": "700"
     },
     "model": "MWM20",
-    "title": "20L Microwave Oven with 5 Power Levels, Defrost Function, 35 Minutes Timer 700W MWM20.000WH White",
+    "title": "KENWOOD 20L Microwave Oven with 5 Power Levels, Defrost Function, 35 Minutes Timer 700W MWM20.000WH White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6345.18,
-    "img": "https://m.media-amazon.com/images/I/61NP+VmzfnL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41gGBLHPNNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08XQC3HFS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4687,10 +4689,10 @@
   {
     "asin": "B0DVTBTWK8",
     "brand": "Microwave",
-    "name": "ميكروويف",
+    "name": "Winning Star ميكروويف",
     "specs": {},
     "model": "",
-    "title": "Microwave Oven St-9605",
+    "title": "Winning Star Microwave Oven St-9605",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6549.54,
@@ -4717,7 +4719,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6800,
-    "img": "https://m.media-amazon.com/images/I/51mDvA9caVL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31tbIt7pueL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DFYC1H3W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4740,7 +4742,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6835,
-    "img": "https://m.media-amazon.com/images/I/512IO4tLDeL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31p1Llk4YGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LQ92ZV0?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4762,8 +4764,8 @@
     "title": "Panasonic NN-ST26SM Solo Microwave Oven, 20L Capacity, 800W Power, 51 Auto Menu, 255mm Turntable, Easy Membrane Operation, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6999,
-    "img": "https://m.media-amazon.com/images/I/51DM7vlMjML._SL500_.jpg",
+    "price": 5999,
+    "img": "https://m.media-amazon.com/images/I/31Pus9RFlrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4RQLG1Y?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4786,15 +4788,17 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6999,
-    "img": "https://m.media-amazon.com/images/I/41Nb4xnDjbL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/214RkJUXwXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GQVCRLJQ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-09",
+    "lastSeenOut": "2026-12-09"
   },
   {
     "asin": "B0C1NQ36NT",
@@ -4823,17 +4827,17 @@
   {
     "asin": "B0DVT9QJMZ",
     "brand": "ST-9623",
-    "name": "ST-9623 ميكروويف 25لتر 800وات",
+    "name": "Winning Star ميكروويف 25لتر",
     "specs": {
       "cap": "25",
       "watt": "800"
     },
     "model": "",
-    "title": "ST-9623 800W Microwave Oven, 25 Liter Capacity, White",
+    "title": "Winning Star ST-9623 800W Microwave Oven, 25 Liter Capacity, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7195.5,
-    "img": "https://m.media-amazon.com/images/I/413GMzn9GtL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31CYA9Bu61L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DVT9QJMZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4846,13 +4850,13 @@
   {
     "asin": "B0H1HDBZ4T",
     "brand": "ST-9621",
-    "name": "ST-9621 ميكروويف 30لتر 1520وات",
+    "name": "Winning Star ميكروويف 30لتر",
     "specs": {
       "cap": "30",
       "watt": "1520"
     },
     "model": "",
-    "title": "ST-9621 1520W Microwave Oven, 30 Liter Capacity, White",
+    "title": "Winning Star ST-9621 1520W Microwave Oven, 30 Liter Capacity, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7493.36,
@@ -4879,7 +4883,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7599,
-    "img": "https://m.media-amazon.com/images/I/41AXDC1i5wL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31nBFpm6muL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GQV63RZV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4902,7 +4906,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7599,
-    "img": "https://m.media-amazon.com/images/I/813DE3Y4SJL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31qAlg+kOkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B6VW9CV9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4915,18 +4919,18 @@
   {
     "asin": "B098BCZT15",
     "brand": "سيلفر",
-    "name": "ميكروويف 25لتر جريل 900وات",
+    "name": "فريش ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "watt": "900",
       "type": "جريل"
     },
     "model": "",
-    "title": "fmw-25kcg-s microwave 25 liter with grill silver 900w",
+    "title": "Fresh fmw-25kcg-s microwave 25 liter with grill silver 900w",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7851,
-    "img": "https://m.media-amazon.com/images/I/51YhhnUTHwL._SL500_.jpg",
+    "price": 6999,
+    "img": "https://m.media-amazon.com/images/I/31fm0EHvdfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098BCZT15?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4948,8 +4952,8 @@
     "title": "Fresh microwave 36L black with grill FMW-36KCG-B",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8238,
-    "img": "https://m.media-amazon.com/images/I/41IMIOVJq-L._SL500_.jpg",
+    "price": 7700,
+    "img": "https://m.media-amazon.com/images/I/31fOd2HoqEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01LSO9MS2?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4971,8 +4975,8 @@
     "title": "TORNADO Microwave Solo 28 Liter 900 Watt 6 Menus Black TMD-28S-BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8630.37,
-    "img": "https://m.media-amazon.com/images/I/71xLI6pjAwL._SL500_.jpg",
+    "price": 7799,
+    "img": "https://m.media-amazon.com/images/I/41OVNJ-jbdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101RY34U?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -4985,17 +4989,17 @@
   {
     "asin": "B0CW36R677",
     "brand": "HMW-M20-S",
-    "name": "HMW-M20-S ميكروويف 20لتر 700وات",
+    "name": "هوفر ميكروويف 20لتر 700وات",
     "specs": {
       "cap": "20",
       "watt": "700"
     },
     "model": "M20-S",
-    "title": "HMW-M20-S microwave oven with manual control 20 l, power 700 W, single control disc, full glass door with handle, black",
+    "title": "Hoover HMW-M20-S microwave oven with manual control 20 l, power 700 W, single control disc, full glass door with handle, black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8800,
-    "img": "https://m.media-amazon.com/images/I/61JmuKYte1L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/3152kdbq0NL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CW36R677?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5018,7 +5022,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8999,
-    "img": "https://m.media-amazon.com/images/I/81p+2DEuvUL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41Qnr6QCk4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B8F24P3K?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5031,18 +5035,18 @@
   {
     "asin": "B0992YQ1ZP",
     "brand": "Microwave",
-    "name": "ميكروويف 25لتر جريل 900وات",
+    "name": "هوفر ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "watt": "900",
       "type": "جريل"
     },
     "model": "HMG25STB-",
-    "title": "Microwave Grill 25 Litre, 900 Watt in Black Color With Grill HMG25STB-EGY",
+    "title": "HOOVER Microwave Grill 25 Litre, 900 Watt in Black Color With Grill HMG25STB-EGY",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9669,
-    "img": "https://m.media-amazon.com/images/I/513yGWgollL._SL500_.jpg",
+    "price": 8790,
+    "img": "https://m.media-amazon.com/images/I/21Q0TyA0i2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0992YQ1ZP?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5066,7 +5070,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 10400,
-    "img": "https://m.media-amazon.com/images/I/81E-4zhvWGL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41U5Ikp9NzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00OLHDCGM?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5079,7 +5083,7 @@
   {
     "asin": "B091NZ6DXX",
     "brand": "سيلفر",
-    "name": "ميكروويف 25لتر جريل 900وات",
+    "name": "شارب ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "watt": "900",
@@ -5089,8 +5093,8 @@
     "title": "SHARP Microwave Grill 25 Liter 900 Watt 6 Menus Silver R-750MT(S)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10718.46,
-    "img": "https://m.media-amazon.com/images/I/513+tqQaU9L._SL500_.jpg",
+    "price": 8900,
+    "img": "https://m.media-amazon.com/images/I/31Gtr0-kdVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NZ6DXX?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5103,17 +5107,17 @@
   {
     "asin": "B09B31RC25",
     "brand": "Microwave",
-    "name": "ميكروويف 25لتر جريل",
+    "name": "شارب ميكروويف 25لتر جريل",
     "specs": {
       "cap": "25",
       "type": "جريل"
     },
     "model": "",
-    "title": "Microwave with Grill R-75MR - 25L",
+    "title": "Sharp Microwave with Grill R-75MR - 25L",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 10999,
-    "img": "https://m.media-amazon.com/images/I/51Lv1TyDm0L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31ah0Fty4VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09B31RC25?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5135,8 +5139,8 @@
     "title": "LG 42 Liters Microwave Oven with Grill - MH8265DIS\"Min (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13573,
-    "img": "https://m.media-amazon.com/images/I/51LYmolNY4L._SL500_.jpg",
+    "price": 12995,
+    "img": "https://m.media-amazon.com/images/I/31yAUpWaWML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098MM2D6K?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5159,7 +5163,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 13754,
-    "img": "https://m.media-amazon.com/images/I/41ZYdbG7jOL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/21dXeSmgSLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CCYZT97R?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5182,7 +5186,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 13999,
-    "img": "https://m.media-amazon.com/images/I/51jvVe4j0FL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/212esPJkOSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BVL3G341?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5204,8 +5208,8 @@
     "title": "LG Microwave With Grill - 42 Liters -MH8265CIS- Silver - (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14300,
-    "img": "https://m.media-amazon.com/images/I/41S5cnsAZBL._SL500_.jpg",
+    "price": 13099,
+    "img": "https://m.media-amazon.com/images/I/21uWIAFBBhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MVWDB2R?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5225,11 +5229,11 @@
       "type": "جريل"
     },
     "model": "",
-    "title": "Sponsored Ad – Arshia Microwave and Grill with Powerful 1000Watt Silver & Black 42 Litre Capacity 2669",
+    "title": "Arshia Microwave and Grill with Powerful 1000Watt Silver & Black 42 Litre Capacity 2669",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14999,
-    "img": "https://m.media-amazon.com/images/I/51d6sw7uF3L._SL500_.jpg",
+    "price": 14949,
+    "img": "https://m.media-amazon.com/images/I/31y-F2I2-cL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WCWJWBN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5251,7 +5255,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 15400,
-    "img": "https://m.media-amazon.com/images/I/51EOAz9MkNL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31rR4Bb9jNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HM2PVHZH?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5264,14 +5268,14 @@
   {
     "asin": "B0BW65DK4H",
     "brand": "Maris",
-    "name": "Maris ميكروويف",
+    "name": "FRANKE ميكروويف",
     "specs": {},
     "model": "",
-    "title": "Maris FMA 45 MW XS 40 LT microwave",
+    "title": "Franke Maris FMA 45 MW XS 40 LT microwave",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 41859.78,
-    "img": "https://m.media-amazon.com/images/I/41IK5PbEtiL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31R+T6BWDzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BW65DK4H?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",

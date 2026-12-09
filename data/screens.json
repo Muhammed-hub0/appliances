@@ -2,7 +2,7 @@
   {
     "asin": "B0HFKGLYKW",
     "brand": "سيلفر",
-    "name": "شاشة 20بوصة",
+    "name": "شاشة 20بوصة P2018H",
     "specs": {
       "size": "20"
     },
@@ -76,7 +76,7 @@
     "title": "22 Inch HD Computer Monitor with Slim Borderless Design, Wide Viewing Angles, Comfortable Viewing Experience, Smooth Surfing, Full Daily Performance Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3125,
+    "price": 3120,
     "img": "https://m.media-amazon.com/images/I/51vPDSoPb9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HSLRSJCN?tag=fineartslab-21",
     "active": true,
@@ -112,7 +112,7 @@
   {
     "asin": "B0DBL6LF7C",
     "brand": "MSI",
-    "name": "MSI شاشة",
+    "name": "MSI شاشة MP225",
     "specs": {},
     "model": "MP225",
     "title": "MSI Pro MP225 | 1920 x 1080 Full HD Monitor",
@@ -170,8 +170,10 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-09",
+    "lastSeenOut": "2026-12-09"
   },
   {
     "asin": "B0B8HC5ZBF",
@@ -275,13 +277,13 @@
     "price": 4697,
     "img": "https://m.media-amazon.com/images/I/412DzBqY3uL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08X5XZDWP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09"
   },
@@ -354,7 +356,7 @@
   {
     "asin": "B0GT67337H",
     "brand": "Xiaomi",
-    "name": "شاومي شاشة",
+    "name": "شاومي شاشة A24I",
     "specs": {},
     "model": "A24I",
     "title": "Xiaomi Monitor A24i 2026, 23.8-Inch FHD IPS Monitor, 144Hz Refresh Rate, 99% sRGB, Delta E < 1 Color Accuracy, HDR10 Support, 3-Side Borderless Design",
@@ -528,7 +530,7 @@
   {
     "asin": "B0GGCBYVBR",
     "brand": "Msi",
-    "name": "msi شاشة 24بوصة",
+    "name": "MSI شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -536,7 +538,7 @@
     "title": "msi Pro MP242 E14A 24\" Class Full HD LCD Monitor - 16:9 - Matte Black - 23.8\" Viewable - in-Plane Switching (IPS) Technology - 1920 x 1080-16.7 Million Colors - Adaptive Sync - 300 Nit - 1 ms - 144",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5670,
+    "price": 5669,
     "img": "https://m.media-amazon.com/images/I/41JqPia3kkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GGCBYVBR?tag=fineartslab-21",
     "active": true,
@@ -690,7 +692,7 @@
     "title": "XIAOMI 27\" A27i FHD LED Monitor – IPS Display, 100Hz Refresh Rate, 6ms Response Time, HDR10, 99% sRGB Color, Low Blue Light Eye Care |1 year manufacturer warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6199,
+    "price": 6226.57,
     "img": "https://m.media-amazon.com/images/I/410DZ9m7EjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CPGLLPXL?tag=fineartslab-21",
     "active": true,
@@ -704,7 +706,7 @@
   {
     "asin": "B086H4W8QS",
     "brand": "Viewsonic",
-    "name": "Viewsonic شاشة",
+    "name": "ViewSonic شاشة VA2432H",
     "specs": {},
     "model": "VA2432H",
     "title": "Viewsonic VA2432h 24-inch, FHD (1920 x 1080), 1ms MPRT, 100Hz, IPS Panel Gaming Monitor, Local Warranty",
@@ -724,7 +726,7 @@
   {
     "asin": "B0CN5R7GF8",
     "brand": "Redragon",
-    "name": "Redragon شاشة",
+    "name": "Redragon شاشة GM24X5IPS",
     "specs": {},
     "model": "GM24X5IPS",
     "title": "Redragon Azur GM24X5IPS 24-inch FHD (1920 x 1080), 180Hz Refresh Rate, 1ms MPRT, IPS Panel Gaming Monitor with AMD FreeSync, Blur-Free Gaming with Vibrant Colors, Local Warranty",
@@ -752,7 +754,7 @@
     "title": "ATA 32 Inch HD LED Smart TV - ATA32HOS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6199,
+    "price": 5998,
     "img": "https://m.media-amazon.com/images/I/41A+4iQIAoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJKLXLT?tag=fineartslab-21",
     "active": true,
@@ -766,7 +768,7 @@
   {
     "asin": "B086H54VDR",
     "brand": "ViewSonic",
-    "name": "ViewSonic شاشة",
+    "name": "ViewSonic شاشة VA2718-SH-2",
     "specs": {},
     "model": "VA2718-SH-2",
     "title": "ViewSonic 27” 1080p IPS Monitor VA2718-SH-2",
@@ -852,7 +854,7 @@
   {
     "asin": "B0DMMDFV1C",
     "brand": "تلفزيون",
-    "name": "تلفزيون شاشة 32بوصة",
+    "name": "شاشة 32بوصة UT32SH-V1",
     "specs": {
       "size": "32"
     },
@@ -918,7 +920,7 @@
   {
     "asin": "B0F4X1SC29",
     "brand": "Great",
-    "name": "Great شاشة 24بوصة",
+    "name": "Great voell شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -940,7 +942,7 @@
   {
     "asin": "B0FKC4DRWJ",
     "brand": "Xiaomi",
-    "name": "شاومي شاشة",
+    "name": "شاومي شاشة G27I",
     "specs": {},
     "model": "G27I",
     "title": "Xiaomi Gaming Monitor G27i 2026, 27-Inch FHD Fast IPS Gaming Monitor, 200Hz Refresh Rate, 1ms GTG, HDR400, FreeSync™ Premium, 95% DCI-P3, Low Blue Light",
@@ -1076,7 +1078,7 @@
     "title": "ATA 43 Inch Full HD Frameless Standard LED TV - ATA43FLN",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8130,
+    "price": 8120,
     "img": "https://m.media-amazon.com/images/I/41WliIDSvNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FH4WJGB2?tag=fineartslab-21",
     "active": true,
@@ -1090,7 +1092,7 @@
   {
     "asin": "B0H4RWKBXB",
     "brand": "P2422H",
-    "name": "P2422H شاشة 24بوصة",
+    "name": "شاشة 24بوصة P2422H",
     "specs": {
       "size": "24"
     },
@@ -1121,13 +1123,13 @@
     "price": 8350,
     "img": "https://m.media-amazon.com/images/I/71eA-Fz4TqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BTPZ51W7?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 2,
+    "missCount": 3,
     "oosCount": 0,
-    "reason": null
+    "reason": "not-found"
   },
   {
     "asin": "B0GY55RRBC",
@@ -1146,13 +1148,15 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-09",
+    "lastSeenOut": "2026-12-09"
   },
   {
     "asin": "B0FFNGZM53",
     "brand": "ASUS",
-    "name": "ASUS شاشة",
+    "name": "ASUS شاشة 1920X1080",
     "specs": {},
     "model": "1920X1080",
     "title": "ASUS TUF Gaming Series 5 VG279Q5R Gaming Monitor: 27-inch, Full HD(1920x1080), 200Hz, Fast IPS, ELMB, 0.3ms GTG (min.), Stereo speaker, DisplayWidget Center, AI Visual - Black",
@@ -1172,7 +1176,7 @@
   {
     "asin": "B08Z6Z1WDC",
     "brand": "SkyLine",
-    "name": "SkyLine شاشة 43بوصة",
+    "name": "Skyline شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1194,7 +1198,7 @@
   {
     "asin": "B0F8QKXR4H",
     "brand": "Great",
-    "name": "Great شاشة 24بوصة",
+    "name": "Great voell شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -1260,7 +1264,7 @@
   {
     "asin": "B0D63NZTS8",
     "brand": "Dell",
-    "name": "Dell شاشة",
+    "name": "Dell شاشة P2425H",
     "specs": {},
     "model": "P2425H",
     "title": "Dell P Series P2425H Computer Monitor 61 Cm (24) 1920 X, DELL-P2425H",
@@ -1280,7 +1284,7 @@
   {
     "asin": "B08Z4BXZ9J",
     "brand": "SkyLine",
-    "name": "SkyLine شاشة 43بوصة",
+    "name": "Skyline شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1420,7 +1424,7 @@
     "title": "Samsung 32 Inch Full HD Smart LED TV with Built-in Receiver - Black - UA32H5000FUXEG [2025 Model]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8887,
+    "price": 8599,
     "img": "https://m.media-amazon.com/images/I/41vey1yCtkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5B7PLMF?tag=fineartslab-21",
     "active": true,
@@ -1434,7 +1438,7 @@
   {
     "asin": "B0D3MQ2LYW",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة G55C",
     "specs": {},
     "model": "G55C",
     "title": "Samsung 32-Inch G55C, VA 2K QHD Curved Gaming Monitor, 165hz Refresh rate, 1ms MPRT, Supports AMD FreeSync, Local Warranty",
@@ -1506,7 +1510,7 @@
     "title": "Truman - Smart LED TV 43 inch - Full HD Smart LED TV - Model TM - 4301SK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9689.15,
+    "price": 10484.42,
     "img": "https://m.media-amazon.com/images/I/319AwT-0rxL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FX9Q5NWK?tag=fineartslab-21",
     "active": true,
@@ -1520,7 +1524,7 @@
   {
     "asin": "B0D6427TDN",
     "brand": "DELL",
-    "name": "DELL شاشة 27بوصة",
+    "name": "Dell شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -1558,7 +1562,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -1566,7 +1570,7 @@
   {
     "asin": "B0CXY5WZ6W",
     "brand": "Gronex",
-    "name": "Gronex شاشة 43بوصة",
+    "name": "GRONEX شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1588,7 +1592,7 @@
   {
     "asin": "B0DCW8RPP6",
     "brand": "43",
-    "name": "Gronix شاشة 43بوصة",
+    "name": "GRONIX شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1610,7 +1614,7 @@
   {
     "asin": "B0HNKTQKVP",
     "brand": "تلفزيون",
-    "name": "تلفزيون شاشة 43بوصة",
+    "name": "عام شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1654,7 +1658,7 @@
   {
     "asin": "B09BG4G5FN",
     "brand": "Jac",
-    "name": "Jac شاشة 43بوصة",
+    "name": "JAC شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1742,7 +1746,7 @@
   {
     "asin": "B0DCXDPZT8",
     "brand": "Mirage",
-    "name": "Mirage شاشة 43بوصة",
+    "name": "MIRGE شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1852,7 +1856,7 @@
   {
     "asin": "B0CW31P73L",
     "brand": "Pluto",
-    "name": "Pluto شاشة 43بوصة",
+    "name": "PLUTO شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1962,7 +1966,7 @@
   {
     "asin": "B0DCW977TY",
     "brand": "43",
-    "name": "Gronix شاشة 43بوصة",
+    "name": "GRONIX شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -2044,7 +2048,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -2083,13 +2087,13 @@
     "price": 12499,
     "img": "https://m.media-amazon.com/images/I/713N4dyfNeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CP3LKCDZ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 2,
+    "missCount": 3,
     "oosCount": 0,
-    "reason": null
+    "reason": "not-found"
   },
   {
     "asin": "B0H68VKBRN",
@@ -2136,13 +2140,13 @@
   {
     "asin": "B0CW9NPPHQ",
     "brand": "SAMSUNG",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة G50D",
     "specs": {},
     "model": "G50D",
     "title": "SAMSUNG Odyssey G50D, 32-Inch Fast IPS, 2K QHD (2560 x 1440), Refresh Rate 180Hz & Response Time 1ms(GTG) Gaming Computer Monitor, AMD FreeSync, G-Sync Compatible",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13387.8,
+    "price": 13379.8,
     "img": "https://m.media-amazon.com/images/I/41w33Ng-zTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CW9NPPHQ?tag=fineartslab-21",
     "active": true,
@@ -2156,7 +2160,7 @@
   {
     "asin": "B0BZTBVKKW",
     "brand": "ViewSonic",
-    "name": "ViewSonic شاشة",
+    "name": "ViewSonic شاشة VX2728J",
     "specs": {},
     "model": "VX2728J",
     "title": "ViewSonic Omni VX2728J 27-inch, 2K QHD,180Hz Fast IPS Gaming Monitor with AMD Free sync, 0.5ms MPRT, Ergonomically designed, Local Warranty",
@@ -2198,7 +2202,7 @@
   {
     "asin": "B0HR238BD9",
     "brand": "LAVVENTO",
-    "name": "LAVVENTO شاشة 14بوصة",
+    "name": "شاشة 14بوصة V14",
     "specs": {
       "size": "14"
     },
@@ -2284,7 +2288,7 @@
   {
     "asin": "B0CH9Y9SV3",
     "brand": "Portable",
-    "name": "شاشة 17.3بوصة",
+    "name": "ARZOPA شاشة 17.3بوصة",
     "specs": {
       "size": "17.3"
     },
@@ -2400,7 +2404,7 @@
     "title": "Samsung 43 Inch Full HD Smart LED TV with Built-in Receiver - Black - UA43F6000FUXEG [2025 Model]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14725.5,
+    "price": 14799,
     "img": "https://m.media-amazon.com/images/I/415gGEsuupL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5QM35FZ?tag=fineartslab-21",
     "active": true,
@@ -2422,7 +2426,7 @@
     "title": "LG LED Smart TV 43 inch LM6370 Series Full HD HDR Smart LED TV - 43LM6370PVA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14999,
+    "price": 15499,
     "img": "https://m.media-amazon.com/images/I/51FDcEHVsXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09BDFDFFS?tag=fineartslab-21",
     "active": true,
@@ -2634,7 +2638,7 @@
   {
     "asin": "B0HNKXGP6J",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model)",
@@ -2706,7 +2710,7 @@
     "title": "Toshiba 50 inch 4K Ultra HD Smart VIDAA TV, Dolby Vision Atmos, AI HDR Enhancer, Game Mode - 50C350RP",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17726.6,
+    "price": 17675,
     "img": "https://m.media-amazon.com/images/I/41o6mxOTpuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FSYLPTXG?tag=fineartslab-21",
     "active": true,
@@ -2786,7 +2790,7 @@
   {
     "asin": "B0GMXGRM8H",
     "brand": "V2Com",
-    "name": "V2Com شاشة 23.8بوصة",
+    "name": "V2COM شاشة 23.8بوصة",
     "specs": {
       "size": "23.8"
     },
@@ -2808,7 +2812,7 @@
   {
     "asin": "B0DXCDLPL7",
     "brand": "V2Com",
-    "name": "V2Com شاشة 15.6بوصة",
+    "name": "V2COM شاشة 15.6بوصة",
     "specs": {
       "size": "15.6"
     },
@@ -2954,7 +2958,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -3028,7 +3032,7 @@
   {
     "asin": "B0GCDJYR7Z",
     "brand": "ASUS",
-    "name": "ASUS شاشة",
+    "name": "ASUS شاشة MB16NCG",
     "specs": {},
     "model": "MB16NCG",
     "title": "ASUS ZenScreen MB16NCG Portable Monitor",
@@ -3048,7 +3052,7 @@
   {
     "asin": "B0CZWTBDW6",
     "brand": "Hisense",
-    "name": "هايسنس شاشة",
+    "name": "هايسنس شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 55-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 55A6N",
@@ -3112,7 +3116,7 @@
   {
     "asin": "B0CQX9FJCC",
     "brand": "VA270-H",
-    "name": "VIEWSONIC شاشة 27بوصة",
+    "name": "ViewSonic شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -3142,7 +3146,7 @@
     "title": "Haier 55 Inch 4K UHD Smart Google TV, QLED TV, 60Hz Refresh Rate, MEMC, Dolby Digital Decoding, dbx-tv Sound Effect, Game Mode ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, Egypt Version - H55S80GUX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 20190,
+    "price": 20680,
     "img": "https://m.media-amazon.com/images/I/41jPfo17m4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68PGQVJ?tag=fineartslab-21",
     "active": true,
@@ -3156,7 +3160,7 @@
   {
     "asin": "B0DJD6WMZS",
     "brand": "Sponsored",
-    "name": "Hyundai شاشة 55بوصة",
+    "name": "HYUNDAI شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -3216,7 +3220,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -3232,7 +3236,7 @@
     "title": "Toshiba 55 inch C350RP 4K Ultra HD Smart VIDAA TV, Dolby Vision Atmos, AI HDR Enhancer, Game Mode",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19326.6,
+    "price": 18949,
     "img": "https://m.media-amazon.com/images/I/41QrVJtnezL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FT1BRZN1?tag=fineartslab-21",
     "active": true,
@@ -3246,7 +3250,7 @@
   {
     "asin": "B0HNKVL26F",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model)",
@@ -3370,7 +3374,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -3378,7 +3382,7 @@
   {
     "asin": "B0GP6PSJ48",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة",
+    "name": "توشيبا شاشة M450RP",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 55-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI-Powered Image Upscaling",
@@ -3464,7 +3468,7 @@
   {
     "asin": "B0GP6SHG8T",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة",
+    "name": "توشيبا شاشة M450RP",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 58-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI-Powered Image Upscaling",
@@ -3536,7 +3540,7 @@
     "title": "Haier 32 Inch HD LED TV with Built-in Receiver - H32K70G Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5840,
+    "price": 5940,
     "img": "https://m.media-amazon.com/images/I/41Cubsy2J+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68JT4HK?tag=fineartslab-21",
     "active": true,
@@ -3588,7 +3592,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -3684,7 +3688,7 @@
   {
     "asin": "B09CD3G35R",
     "brand": "ASUS",
-    "name": "ROG شاشة 27بوصة",
+    "name": "ASUS شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -3750,7 +3754,7 @@
   {
     "asin": "B0FSYP46GY",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة",
+    "name": "توشيبا شاشة C350RP",
     "specs": {},
     "model": "C350RP",
     "title": "Toshiba 65-Inch C350RP 4K Ultra HD Smart VIDAA TV, Dolby Vision Atmos, AI HDR Enhancer, Game Mode",
@@ -3836,7 +3840,7 @@
   {
     "asin": "B0BQPSX5CR",
     "brand": "ASUS",
-    "name": "ASUS شاشة",
+    "name": "ASUS شاشة PA279CRV",
     "specs": {},
     "model": "PA279CRV",
     "title": "ASUS ProArt Display PA279CRV Professional Monitor – 27-inch",
@@ -3856,7 +3860,7 @@
   {
     "asin": "B0GRBXS25N",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 55-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA55M70HAUXEG (2026 Model)",
@@ -3920,7 +3924,7 @@
   {
     "asin": "B0FSLL84K3",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة",
+    "name": "توشيبا شاشة M450RP",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 65-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI Scaler",
@@ -4050,7 +4054,7 @@
   {
     "asin": "B0F4DCJ7K6",
     "brand": "Hisense",
-    "name": "هايسنس شاشة",
+    "name": "هايسنس شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 65-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 65A6Q (Free Installation)",
@@ -4092,7 +4096,7 @@
   {
     "asin": "B0HSY96JCH",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model) + Samsung Galaxy A18 4G Smartphone, 4GB RAM, 128GB Storage, Black",
@@ -4142,7 +4146,7 @@
     "title": "LG NanoCell TV 55 Inch NANO79 Series, Cinema Screen Design 4K Active HDR WebOS Smart AI ThinQ - 55NANO796QA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 32299.05,
+    "price": 39749.44,
     "img": "https://m.media-amazon.com/images/I/41KQDiOibWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09ZVJ546Z?tag=fineartslab-21",
     "active": true,
@@ -4186,7 +4190,7 @@
     "title": "Samsung 65 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA65U8000HUXEG(2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 25499,
+    "price": 24500,
     "img": "https://m.media-amazon.com/images/I/31GXcoJTSiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWK5HWQB?tag=fineartslab-21",
     "active": true,
@@ -4266,7 +4270,7 @@
   {
     "asin": "B0HSY8K214",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model) + Samsung Galaxy A18 4G Smartphone, 4GB RAM, 128GB Storage, Black",
@@ -4308,7 +4312,7 @@
   {
     "asin": "B0FRGRTZFK",
     "brand": "ELARABY",
-    "name": "KAJITO شاشة 55بوصة",
+    "name": "Kajito شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -4352,13 +4356,13 @@
   {
     "asin": "B0GRBND7VB",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 65-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA65M70HAUXEG (2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 28515.7,
+    "price": 28616.2,
     "img": "https://m.media-amazon.com/images/I/41tVKx9bpoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRBND7VB?tag=fineartslab-21",
     "active": true,
@@ -4460,7 +4464,7 @@
   {
     "asin": "B0G2Y647PL",
     "brand": "BenQ",
-    "name": "شاشة",
+    "name": "شاشة MA320UP",
     "specs": {},
     "model": "MA320UP",
     "title": "BenQ MA320UP 32” Nano Gloss 4K Monitor for MacBook Pro/Air/Neo, UHD 3840x2160, USB‑C 90W, 550 Nits, Mac Color Match, Integrated Mac Controls, 97% P3 Colors, Ergonomic Design, Silver, 3‑Year Warranty",
@@ -4480,7 +4484,7 @@
   {
     "asin": "B0HSYHNPD7",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model) + Samsung Galaxy A27 5G Smartphone, 8GB RAM, 128GB Storage, Light Pink",
@@ -4544,7 +4548,7 @@
   {
     "asin": "B0HSYGVHVK",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model) + Samsung Galaxy A17 5G Smartphone, 8GB RAM, 256GB Storage, Black",
@@ -4614,7 +4618,7 @@
     "title": "Samsung 75 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA75U8000HUXEG(2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 37983.45,
+    "price": 37983,
     "img": "https://m.media-amazon.com/images/I/31nbmn32ikL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWK4B45N?tag=fineartslab-21",
     "active": true,
@@ -4639,13 +4643,13 @@
     "price": 39499,
     "img": "https://m.media-amazon.com/images/I/31gprZk4eiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HSNMZ7TK?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09"
   },
@@ -4690,7 +4694,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -4808,7 +4812,7 @@
   {
     "asin": "B0FRGRD1NB",
     "brand": "ELARABY",
-    "name": "KAJITO شاشة 65بوصة",
+    "name": "Kajito شاشة 65بوصة",
     "specs": {
       "size": "65"
     },
@@ -4872,7 +4876,7 @@
   {
     "asin": "B0GRBM2ZRK",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 75-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA75M70HAUXEG (2026 Model)",
@@ -4914,7 +4918,7 @@
   {
     "asin": "B0D52RJ9YZ",
     "brand": "Hisense",
-    "name": "هايسنس شاشة",
+    "name": "هايسنس شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 85-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 85A6N (Free Installation)",
@@ -4942,7 +4946,7 @@
     "title": "SHARP TV 75 Inch 4K Smart Frameless Built-In Receiver, Deep Chroma Display Pro Technology, Google TV, Dolby Atmos, Dolby Vision, HDR10, Voice Search, Far Field Voice Control 4T-C75FN6EX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 53729.01,
+    "price": 49990,
     "img": "https://m.media-amazon.com/images/I/41oQhLBdLAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DRMM5QWX?tag=fineartslab-21",
     "active": true,
@@ -4956,7 +4960,7 @@
   {
     "asin": "B0F13V37YH",
     "brand": "ASUS",
-    "name": "ASUS شاشة",
+    "name": "ASUS شاشة XG27UCDMG",
     "specs": {},
     "model": "XG27UCDMG",
     "title": "ASUS ROG Strix XG27UCDMG Gaming Monitor: 27-inch (26.5-inch viewable) 4K panel, 240Hz, 0.03ms(GTG), Anti-Flicker 2.0, custom heatsink, G-SYNC compatible - Black",
@@ -5072,7 +5076,7 @@
     "title": "Samsung 55 Inch OLED 4K TV, S85H, 4K, Neural Quantum Processor, Upscaling, Q-Symphony, Free contents by Samsung TV Plus, Secured by Knox, QA55S85HAEXEG(2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 48576,
+    "price": 48290,
     "img": "https://m.media-amazon.com/images/I/41JDgoEzzaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWK5NL52?tag=fineartslab-21",
     "active": true,
@@ -5086,7 +5090,7 @@
   {
     "asin": "B09BNTQY84",
     "brand": "ASUS",
-    "name": "ASUS شاشة",
+    "name": "ASUS شاشة XG32UQWMS",
     "specs": {},
     "model": "XG32UQWMS",
     "title": "ASUS ROG Strix XG32UQWMS 32 Zoll 4K WOLED 240Hz Dual Mode Gaming Monitor",
@@ -5128,7 +5132,7 @@
   {
     "asin": "B0FRG2L16Z",
     "brand": "ELARABY",
-    "name": "KAJITO شاشة 75بوصة",
+    "name": "Kajito شاشة 75بوصة",
     "specs": {
       "size": "75"
     },
@@ -5150,7 +5154,7 @@
   {
     "asin": "B0CVPL8YPS",
     "brand": "Sony",
-    "name": "Sony شاشة",
+    "name": "Sony شاشة K-55S30",
     "specs": {},
     "model": "K-55S30",
     "title": "Sony 55-Inch 4K Ultra HD BRAVIA 3 LED Smart TV with Google TV, LED Flat Screen, Dolby Vision HDR, Google TV, Exclusive PS5 Features, (K-55S30)",
@@ -5192,7 +5196,7 @@
   {
     "asin": "B0FRGPNLWS",
     "brand": "ELARABY",
-    "name": "KAJITO شاشة 55بوصة",
+    "name": "Kajito شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -5302,7 +5306,7 @@
   {
     "asin": "B0GRBJNKP6",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة HDR10",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 85-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA85M70HAUXEG (2026 Model)",
@@ -5450,7 +5454,7 @@
   {
     "asin": "B0DXMXY3SC",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة QN70F",
     "specs": {},
     "model": "QN70F",
     "title": "Samsung 55-Inch Class Neo QLED QN70F 4K Mini LED Smart TV (2025 Model) NQ4 AI Gen2 Processor, Quantum Matrix Technology Slim, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in",
@@ -5464,7 +5468,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -5472,7 +5476,7 @@
   {
     "asin": "B0FRGJFJQR",
     "brand": "ELARABY",
-    "name": "KAJITO شاشة 65بوصة",
+    "name": "Kajito شاشة 65بوصة",
     "specs": {
       "size": "65"
     },
@@ -5646,7 +5650,7 @@
   {
     "asin": "B0HC7T2MHG",
     "brand": "Odyssey",
-    "name": "Odyssey شاشة 32بوصة",
+    "name": "شاشة 32بوصة G80SD",
     "specs": {
       "size": "32"
     },
@@ -5776,7 +5780,7 @@
   {
     "asin": "B0CDTW2CNR",
     "brand": "Samsung",
-    "name": "سامسونج شاشة",
+    "name": "سامسونج شاشة G95NC",
     "specs": {},
     "model": "G95NC",
     "title": "Samsung G95NC Neo 57-Inch Odyssey Curved Gaming Monitor, 240hz Refresh Rate, Dual UHD Monitor, 1ms GTG, Local Warranty",
@@ -5978,7 +5982,7 @@
     "title": "Xiaomi TV A 43\" 2026 FHD Smart TV, 43-Inch 1080p HDR LED Television, Google TV, Chromecast Built-in, Dolby Audio, DTS:X, Metal Finish, 2-Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12140,
+    "price": 12135,
     "img": "https://m.media-amazon.com/images/I/41pmv91T7+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GYZ47JW4?tag=fineartslab-21",
     "active": true,
@@ -6000,7 +6004,7 @@
     "title": "LG 43NU850B6LA 43 inch NANO 4K AI NU85 Smart TV AI Magic Remote webOS26 [2026]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 16199,
+    "price": 16169,
     "img": "https://m.media-amazon.com/images/I/416y1sO21oL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H185KP31?tag=fineartslab-21",
     "active": true,
@@ -6404,7 +6408,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09",
     "blocked": true,
@@ -6430,7 +6434,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6471,7 +6475,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6516,7 +6520,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6539,7 +6543,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6562,13 +6566,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B0CZ1RNXCY",
     "brand": "Dell",
-    "name": "Dell-S2425H-Grey شاشة 23.8بوصة",
+    "name": "Dell شاشة 23.8بوصة",
     "specs": {
       "size": "23.8"
     },
@@ -6607,7 +6611,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6630,13 +6634,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B0HJ5DWFSK",
     "brand": "ATA",
-    "name": "ATA شاشة",
+    "name": "ATA شاشة ATA43PLS",
     "specs": {},
     "model": "ATA43PLS",
     "title": "ATA 43-Inch FHD Frameless Smart LED TV - ATA43PLS",
@@ -6656,7 +6660,7 @@
   {
     "asin": "B0HJ5C4H78",
     "brand": "ATA",
-    "name": "ATA شاشة",
+    "name": "ATA شاشة ATA32HLN",
     "specs": {},
     "model": "ATA32HLN",
     "title": "ATA 32-Inch HD Frameless Standard LED TV - ATA32HLN",
@@ -6691,13 +6695,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B0HKVX8VYT",
     "brand": "غير محدد",
-    "name": "MDF شاشة",
+    "name": "شاشة",
     "specs": {},
     "model": "",
     "title": "MDF TV Table 160x45x30cm | MDF wood, modern design",
@@ -6732,7 +6736,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6753,13 +6757,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "human-review-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "1032731575",
     "brand": "Routledge",
-    "name": "The شاشة",
+    "name": "Routledge شاشة",
     "specs": {},
     "model": "",
     "title": "The Art of Directing: Making Magic in Film and Television",
@@ -6779,7 +6783,7 @@
   {
     "asin": "B099PQ8N69",
     "brand": "Domani",
-    "name": "Domani شاشة",
+    "name": "Domani شاشة T058",
     "specs": {},
     "model": "T058",
     "title": "Domani tv unite white*blue - t058",
@@ -6799,7 +6803,7 @@
   {
     "asin": "B0CRLDTF7S",
     "brand": "V2COM",
-    "name": "V2Com شاشة",
+    "name": "V2COM شاشة",
     "specs": {},
     "model": "",
     "title": "V2Com S2 1920x1080 FHD IPS Display Portable Monitor, 14-Inch Size",
@@ -6819,7 +6823,7 @@
   {
     "asin": "B0G2Y5RCNY",
     "brand": "BenQ",
-    "name": "BenQ شاشة",
+    "name": "BenQ شاشة MA270UP",
     "specs": {},
     "model": "MA270UP",
     "title": "BenQ MA270UP 27” Nano Gloss 4K Monitor for MacBook Pro/Air/Neo, UHD 3840x2160, Dual USB‑C 90W, Mac Color Match, USB Hub, Mac Brightness & Volume Control, Height & Tilt Adjust, Gray, 3‑Year Warranty",
@@ -6839,7 +6843,7 @@
   {
     "asin": "B0FZC5LC1K",
     "brand": "Zero Trade",
-    "name": "Pluto شاشة",
+    "name": "Zero Trade شاشة",
     "specs": {},
     "model": "",
     "title": "Pluto 85-Inch Shatterproof Smart LED TV with Built-in Receiver, 1366x768 Pixels Resolution, Black",
@@ -6895,12 +6899,13 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   },
   {
     "asin": "B0D5MSTNM3",
     "brand": "غير محدد",
-    "name": "غير محدد شاشة",
+    "name": "شاشة",
     "specs": {},
     "model": "",
     "title": "Blulory 4K Smart TV Stick Video Game Consoles(64GB 10,000+Games)",
@@ -6916,19 +6921,19 @@
     "missCount": 0,
     "oosCount": 0,
     "blocked": true,
-    "reason": "human-review-2026-12-09"
+    "reason": null
   },
   {
     "asin": "B0C5X5LYS2",
     "brand": "LED",
-    "name": "LED شاشة",
+    "name": "Marketero شاشة",
     "specs": {},
     "model": "",
-    "title": "LED Desk Lamp for Monitor, Continuous Dimming, 44 cm Monitor Light Bar, 5 Touch Control Modes for Eye Care, No Screen Glare, Perfect for Study, Gaming and",
+    "title": "Marketero LED Desk Lamp for Monitor, Continuous Dimming, 44 cm Monitor Light Bar, 5 Touch Control Modes for Eye Care, No Screen Glare, Perfect for Study, Gaming and",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1495,
-    "img": "https://m.media-amazon.com/images/I/61nCRUQw3cL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41wiDLNZSZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C5X5LYS2?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -6936,7 +6941,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6957,7 +6962,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -6972,7 +6977,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1933.45,
-    "img": "https://m.media-amazon.com/images/I/613ueaj7-fL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/412yBc09jML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0977WL5QR?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -6980,13 +6985,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B0H4WB9S1B",
     "brand": "Desktop",
-    "name": "Desktop شاشة",
+    "name": "شاشة",
     "specs": {},
     "model": "",
     "title": "Desktop Computer Monitor, Black, Wide HD Flat Screen",
@@ -7006,7 +7011,7 @@
   {
     "asin": "B0H4VXC9FD",
     "brand": "Computer",
-    "name": "Computer شاشة",
+    "name": "شاشة",
     "specs": {},
     "model": "",
     "title": "Computer Monitor, LCD Type, Black, Office and Home Use",
@@ -7026,14 +7031,14 @@
   {
     "asin": "1032012986",
     "brand": "The",
-    "name": "The شاشة",
+    "name": "Routledge شاشة",
     "specs": {},
     "model": "",
     "title": "The Business of Television: Updated and Expanded Second Edition",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 3498,
-    "img": "https://m.media-amazon.com/images/I/71-GkvsHZqL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41VIWTf1oOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/1032012986?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7053,7 +7058,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 3995,
-    "img": "https://m.media-amazon.com/images/I/617ajh-AzeL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41OllL+rD8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B099DLDVBJ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7066,14 +7071,14 @@
   {
     "asin": "B0DPQDPPFG",
     "brand": "Retro",
-    "name": "Retro شاشة",
+    "name": "cirfand شاشة",
     "specs": {},
     "model": "",
     "title": "Retro Console - 2-In-1 Professional Game , 4k Hd With 40,000+ Built-In Retro Games, Smart Tv For Indoor & Outdoor, Christmas Gift For Kids",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4200,
-    "img": "https://m.media-amazon.com/images/I/71UQCU9U1ZL._SL500_.jpg",
+    "price": 4300,
+    "img": "https://m.media-amazon.com/images/I/51Qp6zMLggL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPQDPPFG?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7086,14 +7091,14 @@
   {
     "asin": "1405161558",
     "brand": "The",
-    "name": "The شاشة",
+    "name": "WILEY شاشة",
     "specs": {},
     "model": "",
     "title": "The Small Screen: How Television Equips Us to Live in the Information Age",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4258,
-    "img": "https://m.media-amazon.com/images/I/51NbdxvJPRL._SL500_.jpg",
+    "price": 705.47,
+    "img": "https://m.media-amazon.com/images/I/31Ijm2ripqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/1405161558?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7113,7 +7118,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 4607.06,
-    "img": "https://m.media-amazon.com/images/I/61UkKnokZKL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41IWDeVuDfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B316NPZ6?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7126,14 +7131,14 @@
   {
     "asin": "B09F9BYG34",
     "brand": "Horus",
-    "name": "Horus شاشة",
+    "name": "Horus X شاشة",
     "specs": {},
     "model": "",
     "title": "Horus X ® • Gaming Glasses • Anti Blue Light Glasses PC Screen | Anti Fatigue & Eye Migraine | One Clear",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 4799,
-    "img": "https://m.media-amazon.com/images/I/41FtBHjGleL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31qTHWyNOIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09F9BYG34?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7155,7 +7160,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 4998,
-    "img": "https://m.media-amazon.com/images/I/8121J-5cXPL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/512Yc1SIY-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BG23RVCT?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7175,7 +7180,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 5120,
-    "img": "https://m.media-amazon.com/images/I/51p1Ui5sa7L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31sB9eHtciL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08DKQ3JG1?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -7183,7 +7188,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -7196,7 +7201,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6389,
-    "img": "https://m.media-amazon.com/images/I/61GgPwyGLXL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41GRf1485NL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQ42MYVD?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7209,10 +7214,10 @@
   {
     "asin": "B0HM3S4PFC",
     "brand": "ARM32VA4WS",
-    "name": "ARM32VA4WS شاشة",
+    "name": "Armadillo شاشة ARM32VA4WS",
     "specs": {},
     "model": "ARM32VA4WS",
-    "title": "ARM32VA4WS 32-Inch HD Smart LED TV Frameless",
+    "title": "Armadillo ARM32VA4WS 32-Inch HD Smart LED TV Frameless",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7599,
@@ -7229,16 +7234,16 @@
   {
     "asin": "B0HM9G3K22",
     "brand": "32",
-    "name": "شاشة 32بوصة",
+    "name": "Armadillo شاشة 32بوصة",
     "specs": {
       "size": "32"
     },
     "model": "ARM32VA1S",
-    "title": "32 Inch HD LED Android Smart TV - ARM32VA1S",
+    "title": "Armadillo 32 Inch HD LED Android Smart TV - ARM32VA1S",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7599,
-    "img": "https://m.media-amazon.com/images/I/51LgMxLrN6L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31wt9JmifZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HM9G3K22?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7251,14 +7256,14 @@
   {
     "asin": "B0HJ58VYCS",
     "brand": "ATA",
-    "name": "ATA شاشة",
+    "name": "ATA شاشة ATA43PLN",
     "specs": {},
     "model": "ATA43PLN",
     "title": "ATA 43-Inch FHD Frameless Standard LED TV - ATA43PLN",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8369,
-    "img": "https://m.media-amazon.com/images/I/61MRntLmjdL._SL500_.jpg",
+    "price": 7999,
+    "img": "https://m.media-amazon.com/images/I/41rjU10+WjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJ58VYCS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7271,16 +7276,16 @@
   {
     "asin": "B0F8J6FYNB",
     "brand": "32",
-    "name": "شاشة 32بوصة",
+    "name": "فريش شاشة 32بوصة",
     "specs": {
       "size": "32"
     },
     "model": "",
-    "title": "32 Inch Frameless Coolita HD Smart LED TV, Black - 32LH423CE (Check before accepting delivery)",
+    "title": "Fresh 32 Inch Frameless Coolita HD Smart LED TV, Black - 32LH423CE (Check before accepting delivery)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8471.1,
-    "img": "https://m.media-amazon.com/images/I/71kvENr8AZL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41RNTZKxsXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F8J6FYNB?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7302,7 +7307,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8937,
-    "img": "https://m.media-amazon.com/images/I/61rRQ26T4CL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/51LNFbqBpRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BV5ZVKSC?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -7310,7 +7315,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -7325,7 +7330,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8947.58,
-    "img": "https://m.media-amazon.com/images/I/71xBEBI2ceL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41CZzoEVMRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C5RLBXJC?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -7333,7 +7338,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -7348,7 +7353,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 9299,
-    "img": "https://m.media-amazon.com/images/I/61XtOKehrIL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31EuajFczIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FDKYMKSN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7361,12 +7366,12 @@
   {
     "asin": "B0GDMSS2CY",
     "brand": "GLD40SAWORV2",
-    "name": "GLD40SAWORV2 شاشة 40بوصة",
+    "name": "Grouhy شاشة 40بوصة",
     "specs": {
       "size": "40"
     },
     "model": "",
-    "title": "GLD40SAWORV2 40 INCHES Frameless Smart LED Monitor",
+    "title": "Grouhy GLD40SAWORV2 40 INCHES Frameless Smart LED Monitor",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 9699,
@@ -7383,14 +7388,14 @@
   {
     "asin": "B0HJ3YM4BY",
     "brand": "43-Inch",
-    "name": "43-Inch شاشة",
+    "name": "ATA شاشة ATA43FLG",
     "specs": {},
     "model": "ATA43FLG",
-    "title": "43-Inch FHD Frameless Smart Google TV - ATA43FLG",
+    "title": "ATA 43-Inch FHD Frameless Smart Google TV - ATA43FLG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 10699,
-    "img": "https://m.media-amazon.com/images/I/51EGo8zxjAL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41ZT8AYck7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJ3YM4BY?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7403,14 +7408,14 @@
   {
     "asin": "B0C6BKZGB2",
     "brand": "43",
-    "name": "شاشة",
+    "name": "Castle شاشة",
     "specs": {},
     "model": "",
-    "title": "43” Smart TV LED",
+    "title": "Castle 43” Smart TV LED",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 11907.04,
-    "img": "https://m.media-amazon.com/images/I/51M84+G5p4L._SL500_.jpg",
+    "price": 10963,
+    "img": "https://m.media-amazon.com/images/I/31uikYpWlNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6BKZGB2?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7423,14 +7428,14 @@
   {
     "asin": "B0DDTR3NPW",
     "brand": "eufy",
-    "name": "eufy شاشة",
+    "name": "eufy Security شاشة E20",
     "specs": {},
     "model": "E20",
     "title": "eufy Baby Monitor E20 with 2K Camera, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Ultra-Clear Night View, Pan-Tilt, 4× Zoom, Portable Camera with Built-In Battery, ANR, Smart Alerts",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 12749,
-    "img": "https://m.media-amazon.com/images/I/51akTDZgDxL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31oLLYnJ4YL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDTR3NPW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7443,16 +7448,16 @@
   {
     "asin": "B0HM99Q313",
     "brand": "43",
-    "name": "شاشة 43بوصة",
+    "name": "Armadillo شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
     "model": "ARM43VA5SG",
-    "title": "43 Inch Smart Full HD Google TV ARM43VA5SG",
+    "title": "Armadillo 43 Inch Smart Full HD Google TV ARM43VA5SG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 13099,
-    "img": "https://m.media-amazon.com/images/I/51LgMxLrN6L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31wt9JmifZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HM99Q313?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7465,14 +7470,14 @@
   {
     "asin": "B0DDXCWMRK",
     "brand": "eufy",
-    "name": "eufy شاشة",
+    "name": "eufy Security شاشة E21",
     "specs": {},
     "model": "E21",
     "title": "eufy Security eufy Baby Monitor E21 with 4K UHD Camera, 5'' 720p Display, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Pan-Tilt, 8× Zoom, Portable Camera with Built-in Battery, ANR",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 15416,
-    "img": "https://m.media-amazon.com/images/I/51wlVeY7lNL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31bqdwk+D+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDXCWMRK?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7507,12 +7512,12 @@
   {
     "asin": "B0HPKT4MZ1",
     "brand": "50NU830B6LA",
-    "name": "50NU830B6LA شاشة 50بوصة",
+    "name": "إل جي شاشة 50بوصة",
     "specs": {
       "size": "50"
     },
     "model": "NU83",
-    "title": "50NU830B6LA 50 inch NANO 4K AI NU83 Smart TV AI Without Magic Remote webOS26 [2026]",
+    "title": "LG 50NU830B6LA 50 inch NANO 4K AI NU83 Smart TV AI Without Magic Remote webOS26 [2026]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 20299,
@@ -7529,16 +7534,16 @@
   {
     "asin": "B0F92VBD81",
     "brand": "50",
-    "name": "شاشة 50بوصة",
+    "name": "إل جي شاشة 50بوصة",
     "specs": {
       "size": "50"
     },
     "model": "NANO80",
-    "title": "50 inch NanoCell AI NANO80 4K Smart TV AI Magic remote HDR10 webOS25-50NANO80A6A.AFU (2025 Model)",
+    "title": "LG 50 inch NanoCell AI NANO80 4K Smart TV AI Magic remote HDR10 webOS25-50NANO80A6A.AFU (2025 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 20999,
-    "img": "https://m.media-amazon.com/images/I/71KxX0XHM9L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/410yXz5wrEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F92VBD81?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7557,8 +7562,8 @@
     "title": "V2COM D1 Portable Monitor 4K UHD 60.5cm for Professional and Entertainment Use",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 22999,
-    "img": "https://m.media-amazon.com/images/I/71ZEOfXiRzL._SL500_.jpg",
+    "price": 22038.81,
+    "img": "https://m.media-amazon.com/images/I/51z1+jubZAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GMXJ62Z8?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7578,7 +7583,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 24199,
-    "img": "https://m.media-amazon.com/images/I/71sxlxK8nkL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41SKWqfZJyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HLXZCJ1L?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7597,8 +7602,8 @@
     "title": "Castle 65” Smart TV LED 4K",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 25011.34,
-    "img": "https://m.media-amazon.com/images/I/51M84+G5p4L._SL500_.jpg",
+    "price": 20622,
+    "img": "https://m.media-amazon.com/images/I/31uikYpWlNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6BW5BN7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7611,10 +7616,10 @@
   {
     "asin": "B0FKMWZ93G",
     "brand": "7300",
-    "name": "شاشة",
+    "name": "فيليبس شاشة",
     "specs": {},
     "model": "",
-    "title": "7300 series 4K UHD LED TV 43PUT7330/56",
+    "title": "Philips 7300 series 4K UHD LED TV 43PUT7330/56",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 29599,
@@ -7631,16 +7636,16 @@
   {
     "asin": "B08R66W7Q6",
     "brand": "50PUT8215",
-    "name": "50PUT8215 شاشة 50بوصة",
+    "name": "فيليبس شاشة 50بوصة",
     "specs": {
       "size": "50"
     },
     "model": "",
-    "title": "50PUT8215/56 50\"UHD ANDROID TV, BLACK",
+    "title": "PHILIPS 50PUT8215/56 50\"UHD ANDROID TV, BLACK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 29699,
-    "img": "https://m.media-amazon.com/images/I/51ULV20MsEL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31xcQeL68hL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08R66W7Q6?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7653,14 +7658,14 @@
   {
     "asin": "B0FH34GXDP",
     "brand": "Q1",
-    "name": "Q1 شاشة",
+    "name": "V2COM شاشة",
     "specs": {},
     "model": "",
     "title": "Q1 V2com Expanded Monitor",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 31999,
-    "img": "https://m.media-amazon.com/images/I/616cAnRnTTL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41cEtNxmQfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FH34GXDP?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7673,16 +7678,16 @@
   {
     "asin": "B0HPKMZHR7",
     "brand": "75NU830B6LA",
-    "name": "75NU830B6LA شاشة 75بوصة",
+    "name": "إل جي شاشة 75بوصة",
     "specs": {
       "size": "75"
     },
     "model": "NU83",
-    "title": "75NU830B6LA 75 inch NANO 4K AI NU83 Smart TV AI Without Magic Remote webOS26 [2026]",
+    "title": "LG 75NU830B6LA 75 inch NANO 4K AI NU83 Smart TV AI Without Magic Remote webOS26 [2026]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 36499,
-    "img": "https://m.media-amazon.com/images/I/8141q5zxvQL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/419tkAhvc9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HPKMZHR7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7695,16 +7700,16 @@
   {
     "asin": "B0CXXXFF8M",
     "brand": "7400",
-    "name": "شاشة 50بوصة",
+    "name": "فيليبس شاشة 50بوصة",
     "specs": {
       "size": "50"
     },
     "model": "",
-    "title": "7400 series 50\" Smart 4K UHD Google TV, 50PUT7428/56,1 year warranty",
+    "title": "Philips 7400 series 50\" Smart 4K UHD Google TV, 50PUT7428/56,1 year warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 37249,
-    "img": "https://m.media-amazon.com/images/I/71jTAWETkFL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41sSED6GEeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CXXXFF8M?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7717,14 +7722,14 @@
   {
     "asin": "B0FCG2ZD6M",
     "brand": "Neopix",
-    "name": "Neopix شاشة",
+    "name": "فيليبس شاشة",
     "specs": {},
     "model": "",
-    "title": "Neopix 450 SMART, Home cinema projector, Full HD 1920 x 1080p, 500 Lumens AINSI, Google TV, LED light source, Mirror mode, Wi-FI 6, Stereo sound 2x5 watt, Black",
+    "title": "Philips, Neopix 450 SMART, Home cinema projector, Full HD 1920 x 1080p, 500 Lumens AINSI, Google TV, LED light source, Mirror mode, Wi-FI 6, Stereo sound 2x5 watt, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 42549,
-    "img": "https://m.media-amazon.com/images/I/71JZ3cvEgmL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41FGB9EL4yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FCG2ZD6M?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7737,12 +7742,12 @@
   {
     "asin": "B0H2FKCV97",
     "brand": "S80",
-    "name": "S80 شاشة 85بوصة",
+    "name": "هاير شاشة 85بوصة",
     "specs": {
       "size": "85"
     },
     "model": "S80",
-    "title": "S80 QLED 4K 85 Inch H85S80GUX, Smart TV with Google TV, Chromecast, Dolby Audio, HDR10, AI Image Quality, Bluetooth 5.1, Gaming Accelerator 120Hz DLG, USB 2.0 x 2, Total Sonics",
+    "title": "Haier S80 QLED 4K 85 Inch H85S80GUX, Smart TV with Google TV, Chromecast, Dolby Audio, HDR10, AI Image Quality, Bluetooth 5.1, Gaming Accelerator 120Hz DLG, USB 2.0 x 2, Total Sonics",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 58999,
@@ -7768,7 +7773,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 66500,
-    "img": "https://m.media-amazon.com/images/I/81bw4ETJCmL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41mbIJSN2JL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F92XRBYV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7781,16 +7786,16 @@
   {
     "asin": "B0CDKWG4Y3",
     "brand": "85",
-    "name": "شاشة 85بوصة",
+    "name": "نيكاي شاشة 85بوصة",
     "specs": {
       "size": "85"
     },
     "model": "",
-    "title": "85 Inch UHD LED WebOS Smart Tv Platinum Series, Magic Remote, Cinema Screen Design 4K Ultra HDR, Dolby Audio, Smart Voice Control, Apps YouTube, Netflix, Shahid – NIK85MEU4STN",
+    "title": "Nikai 85 Inch UHD LED WebOS Smart Tv Platinum Series, Magic Remote, Cinema Screen Design 4K Ultra HDR, Dolby Audio, Smart Voice Control, Apps YouTube, Netflix, Shahid – NIK85MEU4STN",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 76949,
-    "img": "https://m.media-amazon.com/images/I/81LJjWrZorL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/51sDiKbBWfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDKWG4Y3?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7812,7 +7817,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 113999.09,
-    "img": "https://m.media-amazon.com/images/I/71EoFr95GZL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41RkDybB-cL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D4727X69?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7830,11 +7835,11 @@
       "size": "65"
     },
     "model": "LS03F",
-    "title": "65 Inch The Frame TV, LS03F, 4K, Modern Frame Design, Art Mode, Artful Picture Quality with QLED, Samsung Vision AI Smart TV, QA65LS03FAUXZN (2025 - UAE Version)",
+    "title": "Samsung 65 Inch The Frame TV, LS03F, 4K, Modern Frame Design, Art Mode, Artful Picture Quality with QLED, Samsung Vision AI Smart TV, QA65LS03FAUXZN (2025 - UAE Version)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 132349,
-    "img": "https://m.media-amazon.com/images/I/81FnH8W-gxL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41SHbUiRPRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F636LXXB?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7847,16 +7852,16 @@
   {
     "asin": "B0HKLFVWZH",
     "brand": "65",
-    "name": "شاشة 65بوصة",
+    "name": "سامسونج شاشة 65بوصة",
     "specs": {
       "size": "65"
     },
     "model": "S95H",
-    "title": "65 Inch S95H OLED 4K Glare Free Smart TV, HDR10+, Motion Xcelerator 165Hz, Dolby Atmos, Gaming Hub, FreeSync Premium Pro, G-Sync, QA65S95 (2026 International Version)",
+    "title": "Samsung 65 Inch S95H OLED 4K Glare Free Smart TV, HDR10+, Motion Xcelerator 165Hz, Dolby Atmos, Gaming Hub, FreeSync Premium Pro, G-Sync, QA65S95 (2026 International Version)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 233799,
-    "img": "https://m.media-amazon.com/images/I/81JjCY0z3KL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41E6zYBH0yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HKLFVWZH?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7865,5 +7870,85 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null
+  },
+  {
+    "asin": "B0FDKQHDPQ",
+    "brand": "توشيبا",
+    "name": "توشيبا شاشة 32بوصة",
+    "specs": {
+      "size": "32"
+    },
+    "model": "BLACK",
+    "title": "Toshiba 32 inch V35RP Series HD Ready Smart LED TV | Dolby Audio and DTS Virtual:X | Game Mode | REGZA Engine | VIDAA OS | 32V35RP (Black)",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 8999,
+    "img": "https://m.media-amazon.com/images/I/41Y-QiIo1iL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0FDKQHDPQ?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-09",
+    "lastGood": "2026-12-09",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0FVM4LLRF",
+    "brand": "UPERFECT",
+    "name": "UPERFECT شاشة 18.4بوصة",
+    "specs": {
+      "size": "18.4"
+    },
+    "model": "",
+    "title": "UPERFECT QLED 18.4\" Portable Monitor 4K QHD 3840 * 2160 Matte Screen w/Adjustable Kickstand & VESA, 2000:1, USB C Travel Monitor, Frameless 125% sRGB Display for PC, Laptops, Gaming Consoles, Phones",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 27967.01,
+    "img": "https://m.media-amazon.com/images/I/51fAOdySbQL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0FVM4LLRF?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-09",
+    "lastGood": "2026-12-09",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0FLWQJ5TN",
+    "brand": "غير محدد",
+    "name": "غير محدد شاشة",
+    "specs": {},
+    "model": "S575",
+    "title": "for JeDEL S575 Rainbow Desktop Speakers, 6W 2.0 Channel Stereo USB Powered Computer Speakers with RGB Lighting, 3.5mm Audio Input for PC, Laptop, Desktop & Monitor",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 225,
+    "img": "https://m.media-amazon.com/images/I/31pZ5iHUofL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0FLWQJ5TN?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-09",
+    "lastGood": "2026-12-09",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HFTJ2P4W",
+    "brand": "غير محدد",
+    "name": "غير محدد شاشة",
+    "specs": {},
+    "model": "",
+    "title": "Wrist Blood Pressure Monitor, Blood Pressure Monitor with LCD Display, Portable USB Charging, Adjustable Strap, 2 x 99 Memory for Home and Travel Use - Black",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 399,
+    "img": "https://m.media-amazon.com/images/I/519RAH0VYmL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HFTJ2P4W?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-09",
+    "lastGood": "2026-12-09",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
   }
 ]

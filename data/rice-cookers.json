@@ -170,7 +170,7 @@
     "title": "KENWOOD 2-in-1 Rice Cooker 1.8 L 10-Cups Rice with Food Steamer Basket, Non-Stick Cooking Pot, Temepered Glass Lid, Warm/Cook Lights, Spatula Holder, Detachable Cord RCM19.000SS Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2116.6,
+    "price": 2104,
     "img": "https://m.media-amazon.com/images/I/41qySmtnw0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FW4GBH2F?tag=fineartslab-21",
     "active": false,
@@ -192,7 +192,7 @@
     "title": "Black+Decker 0.6 L/ 2.5 Cup Rice Cooker, white - RC650-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1928.7,
+    "price": 1888,
     "img": "https://m.media-amazon.com/images/I/31iYJtRIkVS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119L4Z40?tag=fineartslab-21",
     "active": true,
@@ -244,7 +244,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -334,7 +334,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-09"
@@ -358,8 +358,10 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-09",
+    "lastSeenOut": "2026-12-09"
   },
   {
     "asin": "B0GCNMWTLQ",
@@ -424,7 +426,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -554,13 +556,13 @@
     "price": 1999,
     "img": "https://m.media-amazon.com/images/I/41V+r3cwoRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJZWDNLH?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09"
   },
@@ -584,7 +586,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-09"
@@ -609,7 +611,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-09"
@@ -633,7 +635,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-08"
@@ -740,7 +742,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "lastSeenOut": "2026-11-26",
     "blocked": true
   },
@@ -762,7 +764,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "lastSeenOut": "2026-11-26",
     "blocked": true
   },
@@ -804,7 +806,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "lastSeenOut": "2026-12-01",
     "blocked": true
   },
@@ -958,7 +960,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-09"
@@ -1064,7 +1066,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1166,7 +1168,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1208,7 +1210,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1254,7 +1256,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -1276,7 +1278,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1298,7 +1300,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1320,7 +1322,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1342,7 +1344,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1364,7 +1366,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1386,7 +1388,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1408,7 +1410,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1450,7 +1452,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1472,7 +1474,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1494,7 +1496,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1516,7 +1518,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -1567,11 +1569,11 @@
     "name": "طباخ أرز",
     "specs": {},
     "model": "",
-    "title": "Microwave Rice Cooker,Practical, oval-shaped design,Vented lid allows steam to escape and prevents boiling over,Uses:Cooking white rice,Cooking seasoned/mixed rice,Steaming vegetables, .am",
+    "title": "Generic Microwave Rice Cooker,Practical, oval-shaped design,Vented lid allows steam to escape and prevents boiling over,Uses:Cooking white rice,Cooking seasoned/mixed rice,Steaming vegetables, .am",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 375,
-    "img": "https://m.media-amazon.com/images/I/614UvRRuIjL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41OjYBDnXAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HTM1599P?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -1579,7 +1581,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
@@ -1592,7 +1594,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 445,
-    "img": "https://m.media-amazon.com/images/I/71goo4WUSnL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/51AiYb4TmGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GJ5F2G49?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -1600,20 +1602,20 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B099SH77XF",
     "brand": "Where",
-    "name": "Where طباخ أرز",
+    "name": "Hachette Books طباخ أرز",
     "specs": {},
     "model": "",
     "title": "Where There Are Asians, There Are Rice Cookers: How \"National\" Went Global Via Hong Kong",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 574,
-    "img": "https://m.media-amazon.com/images/I/61GUoNy8VqL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41l1lbN0c+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B099SH77XF?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-12-09",
@@ -1621,13 +1623,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "misclassified-audit-2026-12-09",
+    "reason": null,
     "blocked": true
   },
   {
     "asin": "B0DMW3LXBF",
     "brand": "Automatic",
-    "name": "Automatic طباخ أرز 350وات",
+    "name": "طباخ أرز 350وات",
     "specs": {
       "watt": "350"
     },
@@ -1658,7 +1660,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2740,
-    "img": "https://m.media-amazon.com/images/I/71Tsp5Jod4L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41IREgWLXVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09DD464NF?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -1678,7 +1680,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2799,
-    "img": "https://m.media-amazon.com/images/I/61A9U8oVy+L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41KaUPfStRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0993VP6K7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -1691,7 +1693,7 @@
   {
     "asin": "B0CZSJQB34",
     "brand": "Rice",
-    "name": "Rice طباخ أرز 5لتر",
+    "name": "طباخ أرز 5لتر 700وات",
     "specs": {
       "cap": "5",
       "watt": "700"

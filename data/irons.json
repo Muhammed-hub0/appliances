@@ -34,7 +34,7 @@
     "title": "Tefal Steam Iron Express Steam Plus 2500 W, 45g/min, Auto-off, Blue Salt - FV2868E2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1875.26,
+    "price": 1874,
     "img": "https://m.media-amazon.com/images/I/414t2pyI6UL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BS44VSKD?tag=fineartslab-21",
     "active": true,
@@ -88,7 +88,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-02"
@@ -113,8 +113,10 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-09",
+    "lastSeenOut": "2026-12-09"
   },
   {
     "asin": "B0DTGQ5RHL",
@@ -154,13 +156,13 @@
     "price": 2520,
     "img": "https://m.media-amazon.com/images/I/41vz8gt83yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01N431B5R?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-09"
   },
@@ -181,12 +183,11 @@
     "url": "https://www.amazon.eg/dp/B0FH5FFH1F?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-08",
+    "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09"
   },
   {
@@ -209,7 +210,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-07"
@@ -226,7 +227,7 @@
     "title": "Black & Decker Steam Iron With Anti Drip 1600W, X1550-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1197,
+    "price": 1329,
     "img": "https://m.media-amazon.com/images/I/41wPHzjZ21L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B076JG8SR8?tag=fineartslab-21",
     "active": true,
@@ -272,7 +273,7 @@
     "title": "Braun TexStyle 1 SI1019RD, Steam Iron, Non-Stick Coating, Thermostat, 25g/min in Turbo Mode, 220ml Water Tank, 1900W, Red/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1699,
+    "price": 1496,
     "img": "https://m.media-amazon.com/images/I/412TEI07whL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CC9TJ6WH?tag=fineartslab-21",
     "active": true,
@@ -341,7 +342,7 @@
     "title": "Kenwood Steam Iron 2600 Watts, Steam Shot Up to 140g, Steam emission 45g/min, Anti drip and Anti calc, STP75.000WB – International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2285,
+    "price": 2199,
     "img": "https://m.media-amazon.com/images/I/41gkWsyPRTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WRX5DDM?tag=fineartslab-21",
     "active": true,
@@ -364,7 +365,7 @@
     "title": "Black & Decker Handheld Steam Iron - 1500W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2299,
+    "price": 2699,
     "img": "https://m.media-amazon.com/images/I/41j49SvpqhS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098W3W9TP?tag=fineartslab-21",
     "active": true,
@@ -418,7 +419,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-09"
@@ -466,7 +467,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -491,7 +492,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -563,7 +564,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -675,7 +676,7 @@
     "title": "Kenwood Steam Iron 2200 Watts, 300ml Large Capacity, Ceramic Sole Plate – International Warranty – STP60.000WB",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1699,
+    "price": 1799,
     "img": "https://m.media-amazon.com/images/I/51nMDMN-+wL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08J7ZZVWN?tag=fineartslab-21",
     "active": true,
@@ -698,7 +699,7 @@
     "title": "Tefal easygliss durilium airglide soleplate steam iron, 2400 watts, blue/white, fv5715m0",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2599,
+    "price": 2498.43,
     "img": "https://m.media-amazon.com/images/I/41Hn2gYAksL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08JC8RNWG?tag=fineartslab-21",
     "active": true,
@@ -767,7 +768,7 @@
     "title": "Tefal Easygliss Plus (Made in France), Steam Iron, 2500 W, (Amazon Exclusive), Red/White - FV5717E0",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2208.7,
+    "price": 2208.67,
     "img": "https://m.media-amazon.com/images/I/41hMCOx31CL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B083GXDBPN?tag=fineartslab-21",
     "active": true,
@@ -860,7 +861,7 @@
     "title": "Kenwood Non-Stick Teflon Soleplate Steam Iron with Vertical Steam 2000W, Purple – STP46.000WP",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1298.43,
+    "price": 1295,
     "img": "https://m.media-amazon.com/images/I/31Rrv6tlVRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DSCCQKV1?tag=fineartslab-21",
     "active": true,
@@ -960,7 +961,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -1181,7 +1182,7 @@
     "title": "Oraimo SmartIron, 1740W Portable Electric Iron, Black with Green Accents",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2582,
+    "price": 2499,
     "img": "https://m.media-amazon.com/images/I/310X0vB61bL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DYL6YWWV?tag=fineartslab-21",
     "active": true,
@@ -1212,7 +1213,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-09"
@@ -1236,9 +1237,10 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-08"
+    "lastSeenOut": "2026-12-09",
+    "outOfStockSince": "2026-12-09"
   },
   {
     "asin": "B0FD5BPCNY",
@@ -1260,7 +1262,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-09"
@@ -1370,7 +1372,7 @@
     "title": "Touch Elzenouki 40405 Dry Iron, 1000 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 774,
+    "price": 759,
     "img": "https://m.media-amazon.com/images/I/31STiowU6uL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YY2GPKT?tag=fineartslab-21",
     "active": true,
@@ -1402,7 +1404,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-09"
@@ -1556,7 +1558,7 @@
     "title": "Philips Steam Iron 2000 Series - 2000W, 25 G/Min Continous Steam, 100G Steam Boost, Non-Stick Soleplate, Drip-Stop, 4 Steam Settings, Light Weight, Blue - Dst2010/26",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2322.8,
+    "price": 2285.8,
     "img": "https://m.media-amazon.com/images/I/41SRDK9ZVjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DQ59BW76?tag=fineartslab-21",
     "active": true,
@@ -1703,7 +1705,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-09"
@@ -1797,7 +1799,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -1837,7 +1839,7 @@
     "title": "Fresh Steam Iron 2200 Watt Blue and White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1400,
+    "price": 1399,
     "img": "https://m.media-amazon.com/images/I/41CcYLGY5bL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CNTJK4XK?tag=fineartslab-21",
     "active": true,
@@ -1905,7 +1907,7 @@
     "title": "Arshia Handheld Steam Iron HS115-3264",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2499,
+    "price": 2385,
     "img": "https://m.media-amazon.com/images/I/21hi5RSQKNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FFHG4L12?tag=fineartslab-21",
     "active": true,
@@ -2132,7 +2134,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1035,
-    "img": "https://m.media-amazon.com/images/I/41frM62zU+L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41fpupnlq3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLHQPSZM?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-11-23",
@@ -2185,7 +2187,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-09"
@@ -2509,7 +2511,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-01",
     "source": "search",
-    "missCount": 12,
+    "missCount": 13,
     "oosCount": 0,
     "reason": "filtered"
   },
@@ -2627,7 +2629,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-09",
     "outOfStockSince": "2026-12-02"
@@ -2652,7 +2654,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-09"
@@ -2669,7 +2671,7 @@
     "title": "Kenwood Steam Iron 2600 Watts, Steam Shot Up to 140g, Steam emission 45g/min, Anti drip and Anti calc, STP75.000WB - International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2400,
+    "price": 2300,
     "img": "https://m.media-amazon.com/images/I/41Z33ER-VfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C5N8TH9Y?tag=fineartslab-21",
     "active": true,
@@ -2770,7 +2772,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-09"
@@ -2810,7 +2812,7 @@
     "title": "Black+Decker 2400W Steam Iron with Auto Shutoff and Ceramic Soleplate, Magenta - X2450-B5, 2 Years Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2183.9,
+    "price": 2186.45,
     "img": "https://m.media-amazon.com/images/I/41TSskFX0qL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07TJGM826?tag=fineartslab-21",
     "active": true,
@@ -2865,7 +2867,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-09"
@@ -2904,7 +2906,7 @@
     "title": "Arshia Handheld Steam Iron Black HS115-3069",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2000,
+    "price": 2200,
     "img": "https://m.media-amazon.com/images/I/21tAnRDPOnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CP87S5YL?tag=fineartslab-21",
     "active": true,
@@ -3049,7 +3051,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-09"
@@ -3187,7 +3189,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-09"
@@ -3294,7 +3296,7 @@
     "title": "RAF Steam Iron R.1151, 2800 Watt, 220v, 50Hz, Red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1627.89,
+    "price": 1449.7,
     "img": "https://m.media-amazon.com/images/I/41SmjSdVdXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZDJNDW1?tag=fineartslab-21",
     "active": true,
@@ -3371,7 +3373,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -3531,7 +3533,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -3875,7 +3877,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -3922,7 +3924,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -3939,7 +3941,7 @@
     "title": "Sokany SK-119 Electric Steam Iron 1200 Watts",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 626.9,
+    "price": 624.9,
     "img": "https://m.media-amazon.com/images/I/31LCNVZD9JL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09V1GW3HJ?tag=fineartslab-21",
     "active": true,
@@ -3987,7 +3989,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-09"
@@ -4103,9 +4105,10 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-08"
+    "lastSeenOut": "2026-12-09",
+    "outOfStockSince": "2026-12-09"
   },
   {
     "asin": "B0C46K2W1T",
@@ -4191,7 +4194,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-09"
@@ -4233,13 +4236,13 @@
     "price": 1199,
     "img": "https://m.media-amazon.com/images/I/51CrG-W1BZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FBFKX6P4?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-09"
   },
@@ -4343,7 +4346,7 @@
     "title": "Next Store Handheld Garment Steamer Metal Soleplate Smooth Electric Dry Steam Iron with Water Spray",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1223.34,
+    "price": 1208,
     "img": "https://m.media-amazon.com/images/I/41SosrYRNRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GNHC75K3?tag=fineartslab-21",
     "active": true,
@@ -4442,7 +4445,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-09"
@@ -4647,7 +4650,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-09"
@@ -4719,7 +4722,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -4882,7 +4885,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-09"
@@ -4929,7 +4932,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-09"
@@ -5137,7 +5140,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-09"
@@ -5154,7 +5157,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 252.32,
-    "img": "https://m.media-amazon.com/images/I/61Ni2XWEcjL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41btWK9FgjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1ZCQFXL?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5189,7 +5192,7 @@
   {
     "asin": "B0B4NBQBJY",
     "brand": "ORLOV-Professional",
-    "name": "ORLOV-Professional مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5197,8 +5200,8 @@
     "title": "ORLOV-Professional Steam Iron, Portable Mini Travel Iron for Clothes, Mini Handheld Steam Iron for Dry & Wet Ironing.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 276.25,
-    "img": "https://m.media-amazon.com/images/I/51nKjhlB9kL._SL500_.jpg",
+    "price": 268.3,
+    "img": "https://m.media-amazon.com/images/I/417V6oznx8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B4NBQBJY?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5220,7 +5223,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 299,
-    "img": "https://m.media-amazon.com/images/I/41TaDWOTG+L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/21YqiDhxJ2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FLJV5ZVX?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5233,16 +5236,16 @@
   {
     "asin": "B0C3VTYSRP",
     "brand": "Mini",
-    "name": "Mini مكواة بخار",
+    "name": "Mabron مكواة بخار",
     "specs": {
       "type": "بخار"
     },
     "model": "",
-    "title": "Mini Iron Portable Travel Iron Support Dry Wet Ironing for Clothes Handheld Household Steam Iron Folding Ironing Machine for All Kinds of Clothes for Family and Travel",
+    "title": "Mabron Mini Iron Portable Travel Iron Support Dry Wet Ironing for Clothes Handheld Household Steam Iron Folding Ironing Machine for All Kinds of Clothes for Family and Travel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 355.6,
-    "img": "https://m.media-amazon.com/images/I/51ki4MCuQdL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31qGQf6dT8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C3VTYSRP?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5263,7 +5266,7 @@
     "title": "Portable Handheld Steam Iron With Spray Compact Electric Clothes Pressing Tool Anti Drip Design Lightweight Travel Iron For Garment Care Craft Sewing Home Use With Silicone Pad",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 360,
+    "price": 355,
     "img": "https://m.media-amazon.com/images/I/51cGYvYzsfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GT61YGCY?tag=fineartslab-21",
     "active": true,
@@ -5277,7 +5280,7 @@
   {
     "asin": "B0D419XR8H",
     "brand": "PRISHWI",
-    "name": "PRISHWI مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5285,8 +5288,8 @@
     "title": "PRISHWI CREATION Mini Portable Ironing Machine, Handheld Steam Iron, Travel Garment Steamer, Professional Micro Steam Iron for Cloth Clothes, Good for Home and Travel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 380,
-    "img": "https://m.media-amazon.com/images/I/61raqybFflL._SL500_.jpg",
+    "price": 275,
+    "img": "https://m.media-amazon.com/images/I/41zwUiP-tgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D419XR8H?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5299,7 +5302,7 @@
   {
     "asin": "B0D42479WN",
     "brand": "Mini",
-    "name": "Mini مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5308,7 +5311,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 380,
-    "img": "https://m.media-amazon.com/images/I/61raqybFflL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41zwUiP-tgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D42479WN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5321,7 +5324,7 @@
   {
     "asin": "B0D5BYCG8W",
     "brand": "PureIron",
-    "name": "PureIron مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5330,7 +5333,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 412,
-    "img": "https://m.media-amazon.com/images/I/61C3iUHilfL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31lPWOhpqmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5BYCG8W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5343,7 +5346,7 @@
   {
     "asin": "B0D5Y7SRRJ",
     "brand": "Stainless",
-    "name": "Stainless مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5352,7 +5355,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 428,
-    "img": "https://m.media-amazon.com/images/I/51Jrbk360ML._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/310w+EYKDeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5Y7SRRJ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5365,7 +5368,7 @@
   {
     "asin": "B0BHHY3BBV",
     "brand": "Upgraded",
-    "name": "Upgraded مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5374,7 +5377,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 440.72,
-    "img": "https://m.media-amazon.com/images/I/61R5k9A1XGL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41HDrwfoT7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BHHY3BBV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5387,7 +5390,7 @@
   {
     "asin": "B0F4RVGZ3H",
     "brand": "Smile",
-    "name": "Smile مكواة جاف 1200وات",
+    "name": "مكواة جاف 1200وات",
     "specs": {
       "watt": "1200",
       "type": "جاف"
@@ -5410,17 +5413,17 @@
   {
     "asin": "B0HNGZ9KW7",
     "brand": "JAMAKY",
-    "name": "JAMAKY مكواة جاف 2000وات",
+    "name": "مكواة جاف 2000وات",
     "specs": {
       "watt": "2000",
       "type": "جاف"
     },
     "model": "JMK1105",
-    "title": "JAMAKY JMK1105 Dry Iron 2000W",
+    "title": "JAMAKY JMK1105 Dry Iron 2000W | 165-210°C Adjustable Temp, Portable Design",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 499,
-    "img": "https://m.media-amazon.com/images/I/61on6y2sjsL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31i9gNCT2tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNGZ9KW7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5433,7 +5436,7 @@
   {
     "asin": "B0HKJF6MLK",
     "brand": "Mini",
-    "name": "Mini مكواة",
+    "name": "مكواة",
     "specs": {},
     "model": "",
     "title": "Mini Electric Iron for Clothes, Travel and Crafts, Compact, Red",
@@ -5453,7 +5456,7 @@
   {
     "asin": "B09QLKC4DR",
     "brand": "Folding",
-    "name": "Folding مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5462,7 +5465,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 545,
-    "img": "https://m.media-amazon.com/images/I/517qUrTOZiL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41vTXRidd2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09QLKC4DR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5475,7 +5478,7 @@
   {
     "asin": "B0HJMSMNNC",
     "brand": "ORVICA",
-    "name": "ORVICA مكواة بخار 2400وات",
+    "name": "مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -5485,7 +5488,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 599,
-    "img": "https://m.media-amazon.com/images/I/61miVmBpNpL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41sab8w5HrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJMSMNNC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5498,7 +5501,7 @@
   {
     "asin": "B0HJMV6FTL",
     "brand": "ORVICA",
-    "name": "ORVICA مكواة بخار 2400وات",
+    "name": "مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -5508,7 +5511,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 599,
-    "img": "https://m.media-amazon.com/images/I/61miVmBpNpL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41sab8w5HrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJMV6FTL?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5521,7 +5524,7 @@
   {
     "asin": "B0HG7W2MW1",
     "brand": "Mini",
-    "name": "Mini مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5530,7 +5533,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 599,
-    "img": "https://m.media-amazon.com/images/I/61jDd-ESkQL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41WITEe3y3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HG7W2MW1?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5552,8 +5555,8 @@
     "title": "RAF Steam Iron R.1231B, 2400 Watt, 220v, 50Hz, Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 607.5,
-    "img": "https://m.media-amazon.com/images/I/51L2PvjEeFL._SL500_.jpg",
+    "price": 461.16,
+    "img": "https://m.media-amazon.com/images/I/41n9NZFnwjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZDDT9MW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5566,7 +5569,7 @@
   {
     "asin": "B0F4PT8CT5",
     "brand": "Dry",
-    "name": "Dry مكواة جاف 1800وات",
+    "name": "مكواة جاف 1800وات",
     "specs": {
       "watt": "1800",
       "type": "جاف"
@@ -5589,7 +5592,7 @@
   {
     "asin": "B0H3L7FPQL",
     "brand": "LumaBella",
-    "name": "LumaBella مكواة بخار 2000وات",
+    "name": "Homagator مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5599,7 +5602,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 648.77,
-    "img": "https://m.media-amazon.com/images/I/51VISpKWsdL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41qIaiFffbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L7FPQL?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5621,7 +5624,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 650,
-    "img": "https://m.media-amazon.com/images/I/41xpDlsaIOL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31xTiJKarSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BHT6LLFK?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5634,7 +5637,7 @@
   {
     "asin": "B0F143RLC8",
     "brand": "Steam",
-    "name": "Steam مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5643,7 +5646,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 658.63,
-    "img": "https://m.media-amazon.com/images/I/71P80GOZtmL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41zuIG2eiYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F143RLC8?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5678,17 +5681,17 @@
   {
     "asin": "B0DF7NWXF9",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 1200وات",
+    "name": "JAMAKY مكواة بخار 1200وات",
     "specs": {
       "watt": "1200",
       "type": "بخار"
     },
     "model": "JMK1002-1200W",
-    "title": "Steam Iron JMK1002-1200W Power with 200ml Water Tank",
+    "title": "Jamaky Steam Iron JMK1002-1200W Power with 200ml Water Tank",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 674.55,
-    "img": "https://m.media-amazon.com/images/I/41Hb71muPrL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31nP6qAYxtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DF7NWXF9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5701,17 +5704,17 @@
   {
     "asin": "B0HNDVSHCK",
     "brand": "Bright",
-    "name": "Bright مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "",
-    "title": "Bright Electric Steam Iron 2200W, Vertical Steam & Water Sprayer",
+    "title": "Bright Electric Steam Iron 2200W, Vertical Steam & Water Sprayer | Vertical mist, Water spray function, Dry and steam ironing, suitable for home use, 2200W power",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 675,
-    "img": "https://m.media-amazon.com/images/I/61D+pp4CK2L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/410ArBnQ+NL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNDVSHCK?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5734,7 +5737,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 695,
-    "img": "https://m.media-amazon.com/images/I/61JySkNxf9L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41PbY1k1W9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YY1YG8K?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5747,7 +5750,7 @@
   {
     "asin": "B0FPB9NHJ5",
     "brand": "City",
-    "name": "City مكواة جاف 1000وات",
+    "name": "مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -5757,7 +5760,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 698.25,
-    "img": "https://m.media-amazon.com/images/I/51vpkRdvUmL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31plrv6WERL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FPB9NHJ5?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5780,7 +5783,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 699,
-    "img": "https://m.media-amazon.com/images/I/61jDd-ESkQL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41WITEe3y3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HFYK8YC3?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5793,17 +5796,17 @@
   {
     "asin": "B0FP9XCFGW",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2000وات",
+    "name": "مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
     },
     "model": "",
-    "title": "Sponsored Ad – Steam Iron 2000W with Ceramic Soleplate, 15 s Heat Up, Spray and Burst, Dry and Steam Modes, Safety Features, Precision Controls, HG‑801A (Red)",
+    "title": "Steam Iron 2000W with Ceramic Soleplate, 15 s Heat Up, Spray and Burst, Dry and Steam Modes, Safety Features, Precision Controls, HG‑801A (Red)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 699,
-    "img": "https://m.media-amazon.com/images/I/71JcC-ZObUL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41T6cxujXVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FP9XCFGW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5816,7 +5819,7 @@
   {
     "asin": "B0GTR3NZNR",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2000وات",
+    "name": "مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5862,7 +5865,7 @@
   {
     "asin": "B0FXSVPLWN",
     "brand": "Mini",
-    "name": "Mini مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5884,7 +5887,7 @@
   {
     "asin": "B091JTP769",
     "brand": "Touch",
-    "name": "Touch مكواة جاف 1000وات",
+    "name": "Touch Elzenouki مكواة جاف",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -5894,7 +5897,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 756,
-    "img": "https://m.media-amazon.com/images/I/51ahEkyZ4DL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31Qb6urYRsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091JTP769?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5917,7 +5920,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 756,
-    "img": "https://m.media-amazon.com/images/I/41hXKEeJLUL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31Vys6sjTyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZDL2LBF?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5930,7 +5933,7 @@
   {
     "asin": "B0H3L99YML",
     "brand": "LumaBella",
-    "name": "LumaBella مكواة بخار 2000وات",
+    "name": "Homagator مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5940,7 +5943,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 789.06,
-    "img": "https://m.media-amazon.com/images/I/51Rz2uwb9-L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41lASb+QetL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L99YML?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5953,17 +5956,17 @@
   {
     "asin": "B0G42B8VJ9",
     "brand": "Mini",
-    "name": "Mini مكواة بخار 700وات",
+    "name": "مكواة بخار 700وات",
     "specs": {
       "watt": "700",
       "type": "بخار"
     },
     "model": "",
-    "title": "Mini Travel Iron Foldable Portable Travel Steamer Dry Iron 700W",
+    "title": "Generic Mini Travel Iron Foldable Portable Travel Steamer Dry Iron 700W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 828,
-    "img": "https://m.media-amazon.com/images/I/51JgPyZzxTL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31DBRWNf1LL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G42B8VJ9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -5976,7 +5979,7 @@
   {
     "asin": "B0GQ9ZNXJS",
     "brand": "2800W",
-    "name": "2800W مكواة بخار 2800وات",
+    "name": "مكواة بخار 2800وات",
     "specs": {
       "watt": "2800",
       "type": "بخار"
@@ -5999,7 +6002,7 @@
   {
     "asin": "B0D6PNB1ZS",
     "brand": "Smile",
-    "name": "Smile مكواة جاف 1000وات",
+    "name": "مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -6009,7 +6012,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 899,
-    "img": "https://m.media-amazon.com/images/I/51wBmceAkEL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31GBgc2bofL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D6PNB1ZS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6032,7 +6035,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 899,
-    "img": "https://m.media-amazon.com/images/I/51XsMQ3vnhL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41EMlzkMQiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FHRJHJJV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6045,7 +6048,7 @@
   {
     "asin": "B0HP65HNQP",
     "brand": "FLAMNGO",
-    "name": "FLAMNGO مكواة بخار 2200وات",
+    "name": "الثريا مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6055,7 +6058,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 900,
-    "img": "https://m.media-amazon.com/images/I/51QVwTfzVrL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31v9lWwfJZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP65HNQP?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6091,17 +6094,17 @@
   {
     "asin": "B0DFYZW63Q",
     "brand": "steam",
-    "name": "steam مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "KD1023",
-    "title": "steam iron, steam iron portable, steam spray iron, 2200W with Ceramic Coating, Water Spray & Ready-to-Iron Indicator, 270ml Tank, 360° Swivel Cord, Self-Cleaning Features, KD1023",
+    "title": "dsp steam iron, steam iron portable, steam spray iron, 2200W with Ceramic Coating, Water Spray & Ready-to-Iron Indicator, 270ml Tank, 360° Swivel Cord, Self-Cleaning Features, KD1023",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 932.16,
-    "img": "https://m.media-amazon.com/images/I/61n8JHP9rzL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41D-SLz6nXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DFYZW63Q?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6147,7 +6150,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 950,
-    "img": "https://m.media-amazon.com/images/I/410fKibFLxL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/21zPtQMjPRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP6169GF?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6170,7 +6173,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 979.99,
-    "img": "https://m.media-amazon.com/images/I/71wPZstlwqL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/419TCugS1XL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR23D6TC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6183,13 +6186,13 @@
   {
     "asin": "B0DF7N3DBH",
     "brand": "JMK1019",
-    "name": "JMK1019 مكواة بخار 3000وات",
+    "name": "JAMAKY مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
     },
     "model": "JMK1019",
-    "title": "JMK1019 Steam Iron 3000W 120 ml",
+    "title": "Jamaky JMK1019 Steam Iron 3000W 120 ml",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 989.9,
@@ -6206,17 +6209,17 @@
   {
     "asin": "B0CWMP1Z46",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2600وات",
+    "name": "مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "CYAN",
-    "title": "Sponsored Ad – Steam Iron 2600W Ceramic Coating With Spray And Variable Steam Control For Effortless Ironing Rapid Heat Dual Modes And Advanced Safety Features HG-803(cyan)",
+    "title": "Steam Iron 2600W Ceramic Coating With Spray And Variable Steam Control For Effortless Ironing Rapid Heat Dual Modes And Advanced Safety Features HG-803(cyan)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 999,
-    "img": "https://m.media-amazon.com/images/I/71gj4QQiGJL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41M29ugIENL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CWMP1Z46?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6229,17 +6232,17 @@
   {
     "asin": "B0FP7D31WC",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2600وات",
+    "name": "مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "CYAN",
-    "title": "Sponsored Ad – Steam Iron 2600W Ceramic Soleplate, Variable Steam and Spray, Rapid Heat, Dry and Steam Modes, Advanced Safety Features HG-803 (Cyan)",
+    "title": "Steam Iron 2600W Ceramic Soleplate, Variable Steam and Spray, Rapid Heat, Dry and Steam Modes, Advanced Safety Features HG-803 (Cyan)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 999,
-    "img": "https://m.media-amazon.com/images/I/61L7N6cUA-L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41XgjlppR9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FP7D31WC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6252,17 +6255,17 @@
   {
     "asin": "B0H4JHJ9FT",
     "brand": "Aseel",
-    "name": "Aseel مكواة بخار 2600وات",
+    "name": "Husaki مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "",
-    "title": "Aseel Steam Iron 2600W Multicolor Ceramic Non-Stick Soleplate",
+    "title": "Husaki Aseel Steam Iron 2600W Multicolor Ceramic Non-Stick Soleplate",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 999,
-    "img": "https://m.media-amazon.com/images/I/61IthaAE0KL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41LKUrQ+87L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4JHJ9FT?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6275,17 +6278,17 @@
   {
     "asin": "B08GL9287W",
     "brand": "Touch",
-    "name": "Touch مكواة بخار 2200وات",
+    "name": "Touch Elzenouki مكواة بخار",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "",
-    "title": "Touch Elzenouki 40435P Storm Steam Iron, Purple, 2200 W",
+    "title": "Touch Elzenouki 40435P Storm Steam Iron, Purple, 2200 W | 2200 watts steam iron with non-stick base, 2 steam levels, with self-cleaning and drip-stop",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1039,
-    "img": "https://m.media-amazon.com/images/I/414HrXccubL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31x+HhTceVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08GL9287W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6298,17 +6301,17 @@
   {
     "asin": "B0HCM9GMC9",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2600وات",
+    "name": "Acasia مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With Water Measurement | Country Of Origin Egypt | Light Weight | Three Heat Levels | Grey/White",
+    "title": "Acasia Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With Water Measurement | Country Of Origin Egypt | Light Weight | Three Heat Levels | Grey/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1050,
-    "img": "https://m.media-amazon.com/images/I/61cJQWOtMlL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31JRC3qGgpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HCM9GMC9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6321,17 +6324,17 @@
   {
     "asin": "B0HCM6JNYR",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2600وات",
+    "name": "Acasia مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With A Gauge To Measure Water | Country Of Origin Egypt | Light Weight | Three Levels Of Heat | Maroon/White",
+    "title": "Acasia Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With A Gauge To Measure Water | Country Of Origin Egypt | Light Weight | Three Levels Of Heat | Maroon/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1050,
-    "img": "https://m.media-amazon.com/images/I/61Esar+6MvL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41-phAl6wDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HCM6JNYR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6344,7 +6347,7 @@
   {
     "asin": "B0H3L8RGGC",
     "brand": "LumaBella",
-    "name": "LumaBella مكواة بخار 2600وات",
+    "name": "Homagator مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -6354,7 +6357,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1055.75,
-    "img": "https://m.media-amazon.com/images/I/61jG9g6QFoL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/412xCvraoqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L8RGGC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6367,7 +6370,7 @@
   {
     "asin": "B0H3L8D5HC",
     "brand": "Luma",
-    "name": "Luma مكواة بخار 2500وات",
+    "name": "Homagator مكواة بخار 2500وات",
     "specs": {
       "watt": "2500",
       "type": "بخار"
@@ -6377,7 +6380,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1072.23,
-    "img": "https://m.media-amazon.com/images/I/51bjlO5mExL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41YZKBAhohL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L8D5HC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6390,7 +6393,7 @@
   {
     "asin": "B0FQC3CLB3",
     "brand": "3000W",
-    "name": "3000W مكواة بخار 3000وات",
+    "name": "مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
@@ -6400,7 +6403,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1085,
-    "img": "https://m.media-amazon.com/images/I/519bvhahZAL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31H30335MBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQC3CLB3?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6423,7 +6426,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1095,
-    "img": "https://m.media-amazon.com/images/I/511qmLjs2JL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41SrNLriToL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B519XJ6W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6436,7 +6439,7 @@
   {
     "asin": "B0DNXPKVQ6",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6459,17 +6462,17 @@
   {
     "asin": "B08WRQDM14",
     "brand": "Compact",
-    "name": "Compact مكواة بخار 1100وات",
+    "name": "كينوود مكواة بخار 1100وات",
     "specs": {
       "watt": "1100",
       "type": "بخار"
     },
     "model": "STP01",
-    "title": "Compact Steam Iron 1100 Watts With Non Stick Soleplate, Spray Function, White/Blue, STP01.000WB - International Warranty",
+    "title": "Kenwood Compact Steam Iron 1100 Watts With Non Stick Soleplate, Spray Function, White/Blue, STP01.000WB - International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1099,
-    "img": "https://m.media-amazon.com/images/I/61KOVr9KYeL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41aydYxD3kL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WRQDM14?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6482,7 +6485,7 @@
   {
     "asin": "B0HLZSTZSD",
     "brand": "Mini",
-    "name": "Mini مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -6491,7 +6494,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1100,
-    "img": "https://m.media-amazon.com/images/I/51F-a5na9mL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31apVS8D16L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HLZSTZSD?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6504,17 +6507,17 @@
   {
     "asin": "B0HCLZMNQZ",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2600وات",
+    "name": "Acasia مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With Water Measurement | Country Of Origin Egypt | Light Weight | Three Heat Levels | Blue/White",
+    "title": "Acasia Steam Iron | With Nano Ceramic Base Non-Stick | 2600 Watts | Equipped With Water Measurement | Country Of Origin Egypt | Light Weight | Three Heat Levels | Blue/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1100,
-    "img": "https://m.media-amazon.com/images/I/61TCKDhAmmL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41MSzrnlXNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HCLZMNQZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6537,7 +6540,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1107.99,
-    "img": "https://m.media-amazon.com/images/I/61X+IQzBVUL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41OaXCtYFNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR1QQM49?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6550,17 +6553,17 @@
   {
     "asin": "B0DPLM76NZ",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2400وات",
+    "name": "Hawaii مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron, 2400W, 300ml Water Tank, 25g/min Steam Output, Purple",
+    "title": "Hawaii Steam Iron, 2400W, 300ml Water Tank, 25g/min Steam Output, Purple",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1157,
-    "img": "https://m.media-amazon.com/images/I/51aUt-BrSoL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31+A85K-4xL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPLM76NZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6573,7 +6576,7 @@
   {
     "asin": "B0F9TNRX3Q",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6583,7 +6586,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1170,
-    "img": "https://m.media-amazon.com/images/I/51Yvm9SUMHL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/317RRTrQ0CL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F9TNRX3Q?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6602,7 +6605,7 @@
       "type": "بخار"
     },
     "model": "JMK1015",
-    "title": "Jamaki JMK1015 2000W Vertical Hand Steam Iron",
+    "title": "Jamaki JMK1015 2000W Vertical Hand Steam Iron | Folding Handle, Portable Handle, Instant Steam, Clear Water Tank, Home Use",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1199,
@@ -6625,7 +6628,7 @@
       "type": "بخار"
     },
     "model": "",
-    "title": "Jamaki JMK 1015 Portable Steam Iron - 2000 Watt",
+    "title": "Jamaki JMK 1015 Portable Steam Iron - 2000 Watt | Fast Heating, Clear Water Tank, Travel-Friendly Steam, Comfortable Hand Design",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1199,
@@ -6642,13 +6645,13 @@
   {
     "asin": "B0HDJGYC78",
     "brand": "Professional",
-    "name": "Professional مكواة بخار 2400وات",
+    "name": "Spaceshoop مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "",
-    "title": "Professional Steam Iron with Ceramic Coated Soleplate 2400W",
+    "title": "Professional Steam Iron with Ceramic Coated Soleplate 2400W | Continuous Steam, Self-Cleaning Function, Steam/Dry Selector, High Power 2400W, Heel Rest Design",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1199.9,
@@ -6675,7 +6678,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1207.99,
-    "img": "https://m.media-amazon.com/images/I/61awagN-F0L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41AOp2DpQbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR24C9FC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6698,7 +6701,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1228.99,
-    "img": "https://m.media-amazon.com/images/I/61t1cWAVKuL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41RQfZK6ofL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR229ZG1?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6756,7 +6759,7 @@
   {
     "asin": "B0DSVB9CJQ",
     "brand": "One",
-    "name": "One مكواة بخار 2500وات",
+    "name": "One Life مكواة بخار",
     "specs": {
       "watt": "2500",
       "type": "بخار"
@@ -6766,7 +6769,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1299,
-    "img": "https://m.media-amazon.com/images/I/51W2EK-AaPL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31R2vkIKxKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DSVB9CJQ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6779,17 +6782,17 @@
   {
     "asin": "B0DPMP83RM",
     "brand": "2600W",
-    "name": "2600W مكواة بخار 2600وات",
+    "name": "Hawaii مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "",
-    "title": "2600W Steam Iron, 350ml Tank, 25g/min Steam Output, Red/Black",
+    "title": "Hawaii 2600W Steam Iron, 350ml Tank, 25g/min Steam Output, Red/Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1344.28,
-    "img": "https://m.media-amazon.com/images/I/51Fy0J+FGGL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31v1cJBPHsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPMP83RM?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6811,7 +6814,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1349,
-    "img": "https://m.media-amazon.com/images/I/71IQFtbQWYL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41MMU9x3lSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0976FF3ZX?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6824,7 +6827,7 @@
   {
     "asin": "B0HKX2RBDP",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6857,7 +6860,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1350,
-    "img": "https://m.media-amazon.com/images/I/41W-mxVka9L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/218+LCUZNDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D2DPTQ66?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6870,17 +6873,17 @@
   {
     "asin": "B0C7HB8Y2J",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2200وات",
+    "name": "Armadillo مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "",
-    "title": "Sponsored Ad – Steam Iron 2200 Watt",
+    "title": "Armadillo Steam Iron 2200 Watt",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1360,
-    "img": "https://m.media-amazon.com/images/I/61GMlGpMNKL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41dtd2fwNIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C7HB8Y2J?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6893,17 +6896,17 @@
   {
     "asin": "B0GYLMVPT2",
     "brand": "A1009",
-    "name": "A1009 مكواة بخار 2000وات",
+    "name": "AKANE مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
     },
     "model": "",
-    "title": "A.1009 2000W Electric Steam Iron with Ceramic Soleplate, Vertical Steam, Self-Cleaning System, Powerful Steam Output, Fast Heating Clothes Iron for Home Use, purple",
+    "title": "AKANE A.1009 2000W Electric Steam Iron with Ceramic Soleplate, Vertical Steam, Self-Cleaning System, Powerful Steam Output, Fast Heating Clothes Iron for Home Use, purple",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1366,
-    "img": "https://m.media-amazon.com/images/I/61DcLlXoquL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41T4BN4-4zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GYLMVPT2?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6925,8 +6928,8 @@
     "title": "Black&White SI-2600 2600W Powerful Steam Iron, 600 ml Water Tank Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1395,
-    "img": "https://m.media-amazon.com/images/I/518FOqLa3zL._SL500_.jpg",
+    "price": 1370,
+    "img": "https://m.media-amazon.com/images/I/310qIe+t0qL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FM6H5H9K?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -6939,7 +6942,7 @@
   {
     "asin": "B0DLPHHJVB",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2200وات",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6971,7 +6974,7 @@
     "title": "IDO Steam Iron Ceramic 2200 watts - 320 ml water tank - Mint/Green SI2200-MGR",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1399.99,
+    "price": 980,
     "img": "https://m.media-amazon.com/images/I/51QNdg4IgsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DBWXCRH6?tag=fineartslab-21",
     "active": true,
@@ -6985,17 +6988,17 @@
   {
     "asin": "B0BKYG28MR",
     "brand": "AJ2085",
-    "name": "AJ2085 مكواة بخار 2400وات",
+    "name": "سوكاني مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "AJ2085",
-    "title": "AJ2085 Cordless Steam Iron With Base Station - 2400 Watt, 370 ml Water Tank, Ceramic Sole",
+    "title": "SOKANY AJ2085 Cordless Steam Iron With Base Station - 2400 Watt, 370 ml Water Tank, Ceramic Sole",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1448.59,
-    "img": "https://m.media-amazon.com/images/I/610j3OY+esL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41Wilj87HlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKYG28MR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7008,17 +7011,17 @@
   {
     "asin": "B0HMX4DRDB",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2300وات",
+    "name": "PLUTO مكواة بخار 2300وات",
     "specs": {
       "watt": "2300",
       "type": "بخار"
     },
     "model": "",
-    "title": "Sponsored Ad – Steam Iron 2300W with 300ml Water Tank, Blue",
+    "title": "Pluto Steam Iron 2300W with 300ml Water Tank, Blue | Ceramic Soleplate, Vertical & Horizontal, Self-Cleaning, Anti-Drip & Auto Shut-Off, Temperature Indicator",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1450,
-    "img": "https://m.media-amazon.com/images/I/61OPLj0vDzL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31NiOzZ7LcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HMX4DRDB?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7041,7 +7044,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1470,
-    "img": "https://m.media-amazon.com/images/I/71lvfQTZIWL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41--1Rj6EYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H245YDPG?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7054,7 +7057,7 @@
   {
     "asin": "B0HCM2M7JS",
     "brand": "Handheld",
-    "name": "Handheld مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -7076,7 +7079,7 @@
   {
     "asin": "B0GH1HRHCN",
     "brand": "Home",
-    "name": "مكواة بخار 2200وات",
+    "name": "Home Store مكواة بخار",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -7085,7 +7088,7 @@
     "title": "Home SN1108 2200 Watt Steam Iron",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1480,
+    "price": 1083.2,
     "img": "https://m.media-amazon.com/images/I/41nqp0f7t7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GH1HRHCN?tag=fineartslab-21",
     "active": true,
@@ -7099,17 +7102,17 @@
   {
     "asin": "B098TWVZRH",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 1800وات",
+    "name": "تورنيدو مكواة بخار 1800وات",
     "specs": {
       "watt": "1800",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron 1800 Watt - Teflon Non-Stick TST-1800",
+    "title": "Tornado Steam Iron 1800 Watt - Teflon Non-Stick TST-1800",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1495,
-    "img": "https://m.media-amazon.com/images/I/510wCYNeD7L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41xXpT2+6UL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098TWVZRH?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7122,17 +7125,17 @@
   {
     "asin": "B0CWM6F4HV",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2600وات",
+    "name": "مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "BLUE",
-    "title": "Sponsored Ad – Steam Iron 2600W Ceramic Soleplate With Spray & Variable Steam Control – Rapid Heat, Dual Modes, Anti-Drip & Safety Features For Effortless Ironing HG-2058(Blue)",
+    "title": "Steam Iron 2600W Ceramic Soleplate With Spray & Variable Steam Control – Rapid Heat, Dual Modes, Anti-Drip & Safety Features For Effortless Ironing HG-2058(Blue)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1553.58,
-    "img": "https://m.media-amazon.com/images/I/71ZXkD+fhJL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41VR3wZnLFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CWM6F4HV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7178,7 +7181,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1600,
-    "img": "https://m.media-amazon.com/images/I/81cDO3aJgCL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41DyeyFp1SL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CHQKJY28?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7191,17 +7194,17 @@
   {
     "asin": "B0GY57222Y",
     "brand": "Electric",
-    "name": "مكواة بخار 2200وات",
+    "name": "AKANE مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "",
-    "title": "Electric Steam Iron 2200W A.1166B – Ceramic Soleplate Steam Iron with Vertical Steaming, Adjustable Thermostat, Large Steam Output, Fast Heat-Up Iron for Clothes BLACK",
+    "title": "AKANE Electric Steam Iron 2200W A.1166B – Ceramic Soleplate Steam Iron with Vertical Steaming, Adjustable Thermostat, Large Steam Output, Fast Heat-Up Iron for Clothes BLACK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1622,
-    "img": "https://m.media-amazon.com/images/I/61LqzanzcBL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41M182zNiAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY57222Y?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7214,17 +7217,17 @@
   {
     "asin": "B0FN7WS153",
     "brand": "Sponsored",
-    "name": "Sponsored مكواة بخار 2600وات",
+    "name": "مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "CYAN",
-    "title": "Sponsored Ad – Steam Iron 2600W with Ceramic Soleplate, Variable and Vertical Steam, Water Spray, Anti-Drip, Self-Cleaning, Auto Shut-Off and 360° Swivel Cord, HG-803 (Cyan)",
+    "title": "Steam Iron 2600W with Ceramic Soleplate, Variable and Vertical Steam, Water Spray, Anti-Drip, Self-Cleaning, Auto Shut-Off and 360° Swivel Cord, HG-803 (Cyan)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1641.6,
-    "img": "https://m.media-amazon.com/images/I/61agAuzyc+L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41CNKvPGd+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FN7WS153?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7247,7 +7250,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1650,
-    "img": "https://m.media-amazon.com/images/I/71xVtSYFmzL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41LAMAmRLLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B085185JHV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7260,7 +7263,7 @@
   {
     "asin": "B0FTW4KZ9W",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2600وات",
+    "name": "مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -7270,7 +7273,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1674,
-    "img": "https://m.media-amazon.com/images/I/61+oZM3TCEL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41TkkF064vL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FTW4KZ9W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7292,8 +7295,8 @@
     "title": "MediaTech Powerful Steam/Dry Iron, 2700 Watt, Ceramic-Coated Soleplate, 275 ml Water Tank, Powerful Steam Burst, Self-Cleaning, MT-C26, Green (2 Years Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1689.26,
-    "img": "https://m.media-amazon.com/images/I/71D5NapEYoL._SL500_.jpg",
+    "price": 1629,
+    "img": "https://m.media-amazon.com/images/I/41fcoX5R4BL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F1YHBNJY?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7316,7 +7319,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1699,
-    "img": "https://m.media-amazon.com/images/I/51kNQUMv3cL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31lViFUI7LL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BS43H1DM?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7329,13 +7332,13 @@
   {
     "asin": "B0GN3G25WZ",
     "brand": "JU2400A",
-    "name": "JU2400A مكواة بخار 2400وات",
+    "name": "Junior Imagine The Best مكواة",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "JU2400A",
-    "title": "JU2400A Steam Iron 2400W – Powerful Steam Boost, Non-Stick Soleplate, Adjustable Temperature Control & Anti-Drip System",
+    "title": "Junior Imagine The Best JU2400A Steam Iron 2400W – Powerful Steam Boost, Non-Stick Soleplate, Adjustable Temperature Control & Anti-Drip System",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 1799,
@@ -7398,16 +7401,16 @@
   {
     "asin": "B09DQ28H8P",
     "brand": "MA-8120",
-    "name": "MA-8120 مكواة بخار",
+    "name": "SONAI مكواة بخار",
     "specs": {
       "type": "بخار"
     },
     "model": "",
-    "title": "‎MA-8120 Hand Steam Iron White",
+    "title": "Sonai ‎MA-8120 Hand Steam Iron White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2050,
-    "img": "https://m.media-amazon.com/images/I/51-wB2YlIhL._SL500_.jpg",
+    "price": 1979,
+    "img": "https://m.media-amazon.com/images/I/31Ln5fBAKfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09DQ28H8P?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7420,17 +7423,17 @@
   {
     "asin": "B08GLBJ11C",
     "brand": "40450",
-    "name": "مكواة بخار 3000وات",
+    "name": "Touch Elzenouki مكواة بخار",
     "specs": {
       "watt": "3000",
       "type": "بخار"
     },
     "model": "",
-    "title": "40450 Grand Max Steam Iron, 3000 W",
+    "title": "Touch Elzenouki 40450 Grand Max Steam Iron, 3000 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2125,
-    "img": "https://m.media-amazon.com/images/I/61kaeCDyuML._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31abySoMeyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08GLBJ11C?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7443,7 +7446,7 @@
   {
     "asin": "B0D7TKWT5M",
     "brand": "Sonai",
-    "name": "Sonai مكواة بخار",
+    "name": "مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -7452,7 +7455,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2190,
-    "img": "https://m.media-amazon.com/images/I/51VlqxjZeOL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31DtW69W5zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D7TKWT5M?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7465,17 +7468,17 @@
   {
     "asin": "B08Y8Z42F9",
     "brand": "Access",
-    "name": "Access مكواة بخار 2000وات",
+    "name": "تيفال مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
     },
     "model": "FV1546E2",
-    "title": "Access Easy Steam Iron, 2000 W, Blue/White - FV1546E2",
+    "title": "Tefal Access Easy Steam Iron, 2000 W, Blue/White - FV1546E2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2199,
-    "img": "https://m.media-amazon.com/images/I/61W01Z1m3yL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31bGlXOO64L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Y8Z42F9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7488,17 +7491,17 @@
   {
     "asin": "B0H1GXVZCL",
     "brand": "ST-6153",
-    "name": "ST-6153 مكواة بخار 2500وات",
+    "name": "Winning Star مكواة بخار",
     "specs": {
       "watt": "2500",
       "type": "بخار"
     },
     "model": "",
-    "title": "ST-6153 2500W Steam Iron, Black",
+    "title": "Winning Star ST-6153 2500W Steam Iron, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2345.98,
-    "img": "https://m.media-amazon.com/images/I/51DKCsiH0VL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31K-8FMcFrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1GXVZCL?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7520,8 +7523,8 @@
     "title": "Braun Household Braun TexStyle 1 Steam Iron SI 1009, 1900 Watts, 50% Energy Saving, Orange",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2374.05,
-    "img": "https://m.media-amazon.com/images/I/51Vf6lEZQLL._SL500_.jpg",
+    "price": 1700,
+    "img": "https://m.media-amazon.com/images/I/41Kaapib8NL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09QXLK5ZS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7543,8 +7546,8 @@
     "title": "Philips 3000 Series Steam Iron - 35 g/min Continuous Steam, 160 g Steam Boost, Ceramic, Built-in Calc Clean Slider, 2200W, Blue - DST3020/20",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2799,
-    "img": "https://m.media-amazon.com/images/I/714Vh7CTwkL._SL500_.jpg",
+    "price": 2599,
+    "img": "https://m.media-amazon.com/images/I/419Pii+cUPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BPSTGN8W?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7566,8 +7569,8 @@
     "title": "Philips 2000 Series Steam Iron, Non-stick soleplate, 4 steam settings, 250 ml water tank, 2000W, Sea Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2999,
-    "img": "https://m.media-amazon.com/images/I/51QvD-ZMHpL._SL500_.jpg",
+    "price": 2499,
+    "img": "https://m.media-amazon.com/images/I/21BdR7ZZP5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDCL7GV9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7580,17 +7583,17 @@
   {
     "asin": "B0D9C8GSBN",
     "brand": "Lifestyle",
-    "name": "Lifestyle مكواة بخار 1000وات",
+    "name": "Porodo مكواة بخار 1000وات",
     "specs": {
       "watt": "1000",
       "type": "بخار"
     },
     "model": "",
-    "title": "Lifestyle Mini Steam Iron 1000W UK with Rotatable handle - White",
+    "title": "Porodo Lifestyle Mini Steam Iron 1000W UK with Rotatable handle - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2999,
-    "img": "https://m.media-amazon.com/images/I/61p4hAgbuQL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31S76SVo42L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9C8GSBN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7603,17 +7606,17 @@
   {
     "asin": "B0CJFQZJ58",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2400وات",
+    "name": "Solac مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam iron Optima Start 2400W | Steam boost 120 g/min | Continuous steam 30 g/min | Nonstick ceramic soleplate | Spray and anti-drip function | Fast and efficient vertical ironing",
+    "title": "Solac - Steam iron Optima Start 2400W | Steam boost 120 g/min | Continuous steam 30 g/min | Nonstick ceramic soleplate | Spray and anti-drip function | Fast and efficient vertical ironing",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 2999,
-    "img": "https://m.media-amazon.com/images/I/51DKvhRESML._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/315FQg0tZfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CJFQZJ58?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7625,18 +7628,18 @@
   },
   {
     "asin": "B0HNFDQVVZ",
-    "brand": "",
+    "brand": "Generic",
     "name": "مكواة بخار 1600وات",
     "specs": {
       "watt": "1600",
       "type": "بخار"
     },
-    "model": "",
-    "title": ". 3-in-1 Steam Iron with Suction Technology, 1600W, 400ml",
+    "model": "KD1403",
+    "title": ". 3-in-1 Steam Iron with Suction Technology, 1600W, 400ml | Touch Control Panel, Handheld Design, KD1403 Model, Corded Power Source, Clothes Steamer",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 3290,
-    "img": "https://m.media-amazon.com/images/I/51EHsFN4E7L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31avAzyh6nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNFDQVVZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7657,8 +7660,8 @@
     "title": "Philips Steam Iron 5000 Series - 40 g/min continuous steam, 160 g steam boost, SteamGlide Plus, Vertical steaming for hanging fabrics - DST5010/10-2 Years Local warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3499,
-    "img": "https://m.media-amazon.com/images/I/719SUJKyj7L._SL500_.jpg",
+    "price": 3098.95,
+    "img": "https://m.media-amazon.com/images/I/41Kvo7+NRnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08TJ2PPFR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7671,16 +7674,16 @@
   {
     "asin": "B07MWHXX73",
     "brand": "NI-JW650T",
-    "name": "NI-JW650T مكواة بخار",
+    "name": "باناسونيك مكواة بخار",
     "specs": {
       "type": "بخار"
     },
     "model": "JW650T",
-    "title": "NI-JW650T Steam Iron - Turquoise",
+    "title": "Panasonic NI-JW650T Steam Iron - Turquoise",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3695.04,
-    "img": "https://m.media-amazon.com/images/I/51fTFuWEbLL._SL500_.jpg",
+    "price": 3498,
+    "img": "https://m.media-amazon.com/images/I/31CE+346GyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MWHXX73?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7693,17 +7696,17 @@
   {
     "asin": "B0BH1C6KZL",
     "brand": "FV2844",
-    "name": "FV2844 مكواة بخار 2400وات",
+    "name": "تيفال مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "FV2844",
-    "title": "FV2844 Express Steam Wrinkle Remover 2400 Watt Steam Iron - 4300007576",
+    "title": "Tefal FV2844 Express Steam Wrinkle Remover 2400 Watt Steam Iron - 4300007576",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 3900,
-    "img": "https://m.media-amazon.com/images/I/51SjfuTMb3L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41JoaIyghRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BH1C6KZL?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7716,17 +7719,17 @@
   {
     "asin": "B07NDXLTG2",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2200وات",
+    "name": "باناسونيك مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
     },
     "model": "NIJW650",
-    "title": "Steam Iron 2200w, White & Blue [nijw650]",
+    "title": "Panasonic Steam Iron 2200w, White & Blue [nijw650]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 4000,
-    "img": "https://m.media-amazon.com/images/I/71lsvEBGRgL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31V8GPZ1FoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07NDXLTG2?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7748,8 +7751,8 @@
     "title": "Tefal Ultimate Pure Steam Iron 3200W, 300g/min Steam Boost, DAG Auto-Clean Soleplate, Micro Calc Filter, Auto-off - FV9852E0",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4299,
-    "img": "https://m.media-amazon.com/images/I/519MSJgTHoL._SL500_.jpg",
+    "price": 4082.42,
+    "img": "https://m.media-amazon.com/images/I/31P0D+p0qpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G2RT72KR?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7762,17 +7765,17 @@
   {
     "asin": "B0CTS1WBTH",
     "brand": "3000",
-    "name": "مكواة بخار 1000وات",
+    "name": "فيليبس مكواة بخار 1000وات",
     "specs": {
       "watt": "1000",
       "type": "بخار"
     },
-    "model": "",
-    "title": "3000 Vertical Folding Steam Iron, 20 g/min, 1000 W",
+    "model": "STH3020/70",
+    "title": "Philips 3000 Vertical Folding Steam Iron, 20 g/min, 1000 W | Ready in 30 sec, Heated Plate, Travel Case, 120 ml, Compact and Foldable, 120 ml Tank, Green (STH3020/70)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 6599,
-    "img": "https://m.media-amazon.com/images/I/51ANLi2JJTL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/317dLGe+hLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CTS1WBTH?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7785,17 +7788,17 @@
   {
     "asin": "B0BL3YKHBH",
     "brand": "Steam",
-    "name": "Steam مكواة بخار 2600وات",
+    "name": "فيليبس مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
-    "model": "",
-    "title": "Steam Iron 3000 Series, 2600W, 200g Boost, Ceramic Soleplate",
+    "model": "DST3041/89",
+    "title": "Philips Steam Iron 3000 Series, 2600W, 200g Boost, Ceramic Soleplate | 40g/min continuous – Anti Stick and Anti Drip, 200g boost, ceramic soleplate, 300ml tank, Calc-clean function (DST3041/89)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7049,
-    "img": "https://m.media-amazon.com/images/I/71XAHKdOrEL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/410kYrhZ5tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BL3YKHBH?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7808,16 +7811,16 @@
   {
     "asin": "B09D9HPFFV",
     "brand": "Steam",
-    "name": "Steam مكواة بخار",
+    "name": "فيليبس مكواة بخار",
     "specs": {
       "type": "بخار"
     },
     "model": "",
-    "title": "Steam Iron, TEXTILE IRON, Iron, Continuous Steam, White",
+    "title": "Philips Steam Iron, TEXTILE IRON, Iron, Continuous Steam, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7149,
-    "img": "https://m.media-amazon.com/images/I/51+6pE1J8gL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41-BNBa90ZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09D9HPFFV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7830,17 +7833,17 @@
   {
     "asin": "B09PKFJK6T",
     "brand": "5000-2400W",
-    "name": "5000-2400W مكواة بخار 2400وات",
+    "name": "فيليبس مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
     },
     "model": "DST5020/26",
-    "title": "5000-2400W Series Steam Iron 180g SteamGlide Plus - DST5020/26",
+    "title": "Philips 5000-2400W Series Steam Iron 180g SteamGlide Plus - DST5020/26",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 7649,
-    "img": "https://m.media-amazon.com/images/I/612J042mg3L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41znemEJ97L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09PKFJK6T?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7853,17 +7856,17 @@
   {
     "asin": "B0CNNCXYDX",
     "brand": "GV5266",
-    "name": "GV5266 مكواة بخار 2320وات",
+    "name": "تيفال مكواة بخار 2320وات",
     "specs": {
       "watt": "2320",
       "type": "بخار"
     },
     "model": "GV5266",
-    "title": "GV5266 Steam Iron Station, Plastic, 1 litres,1950-2320W, White/Purble \"International Warranty\"",
+    "title": "Tefal GV5266 Steam Iron Station, Plastic, 1 litres,1950-2320W, White/Purble \"International Warranty\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8251.05,
-    "img": "https://m.media-amazon.com/images/I/6160Wp+8XiL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31+JZakGn+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CNNCXYDX?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7884,8 +7887,8 @@
     "title": "Philips Azur 8000 Series Steam Iron DST8041/86",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8290,
-    "img": "https://m.media-amazon.com/images/I/71he50SXOIL._SL500_.jpg",
+    "price": 8040,
+    "img": "https://m.media-amazon.com/images/I/419fAnmHlFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKGLTKTZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7907,7 +7910,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8325,
-    "img": "https://m.media-amazon.com/images/I/61Y3bKA3ZHL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/417JHU-UuxL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CM6TBRQZ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7930,7 +7933,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 8999,
-    "img": "https://m.media-amazon.com/images/I/51+Ndh2aQ-L._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31FfxZA8hsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJJBMGV?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7943,16 +7946,16 @@
   {
     "asin": "B06XHJXH4T",
     "brand": "PerfectCare",
-    "name": "PerfectCare مكواة بخار",
+    "name": "فيليبس مكواة بخار",
     "specs": {
       "type": "بخار"
     },
     "model": "GC3920/26",
-    "title": "PerfectCare PowerLife Steam Iron GC3920/26 with up to 180g Steam Boost & No Fabric Burns Technology",
+    "title": "Philips PerfectCare PowerLife Steam Iron GC3920/26 with up to 180g Steam Boost & No Fabric Burns Technology",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 9549,
-    "img": "https://m.media-amazon.com/images/I/61LduOvsTbL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41EqdaNqgML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B06XHJXH4T?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7965,17 +7968,17 @@
   {
     "asin": "B06XL12ZNN",
     "brand": "gc3929",
-    "name": "gc3929 مكواة بخار 2600وات",
+    "name": "فيليبس مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
     },
     "model": "GC3929/60",
-    "title": "gc3929/60 Steam Iron hv-solpl – Ironing Centre (0.3 L, 45 g/min, 200 g/min, 1.485 G, 2600 W)",
+    "title": "Philips gc3929/60 Steam Iron hv-solpl – Ironing Centre (0.3 L, 45 g/min, 200 g/min, 1.485 G, 2600 W)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 10499,
-    "img": "https://m.media-amazon.com/images/I/612DRmbq4lL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41wn+xeAwFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B06XL12ZNN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -7988,17 +7991,17 @@
   {
     "asin": "B0BS3ZJWC9",
     "brand": "iron",
-    "name": "iron مكواة بخار 2800وات",
+    "name": "فيليبس مكواة بخار 2800وات",
     "specs": {
       "watt": "2800",
       "type": "بخار"
     },
-    "model": "",
-    "title": "iron 7000, steam iron 2800W, tank 300ml, Black/Gold",
+    "model": "DST7040/80",
+    "title": "Philips iron 7000, steam iron 2800W, tank 300ml, Black/Gold | Steam boost 250 g, continuous flow 50 g/min, Drip Free System, Quick Calc Release, SteamGlide Elite sole (DST7040/80)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 11199,
-    "img": "https://m.media-amazon.com/images/I/611WG5LddOL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/41DlcIVOjdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BS3ZJWC9?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -8011,17 +8014,17 @@
   {
     "asin": "B0DFYS5BR7",
     "brand": "DST8021",
-    "name": "DST8021 مكواة بخار 3000وات",
+    "name": "فيليبس مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
     },
     "model": "DST8021/30",
-    "title": "DST8021/30 Steam Iron, 3000 W",
+    "title": "Philips DST8021/30 Steam Iron, 3000 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 14849,
-    "img": "https://m.media-amazon.com/images/I/51YvV8liHcL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31RdQfsGrmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DFYS5BR7?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -8034,7 +8037,7 @@
   {
     "asin": "B0HM3VP4KQ",
     "brand": "Series",
-    "name": "Series مكواة بخار",
+    "name": "بوش مكواة بخار",
     "specs": {
       "type": "بخار"
     },
