@@ -171,7 +171,7 @@ export const CATEGORIES = [
     id: 'microwaves', title: 'الميكروويف', short: 'ميكروويف', emoji: '🔥',
     queries: ['microwave', 'microwave oven', 'ميكروويف', 'مايكروويف'],
     include: /micro\s?wave|مايكروويف|ميكروويف/i,
-    exclude: /air\s?fryer|قلاية/i,
+    exclude: /air\s?fryer|قلاية|microwave\s+(?:lid|plate|cover)|(?:lid|cover)\s+for\s+microwave/i,
     specs: [
       n('cap', 'السعة (لتر)', /(\d+(?:\.\d+)?)\s*(?:l\b|ltr|liter|litre|لتر)/i, 10, 60, ''),
       n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|watts|وات)/i, 400, 5000, ''),
@@ -203,7 +203,7 @@ export const CATEGORIES = [
     id: 'screens', title: 'الشاشات', short: 'شاشة', emoji: '📺',
     queries: ['smart tv', 'television', 'computer monitor', 'portable monitor', 'شاشة كمبيوتر', 'تلفزيون ذكي', 'شاشة'],
     include: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|computer\s*monitor|\bmonitor\b|portable\s*(?:monitor|display|screen)|computer\s*(?:screen|display)|pc\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]|شاشات|تلفزيون|تلفاز|مانيتور/i,
-    exclude: /screen\s*protector|screen\s*guard|screen\s*film|screen\s*mirror|screen\s*saver|screen\s*share|screen\s*cleaner|screen\s*cover|tempered\s*glass|replacement\s*screen|replacement\s*display|repair\s*screen|digitizer|phone\s*screen|mobile\s*screen|smartphone\s*screen|projection\s*screen|projector\s*screen|wall\s*mount|mount\s*bracket|\bbracket\b|\bstands?\b|\bcart\b|\brack\b|trolley|wheels?\b|\barm\b|extender|\bdock\b|\bmount\b|\bcable\b|\bhdmi\b|remote\s*control|glass\s*protector|cover|غطاء|غلاف|حامل|قاعدة|وصلة|كابل|حماية/i,
+    exclude: /screen\s*protector|screen\s*guard|screen\s*film|screen\s*mirror|screen\s*saver|screen\s*share|screen\s*cleaner|screen\s*cover|tempered\s*glass|replacement\s*screen|replacement\s*display|repair\s*screen|digitizer|phone\s*screen|mobile\s*screen|smartphone\s*screen|projection\s*screen|projector\s*screen|wall\s*mount|mount\s*bracket|\bbracket\b|\bstands?\b|\bcart\b|\brack\b|trolley|wheels?\b|\barm\b|extender|\bdock\b|\bmount\b|\bcable\b|\bhdmi\b|remote\s*control|glass\s*protector|cover|غطاء|غلاف|حامل|قاعدة|وصلة|كابل|حماية|smart\s*watch|smartwatch|earphones?|desk\s*lamp|monitor\s+light\s*bar|storage\s*bag|rearview|l-shaped\s+desk|computer\s+desk|desk\s+with\s+drawer|tv\s+table\s+unit/i,
     specs: [
       n('size', 'الحجم (بوصة)', /(\d{1,3}(?:\.\d+)?)\s*(?:inch|inches|in\b|"|بوصة|انش|إنش)/i, 1, 120, ''),
     ],
@@ -261,7 +261,7 @@ export const CATEGORIES = [
     id: 'coffee-machines', title: 'ماكينات القهوة', short: 'ماكينة قهوة', emoji: '☕',
     queries: ['coffee machine', 'espresso machine', 'ماكينة قهوة'],
     include: /coffee|espresso|قهوة|كافيه/i,
-    exclude: /beans\s*only|filter\s*paper|مكعبات|منظف|\btable\b|\bmug\b|\bcup\b|grinder|\bpod\s*only\b/i,
+    exclude: /beans\s*only|filter\s*paper|مكعبات|منظف|\btable\b|\bmug\b|\bcup\b|grinder|\bpod\s*only\b|descaler|descaling|tumbler|milk\s+nozzle/i,
     specs: [
       e('type', 'النوع', [[/capsule|kapsul|كبسولات|nespresso|dolce/i, 'كبسولات'], [/espresso|إسبريسو/i, 'إسبريسو'], [/filter|فلتر/i, 'فلتر'], [/instant|فورية/i, 'فورية']]),
       n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|وات)/i, 500, 4000, ''),
@@ -292,7 +292,7 @@ export const CATEGORIES = [
     id: 'vacuum-cleaners', title: 'المكانس الكهربائية', short: 'مكنسة', emoji: '🧹',
     queries: ['vacuum cleaner', 'cordless vacuum', 'مكنسة كهربائية', 'مكنسة'],
     include: /vacuum|hoover|مكنس/i,
-    exclude: /replacement\s+filter|dust\s+bag\s+only|أكياس\s+غيار|كيس\s+غيار|flask|thermos|bottle|sealer|\bcontainer\b/i,
+    exclude: /replacement\s+filter|dust\s+bag\s+only|أكياس\s+غيار|كيس\s+غيار|flask|thermos|bottle|sealer|\bcontainer\b|filter\s*bags?\s+for|dust\s*bags?\s+for/i,
     specs: [
       n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|وات)/i, 100, 4000, ''),
       e('type', 'النوع', [[/robot|روبوت/i, 'روبوت'], [/cordless|لاسلكي/i, 'لاسلكي'], [/upright|عمودي/i, 'عمودي'], [/handheld|يدوي/i, 'يدوي']]),
@@ -312,7 +312,7 @@ export const CATEGORIES = [
     id: 'hair-dryers', title: 'مجففات الشعر', short: 'مجفف شعر', emoji: '💨',
     queries: ['hair dryer', 'مجفف شعر', 'سيشوار'],
     include: /hair\s*dryer|blow\s*dryer|مجفف\s*شعر|سيشوار/i,
-    exclude: /hair\s*brush|dryer\s*brush|brush\s*(?:dryer|volumizer|styler)|hot\s*air\s*(?:brush|comb|styler)|volumiz|one[-\s]?step|\bstyler\b|air\s*wand|rotating\s+hair\s*dryer|straighten(?:er)?\s*brush|\bcurler\b|round\s*brush|فرشاة\s*شعر/i,
+    exclude: /hair\s*brush|dryer\s*brush|brush\s*(?:dryer|volumizer|styler)|hot\s*air\s*(?:brush|comb|styler)|volumiz|one[-\s]?step|\bstyler\b|air\s*wand|rotating\s+hair\s*dryer|straighten(?:er)?\s*brush|\bcurler\b|round\s*brush|فرشاة\s*شعر|concentrator\s*nozzles?\s*-\s*\d+\s*piece|bonnet\s+hair\s+dryer\s+attachment|universal\s+attachment\s+fits|diffuser\s*,?\s*universal\s+attachment/i,
     specs: [
       n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|وات)/i, 500, 3500, ''),
       n('speed', 'السرعات', /(\d{1,2})\s*(?:speed|سرعة)/i, 1, 10, ''),
@@ -383,7 +383,7 @@ export const CATEGORIES = [
     id: 'fans', title: 'المراوح', short: 'مروحة', emoji: '🌀',
     queries: ['electric fan', 'مروحة', 'مراوح'],
     include: /\bfan\b|مروح/i,
-    exclude: /cover|غلاف|heater|سخان|\btoy\b|لعبة/i,
+    exclude: /cover|غلاف|heater|سخان|\btoy\b|لعبة|\bps5\b/i,
     specs: [
       n('size', 'المقاس (بوصة)', /(\d{1,2})\s*(?:inch|بوصة|")/i, 8, 30, ''),
       e('type', 'النوع', [[/ngsf[-\s]*014/i, 'حائط'], [/ceiling|سقف/i, 'سقف'], [/\b(?:handheld|neck|usb|personal|mini|pocket|foldable|clip[-\s]?on)\b|\bportable\s+(?:fan|desk)\b|يدوي|رقبة|شخصي|محمول/i, 'شخصية'], [/tower|برج/i, 'برج'], [/stand|أرضية/i, 'أرضية'], [/table|طاولة/i, 'طاولة']]),
@@ -393,7 +393,7 @@ export const CATEGORIES = [
     id: 'hoods', title: 'الشفاطات', short: 'شفاط', emoji: '💨',
     queries: ['extractor fan', 'ventilation fan', 'bathroom fan', 'cooker hood', 'شفاط', 'شفاط حمام'],
     include: /\b(?:extractor|ventilat(?:ing|ion)?|exhaust|bathroom|toilet)\s+fan\b|\b(?:cooker|kitchen|range)\s*hood\b|شفاط|مروحة\s*(?:تهوية|شفاط)/i,
-    exclude: /cover|غلاف|filter|فلتر|bulb|لمبة|accessory|replacement|منظف|cleaner/i,
+    exclude: /cover|غلاف|filter|فلتر|bulb|لمبة|accessory|replacement|منظف|cleaner|hobby\s+chimney|exhaust\s+fan\s+spray|مفتاح\s+شفاط/i,
     specs: [
       n('size', 'المقاس (سم)', /(\d{1,3})\s*(?:cm\b|سم)/i, 8, 90, ''),
       e('type', 'النوع', [[/wall|حائط|جدار/i, 'حائط'], [/ceiling|سقف/i, 'سقف'], [/ventilat|bathroom|toilet|حمام|تهوية/i, 'تهوية / حمام'], [/hood|شفاط|مطبخ/i, 'مطبخ']]),
@@ -873,16 +873,91 @@ export const PRICE_TYPES = {
     { id: 'power', title: '1500 - 3000 ج.م', emoji: '💨', min: 1500, max: 3000 },
     { id: 'premium', title: 'أكثر من 3000 ج.م', emoji: '✨', min: 3000, max: Infinity },
   ],
+  // شرائح سعرية إضافية جنب أنواع الجهاز للأقسام واسعة الأسعار (مش بديل عن الأنواع)
+  'screens': [
+    { id: 'budget', title: 'أقل من 10,000 ج.م', emoji: '💰', min: 0, max: 10000 },
+    { id: 'mid', title: '10,000 - 25,000 ج.م', emoji: '💰', min: 10000, max: 25000 },
+    { id: 'power', title: '25,000 - 60,000 ج.م', emoji: '💰', min: 25000, max: 60000 },
+    { id: 'premium', title: 'أكثر من 60,000 ج.م', emoji: '✨', min: 60000, max: Infinity },
+  ],
+  'coffee-machines': [
+    { id: 'budget', title: 'أقل من 2,000 ج.م', emoji: '💰', min: 0, max: 2000 },
+    { id: 'mid', title: '2,000 - 10,000 ج.م', emoji: '💰', min: 2000, max: 10000 },
+    { id: 'power', title: '10,000 - 30,000 ج.م', emoji: '💰', min: 10000, max: 30000 },
+    { id: 'premium', title: 'أكثر من 30,000 ج.م', emoji: '✨', min: 30000, max: Infinity },
+  ],
+  'juicers': [
+    { id: 'budget', title: 'أقل من 500 ج.م', emoji: '💰', min: 0, max: 500 },
+    { id: 'mid', title: '500 - 2,000 ج.م', emoji: '💰', min: 500, max: 2000 },
+    { id: 'power', title: '2,000 - 8,000 ج.م', emoji: '💰', min: 2000, max: 8000 },
+    { id: 'premium', title: 'أكثر من 8,000 ج.م', emoji: '✨', min: 8000, max: Infinity },
+  ],
+  'cookers': [
+    { id: 'budget', title: 'أقل من 3,000 ج.م', emoji: '💰', min: 0, max: 3000 },
+    { id: 'mid', title: '3,000 - 10,000 ج.م', emoji: '💰', min: 3000, max: 10000 },
+    { id: 'power', title: '10,000 - 20,000 ج.م', emoji: '💰', min: 10000, max: 20000 },
+    { id: 'premium', title: 'أكثر من 20,000 ج.م', emoji: '✨', min: 20000, max: Infinity },
+  ],
+  'mixers': [
+    { id: 'budget', title: 'أقل من 1,000 ج.م', emoji: '💰', min: 0, max: 1000 },
+    { id: 'mid', title: '1,000 - 3,000 ج.م', emoji: '💰', min: 1000, max: 3000 },
+    { id: 'power', title: '3,000 - 10,000 ج.م', emoji: '💰', min: 3000, max: 10000 },
+    { id: 'premium', title: 'أكثر من 10,000 ج.م', emoji: '✨', min: 10000, max: Infinity },
+  ],
+  'food-processors': [
+    { id: 'budget', title: 'أقل من 1,500 ج.م', emoji: '💰', min: 0, max: 1500 },
+    { id: 'mid', title: '1,500 - 4,000 ج.م', emoji: '💰', min: 1500, max: 4000 },
+    { id: 'power', title: '4,000 - 8,000 ج.م', emoji: '💰', min: 4000, max: 8000 },
+    { id: 'premium', title: 'أكثر من 8,000 ج.م', emoji: '✨', min: 8000, max: Infinity },
+  ],
+  'ovens': [
+    { id: 'budget', title: 'أقل من 5,000 ج.م', emoji: '💰', min: 0, max: 5000 },
+    { id: 'mid', title: '5,000 - 15,000 ج.م', emoji: '💰', min: 5000, max: 15000 },
+    { id: 'power', title: '15,000 - 30,000 ج.م', emoji: '💰', min: 15000, max: 30000 },
+    { id: 'premium', title: 'أكثر من 30,000 ج.م', emoji: '✨', min: 30000, max: Infinity },
+  ],
+  'vacuum-cleaners': [
+    { id: 'budget', title: 'أقل من 5,000 ج.م', emoji: '💰', min: 0, max: 5000 },
+    { id: 'mid', title: '5,000 - 12,000 ج.م', emoji: '💰', min: 5000, max: 12000 },
+    { id: 'power', title: '12,000 - 25,000 ج.م', emoji: '💰', min: 12000, max: 25000 },
+    { id: 'premium', title: 'أكثر من 25,000 ج.م', emoji: '✨', min: 25000, max: Infinity },
+  ],
+  'hoods': [
+    { id: 'budget', title: 'أقل من 2,000 ج.م', emoji: '💰', min: 0, max: 2000 },
+    { id: 'mid', title: '2,000 - 6,000 ج.م', emoji: '💰', min: 2000, max: 6000 },
+    { id: 'power', title: '6,000 - 12,000 ج.م', emoji: '💰', min: 6000, max: 12000 },
+    { id: 'premium', title: 'أكثر من 12,000 ج.م', emoji: '✨', min: 12000, max: Infinity },
+  ],
+  'blenders': [
+    { id: 'budget', title: 'أقل من 1,000 ج.م', emoji: '💰', min: 0, max: 1000 },
+    { id: 'mid', title: '1,000 - 3,000 ج.م', emoji: '💰', min: 1000, max: 3000 },
+    { id: 'power', title: '3,000 - 8,000 ج.م', emoji: '💰', min: 3000, max: 8000 },
+    { id: 'premium', title: 'أكثر من 8,000 ج.م', emoji: '✨', min: 8000, max: Infinity },
+  ],
 };
 
 export function hasPriceTypes(categoryId) {
   return Boolean(PRICE_TYPES[categoryId]);
 }
 
+export function hasDeviceTypes(categoryId) {
+  return (CATEGORY_TYPES[categoryId] || []).length > 0;
+}
+
+// وضع السعر فقط: شرائح سعرية من غير أنواع جهاز (زي مجففات الشعر)
+export function isPriceOnlyCategory(categoryId) {
+  return Boolean(PRICE_TYPES[categoryId]) && !hasDeviceTypes(categoryId);
+}
+
+// شرائح سعرية إضافية جنب أنواع الجهاز (للأقسام واسعة الأسعار)
+export function dualPriceBuckets(categoryId) {
+  return PRICE_TYPES[categoryId] && hasDeviceTypes(categoryId) ? PRICE_TYPES[categoryId] : [];
+}
+
 export const OTHER_TYPE = { id: 'other', title: 'أنواع أخرى', emoji: '📦' };
 
 export function typesOf(categoryId) {
-  if (PRICE_TYPES[categoryId]) return PRICE_TYPES[categoryId];
+  if (isPriceOnlyCategory(categoryId)) return PRICE_TYPES[categoryId];
   // الأقسام المتداخلة ليها كروتها الرئيسية بس؛ مفيش «أنواع أخرى» بعد التقسيم الجديد.
   if (hasNestedTypes(categoryId)) return CATEGORY_TYPES[categoryId] || [];
   return [...(CATEGORY_TYPES[categoryId] || []), OTHER_TYPE];
@@ -893,7 +968,7 @@ export function typeOf(category, offer) {
     return topTypeIds(category.id, offer)[0] || CATEGORY_TYPES[category.id][0].id;
   }
   const priceTypes = PRICE_TYPES[category?.id];
-  if (priceTypes) {
+  if (priceTypes && isPriceOnlyCategory(category?.id)) {
     const price = Number(offer?.price);
     return priceTypes.find((t) => price >= t.min && price < t.max)?.id || priceTypes[priceTypes.length - 1].id;
   }

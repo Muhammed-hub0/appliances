@@ -18,6 +18,8 @@ import {
   typesOf,
   typeOf,
   hasPriceTypes,
+  isPriceOnlyCategory,
+  dualPriceBuckets,
   hasNestedTypes,
   topTypeIds,
   subTypesFor,
@@ -672,6 +674,13 @@ export function renderCategoryHub(category, offers, meta, group = null, byType =
     counts[t] = (counts[t] || 0) + 1;
   }
   const babylissRows = category.id === 'hair-dryers' ? rows.filter(isBabyliss) : [];
+  // شرائح سعرية إضافية جنب كروت الأنواع (للأقسام واسعة الأسعار) — صفحاتها t/price-<id>.html
+  const priceCards = dualPriceBuckets(category.id).map((b) => {
+    const bRows = rows.filter((o) => Number(o.price) >= b.min && Number(o.price) < b.max);
+    return bRows.length
+      ? renderTypeCard(b, bRows.length, `t/price-${b.id}.html`, TYPE_COVERS[`${category.id}/price-${b.id}`] || pickTypeImage(bRows))
+      : '';
+  }).filter(Boolean);
   const cards = [
     renderTypeCard({ emoji: category.emoji, title: `كل ${category.title}` }, rows.length, 'all.html', cover || pickTypeImage(rows)),
     ...typesOf(category.id)
@@ -680,6 +689,7 @@ export function renderCategoryHub(category, offers, meta, group = null, byType =
     ...(babylissRows.length
       ? [renderTypeCard(BABYLISS_TYPE, babylissRows.length, 't/babyliss.html', TYPE_COVERS[`${category.id}/${BABYLISS_TYPE.id}`] || pickTypeImage(babylissRows))]
       : []),
+    ...priceCards,
   ].join('\n');
 
   return `<!doctype html>
@@ -698,7 +708,7 @@ ${siteHeader('../../')}
 <main class="wrap">
 <div class="breadcrumb"><a href="../../index.html">كل الأجهزة</a> ← ${group && group.ids.length > 1 ? `<a href="${groupPageHref(group, '../../')}">${esc(group.title)}</a> ← ` : ''}${esc(category.title)}</div>
 <h1>${category.emoji} ${esc(category.title)}</h1>
-<p class="lead">${rows.length} منتج متوفر — ${hasPriceTypes(category.id) ? 'اختر الفئة السعرية' : 'اختر النوع'} عشان تشوف مقارنة الأسعار الكاملة.</p>
+<p class="lead">${rows.length} منتج متوفر — ${isPriceOnlyCategory(category.id) ? 'اختر الفئة السعرية' : 'اختر النوع'} عشان تشوف مقارنة الأسعار الكاملة.</p>
 <div class="grid">
 ${cards}
 </div>
@@ -915,6 +925,20 @@ export async function writePublic(allData, meta = {}) {
             pageTitle: `${BABYLISS_TYPE.title} | ${category.title}`,
           }), 'utf8');
         }
+      }
+      // صفحات الشرائح السعرية الإضافية (جنب صفحات الأنواع) للأقسام واسعة الأسعار
+      for (const b of dualPriceBuckets(category.id)) {
+        const bRows = rows.filter((o) => Number(o.price) >= b.min && Number(o.price) < b.max);
+        if (!bRows.length) continue;
+        counts[`price-${b.id}`] = bRows.length;
+        await writeFile(join(dir, 't', `price-${b.id}.html`), renderListPage(category, bRows, meta, group, {
+          assetBase: '../../../',
+          detailPrefix: '../p/',
+          categoryHref: '../index.html',
+          tail: b.title,
+          heading: `${b.emoji} ${esc(b.title)}`,
+          pageTitle: `${b.title} | ${category.title}`,
+        }), 'utf8');
       }
     }
     await writeFile(join(dir, `all-${category.id}.csv`), renderCsv(offers, category), 'utf8');
