@@ -217,7 +217,7 @@ export const CATEGORIES = [
       'ماكينة حلاقة', 'حلاقة كهربائية', 'ماكينة حلاقة نسائية', 'إزالة شعر',
     ],
     include: /shaver|razor|trimmer|epilat|grooming|bikini|حلاق|ماكينة\s*حلاقة|تشذيب|إزالة\s*شعر/i,
-    exclude: /blade\s*refill|replacement\s*head|شفرات\s*بديلة|pet\s*groom|\bdog\b|\bcat\b|كلاب|قطط/i,
+    exclude: /blade\s*refill|replacement\s*head|شفرات\s*بديلة|pet\s*groom|\bdog\b|\bcat\b|كلاب|قطط|spring\s+epilator|manual\s+(?:portable\s+)?epilator|threading\s+hair\s+removal/i,
     specs: [
       e('gender', 'الفئة', [[/women|ladies|female|نسائ|بنات|bikini|epilat|إزالة/i, 'نسائي'], [/men|male|رجال|رجالي|beard|moustache|ذقن|شارب/i, 'رجالي']]),
       e('blades', 'عدد الشفرات', [[/\b5\s*blade|5\s*شفرة/i, '5 شفرات'], [/\b4\s*blade|4\s*شفرة/i, '4 شفرات'], [/\b3\s*blade|3\s*شفرة/i, '3 شفرات'], [/\b2\s*blade|2\s*شفرة/i, '2 شفرة']]),
@@ -393,7 +393,7 @@ export const CATEGORIES = [
     id: 'hoods', title: 'الشفاطات', short: 'شفاط', emoji: '💨',
     queries: ['extractor fan', 'ventilation fan', 'bathroom fan', 'cooker hood', 'شفاط', 'شفاط حمام'],
     include: /\b(?:extractor|ventilat(?:ing|ion)?|exhaust|bathroom|toilet)\s+fan\b|\b(?:cooker|kitchen|range)\s*hood\b|شفاط|مروحة\s*(?:تهوية|شفاط)/i,
-    exclude: /cover|غلاف|filter|فلتر|bulb|لمبة|accessory|replacement|منظف|cleaner|hobby\s+chimney|exhaust\s+fan\s+spray|مفتاح\s+شفاط/i,
+    exclude: /cover|غلاف|filter|فلتر|bulb|لمبة|accessory|replacement|منظف|cleaner|hobby\s+chimney|chimney\s+hobby|exhaust\s+fan\s+spray|مفتاح\s+شفاط/i,
     specs: [
       n('size', 'المقاس (سم)', /(\d{1,3})\s*(?:cm\b|سم)/i, 8, 90, ''),
       e('type', 'النوع', [[/wall|حائط|جدار/i, 'حائط'], [/ceiling|سقف/i, 'سقف'], [/ventilat|bathroom|toilet|حمام|تهوية/i, 'تهوية / حمام'], [/hood|شفاط|مطبخ/i, 'مطبخ']]),
@@ -993,6 +993,10 @@ const NON_AC_ROOM_COOLER_RE = new RegExp([
   '\\bmini\\s+cooler\\s+fan\\b',
   '\\bair\\s+condition(?:er|ing)\\s+fan\\b',
   '\\bportable\\s+air\\s+condition(?:er|ing)\\s+fan\\b',
+  '\\barctic\\s+air\\b',
+  'personal\\s+space\\s+cooler',
+  'usb\\s+(?:table|mini|portable)\\s+air\\s*conditioner',
+  'desert\\s+air\\s+cooler',
   '\\bmini\\s+air\\s+condition(?:er|ing)\\s+fan\\b',
   '\\bpersonal\\s+(?:air\\s+)?condition(?:er|ing)\\s+fan\\b',
   '\\bpersonal\\s+(?:air\\s+)?cooler\\b',
