@@ -240,7 +240,7 @@ export const CATEGORIES = [
     id: 'dishwashers', title: 'غسالات الأطباق', short: 'غسالة أطباق', emoji: '🍽️',
     queries: ['dishwasher', 'غسالة أطباق', 'غسالة اطباق'],
     include: /dish\s?washer|غسالة\s*(?:أطباق|اطباق)/i,
-    exclude: /washing\s*machine|غسالة\s*ملابس|tablet|capsule|powder|\bgel\b|salt|rinse\s*aid|detergent|منظف/i,
+    exclude: /washing\s*machine|غسالة\s*ملابس|tablets?|\btabs\b|capsules?|powder|\bgel\b|salt|rinse|shine|detergent|cleaner|deodorizer|منظف|أقراص|اقراص|كبسولات|(^|\s)ملح(\s|$)|ملمع/i,
     specs: [
       n('places', 'عدد الأماكن', /(\d{1,2})\s*(?:place|setting|مكان)/i, 4, 16, ''),
       e('type', 'النوع', [[/built\s*in|مدمج/i, 'مدمج'], [/countertop|سطح الطاولة/i, 'سطح الطاولة'], [/freestanding|قائم/i, 'قائم']]),
