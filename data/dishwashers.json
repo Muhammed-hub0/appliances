@@ -196,7 +196,7 @@
   {
     "asin": "B0H9Z7KBXD",
     "brand": "فريش",
-    "name": "فريش أطباق 13مكان",
+    "name": "أطباق 13مكان",
     "specs": {
       "places": "13"
     },
@@ -519,7 +519,7 @@
   {
     "asin": "B09YZ3XDB3",
     "brand": "فريش",
-    "name": "فريش أطباق",
+    "name": "أطباق",
     "specs": {},
     "model": "A15",
     "title": "Fresh Dishwasher -A15 60 cm- 12 Persons Silver, A15-60-SR",
@@ -1190,7 +1190,7 @@
   {
     "asin": "B07NKR4PWT",
     "brand": "بوش",
-    "name": "بوش أطباق",
+    "name": "SMI50D05TR أطباق",
     "specs": {},
     "model": "SMI50D05TR",
     "title": "SMI50D05TR serie | 4, dishwasher, 60 cm, stainless steel - semi built - in,",
@@ -1213,7 +1213,7 @@
   {
     "asin": "B0GXWSJXS4",
     "brand": "Levon",
-    "name": "Levon أطباق 13مكان",
+    "name": "LEVON أطباق 13مكان",
     "specs": {
       "places": "13"
     },
@@ -1297,7 +1297,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "detergent-not-appliance",
+    "blocked": true
   },
   {
     "asin": "B0GHJY27NV",
@@ -1326,7 +1327,7 @@
   {
     "asin": "B0GXX1Q26J",
     "brand": "Levon",
-    "name": "Levon أطباق",
+    "name": "LEVON أطباق",
     "specs": {},
     "model": "DI14",
     "title": "LEVON LV-DWED2RC-DI14 Dishwasher 14 Person | Stainless | With 3 Stage Timer | Child Safety Lock | Digital HYPER WASH | With 6 Programs All Inclusive",
@@ -1371,7 +1372,7 @@
   {
     "asin": "B0836G6CHP",
     "brand": "غير محدد",
-    "name": "Otto Koning أطباق",
+    "name": "Otto أطباق",
     "specs": {},
     "model": "",
     "title": "Otto Koning Frankfurt, 32-Piece Stainless Steel Cutlery Set, Highly Polished, Cutlery for 8 People, Classic and Simple Design",
@@ -1525,7 +1526,7 @@
   {
     "asin": "B0HQ6PXCLP",
     "brand": "Xper",
-    "name": "Xper أطباق 15مكان",
+    "name": "XPER أطباق 15مكان",
     "specs": {
       "places": "15",
       "type": "قائم"
@@ -1611,8 +1612,9 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered",
-    "lastSeenOut": "2026-11-28"
+    "reason": "detergent-not-appliance",
+    "lastSeenOut": "2026-11-28",
+    "blocked": true
   },
   {
     "asin": "B0CFQV8J9Y",
@@ -1699,14 +1701,15 @@
     "price": 564.64,
     "img": "https://m.media-amazon.com/images/I/31e0T38cGeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0176MBQIO?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "lastSeenOut": "2026-12-06"
+    "reason": "detergent-not-appliance",
+    "lastSeenOut": "2026-12-06",
+    "blocked": true
   },
   {
     "asin": "B0DJPLPKST",
@@ -1772,7 +1775,7 @@
   {
     "asin": "B0H6QZMPJZ",
     "brand": "THE PACK",
-    "name": "THE PACK أطباق",
+    "name": "THE أطباق",
     "specs": {},
     "model": "",
     "title": "THE PACK Clear Meal Prep Containers with Clear Lids, 750 ml, Microwave Safe, Freezer Safe & Dishwasher Safe, Leak-Resistant Reusable Food Storage Containers for Meal Prep (15)",
@@ -1814,7 +1817,7 @@
   {
     "asin": "B091J69FQC",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop أطباق",
+    "name": "أطباق",
     "specs": {},
     "model": "",
     "title": "Generic Collapsible Dish Rack Drainer with Cutlery Holder BPA Free Dishwasher Safe Easy Storage Space Saving for Home Kitchen Grey",
@@ -1875,7 +1878,7 @@
   {
     "asin": "B0GTWDSY36",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Dishwasher أطباق",
     "specs": {},
     "model": "LARGE",
     "title": "Dishwasher - Wooden rack with 7 drying cabinets for plates, cups, lids and panels, portable design for efficient kitchen organization and exquisite decor (Large)",
@@ -1915,7 +1918,7 @@
   {
     "asin": "B0HS49TTG8",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Meercato أطباق",
     "specs": {},
     "model": "",
     "title": "Meercato 16-Piece White Arcopal Dinnerware Set for 4 Persons, Swirl Fluted Arcopal Glass Plates & Bowls Service Set (Dinner, Deep, Dessert Plates & Soup Bowls) - Microwave & Dishwasher Safe",
@@ -1936,7 +1939,7 @@
   {
     "asin": "B0DFTL1RZH",
     "brand": "Plan A",
-    "name": "Plan A أطباق",
+    "name": "Plan أطباق",
     "specs": {},
     "model": "",
     "title": "Plan A Multifunctional Cleaning Sponge, Flexible in Warm Water, Strong in Cold Water, Deep Cleaning, Dishwasher Safe, Stain and Odor Resistant Kitchen Sponge (2, Yellow)",
@@ -1957,7 +1960,7 @@
   {
     "asin": "B0F3V4ZL6D",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Mini أطباق",
     "specs": {},
     "model": "CHP61",
     "title": "Mini Chopper Easy Chop Quad Blade Chopper with 2 Bowls, Dual Speed, Mayonnaise Attachment, Ice Crushing, 500W Motor, Dishwasher Safe, Anti-Slip Base – International Warranty – CHP61.200WH",
@@ -1977,7 +1980,7 @@
   {
     "asin": "B0HKNP8X3D",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Imported أطباق",
     "specs": {},
     "model": "CURVED",
     "title": "Imported Porcelain Bowl & Plate Set, 5-Piece – 4 Bowls with Large Plate, Heat Resistant, Microwave & Dishwasher Safe, Colorful Design (Curved)",
@@ -2019,7 +2022,7 @@
   {
     "asin": "B0HNXVGDM9",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Ceramic أطباق",
     "specs": {},
     "model": "",
     "title": "Ceramic Deep Bowl Set of 4, 800ml, 6 inch, Soup Bowls, Cereal Bowls, Pasta Bowls, Salad Bowls, Noodles, Rice Bowls, White Bowls, Brown Edge, Microwave, Dishwasher & Oven Safe (4)",
@@ -2039,7 +2042,7 @@
   {
     "asin": "B0HBNXPSWX",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Plastic أطباق",
     "specs": {},
     "model": "",
     "title": "Plastic Lunch Box with 5 Compartments, BPA-Free, 1 Litre | Flower Internal Dividers, Microwave Safe, Dishwasher Safe, 6x13x6 cm,",
@@ -2059,7 +2062,7 @@
   {
     "asin": "B0CMXLZZCJ",
     "brand": "Terra Home",
-    "name": "Terra Home أطباق",
+    "name": "Terra أطباق",
     "specs": {},
     "model": "",
     "title": "Terra Home - 12 piece cappuccino cup set - White, 200 ml, porcelain, glossy, thick-walled, dishwasher safe, Italian design - Set of 6 coffee cups with saucers",
@@ -2079,7 +2082,7 @@
   {
     "asin": "B081JQWZ7J",
     "brand": "Prep Naturals",
-    "name": "Prep Naturals أطباق",
+    "name": "Prep أطباق",
     "specs": {},
     "model": "MULTI-COMPARTMENT",
     "title": "Prep Naturals 5 Pack 36 Oz Glass Meal Containers - Dishwasher Microwave Freezer Oven Safe - Glass Storage Containers with Lids (Multi-Compartment)",
@@ -2099,7 +2102,7 @@
   {
     "asin": "B0F1YQCJP1",
     "brand": "غير محدد",
-    "name": "أطباق",
+    "name": "Silicone أطباق",
     "specs": {},
     "model": "",
     "title": "Silicone Tongs with Metal Dishwasher Safe.Sturdy Construction,Non Scratch Grip Heads,Long Handle,Odor, Stain, Heat Resistant - SE",
