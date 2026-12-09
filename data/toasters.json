@@ -646,7 +646,7 @@
   {
     "asin": "B0HKGTVZYD",
     "brand": "جاماكي",
-    "name": "محمصة 2شرائح 760وات",
+    "name": "JAMAKY محمصة 2شرائح 760وات",
     "specs": {
       "slots": "2",
       "watt": "760"
@@ -671,7 +671,7 @@
   {
     "asin": "B07Q5QJPPH",
     "brand": "Profi Cook",
-    "name": "Profi Cook محمصة 2شرائح",
+    "name": "ProfiCook محمصة 2شرائح 850وات",
     "specs": {
       "slots": "2",
       "watt": "850"
@@ -694,7 +694,7 @@
   {
     "asin": "B0GYTVW2JB",
     "brand": "جاماكي",
-    "name": "محمصة 700وات",
+    "name": "JMK2701 محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -719,7 +719,7 @@
   {
     "asin": "B08Y8VNDVZ",
     "brand": "SONAI",
-    "name": "SONAI محمصة 730وات",
+    "name": "Sonai محمصة 730وات",
     "specs": {
       "watt": "730"
     },
@@ -741,7 +741,7 @@
   {
     "asin": "B09KVLCB8C",
     "brand": "SONAI",
-    "name": "SONAI محمصة 870وات",
+    "name": "Sonai محمصة 870وات",
     "specs": {
       "watt": "870"
     },
@@ -785,7 +785,7 @@
   {
     "asin": "B09LMQMC3W",
     "brand": "SONAI",
-    "name": "SONAI محمصة 1400وات",
+    "name": "Sonai محمصة 1400وات",
     "specs": {
       "watt": "1400"
     },
@@ -809,7 +809,7 @@
   {
     "asin": "B0FHGHYDZH",
     "brand": "غير محدد",
-    "name": "محمصة 700وات",
+    "name": "Sookani محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -1319,7 +1319,7 @@
   {
     "asin": "B0BR9W7XBB",
     "brand": "KARACA",
-    "name": "KARACA محمصة 4شرائح 1800وات",
+    "name": "Karaca محمصة 4شرائح 1800وات",
     "specs": {
       "slots": "4",
       "watt": "1800"
@@ -1391,7 +1391,7 @@
   {
     "asin": "B0GVPPKJ7R",
     "brand": "غير محدد",
-    "name": "محمصة 2شرائح 800وات",
+    "name": "Toaster محمصة 2شرائح 800وات",
     "specs": {
       "slots": "2",
       "watt": "800"
@@ -1483,7 +1483,7 @@
   {
     "asin": "B0BDMF7NWM",
     "brand": "Heinrichs",
-    "name": "Heinrichs محمصة 900وات",
+    "name": "American محمصة 900وات",
     "specs": {
       "watt": "900"
     },
@@ -1505,7 +1505,7 @@
   {
     "asin": "B0HFMF15CT",
     "brand": "غير محدد",
-    "name": "محمصة 2شرائح",
+    "name": "Danny محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1551,7 +1551,7 @@
   {
     "asin": "B0BR9XKL54",
     "brand": "KARACA",
-    "name": "KARACA محمصة 1800وات",
+    "name": "Karaca محمصة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -1595,7 +1595,7 @@
   {
     "asin": "B0HP8C8GNK",
     "brand": "Rowlett",
-    "name": "محمصة 6شرائح",
+    "name": "Rowlett محمصة 6شرائح",
     "specs": {
       "slots": "6"
     },
@@ -1641,7 +1641,7 @@
   {
     "asin": "B097LLCHHM",
     "brand": "SONAI",
-    "name": "SONAI محمصة 2شرائح",
+    "name": "Sonai محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1663,7 +1663,7 @@
   {
     "asin": "B010TSW0PA",
     "brand": "Smeg",
-    "name": "Smeg محمصة 2شرائح",
+    "name": "SMEG محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1818,7 +1818,7 @@
   {
     "asin": "B0D7YSDQFS",
     "brand": "Hazel Quinn",
-    "name": "Hazel Quinn محمصة 815وات",
+    "name": "Hazel محمصة 815وات",
     "specs": {
       "watt": "815"
     },
@@ -1895,13 +1895,14 @@
     "price": 5100,
     "img": "https://m.media-amazon.com/images/I/41a8hCei5OL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HKSVW3L6?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "human-review-2026-12-09",
+    "blocked": true
   },
   {
     "asin": "B00ZVCJ1YS",
@@ -1986,7 +1987,7 @@
   {
     "asin": "B07V3NFH2F",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "SMEG محمصة",
     "specs": {},
     "model": "TSF01GOEU",
     "title": "SMEG Tsf01goeu Toaster 2x2",
@@ -2046,7 +2047,7 @@
   {
     "asin": "B07V5QDV6W",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "SMEG محمصة",
     "specs": {},
     "model": "TSF01RGEU",
     "title": "SMEG Tsf01rgeu Toaster",
@@ -2106,7 +2107,7 @@
   {
     "asin": "B0HP44D16Q",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Saga Green | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2126,7 +2127,7 @@
   {
     "asin": "B0HP3J7Z9R",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Baby Blue | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2146,7 +2147,7 @@
   {
     "asin": "B0HP44LXVD",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Red | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2166,7 +2167,7 @@
   {
     "asin": "B0BMG2TDBD",
     "brand": "Profi Cook",
-    "name": "Profi Cook محمصة 2شرائح",
+    "name": "ProfiCook محمصة 2شرائح 850وات",
     "specs": {
       "slots": "2",
       "watt": "850"
@@ -2214,7 +2215,7 @@
   {
     "asin": "B09KVHQF45",
     "brand": "SONAI",
-    "name": "SONAI محمصة 870وات",
+    "name": "Sonai محمصة 870وات",
     "specs": {
       "watt": "870"
     },
@@ -2236,7 +2237,7 @@
   {
     "asin": "B0GV4LFTB1",
     "brand": "Next store",
-    "name": "Next store محمصة",
+    "name": "Next محمصة",
     "specs": {},
     "model": "",
     "title": "Next store Electric Grill Maker with Non-Stick Coating - Quick Panini Sandwich Maker, Modern Home Toaster and Professional Grill Plates",
@@ -2279,7 +2280,7 @@
   {
     "asin": "B0H18QWV4X",
     "brand": "Homagator",
-    "name": "Homagator محمصة 4شرائح 1200وات",
+    "name": "WINNING محمصة 4شرائح 1200وات",
     "specs": {
       "slots": "4",
       "watt": "1200"
@@ -2368,7 +2369,7 @@
   {
     "asin": "B0FK5D29NF",
     "brand": "غير محدد",
-    "name": "محمصة",
+    "name": "Toaster محمصة",
     "specs": {},
     "model": "",
     "title": "Toaster Jig Glow in The Dark Fishing Hook with Tails for Imagination 90g/Hawk Size 0/3.Tan - Vietnamese",
@@ -2412,7 +2413,7 @@
   {
     "asin": "B0HP3T5WTV",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Black | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2432,7 +2433,7 @@
   {
     "asin": "B0HNV1GT23",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster pink | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2452,7 +2453,7 @@
   {
     "asin": "B0HP6DGLY3",
     "brand": "Smeg",
-    "name": "محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Summer Bundle Kettle, Toaster, Blender and Juicer _ Cream | Pastel Blue Finish, 4-Piece Set, Retro Style Design, Chrome Accents, Matching Collection",
@@ -2494,7 +2495,7 @@
   {
     "asin": "B0CP61R334",
     "brand": "Smeg",
-    "name": "Smeg محمصة 2شرائح",
+    "name": "محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -2536,7 +2537,7 @@
   {
     "asin": "B0GDN82RF5",
     "brand": "zain",
-    "name": "zain محمصة",
+    "name": "ZAIN محمصة",
     "specs": {},
     "model": "",
     "title": "ZAIN Arabic Toaster Spider Car, Kids Toy Vehicle",
@@ -2586,13 +2587,14 @@
     "price": 331.27,
     "img": "https://m.media-amazon.com/images/I/51posiV-4JL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HV99G2VP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "human-review-2026-12-09",
+    "blocked": true
   },
   {
     "asin": "B0GCBF7TX1",
