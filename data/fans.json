@@ -649,7 +649,7 @@
   {
     "asin": "B091FPR51T",
     "brand": "I Home",
-    "name": "I Home مروحة 18بوصة",
+    "name": "I مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -788,7 +788,7 @@
   {
     "asin": "B0CTMNNNFD",
     "brand": "Levoit",
-    "name": "Levoit مروحة أرضية",
+    "name": "LEVOIT مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -833,7 +833,7 @@
   {
     "asin": "B07MWXQGCD",
     "brand": "SONAI",
-    "name": "SONAI مروحة 12بوصة",
+    "name": "Sonai مروحة 12بوصة",
     "specs": {
       "size": "12"
     },
@@ -857,7 +857,7 @@
     "brand": "coldSky",
     "name": "coldSky مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "coldSky Portable Handheld Fan, 4000mAh Battery Operated 3 in 1 Multifunction Personal Travel Fans with Digital Display, 90° Foldable Desk Fan with Base, 5 Speed Lash Fan for Makeup/Commute/Office",
@@ -872,12 +872,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0HCWFPLRC",
     "brand": "فكرة",
-    "name": "فكرة مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -903,7 +904,7 @@
     "brand": "PlayHot",
     "name": "PlayHot مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BLACK",
     "title": "PlayHot Portable Handheld Turbo Fan, 5 Gear Wind, USB-C Rechargeable Fan, Up to 12 Working Hours, 3 IN 1 Hand Fans with Air Turbo Tech Cooling Fan for Outdoor Activities, Travel, Beach (Black)",
@@ -918,14 +919,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0GSHBJXY1",
     "brand": "NILMBOT",
-    "name": "NILMBOT مروحة شخصية",
+    "name": "3-in-1 مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "3-in-1 Handheld Portable Neck & Desk Cooling Device, 5000mAh USB Rechargeable Fan with LED Digital Display, 5-Speed 6-Blade Personal Airflow System for Travel, Outdoor (Black, 5000, Milliamp Hours)",
@@ -940,7 +942,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0H2GQ6PMX",
@@ -971,7 +974,7 @@
     "brand": "JANREAY",
     "name": "JANREAY مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BLUE",
     "title": "JANREAY Mini Handheld Fan, USB Desk Fan, Small Personal Portable Table Fan 5 Speed with USB Rechargeable Battery Operated Cooling Folding Electric Fan for Travel Office Room Household (Blue)…",
@@ -986,14 +989,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0C172GZH8",
     "brand": "WARMFIT",
     "name": "WARMFIT مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "WARMFIT Handheld Fan, Portable 5000mAh USB Rechargeable Fans with 5 Speeds, Electric Powered Mini Fan with LED Display, Foldable Desk Desktop Fans for Outdoor Office Bedroom Travel Camping - Blue",
@@ -1008,12 +1012,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0D9VX1TFW",
     "brand": "Skyline",
-    "name": "Skyline مروحة أرضية",
+    "name": "SkyLine مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -1151,7 +1156,7 @@
     "brand": "Dylect",
     "name": "Dylect مروحة شخصية",
     "specs": {
-      "type": "أرضية"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Dylect® Briza Storm Rechargeable Fan | 4000mAh Battery | TruSilent BLDC Motor | 6-Speed | 11h Runtime | Touch Panel LED Display | Type-C | Mount/Stand | Turbo Airflow | Portable Fan | Orchid Bloom",
@@ -1166,7 +1171,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B09B912DVM",
@@ -1235,7 +1241,7 @@
   {
     "asin": "B07MWJD52X",
     "brand": "SONAI",
-    "name": "SONAI مروحة",
+    "name": "Sonai مروحة",
     "specs": {},
     "model": "",
     "title": "Sonai Box Fan 14, 3 speed settings, 120 min timer ,70 Watt-MAR-3014",
@@ -1277,7 +1283,7 @@
   {
     "asin": "B0B2B26RMR",
     "brand": "Prifix",
-    "name": "Prifix مروحة",
+    "name": "PRIFIX مروحة",
     "specs": {
       "type": "سقف"
     },
@@ -1640,7 +1646,7 @@
     "brand": "Aucoofany",
     "name": "Aucoofany مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Aucoofany Portable Fan, 12 Hours, 3200mAh Mini Portable Fan with LED Display, 90° Foldable, 5 Speed Wind, Portable, Neck/Desk, 3 in 1 Hand Fans",
@@ -1655,12 +1661,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0F3J5W7BH",
     "brand": "Cosell",
-    "name": "Cosell مروحة طاولة",
+    "name": "FAN-X05 مروحة طاولة",
     "specs": {
       "type": "شخصية"
     },
@@ -1683,9 +1690,9 @@
   {
     "asin": "B0H6N4KJNR",
     "brand": "Rackmount",
-    "name": "Rackmount مروحة شخصية",
+    "name": "Rack مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Rack 20W Clip-On Electric Desk Fan 11.5 × 22 × 30 cm – 2-Speed Silent Portable Fan with 90° Adjustable Head for Home, Office & Kitchen Use - White",
@@ -1700,14 +1707,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B09YCQTTTG",
     "brand": "JISULIFE",
     "name": "JISULIFE مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BROWN",
     "title": "JISULIFE Portable Handheld Turbo Pocket Fan Rechargeable 4000mAh 5-Speed | Up to 16H Runtime, Personal Battery Powered Fan for Travel/Outdoor/Vacation/Concerts, Birthday Gifts for Women (Brown)",
@@ -1722,14 +1730,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0BQYPJ43X",
     "brand": "COZII",
     "name": "COZII مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "COZII Mini Clip Fan, USB Rechargeable Desk Fan, 3 Speed, 720° Rotatable Portable Fan, Quiet Small Desk Fan for Office, Bedroom, Stroller",
@@ -1744,14 +1753,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B08B3PWN1L",
     "brand": "TRILINK",
-    "name": "TRILINK مروحة شخصية",
+    "name": "Bladeless مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "WHITE",
     "title": "Bladeless Neck Fan with 360° Airflow, Portable Hands-Free Small USB Fan - Rechargeable Battery Operated Personal Mini Cooling Fan, Perfect for Kids, Office, Travel, Sports, Household, Outdoor (White)",
@@ -1766,14 +1776,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0D25ZYFDS",
     "brand": "Orapink",
     "name": "Orapink مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Orapink Portable Fan with Mist, Personal Mini USB Fans Rechargeable, Misting Handheld Fans for Travel, Outdoor, Office",
@@ -1788,14 +1799,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0F4QXNW2H",
     "brand": "SISKEYCOOC",
     "name": "SISKEYCOOC مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "1-100",
     "title": "SISKEYCOOC Portable Handheld Fan, Adjustable Speed (1-100), Rechargeable Personal Fan with Ice Cooler and LED Display, Gifts for Travel/Camping/Outdoor (White)",
@@ -1810,14 +1822,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B093FW25Q4",
     "brand": "Shinebella",
-    "name": "Shinebella مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Portable Neck Fan with 3 Motors & 4000 mAh Battery - Hands-Free Wearable Cooling, USB Rechargeable, Battery Operated Personal Cooler ,3-Speed Quiet Bladeless Design for Travel/Office/Home/Work",
@@ -1832,14 +1845,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0H45J1C1K",
     "brand": "BCRTO",
     "name": "BCRTO مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "BCRTO Portable Fan, Battery Operated Fan with Base, 8 Hours, Digital Display, 5 Speeds, 90° Adjustable, Rechargeable Mini Fan for Indoor Outdoor",
@@ -1854,14 +1868,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0BWDD47CP",
     "brand": "Dreamy Cubby",
-    "name": "Dreamy Cubby مروحة شخصية",
+    "name": "Dreamy مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Dreamy Cubby Portable Fan, Mini Silent Neck Fan Hands Free 360° Adjustable, 3 Speeds for Indoor Outdoor Activities",
@@ -1876,12 +1891,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0GRVYNFK6",
     "brand": "PRIME TECH",
-    "name": "PRIME TECH مروحة 30بوصة",
+    "name": "Prime مروحة 30بوصة",
     "specs": {
       "size": "30",
       "type": "أرضية"
@@ -1905,7 +1921,7 @@
   {
     "asin": "B08YY2WF91",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki مروحة 16بوصة",
+    "name": "Touch مروحة 16بوصة",
     "specs": {
       "size": "16"
     },
@@ -1927,9 +1943,9 @@
   {
     "asin": "B0CX5KMHN6",
     "brand": "SYMOLO",
-    "name": "SYMOLO مروحة شخصية",
+    "name": "Handheld مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Handheld Fan,5 Speeds USB Rechargeable Portable Neck Fan,Small Pocket Desk Fan Foldable,Phone holder,Max 10 Hrs Personal Cooling Fan for Indoor,Outdoor,Office, School,Makeup Eyelash Fans (Dark blue)",
@@ -1944,7 +1960,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0HK2QYGLR",
@@ -1973,7 +1990,7 @@
     "brand": "JISULIFE",
     "name": "JISULIFE مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "JISULIFE Handheld Fan Pro1S - Next-Gen Airflow: Up to 40H Runtime | Metal Body-Enduring Quality, 1-100 Speed Scroll Wheel, 5000mAh-Portable Fan for Travel, Gifts for Women Men(Starry Grey)",
@@ -1988,12 +2005,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B096R1NN51",
     "brand": "Natural Sky",
-    "name": "Natural Sky مروحة أرضية",
+    "name": "Natural مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -2017,7 +2035,7 @@
     "brand": "LYMYBETY",
     "name": "LYMYBETY مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "PINK",
     "title": "LYMYBETY Portable Handheld Fan, 4000mAh Mini USB Rechargeable Fan with Digital Display, Small Personal Pocket Fans with 5 Speeds, Hand Held Fans with Lanyard and Base for Home Travel (Pink)",
@@ -2032,12 +2050,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B08PDDSDHY",
     "brand": "DREO",
-    "name": "DREO مروحة برج",
+    "name": "Dreo مروحة برج",
     "specs": {
       "type": "برج"
     },
@@ -2061,7 +2080,7 @@
     "brand": "ALLTOP",
     "name": "ALLTOP مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "ALLTOP Bladeless Necklace Fan,Hands Free Bladeless Hanging Sport Fan Portable Neck Fan,Mini Neck-Hanging Double Fan Lazy Neckband Fan For Indoor Outdoor Home Sports Travel (Dark Green)",
@@ -2076,12 +2095,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CWL3QZ8H",
     "brand": "S SUNSBELL",
-    "name": "S SUNSBELL مروحة طاولة",
+    "name": "S مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -2127,7 +2147,7 @@
     "brand": "EXFOIL",
     "name": "EXFOIL مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "GREEN",
     "title": "EXFOIL USB Desk Fan with light, Portable Quiet 3 Speeds Wind Desktop Personal Fan, Adjustment Mini Fan Table Fan with usb charging for Better Cooling, Home Office Car Indoor Outdoor (green)",
@@ -2142,7 +2162,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B09TFJNFF3",
@@ -2197,7 +2218,7 @@
     "brand": "TECHZONE",
     "name": "TECHZONE مروحة شخصية",
     "specs": {
-      "type": "أرضية"
+      "type": "شخصية"
     },
     "model": "BLUE",
     "title": "TECHZONE Portable USB Handheld Fan – Rechargeable Mini Personal Fan with Base Stand, 4-Speed Quiet Cooling – Perfect for Travel, Home, Office, or Outdoor Use (Blue)",
@@ -2212,14 +2233,15 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CSD89D3C",
     "brand": "GOCKERA",
     "name": "GOCKERA مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "MULTICOLOR",
     "title": "GOCKERA Portable Fan, 4200mAh Battery Operated Fan, 5 Speeds&Digital Display, Makeup Fans for Women with Base, 180°Foldable 3in1 Handheld/Neck/Desk Fan for Outdoor Indoor,Ultra Quiet (Multicolor)",
@@ -2235,12 +2257,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "type": "personal"
   },
   {
     "asin": "B0GRW2TVC6",
     "brand": "PRIME TECH",
-    "name": "PRIME TECH مروحة 26بوصة",
+    "name": "Prime مروحة 26بوصة",
     "specs": {
       "size": "26",
       "type": "أرضية"
@@ -2266,7 +2289,7 @@
     "brand": "BOMIDI",
     "name": "BOMIDI مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "BOMIDI Portable Desk Fan with Smart LED Display, 100 Speed Levels Table Fan with 4000mAh Battery, Adjustable Angle, Quiet Operation For Bedroom Home Office Desktop Travel",
@@ -2281,7 +2304,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CSYB8CL9",
@@ -2356,7 +2380,7 @@
   {
     "asin": "B0HP2B3H85",
     "brand": "غير محدد",
-    "name": "مروحة 9بوصة شخصية",
+    "name": "Shopista مروحة 9بوصة شخصية",
     "specs": {
       "size": "9",
       "type": "شخصية"
@@ -2403,7 +2427,7 @@
   {
     "asin": "B0D98Y7QTH",
     "brand": "ULTRA",
-    "name": "ULTRA مروحة سقف",
+    "name": "Ultra مروحة سقف",
     "specs": {
       "type": "سقف"
     },
@@ -2470,7 +2494,7 @@
   {
     "asin": "B098TYY4V3",
     "brand": "Ataucjin",
-    "name": "Ataucjin مروحة",
+    "name": "ATA مروحة",
     "specs": {},
     "model": "",
     "title": "ATA Electric Pedestal Fan (SF, Multicolor)",
@@ -2490,7 +2514,7 @@
   {
     "asin": "B0D6Y93DNF",
     "brand": "TYMDXKJ",
-    "name": "TYMDXKJ مروحة",
+    "name": "High-Wind مروحة",
     "specs": {
       "type": "طاولة"
     },
@@ -2535,7 +2559,7 @@
   {
     "asin": "B0BC66PZ8Q",
     "brand": "H-Home",
-    "name": "H-Home مروحة",
+    "name": "Large مروحة",
     "specs": {},
     "model": "",
     "title": "Large Clamp Desk Fan Desk Spoil",
@@ -2618,7 +2642,7 @@
   {
     "asin": "B0HKTJDRV9",
     "brand": "JoJo Store",
-    "name": "JoJo Store مروحة",
+    "name": "H10 مروحة",
     "specs": {},
     "model": "H10",
     "title": "H10 Dual Fan Mobile Controller & Charging Grip Cool & Charge Simultaneously! Features Vibration Shooting Feedback, 2-Speed Fan Button & Green LED. Ultimate Gamepad for iOS/Android Phones4.7-6.0",
@@ -2660,7 +2684,7 @@
   {
     "asin": "B0CWQG2SQ8",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Niqab مروحة",
     "specs": {},
     "model": "",
     "title": "Niqab 3 Layers (Navy, Fan with Net)",
@@ -2680,7 +2704,7 @@
   {
     "asin": "B09J7HBWKQ",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Handmade مروحة",
     "specs": {},
     "model": "",
     "title": "Handmade Feather Fan Folding Fan White",
@@ -2723,7 +2747,7 @@
   {
     "asin": "B0D3YV4T35",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Made Wood Fan Number of Ports 4 Multi Color",
@@ -2803,7 +2827,7 @@
   {
     "asin": "B0HD7GXBMS",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop مروحة",
+    "name": "Feather مروحة",
     "specs": {},
     "model": "",
     "title": "​Feather Folding Hand Fan for Weddings & Parties – Luxury White Artificial Feather Fan",
@@ -2823,7 +2847,7 @@
   {
     "asin": "B0CWYL6Y7X",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Niqab مروحة",
     "specs": {},
     "model": "",
     "title": "Niqab 3 Layers (Battangani, Fan with Vaseline)",
@@ -2911,7 +2935,7 @@
   {
     "asin": "B0GSJM1XRQ",
     "brand": "NILMBOT",
-    "name": "NILMBOT مروحة شخصية",
+    "name": "3-in-1 مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -3000,7 +3024,7 @@
   {
     "asin": "B0GRW8X9T9",
     "brand": "PRIME TECH",
-    "name": "PRIME TECH مروحة 30بوصة",
+    "name": "Prime مروحة 30بوصة",
     "specs": {
       "size": "30"
     },
@@ -3024,7 +3048,7 @@
     "brand": "Deyaah",
     "name": "Deyaah مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "WHITE",
     "title": "Deyaah Portable Neck Fan, 3000mAh Neck Fan 360° Bladeless Cooling Personal Fan Rechargeable Hand-free Fan with 5 Speeds for Travel, Outdoor, Home, Office, School, Camping (White)",
@@ -3039,14 +3063,15 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B07R47RK6J",
     "brand": "Simpeak",
     "name": "Simpeak مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Simpeak Portable Neck Fan, 2000mAh Battery Rechargeable USB Fan, 3 Speed Setting 360° Adjustable Mini Neck Fan, Personal Cooling Fan for Sports Office Travel",
@@ -3061,14 +3086,15 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CXXSFYP5",
     "brand": "Osuke",
     "name": "Osuke مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Osuke USB Desk Fan, 3 Speeds Portable Fan with 7 Colors Gradual Changing, 20db Low Noise and 180° Rotation Adjustable, Rechargeable Small Fan for Home Office Computer Desk",
@@ -3083,7 +3109,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B092M6QP4P",
@@ -3112,7 +3139,7 @@
   {
     "asin": "B0H4CZ9HHR",
     "brand": "Ataucjin",
-    "name": "Ataucjin مروحة 26بوصة أرضية",
+    "name": "ATA مروحة 26بوصة أرضية",
     "specs": {
       "size": "26",
       "type": "أرضية"
@@ -3137,7 +3164,7 @@
     "brand": "CUIFULI",
     "name": "CUIFULI مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "CUIFULI Portable Neck Fan, Rechargeable 3000mAh Bladeless Neck Fan, USB-Powered Hands-Free 360 degrees Airflow Personal Fan for Outdoor Indoor, 3 Speeds Adjustment Cooling",
@@ -3152,7 +3179,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0D9TRH217",
@@ -3205,7 +3233,7 @@
     "brand": "MOREKA",
     "name": "MOREKA مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "MOREKA Portable Desk Fan with Night Light, 3 Speed Mini Fan with Spray, Silent USB Rechargeable Fan, for Bedroom Office and School, Going Out",
@@ -3220,14 +3248,15 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0H6TS4L54",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop مروحة شخصية",
+    "name": "Flexible مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "​Flexible Tripod Portable Fan – Rechargeable USB Handheld Mini Fan with Octopus Legs (1, Blue, Medium)",
@@ -3242,7 +3271,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0BYHC2NX9",
@@ -3271,7 +3301,7 @@
   {
     "asin": "B0H5TH6NL5",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Bride مروحة",
     "specs": {},
     "model": "",
     "title": "Bride Hand Fan Chic and Attractive Design",
@@ -3313,7 +3343,7 @@
   {
     "asin": "B0HL6HBK8P",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3335,7 +3365,7 @@
   {
     "asin": "B0F8RCFY1V",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "BLACK",
     "title": "Hand Fan High Quality of Durable Plastic, Leather Double-Sided Folding Flower Pattern Hand Fan Easy to Carry for Weddings, Party Favors, Performances, Dances,Home Decorations,Festivals,Gifts. (Black)",
@@ -3357,7 +3387,7 @@
   {
     "asin": "B0HL6N24J2",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Folding مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3379,7 +3409,7 @@
   {
     "asin": "B0FB489H2V",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Retro مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -3401,7 +3431,7 @@
   {
     "asin": "B0HC3Z6H7H",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "BEIGE",
     "title": "Folding Hand Fan with Case, Grey Floral Pattern, Bamboo Frame with Tassel (beige)",
@@ -3421,7 +3451,7 @@
   {
     "asin": "B0F8RCKGCY",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Fan High Quality of Durable Plastic, Leather Double-Sided Folding Flower Pattern Easy to Carry for Weddings, Party Favors, Performances, Dances,Home Decorations,Festivals,Gifts (Navy Blue).",
@@ -3441,7 +3471,7 @@
   {
     "asin": "B0F8RC7JPK",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Fan High Quality of Durable Plastic, Leather Double-Sided Folding Flower Pattern Easy to Carry for Weddings, Party Favors, Performances, Dances,Home Decorations,Festivals,Gifts (Green Natural).",
@@ -3461,7 +3491,7 @@
   {
     "asin": "B0F8RG5JZR",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Fan High Quality of Durable Plastic, Leather Double-Sided Folding Flower Pattern Easy to Carry for Weddings, Party Favors, Performances, Dances,Home Decorations,Festivals,Gifts (Red Sunny).",
@@ -3503,7 +3533,7 @@
   {
     "asin": "B0DF5KC1GX",
     "brand": "TIPTOP DECORATION",
-    "name": "TIPTOP DECORATION مروحة",
+    "name": "TIPTOP مروحة",
     "specs": {},
     "model": "",
     "title": "TIPTOP DECORATION Premium Traditional Dyed Folding Wooden Hand Held Fan (Coal Black, Pack Of 1)",
@@ -3523,7 +3553,7 @@
   {
     "asin": "B0F8RCRV6Q",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Fan High Quality of Durable Plastic, Leather Double-Sided Folding Flower Pattern Easy to Carry for Weddings, Party Favors, Performances, Dances,Home Decorations,Festivals,Gifts (Dark Purple).",
@@ -3585,7 +3615,7 @@
   {
     "asin": "B0HL51MYZN",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3607,7 +3637,7 @@
   {
     "asin": "B0FB488WMK",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Elegant مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -3671,7 +3701,7 @@
   {
     "asin": "B0HL6N2TB9",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Purple مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3693,7 +3723,7 @@
   {
     "asin": "B0HMX4QTTW",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Imported مروحة",
     "specs": {},
     "model": "",
     "title": "Imported Folding Hand Fan Feather Royal Bride Wedding Photo Props | Feathers , Classic Style, Party Favor,Lightweight",
@@ -3713,7 +3743,7 @@
   {
     "asin": "B0FFC7C8ZS",
     "brand": "KINCHYGO",
-    "name": "KINCHYGO مروحة",
+    "name": "KinchyGo مروحة",
     "specs": {
       "type": "شخصية"
     },
@@ -3736,7 +3766,7 @@
   {
     "asin": "B0HL3S44FD",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Wooden مروحة",
     "specs": {},
     "model": "",
     "title": "Wooden Hand Fan Elegant Pink Design Brown | Light weight, no electricity, home and occasions, easy to use, unique natural design",
@@ -3756,7 +3786,7 @@
   {
     "asin": "B0HKYXQZWN",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Wooden مروحة",
     "specs": {},
     "model": "",
     "title": "Wooden Hand Fan with Stylish and Practical Design | Light weight, no electricity, home and occasions, easy to use, unique natural design",
@@ -3776,7 +3806,7 @@
   {
     "asin": "B0H7N315M6",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Large مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -3798,7 +3828,7 @@
   {
     "asin": "B0HL52S8F3",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3863,7 +3893,7 @@
   {
     "asin": "B0HL3XCC1L",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3885,7 +3915,7 @@
   {
     "asin": "B0HL7K3NXM",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Hand Fan Bamboo Ribs Pink 15in for Women & Girls",
@@ -3905,7 +3935,7 @@
   {
     "asin": "B0HL6D7ZDK",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Purple مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -3992,7 +4022,7 @@
   {
     "asin": "B0HL6FPXCL",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Folding مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -4035,7 +4065,7 @@
   {
     "asin": "B0HL74XD6M",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Bumpy مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -4057,7 +4087,7 @@
   {
     "asin": "B0HL7MQXW4",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Paper Hand Fan with Bamboo Ribs, Green",
@@ -4077,7 +4107,7 @@
   {
     "asin": "B0HL6HPMT9",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -4099,7 +4129,7 @@
   {
     "asin": "B0HJ6KBJN3",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Classic مروحة",
     "specs": {},
     "model": "",
     "title": "Classic Folding Hand Fan With Floral Design - Multi Color",
@@ -4233,7 +4263,7 @@
   {
     "asin": "B0HL6DXC2P",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -4344,7 +4374,7 @@
   {
     "asin": "B0HL5X2TT4",
     "brand": "غير محدد",
-    "name": "مروحة طاولة",
+    "name": "Wooden مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -4366,7 +4396,7 @@
   {
     "asin": "B0HL51NZ8R",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Wooden مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -4388,7 +4418,7 @@
   {
     "asin": "B0H3PTP5KW",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Decorated مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -4412,7 +4442,7 @@
   {
     "asin": "B0HL6LDX22",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Bumpy مروحة",
     "specs": {},
     "model": "",
     "title": "Bumpy Elegant Pink Wooden Hand Fan | Light weight, no electricity, home and occasions, easy to use, unique natural design",
@@ -4452,7 +4482,7 @@
   {
     "asin": "B0HL7M5X7S",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Hand Fan Purple Bamboo Ribs 38cm for Women",
@@ -4472,7 +4502,7 @@
   {
     "asin": "B0FMQTJWP8",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Hand مروحة",
     "specs": {},
     "model": "",
     "title": "Hand Fan Watermelon Design, Green and Orange, Classic Style, Dance and Decoration",
@@ -4492,7 +4522,7 @@
   {
     "asin": "B0HJB48YRB",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "shopista مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -4515,7 +4545,7 @@
   {
     "asin": "B0HL42S271",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Hand Fan with Bamboo Ribs for Women, Hot Pink",
@@ -4535,7 +4565,7 @@
   {
     "asin": "B0HL6ZXTD6",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Hand Fan Bamboo Wood Chinese Classical Style for Women",
@@ -4579,7 +4609,7 @@
     "brand": "Aecooly",
     "name": "Aecooly مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Aecooly Mighty Portable Handheld Fan | 20H Max Cooling | 3 Flexible Modes | 5 Speeds Wind | Battery Level Display | Mini USB Rechargeable Personal Battery Powered Fan Travel Gifts for Women -Beige",
@@ -4594,14 +4624,15 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CRVQ23RD",
     "brand": "Gernie",
     "name": "Gernie مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Gernie Air Blower Super Jet Fan, 130000 RPM Turbo Powered, Adjustable Speed, Portable Handheld Mini Duster for Car, Cleaning, Camping, Outdoors",
@@ -4616,7 +4647,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0H4LMGTRL",
@@ -4645,7 +4677,7 @@
     "brand": "lifcasual",
     "name": "lifcasual مروحة شخصية",
     "specs": {
-      "type": "برج"
+      "type": "شخصية"
     },
     "model": "",
     "title": "lifcasual Portable Tower Fan Quiet Bladeless 2 Speed Electric Fan USB Powered Tower Fan Vertical Air Conditioning Fan for Indoor Bedroom Home Office",
@@ -4660,12 +4692,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0HDSSRYYF",
     "brand": "LEP MAXEL",
-    "name": "LEP MAXEL مروحة 12بوصة",
+    "name": "Maxel مروحة 12بوصة",
     "specs": {
       "size": "12"
     },
@@ -4732,9 +4765,9 @@
   {
     "asin": "B0GYM5DYKB",
     "brand": "ecosystem",
-    "name": "ecosystem مروحة شخصية",
+    "name": "F020 مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BLACK",
     "title": "F020 Mini Turbo Fan with LED Work Light – High Speed Portable Air Blower, Type-C Rechargeable, Magnetic Base, Emergency Red Warning Light (Black)",
@@ -4749,14 +4782,15 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B097NBXNYK",
     "brand": "PADOM",
-    "name": "PADOM مروحة شخصية",
+    "name": "Padom مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Padom Neck Fan, Hands Free 360° Cooling Personal Fan, USB Rechargeable Portable Neck Fan with 3 Wind Speed for Traveling Office Sports (Multi Color)",
@@ -4771,12 +4805,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B09V2YSM7B",
     "brand": "SONAI",
-    "name": "SONAI مروحة",
+    "name": "Sonai مروحة",
     "specs": {},
     "model": "",
     "title": "Sonai Wall Fan 18 , 3 Speed Settings , Timer Up To 7.5hours , 70 Watt– MAR -1811",
@@ -4796,9 +4831,9 @@
   {
     "asin": "B0BPBZH4WN",
     "brand": "AUOKAI",
-    "name": "AUOKAI مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Portable Hanging Neck Fan, Bladeless Mini Neck Fan with 360° Airflow, 3-Speed Hands-Free Personal Fan Rechargeable Wearable Fan Cooling Quiet for Home Office Travel Sports Outdoor, White",
@@ -4813,7 +4848,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B091JCWMZT",
@@ -4842,7 +4878,7 @@
     "brand": "Porodo",
     "name": "Porodo مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Porodo Chillo Flex Portable Handheld Fan, 1200mAh Rechargeable Personal Fan, 5 Speed Levels, LED Power Display, Table Base & Phone Holder, Up to 7.5 Hours, White",
@@ -4857,7 +4893,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CX5CSVHT",
@@ -4885,7 +4922,7 @@
   {
     "asin": "B0H9NZBP7K",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Elegant مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -4909,7 +4946,7 @@
     "brand": "AoMige",
     "name": "AoMige مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "GREEN",
     "title": "AoMige Mini Handheld Fan,Portable Personal Fan with USB Rechargeable 5000mAh Battery,5 Speed Hanging Neck Fan 90° Adjustable,11-20 Hours Operated Small Desk Fan for Home Office Travel (Green)",
@@ -4924,7 +4961,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0GY4BN4YX",
@@ -4951,7 +4989,7 @@
   {
     "asin": "B0CFVQ67QB",
     "brand": "SONAI",
-    "name": "SONAI مروحة 14بوصة أرضية",
+    "name": "Sonai مروحة 14بوصة أرضية",
     "specs": {
       "size": "14",
       "type": "أرضية"
@@ -4996,7 +5034,7 @@
   {
     "asin": "B0DYK6WNT3",
     "brand": "INTLLAB",
-    "name": "INTLLAB مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -5020,7 +5058,7 @@
   {
     "asin": "B0H1X211BP",
     "brand": "يونيون إير",
-    "name": "يونيون مروحة 18بوصة أرضية",
+    "name": "جري مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -5063,7 +5101,7 @@
   {
     "asin": "B0DCP91M2R",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "hanso مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -5087,7 +5125,7 @@
     "brand": "JISULIFE",
     "name": "JISULIFE مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BLACK",
     "title": "JISULIFE Portable Neck Fan 100 Speeds 40000RPM, Portable | 16 Hours Runtime, 4500mAh USB Rechargeable and LED, Personal Mini Cooling Fan, Gift for Women Outdoor/Travel/Camping",
@@ -5102,7 +5140,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0CFLMPWMH",
@@ -5130,9 +5169,9 @@
   {
     "asin": "B0HDJHL8VJ",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Portable Fan with Flexible Tripod, USB Rechargeable, Assorted Color | 3 Speed Settings, 3000 mAh Battery, 4-15 Hours Runtime, Fits Crib & Car Seat, 10.2 inch Height",
@@ -5148,7 +5187,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-08"
+    "lastSeenOut": "2026-12-08",
+    "type": "personal"
   },
   {
     "asin": "B01KZO8Y2Q",
@@ -5176,7 +5216,7 @@
   {
     "asin": "B0F6LHWWMF",
     "brand": "فريش",
-    "name": "فريش مروحة أرضية",
+    "name": "جري مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -5431,7 +5471,7 @@
   {
     "asin": "B0BW6M4YVL",
     "brand": "H-Home",
-    "name": "H-Home مروحة",
+    "name": "one مروحة",
     "specs": {},
     "model": "18IN",
     "title": "one year warranty_iHome 5-Blade Shaft Fan (18In)",
@@ -5451,7 +5491,7 @@
   {
     "asin": "B0GL913S41",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "BRAVOTEC مروحة",
     "specs": {},
     "model": "BLACK",
     "title": "BRAVOTEC G140 ARGB PWM 140MM PC Fan: Quiet, Powerful 1700 RPM 5V - 4Pin PWM Fan Controller Support - air flow 73.9 CFM - Hydro Bearing (Black)",
@@ -5473,7 +5513,7 @@
   {
     "asin": "B0CWGSLTRM",
     "brand": "Levoit",
-    "name": "Levoit مروحة برج",
+    "name": "LEVOIT مروحة برج",
     "specs": {
       "type": "برج"
     },
@@ -5495,7 +5535,7 @@
   {
     "asin": "B0BL3F2GV1",
     "brand": "SHAVINGFUN",
-    "name": "SHAVINGFUN مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -5539,7 +5579,7 @@
   {
     "asin": "B097F6FSDG",
     "brand": "JAC",
-    "name": "JAC مروحة 26بوصة",
+    "name": "Jac مروحة 26بوصة",
     "specs": {
       "size": "26"
     },
@@ -5607,7 +5647,7 @@
   {
     "asin": "B091FW1YD9",
     "brand": "Ega",
-    "name": "Ega مروحة",
+    "name": "EGA مروحة",
     "specs": {},
     "model": "30IN",
     "title": "EGA W-1530 Garden Wall Fan - (30in)",
@@ -5627,7 +5667,7 @@
   {
     "asin": "B0B7257GJL",
     "brand": "Home Supplies Direct",
-    "name": "Home Supplies Direct مروحة",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -5650,9 +5690,9 @@
   {
     "asin": "B093135TLY",
     "brand": "BeautySay ABC",
-    "name": "BeautySay ABC مروحة شخصية",
+    "name": "BeautySay مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "BeautySay ABC Bladeless Neck Fan, Hands Free Portable Cooling Fan, Rechargeable Personal Hanging Neck Fan, Wearable Necklace Fan with 3 Speeds for Hot Flashes Home Office Travel Outdoor Sports",
@@ -5668,14 +5708,15 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "type": "personal"
   },
   {
     "asin": "B0HJTK66ZX",
     "brand": "جري",
     "name": "جري مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Handheld Portable Turbo Fan with Ice Cooling, 3600mAh Battery, Type-C Charging, 11200 RPM High Speed, 1-100 Speed Levels, 0-95 Degree Tilting Head and Digital Display, Folding Hook - White",
@@ -5690,7 +5731,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B01KZO9TBQ",
@@ -5743,7 +5785,7 @@
     "brand": "Necomi",
     "name": "Necomi مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Necomi Portable Handheld Fan, Personal Fans with Base, LED Digital Display, 5 Speeds, 90° Ajustable, Rechargeable Mini Fan for Outdoor Indoor, Home, Office, Travel - Purple",
@@ -5758,12 +5800,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B09NNF1CWN",
     "brand": "SZ-JIAHAIYU",
-    "name": "SZ-JIAHAIYU مروحة شخصية",
+    "name": "SZ-Jiaoyu مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -5787,7 +5830,7 @@
   {
     "asin": "B0H83Z62W1",
     "brand": "Tip Of The Day",
-    "name": "Tip Of The Day مروحة",
+    "name": "Tip مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -5833,7 +5876,7 @@
   {
     "asin": "B0FC7JXZ3S",
     "brand": "غير محدد",
-    "name": "مروحة",
+    "name": "Folding مروحة",
     "specs": {},
     "model": "",
     "title": "Folding Hand Fan with Case, Grey Floral Pattern, Bamboo Frame with Tassel",
@@ -5853,9 +5896,9 @@
   {
     "asin": "B0CR1GHM3D",
     "brand": "Coisien",
-    "name": "Coisien مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Portable Neck Fan Hands Free Bladeless, 360° Cooling Hanging, 3 Wind Speed Personal, Headphone Design Neck Air Conditioner with USB Rechargeable for Traveling, Office (w)",
@@ -5870,7 +5913,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0C8P56QMH",
@@ -5920,7 +5964,7 @@
     "brand": "DGLK",
     "name": "DGLK مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "DGLK The Portable Neck Fan From Popular Earphone Design,The Leafless Neck Fan Perfect For Personal Fan,with Features,Battery Powered Fan, Suitable For Outdoor Sports",
@@ -5935,7 +5979,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B08Y8Y17VJ",
@@ -6172,7 +6217,7 @@
     "brand": "CIVPOWER",
     "name": "CIVPOWER مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "CIVPOWER Portable Neck Fan,Hands Free Bladeless Fan,Cooling Personal Fan,3 Speeds Adjustment,78 Air Outlet,Headphone Design,Rechargeable, USB Powered Neck Fan for Outdoor Indoor-Dark Blue",
@@ -6188,7 +6233,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-07",
+    "type": "personal"
   },
   {
     "asin": "B08Y8ZXF89",
@@ -6309,7 +6355,7 @@
   {
     "asin": "B0993RQDV6",
     "brand": "Prifix",
-    "name": "Prifix مروحة",
+    "name": "Wfj210 مروحة",
     "specs": {},
     "model": "WFJ210",
     "title": "Wfj210 prifix jumbo wall fan",
@@ -6356,7 +6402,7 @@
     "brand": "Porodo",
     "name": "Porodo مروحة شخصية",
     "specs": {
-      "type": "أرضية"
+      "type": "شخصية"
     },
     "model": "",
     "title": "Porodo Lifestyle Chillo Air Portable Handheld Fan, 2-in-1 Detachable Base & Phone Stand, 1200mAh Rechargeable, USB-C Charging, LED Battery Display, Up to 7.5H Runtime, Black",
@@ -6371,7 +6417,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0FTXPVBDG",
@@ -6401,7 +6448,7 @@
     "brand": "JZCreater",
     "name": "JZCreater مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "",
     "title": "JZCreater Portable Mini G Light, Rechargeable Desk Fan, Table Fan, USB Charging Fan, 4 Hours Battery Backup, 3 Fan Speeds, Perfect for Home, Office, Travel",
@@ -6416,7 +6463,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0D2QWXW1P",
@@ -6506,7 +6554,7 @@
   {
     "asin": "B0H9BN92FJ",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Ladies مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -6554,7 +6602,7 @@
     "brand": "USHOP",
     "name": "USHOP مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "PINK",
     "title": "USHOP 50W Portable Bladeless Neck Fan USB Rechargeable with 3 Adjustable Speeds Working for 6 Hours in Charge, Permanent Freshness (PINK)",
@@ -6569,12 +6617,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B0FCSBJ9YQ",
     "brand": "LUCKKY",
-    "name": "LUCKKY مروحة شخصية",
+    "name": "Icerush مروحة شخصية",
     "specs": {
       "type": "طاولة"
     },
@@ -6643,7 +6692,7 @@
   {
     "asin": "B0CW39XHH1",
     "brand": "PLUTO",
-    "name": "PLUTO مروحة 16بوصة",
+    "name": "Pluto مروحة 16بوصة",
     "specs": {
       "size": "16"
     },
@@ -6665,7 +6714,7 @@
   {
     "asin": "B0HB5JKP8R",
     "brand": "غير محدد",
-    "name": "مروحة شخصية",
+    "name": "Folding مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -6734,7 +6783,7 @@
     "brand": "JISULIFE",
     "name": "JISULIFE مروحة شخصية",
     "specs": {
-      "type": "طاولة"
+      "type": "شخصية"
     },
     "model": "BLUE",
     "title": "JISULIFE Pro1 Handheld Fan with Digital Display, Neck Strap, 100 Speeds Adjustable for Travel/Camping/Outdoor, Gift for Women/Men, 3600mAh (Blue)",
@@ -6749,7 +6798,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "type": "personal"
   },
   {
     "asin": "B097DWJBYV",
@@ -6800,7 +6850,7 @@
   {
     "asin": "B0D5DVN325",
     "brand": "USHOP",
-    "name": "USHOP مروحة طاولة",
+    "name": "مروحة طاولة",
     "specs": {
       "type": "شخصية"
     },
@@ -6847,7 +6897,7 @@
   {
     "asin": "B0BYX6HB4S",
     "brand": "Portable",
-    "name": "Diffy Homy مروحة شخصية",
+    "name": "Diffy مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -6869,7 +6919,7 @@
   {
     "asin": "B0F5QBCYLK",
     "brand": "Portable",
-    "name": "Anncain مروحة شخصية",
+    "name": "مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -6901,7 +6951,7 @@
     "title": "Rafada Mini Portable USB Rechargeable Fan, 5 Speeds with Lanyard and Base, Built-in 4200mAh Battery, Foldable for Office, Outdoor, Home, School",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 168,
+    "price": 115,
     "img": "https://m.media-amazon.com/images/I/41ehc0GF2JL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09YGLCSG2?tag=fineartslab-21",
     "active": true,
@@ -6939,7 +6989,7 @@
   {
     "asin": "B0F6M86JXN",
     "brand": "Lace",
-    "name": "مروحة شخصية",
+    "name": "Lace مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -6961,7 +7011,7 @@
   {
     "asin": "B0GYTBDRH6",
     "brand": "USB",
-    "name": "مروحة شخصية",
+    "name": "USB مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7013,7 +7063,7 @@
     "title": "Koonie Portable Handheld Fan, Battery Operated Fan with Base, 8 Hours, Digital Display, 5 Speeds, 90° Ajustable, Rechargeable Mini Fan for Outdoor Indoor",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 156,
+    "price": 139.4,
     "img": "https://m.media-amazon.com/images/I/51pvYw-WPPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CLN9QH3R?tag=fineartslab-21",
     "active": true,
@@ -7027,7 +7077,7 @@
   {
     "asin": "B0H6STP8BR",
     "brand": "XC-F9",
-    "name": "مروحة شخصية",
+    "name": "XC-F9 مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7049,7 +7099,7 @@
   {
     "asin": "B0H6V8Z1CG",
     "brand": "JS6814F",
-    "name": "مروحة طاولة",
+    "name": "JS6814F مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -7071,7 +7121,7 @@
   {
     "asin": "B09ZQF34YG",
     "brand": "UJAY",
-    "name": "مروحة شخصية",
+    "name": "UJAY مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7093,7 +7143,7 @@
   {
     "asin": "B0H87TC9NC",
     "brand": "Handheld",
-    "name": "مروحة شخصية",
+    "name": "Handheld مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7115,7 +7165,7 @@
   {
     "asin": "B0GLGY1QSY",
     "brand": "Mini",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7157,7 +7207,7 @@
   {
     "asin": "B0D6Z5LJX2",
     "brand": "Handheld",
-    "name": "مروحة شخصية",
+    "name": "Handheld مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7225,7 +7275,7 @@
   {
     "asin": "B0GXXCCWSL",
     "brand": "Sponsored",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7247,7 +7297,7 @@
   {
     "asin": "B091BZTW2S",
     "brand": "Mini",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7280,18 +7330,19 @@
     "price": 330,
     "img": "https://m.media-amazon.com/images/I/51D6HmUspaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07W53DZH7?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "amazon-page-review-2026-12-10",
+    "blocked": true
   },
   {
     "asin": "B0HCM6VMXG",
     "brand": "Handheld",
-    "name": "عام مروحة شخصية",
+    "name": "Handheld مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7357,7 +7408,7 @@
   {
     "asin": "B0D8NLVN2Y",
     "brand": "Heavy",
-    "name": "مروحة شخصية",
+    "name": "Heavy مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7401,7 +7452,7 @@
   {
     "asin": "B09Y2T1N7L",
     "brand": "Desk",
-    "name": "مروحة",
+    "name": "Desk مروحة",
     "specs": {},
     "model": "",
     "title": "Desk Fan Clamp - 220V",
@@ -7421,7 +7472,7 @@
   {
     "asin": "B0H6S942XG",
     "brand": "Mini",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7443,7 +7494,7 @@
   {
     "asin": "B0FMBGJR5F",
     "brand": "Ceiling",
-    "name": "مروحة سقف",
+    "name": "Ceiling مروحة سقف",
     "specs": {
       "type": "سقف"
     },
@@ -7465,7 +7516,7 @@
   {
     "asin": "B0FF3CCX82",
     "brand": "Sponsored",
-    "name": "مروحة شخصية",
+    "name": "Fan مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7510,7 +7561,7 @@
   {
     "asin": "B097TPXJC6",
     "brand": "Clip",
-    "name": "مروحة",
+    "name": "Clip مروحة",
     "specs": {},
     "model": "",
     "title": "Clip desk fan - white",
@@ -7530,7 +7581,7 @@
   {
     "asin": "B0FD8TZ1CV",
     "brand": "Sponsored",
-    "name": "مروحة شخصية",
+    "name": "Rechargeable مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7597,7 +7648,7 @@
   {
     "asin": "B098MXQ8GT",
     "brand": "Mini",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7708,7 +7759,7 @@
   {
     "asin": "B0H63L9N4P",
     "brand": "Desk",
-    "name": "مروحة شخصية",
+    "name": "Desk مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7752,7 +7803,7 @@
   {
     "asin": "B0H9B6TYR3",
     "brand": "XMob",
-    "name": "X mob مروحة طاولة",
+    "name": "XMob مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -7774,7 +7825,7 @@
   {
     "asin": "B0HSQJBS6X",
     "brand": "Mini",
-    "name": "مروحة شخصية",
+    "name": "Mini مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7796,7 +7847,7 @@
   {
     "asin": "B0F724TN2M",
     "brand": "Wall",
-    "name": "مروحة",
+    "name": "Wall مروحة",
     "specs": {},
     "model": "",
     "title": "Wall Fan 5 Blades 45.7 cm Black-Red 50W Powerful Cooling Quiet Home Office Use",
@@ -7816,7 +7867,7 @@
   {
     "asin": "B091CSRG2T",
     "brand": "Speed",
-    "name": "OtherDesigns مروحة شخصية",
+    "name": "Speed مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7838,7 +7889,7 @@
   {
     "asin": "B09976GD2G",
     "brand": "DOBE",
-    "name": "DOBE FOMIS ELECTRONICS مروحة",
+    "name": "DOBE مروحة",
     "specs": {},
     "model": "",
     "title": "DOBE FOMIS ELECTRONICS Cooling Fan For PlayStation 4",
@@ -7878,7 +7929,7 @@
   {
     "asin": "B0D5PNH6DY",
     "brand": "Natural",
-    "name": "NATURAL SKY مروحة",
+    "name": "Natural مروحة",
     "specs": {},
     "model": "",
     "title": "Natural Sky 12-inch box fan, Natural Sky",
@@ -7898,7 +7949,7 @@
   {
     "asin": "B0H71FKP8T",
     "brand": "48V",
-    "name": "مروحة طاولة",
+    "name": "48V مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -7920,7 +7971,7 @@
   {
     "asin": "B0HQZYFJWN",
     "brand": "Sponsored",
-    "name": "مروحة شخصية",
+    "name": "Table مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -7942,7 +7993,7 @@
   {
     "asin": "B0F8BR7R1P",
     "brand": "Nationel",
-    "name": "مروحة 18بوصة أرضية",
+    "name": "Nationel مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -7965,7 +8016,7 @@
   {
     "asin": "B09YVMNV5T",
     "brand": "Nationel",
-    "name": "مروحة 18بوصة أرضية",
+    "name": "Nationel مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -7988,7 +8039,7 @@
   {
     "asin": "B0CZJD6L3Q",
     "brand": "Karioka",
-    "name": "مروحة 18بوصة",
+    "name": "Karioka مروحة 18بوصة",
     "specs": {
       "size": "18"
     },
@@ -8010,7 +8061,7 @@
   {
     "asin": "B0GYS8GGHX",
     "brand": "Grand",
-    "name": "Grand Electronic مروحة 18بوصة",
+    "name": "Grand مروحة 18بوصة",
     "specs": {
       "size": "18"
     },
@@ -8043,13 +8094,14 @@
     "price": 999,
     "img": "https://m.media-amazon.com/images/I/51rv5N+ZGtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07GSN3BFR?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "amazon-page-review-2026-12-10",
+    "blocked": true
   },
   {
     "asin": "B0DXZP1L2S",
@@ -8141,7 +8193,7 @@
   {
     "asin": "B0D5P1CQ6L",
     "brand": "18-inch",
-    "name": "HI way مروحة أرضية",
+    "name": "18-inch مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -8163,7 +8215,7 @@
   {
     "asin": "B0D6R8Z4K1",
     "brand": "SkyLine",
-    "name": "Skyline مروحة 18بوصة أرضية",
+    "name": "SkyLine مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -8186,7 +8238,7 @@
   {
     "asin": "B0FN3ZDZVD",
     "brand": "Sponsored",
-    "name": "مروحة طاولة",
+    "name": "Oscillating مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -8208,7 +8260,7 @@
   {
     "asin": "B0D2WB9Z3M",
     "brand": "I",
-    "name": "I Home مروحة 18بوصة",
+    "name": "I مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -8231,7 +8283,7 @@
   {
     "asin": "B0F9LPQHFT",
     "brand": "Cooling",
-    "name": "مروحة شخصية",
+    "name": "Cooling مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -8253,7 +8305,7 @@
   {
     "asin": "B0CYH33JWL",
     "brand": "Pluto",
-    "name": "PLUTO مروحة 18بوصة",
+    "name": "Pluto مروحة 18بوصة",
     "specs": {
       "size": "18"
     },
@@ -8298,7 +8350,7 @@
   {
     "asin": "B0GWDL33V4",
     "brand": "Sponsored",
-    "name": "مروحة شخصية",
+    "name": "Cooling مروحة شخصية",
     "specs": {
       "type": "شخصية"
     },
@@ -8320,7 +8372,7 @@
   {
     "asin": "B0CLM3B3GD",
     "brand": "Phone",
-    "name": "ZORBES مروحة طاولة",
+    "name": "Phone مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -8364,7 +8416,7 @@
   {
     "asin": "B0H89X85M2",
     "brand": "Wireless",
-    "name": "مروحة 8بوصة",
+    "name": "Wireless مروحة 8بوصة",
     "specs": {
       "size": "8"
     },
@@ -8386,7 +8438,7 @@
   {
     "asin": "B0CNSRWZG8",
     "brand": "Table",
-    "name": "NALACAL مروحة طاولة",
+    "name": "Table مروحة طاولة",
     "specs": {
       "type": "طاولة"
     },
@@ -8408,7 +8460,7 @@
   {
     "asin": "B0F6LQ5C93",
     "brand": "سيلفر",
-    "name": "فريش مروحة 16بوصة أرضية",
+    "name": "مروحة 16بوصة أرضية",
     "specs": {
       "size": "16",
       "type": "أرضية"
@@ -8538,7 +8590,7 @@
   {
     "asin": "B0H4DHSCN5",
     "brand": "ATA",
-    "name": "Ataucjin مروحة 18بوصة أرضية",
+    "name": "ATA مروحة 18بوصة أرضية",
     "specs": {
       "size": "18",
       "type": "أرضية"
@@ -8584,7 +8636,7 @@
   {
     "asin": "B08ZNSH2NR",
     "brand": "MAXEL",
-    "name": "باناسونيك مروحة أرضية",
+    "name": "MAXEL مروحة أرضية",
     "specs": {
       "type": "أرضية"
     },
@@ -8652,7 +8704,7 @@
   {
     "asin": "B08ZNTDWKD",
     "brand": "MAXEL",
-    "name": "باناسونيك مروحة 18بوصة",
+    "name": "MAXEL مروحة 18بوصة",
     "specs": {
       "size": "18"
     },
@@ -8674,7 +8726,7 @@
   {
     "asin": "B08ZPTL618",
     "brand": "MAXEL",
-    "name": "باناسونيك مروحة 18بوصة",
+    "name": "MAXEL مروحة 18بوصة",
     "specs": {
       "size": "18"
     },
@@ -9024,7 +9076,7 @@
   {
     "asin": "B0HJ9914TH",
     "brand": "FIRESH",
-    "name": "عام مروحة 20بوصة أرضية",
+    "name": "FIRESH مروحة 20بوصة أرضية",
     "specs": {
       "size": "20",
       "type": "أرضية"
@@ -9069,7 +9121,7 @@
   {
     "asin": "B0GS33WKHR",
     "brand": "PRIME",
-    "name": "PRIME TECH مروحة 20بوصة",
+    "name": "PRIME مروحة 20بوصة أرضية",
     "specs": {
       "size": "20",
       "type": "أرضية"
