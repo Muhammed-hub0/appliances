@@ -43,7 +43,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-08"
@@ -59,7 +59,7 @@
     "title": "Black & Decker Citrus juicer 600 ML CJ675-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 900,
+    "price": 1160,
     "img": "https://m.media-amazon.com/images/I/31hS5gG4mpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B31V9L4Y?tag=fineartslab-21",
     "active": true,
@@ -89,7 +89,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-12"
@@ -354,7 +354,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-12"
@@ -424,7 +424,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-12"
@@ -662,13 +662,13 @@
     "price": 5399,
     "img": "https://m.media-amazon.com/images/I/31zKHpkt7dL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FGXSBK2B?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-12"
   },
@@ -761,7 +761,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-12"
@@ -1034,7 +1034,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-05"
@@ -1281,7 +1281,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-02"
@@ -1383,7 +1383,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-12"
@@ -1405,7 +1405,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-05"
@@ -1427,7 +1427,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-10"
@@ -1449,7 +1449,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-12"
@@ -1471,7 +1471,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-11-26"
@@ -1582,7 +1582,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-12"
@@ -2272,7 +2272,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "lastSeenOut": "2026-12-12",
     "outOfStockSince": "2026-12-11"
@@ -2375,7 +2375,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-12"
@@ -2477,7 +2477,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-12"
@@ -2816,7 +2816,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-12"
@@ -2969,7 +2969,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-12"
@@ -3035,7 +3035,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-12"
@@ -3103,8 +3103,10 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-12",
+    "lastSeenOut": "2026-12-12"
   },
   {
     "asin": "B0B1BGPD62",
@@ -3319,7 +3321,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-12"
@@ -3432,7 +3434,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-12"
@@ -3675,7 +3677,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-12"
@@ -3848,7 +3850,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-12"
@@ -3970,7 +3972,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-12"
@@ -4012,7 +4014,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-12"
@@ -4610,7 +4612,7 @@
     "title": "Citrus Juicer - High Quality Manual Juicer Made of Stainless Steel, Ergonomic Handle and Fine Strainer for Smoothly Extracting Juice and Reducing Waste",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 263.79,
+    "price": 270.39,
     "img": "https://m.media-amazon.com/images/I/3195-lnQ7RL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DRZBLM3J?tag=fineartslab-21",
     "active": true,
@@ -6004,7 +6006,7 @@
     "title": "Braun Multiquick 3 Citrus Juicer – MPZ9 – International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2073,
+    "price": 1629.52,
     "img": "https://m.media-amazon.com/images/I/41E-TAS-fRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0009WFRU2?tag=fineartslab-21",
     "active": true,
@@ -6203,7 +6205,7 @@
     "title": "Kenwood Juicer 700W Stainless Steel Juice Extractor with 75mm Wide Feed Tube, 2 Speed, Transparent Juice Jug, Pulp Container, Anti Drip for Home, Office, Restaurant &Cafeteria JEM50.000BS Silver/Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4136.74,
+    "price": 4190,
     "img": "https://m.media-amazon.com/images/I/516NJB5uXOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B24HGBCT?tag=fineartslab-21",
     "active": true,
@@ -6568,24 +6570,25 @@
   {
     "asin": "B0BR8HZL9V",
     "brand": "نينجا",
-    "name": "نينجا عصارة بطيء",
+    "name": "نينجا عصارة 150وات",
     "specs": {
-      "type": "بطيء"
+      "type": "بطيء",
+      "watt": "150"
     },
     "model": "JC151",
-    "title": "NINJA, NeverClog Cold Press Juicer, full pulp control, slow speed, electric, 2 functions, includes tray, 24ml pitcher and 36 Oz container, carbon color, JC151",
+    "title": "Ninja NeverClog Cold Press Juicer JC151, 710 ml Jug, 1.06 L Pulp, Charcoal | 150 W high-torque auger, juices fibrous fruit and vegetables, Total Pulp Control, 2 one-touch programmes, dishwasher safe",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 15999,
     "img": "https://m.media-amazon.com/images/I/41kUxoLXsgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BR8HZL9V?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": "filtered"
   },
   {
     "asin": "B01IVQE4TM",
