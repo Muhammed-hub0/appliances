@@ -782,7 +782,7 @@ export function renderCsv(offers, category) {
   return '\uFEFF' + lines.map((line) => line.map(csvCell).join(',')).join('\r\n');
 }
 
-function renderSitemap(stats, typeCounts = {}) {
+function renderSitemap(stats, typeCounts = {}, productUrls = []) {
   const urls = [
     `${SITE_URL}/`,
     ...GROUPS.filter((g) => g.ids.length > 1).map((g) => `${SITE_URL}/groups/${g.id}/index.html`),
@@ -803,6 +803,7 @@ function renderSitemap(stats, typeCounts = {}) {
             : []),
         ]),
     ]),
+    ...productUrls,
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -814,6 +815,7 @@ export async function writePublic(allData, meta = {}) {
   const stats = {};
   const covers = {};
   const typeCounts = {};
+  const productUrls = [];
   await mkdir(OUT_DIR, { recursive: true });
   await mkdir(join(OUT_DIR, 'assets'), { recursive: true });
   await writeFile(join(OUT_DIR, '.nojekyll'), '', 'utf8');
@@ -823,6 +825,7 @@ export async function writePublic(allData, meta = {}) {
     const offers = allData[category.id] || [];
     const rows = visibleOffers(offers, category);
     stats[category.id] = rows.length;
+    for (const o of rows) if (o.asin) productUrls.push(`${SITE_URL}/c/${category.id}/p/${o.asin}.html`);
     // صورة القسم = موديل حديث من LG / Samsung / Toshiba لو موجود، إلا لو لدينا صورة ثابتة مختارة (زي الفريزر الصدري).
     covers[category.id] = (FIXED_CATEGORY_COVERS.has(category.id) && CATEGORY_COVERS[category.id])
       || pickBrandedImage(rows)
@@ -961,7 +964,7 @@ export async function writePublic(allData, meta = {}) {
   }
 
   await writeFile(join(OUT_DIR, 'index.html'), renderHub(stats, meta, typeCounts), 'utf8');
-  await writeFile(join(OUT_DIR, 'sitemap.xml'), renderSitemap(stats, typeCounts), 'utf8');
+  await writeFile(join(OUT_DIR, 'sitemap.xml'), renderSitemap(stats, typeCounts, productUrls), 'utf8');
   return stats;
 }
 
