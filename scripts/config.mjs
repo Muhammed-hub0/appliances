@@ -615,6 +615,7 @@ export const FIXED_CATEGORY_COVERS = new Set(['freezers', 'screens', 'heaters'])
 // (مثال: فريزر رأسي اعتبر «صدري» لأن عنوانه فيه Deep Freezer).
 export const TYPE_COVERS = {
   'freezers/chest': 'https://m.media-amazon.com/images/I/31wRbfYOcNL._SL500_.jpg',
+  'heaters/ceramic': 'https://m.media-amazon.com/images/I/41wp6720pdL._SL500_.jpg',
   'dishwashers/compact': 'https://m.media-amazon.com/images/I/41AWb3bB0oL._SL500_.jpg',
   'dishwashers/built-in': 'https://m.media-amazon.com/images/I/41QTVeCWYyL._SL500_.jpg',
   'fans/ceiling': 'https://m.media-amazon.com/images/I/218rtU8jxOL._SL500_.jpg',
