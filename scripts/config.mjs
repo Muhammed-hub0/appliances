@@ -361,7 +361,7 @@ export const CATEGORIES = [
   {
     id: 'water-heaters', title: 'السخانات', short: 'سخان', emoji: '🚿',
     queries: ['electric water heater', 'water geyser', 'سخان ماء', 'سخان'],
-    include: /water\s*heater|geyser|\bboiler\b|سخان/i,
+    include: /water\s*heater|geyser|\bboiler\b|سخان|gas\s+heater[^.]{0,40}\d+\s*(?:liters?|l\b|لتر)/i,
     exclude: /أنبوب|قطعة/i,
     specs: [
       n('cap', 'السعة (لتر)', /(\d+(?:\.\d+)?)\s*(?:l\b|ltr|liter|لتر)/i, 5, 200, ''),
@@ -377,6 +377,15 @@ export const CATEGORIES = [
       n('hp', 'القدرة (حصان)', /(\d+(?:\.\d+)?)\s*(?:hp\b|حصان)/i, 0.5, 5, ''),
       e('type', 'النوع', [[/split|سبليت/i, 'سبليت'], [/window|شباك/i, 'شباك'], [/portable|متنقل/i, 'متنقل']]),
       e('cool', 'التبريد', [[/inverter|إنفرتر/i, 'إنفرتر'], [/heat\s*pump|تبريد وتدفئة/i, 'تبريد وتدفئة'], [/cooling only|تبريد فقط/i, 'تبريد فقط']]),
+    ],
+  },
+  {
+    id: 'heaters', title: 'الدفايات', short: 'دفاية', emoji: '🔥',
+    queries: ['electric heater', 'space heater', 'room heater', 'oil heater', 'fan heater', 'ceramic heater', 'دفاية', 'دفاية كهرباء', 'دفاية زيت'],
+    include: /space\s*heater|room\s*heater|electric\s+heater|fan\s+heater|oil\s+(?:filled\s+)?(?:heater|radiator)|ceramic\s+heater|halogen\s+heater|infrared\s+heater|gas\s+heater|دفاية|مدفأة|هيتر/i,
+    exclude: /water\s+heater|\bwater\b|مياه|hair|شعر|steam\s*iron|مكواة|car\s+(?:electric\s+)?heater|12v|towel|foot\s+warmer|cover|غطاء|remote\s+control\s+for|replacement|heating\s+element|عنصر\s+تسخين|قطعة\s+غيار/i,
+    specs: [
+      n('watt', 'القدرة (وات)', /(\d{3,4})\s*(?:w\b|watt|وات)/i, 300, 4000, ''),
     ],
   },
   {
@@ -442,7 +451,7 @@ export const GROUPS = [
   },
   {
     id: 'small', title: 'أجهزة منزلية صغيرة', emoji: '🍳', image: 'assets/group-small.jpg',
-    ids: ['airfryers', 'microwaves', 'coffee-machines', 'blenders', 'food-processors', 'vacuum-cleaners', 'irons', 'kettles', 'toasters', 'mixers', 'fans', 'hoods', 'rice-cookers', 'pressure-cookers', 'juicers'],
+    ids: ['airfryers', 'microwaves', 'coffee-machines', 'blenders', 'food-processors', 'vacuum-cleaners', 'irons', 'kettles', 'toasters', 'mixers', 'fans', 'heaters', 'hoods', 'rice-cookers', 'pressure-cookers', 'juicers'],
   },
   {
     id: 'screens', title: 'الشاشات', emoji: '📺', image: 'assets/group-screens.jpg',
@@ -530,7 +539,7 @@ export const CATEGORY_FILTERS = {
     accessory: /\b(?:gas|stove|cooker)\s+hose\b|\bhose\s+for\s+(?:gas|cooker|stove)\b|\bgas\s+(?:regulator|refill\s+canister|cartridge)\b|\bheat\s+diffuser\b|\b(?:stove|cooker)\s+protectors?\b|\b(?:stove|cooker)\s+(?:pipe\s+)?(?:adapter|connector|tube\s+adapter)\b|\b(?:adapter|connector)\b.*\b(?:stove|cooker)\b|\b(?:stove|cooker|gas\s+range|burner)\s+(?:covers?|protectors?|liners?)\b|\b(?:covers?|protectors?|liners?)\b.*\b(?:stove|cooker|burner)\b|\bcooker\s+eyes\s+cover\b|\bprotection\s+liners?\b.*\bstove\b|\bcooking\s+surface\s+protection\b|\bcooker\s+hood\s+bulb\b|\bextractor\s+hood\b|\bmoka\s+pot\b|\b(?:cooker|extractor|kitchen)\s+hood\b|\bhood\b|موزع\s+غاز|خرطوم\s+غاز|اسطوانة\s+غاز\s*(?:صغيرة|محمول|تعبئة)|غطاء\s*بوتاجاز|فلتر|شفاط/i,
   },
   'water-heaters': {
-    device: /water\s*heater|geyser|\bboiler\b|سخان/i,
+    device: /water\s*heater|geyser|\bboiler\b|سخان|gas\s+heater[^.]{0,40}\d+\s*(?:liters?|l\b|لتر)/i,
     accessory: /\b(?:water\s+heater|geyser|boiler)\s+(?:hose|pipe|adapter|connector|power\s+cord|element|anode|thermostat)\b|\b(?:hose|adapter|connector|power\s+cord|element|anode|thermostat)\s+for\s+(?:water\s+heater|geyser|boiler)\b|\bconnection\s+(?:hose|pipe)\b.*\b(?:geyser|water\s+heater|boiler)\b|\b(?:geyser|water\s+heater|boiler)\b.*\bconnection\s+(?:hose|pipe)\b|\bcopper\s+water\s+heater\s+with\s+thermostat\b|\baquarium\b|\bfish\s+tank\b|\bflange\b.*\b(?:water\s+heater|سخان)\b|\badapter\b.*\b(?:water\s+heater|geyser)\b|\bkettle\b|\btea\s+pot\b|\bmilk\s+warmer\b|\bgold\s+head\b|\b\d+\s+heating\s+elements?\b|خرطوم\s*سخان|محول\s*سخان|أنبوب\s*سخان/i,
   },
   'air-conditioners': {
@@ -540,6 +549,10 @@ export const CATEGORY_FILTERS = {
   screens: {
     device: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|computer\s*monitor|\bmonitor\b|portable\s*(?:monitor|display|screen)|computer\s*(?:screen|display)|pc\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]|شاشات|تلفزيون|تلفاز|مانيتور/i,
     accessory: /screen\s*protector|screen\s*guard|screen\s*film|screen\s*mirror|screen\s*saver|screen\s*share|screen\s*cleaner|screen\s*cover|tempered\s*glass|replacement\s*screen|replacement\s*display|repair\s*screen|digitizer|phone\s*screen|mobile\s*screen|smartphone\s*screen|projection\s*screen|projector\s*screen|wall\s*mount|mount\s*bracket|\bbracket\b|\bstands?\b|\bcart\b|\brack\b|trolley|wheels?\b|\barm\b|extender|\bdock\b|\bmount\b|\bcable\b|\bhdmi\b|remote\s*control|glass\s*protector|cover|غطاء|غلاف|حامل|قاعدة|وصلة|كابل|حماية/i,
+  },
+  heaters: {
+    device: /space\s*heater|room\s*heater|electric\s+heater|fan\s+heater|oil\s+(?:filled\s+)?(?:heater|radiator)|ceramic\s+heater|halogen\s+heater|infrared\s+heater|gas\s+heater|دفاية|مدفأة|هيتر/i,
+    accessory: /\bheater\s+(?:cover|element|motor|thermostat)\b|\b(?:cover|element|motor|thermostat)\s+(?:for|replacement)\b|remote\s+control\s+for|غطاء\s*دفاية|قطعة\s*غيار|عنصر\s+تسخين/i,
   },
   fans: {
     device: /\bfan\b|مروح/i,
@@ -569,6 +582,7 @@ export const CATEGORY_COVERS = {
   airfryers: 'https://m.media-amazon.com/images/I/41Ry94z9PBL._SL500_.jpg',
   microwaves: 'https://m.media-amazon.com/images/I/31rWru0HBkL._SL500_.jpg',
   screens: 'https://m.media-amazon.com/images/I/71o2-xjLJDL._SL500_.jpg',
+  heaters: 'https://m.media-amazon.com/images/I/61P2+7uPuUL._SL500_.jpg',
   fridges: 'https://m.media-amazon.com/images/I/31ciWYFAtCL._SL500_.jpg',
   freezers: 'https://m.media-amazon.com/images/I/31BnXBhWViL._SL500_.jpg',
   shavers: 'https://m.media-amazon.com/images/I/31BX4sR7h2L._SL500_.jpg',
@@ -595,7 +609,7 @@ export const CATEGORY_COVERS = {
 };
 
 // صورة قسم ثابتة ما يتجاوزها اختيار البراند التلقائي (الفريزر الصدري مش الرأسي).
-export const FIXED_CATEGORY_COVERS = new Set(['freezers', 'screens']);
+export const FIXED_CATEGORY_COVERS = new Set(['freezers', 'screens', 'heaters']);
 
 // صور ثامبنيل ثابتة لأنواع معينة لما الصورة التلقائية تطلع من نوع غلط
 // (مثال: فريزر رأسي اعتبر «صدري» لأن عنوانه فيه Deep Freezer).
@@ -690,6 +704,13 @@ export const CATEGORY_TYPES = {
     { id: 'portable', title: 'شاشات محمولة', emoji: '📱', re: /portable\s*(?:monitor|display|screen)|mobile\s*monitor|portable\s*tv|شاش[ةه]\s*محمول[ةه]?|شاش[ةه]\s*متنقل[ةه]?/i },
     { id: 'monitor', title: 'شاشات كمبيوتر', emoji: '🖥️', re: /computer\s*monitor|\bmonitor\b|pc\s*(?:screen|display)|computer\s*(?:screen|display)|gaming\s*monitor|شاش[ةه]\s*(?:كمبيوتر|حاسب|مانيتور)|مانيتور/i },
     { id: 'tv', title: 'تلفزيونات', emoji: '📺', re: /\btv\b|television|smart\s*tv|led\s*tv|lcd\s*tv|oled|qled|تلفزيون|تلفاز|شاش[ةه]\s*تلفزيون/i },
+  ],
+  heaters: [
+    { id: 'oil', title: 'دفايات زيت', emoji: '🛢️', re: /oil|زيت/i },
+    { id: 'ceramic', title: 'سيراميك', emoji: '🌡️', re: /ceramic|سيراميك/i },
+    { id: 'halogen', title: 'هالوجين / أشعة تحت الحمراء', emoji: '☀️', re: /halogen|infrared|هالوجين/i },
+    { id: 'fan', title: 'هواء ساخن بمروحة', emoji: '💨', re: /fan\s*heater|hot\s+air|هواء\s+ساخن|بمروحة|مروحة\s+توزيع/i },
+    { id: 'gas', title: 'غاز / كيروسين', emoji: '⛽', re: /gas\s+heater|كيروسين|غاز/i },
   ],
   fans: [
     // المراوح المحمولة/اليدوية ليها أولوية، عشان كلمات زي "Base Stand" أو "Phone Stand"
