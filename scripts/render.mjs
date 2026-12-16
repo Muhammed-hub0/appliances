@@ -46,6 +46,17 @@ const esc = (value) =>
 const formatPrice = (value) =>
   Number(value).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
+// شارة الخصم: بتظهر بس لو عندنا سعر قديم (list) أعلى من السعر الحالي بفرق معتبر
+const discountBadge = (offer) => {
+  const price = Number(offer.price);
+  const list = Number(offer.list);
+  if (!Number.isFinite(list) || !Number.isFinite(price) || price <= 0) return '';
+  if (list <= price * 1.02) return '';
+  const pct = Math.round(((list - price) / list) * 100);
+  if (pct < 3 || pct > 90) return '';
+  return `<span class="off" title="السعر قبل الخصم ${formatPrice(list)} ج.م">-${pct}%</span>`;
+};
+
 const formatDate = (value) => {
   const date = value ? new Date(value) : new Date();
   try {
@@ -196,7 +207,8 @@ function filterScript(category) {
 
   function apply() {
     var shown = 0;
-    rows.forEach(function (r) {
+    var ordered = tbody ? Array.prototype.slice.call(tbody.children) : rows;
+    ordered.forEach(function (r) {
       var ok = matches(r, null);
       r.style.display = ok ? '' : 'none';
       r.className = ok && (shown % 2 === 1) ? 'alt' : '';
@@ -217,11 +229,33 @@ function filterScript(category) {
     el.addEventListener('change', update);
   });
   var reset = document.getElementById('fReset');
+  var sortSel = document.getElementById('fSort');
+  var tbody = document.querySelector('#tbl tbody');
+
+  function rowPrice(r) { var p = parseFloat(r.getAttribute('data-price')); return isNaN(p) ? Infinity : p; }
+  function rowList(r) { var l = parseFloat(r.getAttribute('data-list')); return isNaN(l) ? 0 : l; }
+  function rowDisc(r) { var p = rowPrice(r), l = rowList(r); return (l > p && l > 0) ? (l - p) / l : 0; }
+  function rowSaving(r) { var p = rowPrice(r), l = rowList(r); return (l > p && l > 0) ? (l - p) : 0; }
+
+  function sortRows() {
+    if (!sortSel || !tbody) return;
+    var mode = sortSel.value || 'disc';
+    var cmp;
+    if (mode === 'price-asc') cmp = function (a, b) { return rowPrice(a) - rowPrice(b); };
+    else if (mode === 'price-desc') cmp = function (a, b) { return rowPrice(b) - rowPrice(a); };
+    else if (mode === 'saving') cmp = function (a, b) { return rowSaving(b) - rowSaving(a) || rowDisc(b) - rowDisc(a); };
+    else cmp = function (a, b) { return rowDisc(b) - rowDisc(a) || rowPrice(a) - rowPrice(b); };
+    rows.slice().sort(cmp).forEach(function (r) { tbody.appendChild(r); });
+  }
+
   if (reset) reset.addEventListener('click', function () {
     controls.forEach(function (c) { if (c.el) c.el.value = ''; });
     fMin.value = ''; fMax.value = '';
+    if (sortSel) sortSel.value = 'disc';
     update();
   });
+  if (sortSel) sortSel.addEventListener('change', function () { sortRows(); apply(); });
+  sortRows();
   update();
 })();`;
 }
@@ -314,6 +348,7 @@ tr.alt td{background:var(--surface-alt)}
 .nm a:hover{color:var(--a)}
 .sp{white-space:nowrap}
 .p{font-weight:800;white-space:nowrap;color:var(--win)}
+.off{display:inline-block;margin-inline-start:5px;padding:1px 6px;border-radius:7px;background:#b3261e;color:#fff;font-size:11px;font-weight:800;vertical-align:middle}
 .w{color:var(--muted);font-size:12px}
 .im{width:90px;text-align:center}
 .lk a{display:inline-block;padding:6px 10px;border-radius:9px;background:var(--a);color:#fff;font-size:12px;white-space:nowrap}
@@ -341,6 +376,7 @@ const DETAIL_CSS = `
 .pic img{width:100%;max-height:270px;object-fit:contain}
 .name{font-size:19px;font-weight:800;margin:0 0 6px}
 .price{font-size:23px;font-weight:800;color:var(--win);margin:10px 0}
+.off{display:inline-block;margin-inline-start:5px;padding:1px 6px;border-radius:7px;background:#b3261e;color:#fff;font-size:11px;font-weight:800;vertical-align:middle}
 dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:14px}
 dt{color:var(--muted)}
 dd{margin:0;font-weight:700}
@@ -487,13 +523,13 @@ function renderRows(rows, category, detailPrefix = 'p/') {
       const url = esc(offer.url || `https://${MARKETPLACE}/dp/${offer.asin}?tag=${PARTNER_TAG}`);
       const detail = `${detailPrefix}${encodeURIComponent(offer.asin)}.html`;
       const image = `<a href='${detail}'><img src='${esc(offer.img)}' loading='lazy' alt='${esc(offer.name)}' style='width:76px;height:76px;object-fit:contain'></a>`;
-      return `<tr data-brand='${esc(offer.brand || '')}' data-price='${offer.price}'>
+      return `<tr data-brand='${esc(offer.brand || '')}' data-price='${offer.price}' data-list='${Number(offer.list) || 0}'>
 <td class='n'>${index + 1}</td>
 <td class='im'>${image}</td>
 <td class='nm'><a href='${detail}'>${esc(offer.name)}</a></td>
 <td class='w'>${esc(offer.brand || emptyDash)}</td>
 ${renderSpecCells(offer, category)}
-<td class='p'>${formatPrice(offer.price)} ج.م</td>
+<td class='p'>${formatPrice(offer.price)} ج.م${discountBadge(offer)}</td>
 <td class='lk'><a href='${url}' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>`;
     })
@@ -532,6 +568,7 @@ ${siteHeader(assetBase)}
 <img class="banner" src="${assetBase}assets/banner.jpg" alt="مشترياتك صح" style="width:100%;border-radius:16px;border:1px solid var(--line)">
 <div class="bar surface-card">
   <div class="fld"><label for="fBrand">البراند</label><select id="fBrand"><option value="">الكل</option></select></div>
+  <div class="fld"><label for="fSort">الترتيب</label><select id="fSort"><option value="disc">أعلى خصم</option><option value="saving">أكبر توفير (ج.م)</option><option value="price-asc">السعر: الأقل أولًا</option><option value="price-desc">السعر: الأعلى أولًا</option></select></div>
   <div class="fld"><label for="fMin">السعر من</label><input id="fMin" type="number" inputmode="numeric" placeholder="0" min="0"></div>
   <div class="fld"><label for="fMax">السعر إلى</label><input id="fMax" type="number" inputmode="numeric" placeholder="∞" min="0"></div>
   <button id="fReset" class="reset" type="button">مسح الفلاتر</button>
@@ -741,7 +778,7 @@ ${siteHeader('../../../')}
   <div class="pic"><img src="${esc(offer.img)}" alt="${esc(offer.name)}"></div>
   <div>
     <p class="name">${esc(offer.name)}</p>
-    <div class="price">${esc(formatPrice(offer.price))} ج.م</div>
+    <div class="price">${esc(formatPrice(offer.price))} ج.م${discountBadge(offer)}</div>
     <dl>
       <dt>البراند</dt><dd>${esc(offer.brand || emptyDash)}</dd>
       ${specs}

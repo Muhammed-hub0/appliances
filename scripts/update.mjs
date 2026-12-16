@@ -97,6 +97,13 @@ function applyApiItem(offer, api, history, category) {
       recordPrice(history, offer.asin, api.price);
       changed = true;
     }
+    // السعر قبل الخصم من الـ API (لو متوفر): يتحدّث، ويتشال لو الخصم خلص
+    if (api.list && api.list > api.price * 1.02) {
+      if (Number(offer.list) !== api.list) { offer.list = api.list; changed = true; }
+    } else if (offer.list && api.price >= Number(offer.list)) {
+      delete offer.list;
+      changed = true;
+    }
     // المنتجات اللي مراجعة صفحة أمازون أكدت إنها إكسسوار/مش جهاز تفضل محجوبة نهائيًا
     if (offer.active === false && !offer.blocked) {
       console.log(`  رجع متاح: ${offer.name || offer.asin}`);
@@ -262,6 +269,7 @@ function makeOffer({ api, info }, category, date) {
     warranty: DEFAULT_WARRANTY,
     ship: DEFAULT_SHIP,
     price: api.price,
+    ...(api.list ? { list: api.list } : {}),
     img: api.image,
     url: productUrl(api.asin),
     active: true,

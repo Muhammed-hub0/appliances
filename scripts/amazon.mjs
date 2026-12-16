@@ -148,6 +148,12 @@ export function normalizeItem(item) {
 
   const rawPrice = listing?.price?.money?.amount;
   const price = Number.isFinite(Number(rawPrice)) ? Number(rawPrice) : null;
+  // السعر قبل الخصم لو الـ API بيوفره (savingBasis / listPrice) — لو مش موجود يبقى null
+  const rawList = listing?.price?.savingBasis?.money?.amount
+    ?? listing?.price?.listPrice?.money?.amount
+    ?? listing?.savingBasis?.money?.amount
+    ?? listing?.listPrice?.money?.amount;
+  const list = Number.isFinite(Number(rawList)) && Number(rawList) > 0 ? Number(rawList) : null;
 
   return {
     asin: item?.asin || null,
@@ -157,6 +163,7 @@ export function normalizeItem(item) {
       item?.itemInfo?.byLineInfo?.manufacturer?.displayValue ||
       '',
     price,
+    list,
     currency: listing?.price?.money?.currency || null,
     availability: listing?.availability?.type || null,
     condition: listing?.condition?.value || null,
