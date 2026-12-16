@@ -21,7 +21,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-30"
+    "lastSeenOut": "2026-11-30",
+    "list": 4999
   },
   {
     "asin": "B0HF654NB7",
@@ -67,7 +68,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1972
   },
   {
     "asin": "B0G6VGP16N",
@@ -113,7 +115,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2141
   },
   {
     "asin": "B01L1UBULU",
@@ -135,7 +138,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 824
   },
   {
     "asin": "B0065GBA0C",
@@ -157,7 +161,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1285
   },
   {
     "asin": "B0874617QX",
@@ -202,7 +207,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4428
   },
   {
     "asin": "B0C1NZXCTQ",
@@ -225,7 +231,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "slow"
+    "type": "slow",
+    "list": 2020
   },
   {
     "asin": "B0957HW86D",
@@ -269,7 +276,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2610
   },
   {
     "asin": "B006IBO0KG",
@@ -579,7 +587,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "citrus"
+    "type": "citrus",
+    "list": 999
   },
   {
     "asin": "B09V1JWHWP",
@@ -738,7 +747,8 @@
     "oosCount": 0,
     "reason": null,
     "type": "citrus",
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-09",
+    "list": 1749
   },
   {
     "asin": "B08YY1WY9T",
@@ -835,7 +845,7 @@
   {
     "asin": "B0HJ5TL15J",
     "brand": "جاماكي",
-    "name": "عصارة",
+    "name": "Jmaki عصارة",
     "specs": {},
     "model": "",
     "title": "Jmaki JMK-4027 Stainless Steel Electric Fruit Juicer 4000W | 2 Speed Operation, Centrifuge, Anti Drip, Home and Office,Stainless Steel",
@@ -872,12 +882,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "citrus"
+    "type": "citrus",
+    "list": 2030
   },
   {
     "asin": "B0BDFM3L27",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop عصارة",
+    "name": "FMQSHOP عصارة",
     "specs": {},
     "model": "",
     "title": "FMQSHOP Electric Juicer, Hands-Free Portable USB Charging Powerful Cordless Fruit Juicer, Multifunctional 1-Button Easy Press Lemon Orange Squeezer Machine for Kitchen",
@@ -897,7 +908,7 @@
   {
     "asin": "B0D991498B",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Aslan عصارة",
     "specs": {},
     "model": "",
     "title": "Aslan juice Apple, 200 ml - set of 27",
@@ -917,7 +928,7 @@
   {
     "asin": "B0F8DF2VLH",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Aslan عصارة",
     "specs": {},
     "model": "",
     "title": "Aslan juice Guava Juice, 200 ml - set of 27",
@@ -932,7 +943,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 266.25
   },
   {
     "asin": "B07NCYSD4M",
@@ -958,7 +970,7 @@
   {
     "asin": "B0DX15RG4W",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Aslan عصارة",
     "specs": {},
     "model": "",
     "title": "Aslan juice Cocktail Juice, 200 ml - set of 27",
@@ -978,7 +990,7 @@
   {
     "asin": "B07NCYJ63J",
     "brand": "Suntop",
-    "name": "Suntop عصارة",
+    "name": "SunTop عصارة",
     "specs": {},
     "model": "",
     "title": "SunTop Orange Juice - 250ml, 24 Pieces",
@@ -998,7 +1010,7 @@
   {
     "asin": "B0F1NGX4G1",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Aslan عصارة",
     "specs": {},
     "model": "",
     "title": "Aslan juice Orange, 200 ml - set of 27",
@@ -1040,7 +1052,7 @@
   {
     "asin": "B0DRGS7RSM",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Aslan عصارة",
     "specs": {},
     "model": "",
     "title": "Aslan juice Tropical Fruits, 200 ml - set of 27",
@@ -1060,7 +1072,7 @@
   {
     "asin": "B0FKQHLQ3F",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Suntop عصارة",
     "specs": {},
     "model": "",
     "title": "Suntop Apple Juice, 250ml, Pack of 24",
@@ -1080,7 +1092,7 @@
   {
     "asin": "B0DB7S1BZV",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (20 Pieces, Apple 190ml Envelope)",
@@ -1101,7 +1113,7 @@
   {
     "asin": "B0DJ727SG4",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (20 Pieces, Mango 190ml Envelope)",
@@ -1121,7 +1133,7 @@
   {
     "asin": "B0DB84NJBX",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (40 Pieces, Fruit Cocktail 190ml Envelope)",
@@ -1141,7 +1153,7 @@
   {
     "asin": "B0DB7RKRKD",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (40 Pieces, Apple 190ml Envelope)",
@@ -1183,7 +1195,7 @@
   {
     "asin": "B0GQR92LMF",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (40 Pieces, Apple and Cocktail Assortment 190ml Envelope)",
@@ -1225,7 +1237,7 @@
   {
     "asin": "B0DJ72MQM9",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (40 Pieces, Mango 190ml Envelope)",
@@ -1245,7 +1257,7 @@
   {
     "asin": "B0DKG6BTDT",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (20 Pieces, Mango Cocktail 190ml Envelope)",
@@ -1289,7 +1301,7 @@
   {
     "asin": "B0DKG4Z57G",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Best عصارة",
     "specs": {},
     "model": "",
     "title": "Best Juice 190ml (40 Pieces, Cocktail Mango 190ml Envelope)",
@@ -1311,7 +1323,7 @@
   {
     "asin": "B0H2N9F74P",
     "brand": "ATTAR AYURVEDA",
-    "name": "ATTAR AYURVEDA عصارة",
+    "name": "Attar عصارة",
     "specs": {},
     "model": "",
     "title": "Attar Orange Juice with Vitamin C, 20 Sachets x 40g each",
@@ -1326,12 +1338,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 176.7
   },
   {
     "asin": "B0FGWVFJZN",
     "brand": "choice",
-    "name": "choice عصارة",
+    "name": "Choice عصارة",
     "specs": {},
     "model": "",
     "title": "Choice Lemon Juice - 250 Milli (Pack of 6)",
@@ -1393,7 +1406,7 @@
   {
     "asin": "B0H2NB44H7",
     "brand": "ATTAR AYURVEDA",
-    "name": "ATTAR AYURVEDA عصارة",
+    "name": "Attar عصارة",
     "specs": {},
     "model": "",
     "title": "Attar Strawberry Instant Powder Juice Drink, 20 Sachets, 40g Each",
@@ -1410,7 +1423,8 @@
     "oosCount": 17,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
-    "outOfStockSince": "2026-12-05"
+    "outOfStockSince": "2026-12-05",
+    "list": 176.7
   },
   {
     "asin": "B0B2SM4CQP",
@@ -1437,7 +1451,7 @@
   {
     "asin": "B0B39H1GS2",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Juhayna عصارة",
     "specs": {},
     "model": "",
     "title": "Juhayna Classic Mango Juice 235Ml - 27 Pack",
@@ -1459,7 +1473,7 @@
   {
     "asin": "B0GQNXQRYB",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Acrylic عصارة",
     "specs": {},
     "model": "",
     "title": "Acrylic Juice Jug with 2 Cups, 1.8L Capacity, Durable Handle, 2-Way Lid, Refrigerator and Dishwasher Safe -Fame",
@@ -1480,7 +1494,7 @@
   {
     "asin": "B07QGNMS7R",
     "brand": "Suntop",
-    "name": "Suntop عصارة",
+    "name": "Sun عصارة",
     "specs": {},
     "model": "",
     "title": "Sun Top Orange Juice (24 Pieces, 250g)",
@@ -1540,7 +1554,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3009.42
   },
   {
     "asin": "B081NRKLF1",
@@ -1715,7 +1730,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "citrus"
+    "type": "citrus",
+    "list": 820
   },
   {
     "asin": "B0CZG2TYSM",
@@ -1853,7 +1869,7 @@
   {
     "asin": "B089SG2JM7",
     "brand": "Houzemann",
-    "name": "Houzemann عصارة حمضيات",
+    "name": "Manual عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -1875,7 +1891,7 @@
   {
     "asin": "B0D8PPQPN2",
     "brand": "Caso",
-    "name": "Caso عصارة بطيء",
+    "name": "CASO عصارة بطيء",
     "specs": {
       "type": "بطيء"
     },
@@ -1920,7 +1936,7 @@
   {
     "asin": "B0DVT6398C",
     "brand": "Winning Star",
-    "name": "Winning Star عصارة حمضيات",
+    "name": "Winning عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -2096,7 +2112,7 @@
   {
     "asin": "B08CT9Y4FJ",
     "brand": "MONKKINO",
-    "name": "MONKKINO عصارة حمضيات",
+    "name": "Monkkino عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -2118,7 +2134,7 @@
   {
     "asin": "B0CN58GQPV",
     "brand": "iStarcas",
-    "name": "iStarcas عصارة",
+    "name": "Lemon عصارة",
     "specs": {},
     "model": "",
     "title": "Lemon squeezer, manual juicer, efficient and easy juice | Easy to squeeze, side pivot to increase leverage, flat fold, easy to put on, easy to clean",
@@ -2138,7 +2154,7 @@
   {
     "asin": "B09TKMJ1C2",
     "brand": "STOVEORAMA",
-    "name": "STOVEORAMA عصارة",
+    "name": "Stoveorama عصارة",
     "specs": {},
     "model": "",
     "title": "Stoveorama Heavy Duty Hand Press Juicer Manual Fruit Juicer Portable Juice Presser Hand Juicer For Pomegranates Lemon-Lime Squeezer Lemons, Oranges, and More",
@@ -2179,7 +2195,7 @@
   {
     "asin": "B087RG8GZJ",
     "brand": "DRAMA HOME",
-    "name": "DRAMA HOME عصارة",
+    "name": "عصارة",
     "specs": {},
     "model": "",
     "title": "Generic Lemon Squeezer Manual Fruit Juicer Lemon Orange Juicer Simple Durable Stainless Steel",
@@ -2239,7 +2255,7 @@
   {
     "asin": "B0GPKWY9TX",
     "brand": "Next store",
-    "name": "Next store عصارة",
+    "name": "Next عصارة",
     "specs": {},
     "model": "",
     "title": "Next Store Portable Stainless Steel Manual Juicer Lemon Orange Juicer Heavy Duty Manual Fruit Vegetable Juicer for Healthy Juice, Cocktails, Cooking",
@@ -2303,7 +2319,7 @@
   {
     "asin": "B0DTYMCLKG",
     "brand": "Ginger Shot",
-    "name": "Ginger Shot عصارة",
+    "name": "Ginger عصارة",
     "specs": {},
     "model": "",
     "title": "Ginger Shot Premium Ginger Drink Natural Ginger Honey Lemon Juice 30ml (16)",
@@ -2343,7 +2359,7 @@
   {
     "asin": "B0G6FMN2Y4",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Cups عصارة",
     "specs": {},
     "model": "",
     "title": "Cups set of 6 pieces, hexagonal lines for juices (Ribbed juice mug 300ml 6pcs)",
@@ -2363,7 +2379,7 @@
   {
     "asin": "B0GYMP2H38",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Cups عصارة",
     "specs": {},
     "model": "",
     "title": "Cups set of 6 pieces, hexagonal lines for juices (Lorita 300 ml)",
@@ -2385,7 +2401,7 @@
   {
     "asin": "B0CDPTNVKQ",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Square عصارة",
     "specs": {},
     "model": "",
     "title": "Square Heavy Juice Water Cups for Wine, Beer, Cocktails, Mixed Drinks",
@@ -2425,7 +2441,7 @@
   {
     "asin": "B0GQP77M44",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Acrylic عصارة",
     "specs": {},
     "model": "",
     "title": "Acrylic Juice Jug with 2 Cups, 1.8 Liter Capacity, Durable Handle, 2-Way Lid, Refrigerator and Dishwasher Safe-Clear",
@@ -2465,7 +2481,7 @@
   {
     "asin": "B0F5QNDKK4",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Large عصارة",
     "specs": {},
     "model": "",
     "title": "Large Juice and Water Glasses – Set of 6 Durable Drinking Cups – Ideal for Everyday Use, Parties, and Entertaining",
@@ -2487,7 +2503,7 @@
   {
     "asin": "B0BVGK4P8R",
     "brand": "H-Home",
-    "name": "H-Home عصارة",
+    "name": "Manual عصارة",
     "specs": {},
     "model": "",
     "title": "Manual Water/juice Dispenser, holder for all gallons and bottles sizes",
@@ -2507,7 +2523,7 @@
   {
     "asin": "B0F7JVXPFR",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Small عصارة",
     "specs": {},
     "model": "",
     "title": "Small Plastic Bottles Set – Pack of 25 – Clear with Secure Cap – Ideal for Juices, Oils, Liquids & Samples (125)",
@@ -2527,7 +2543,7 @@
   {
     "asin": "B0F9VL1XDZ",
     "brand": "OVA",
-    "name": "OVA عصارة",
+    "name": "Portal عصارة",
     "specs": {},
     "model": "",
     "title": "Portal Drinkware Ribbed Shape, Dishwasher Safe, For Juice, Parties and Picnics, Set of 6",
@@ -2547,7 +2563,7 @@
   {
     "asin": "B0BM6DJV5F",
     "brand": "Egypt",
-    "name": "Egypt عصارة",
+    "name": "جلسات عصارة",
     "specs": {},
     "model": "",
     "title": "جلسات نفسية حتى تصل إلى السكينة د. محمد إبراهيم دار عصير الكتب ‎‎‎كتاب Arabic Book Paperback Novel Dr Mohamed Ibrahim Psychological Sessions Until You Reach Peace DAR Easir Alkutub",
@@ -2567,7 +2583,7 @@
   {
     "asin": "B0H84G27R2",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Cold عصارة",
     "specs": {},
     "model": "",
     "title": "Cold Water Jug Juice Milk Cold Carafe Juice Jar for Milk Coffee Refrigerator with Cups",
@@ -2587,7 +2603,7 @@
   {
     "asin": "B0GYMQD745",
     "brand": "غير محدد",
-    "name": "عصارة",
+    "name": "Cups عصارة",
     "specs": {},
     "model": "",
     "title": "Cups set of 6 pieces, hexagonal lines for juices (Sofia 330 ml)",
@@ -2665,7 +2681,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9999
   },
   {
     "asin": "B07FC7X9WN",
@@ -2709,7 +2726,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2153
   },
   {
     "asin": "B0HBR623B6",
@@ -2737,7 +2755,7 @@
   {
     "asin": "B08GLBQP6F",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki عصارة حمضيات",
+    "name": "Touch عصارة حمضيات 100وات",
     "specs": {
       "watt": "100",
       "type": "حمضيات"
@@ -2782,7 +2800,7 @@
   {
     "asin": "B08GL9HFFC",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki عصارة حمضيات",
+    "name": "Touch عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -2893,7 +2911,7 @@
   {
     "asin": "B0DVRLHJ9N",
     "brand": "Winning Star",
-    "name": "Winning Star عصارة",
+    "name": "Winning عصارة",
     "specs": {},
     "model": "",
     "title": "Winning Star 4 In 1 Multifunctional Juicer St-5376",
@@ -2913,7 +2931,7 @@
   {
     "asin": "B0F43VZSM1",
     "brand": "TUUMIIST",
-    "name": "TUUMIIST عصارة",
+    "name": "TumiIST عصارة",
     "specs": {
       "type": "طرد مركزي"
     },
@@ -2957,7 +2975,7 @@
   {
     "asin": "B0H954728Z",
     "brand": "Next store",
-    "name": "Next store عصارة",
+    "name": "Next عصارة",
     "specs": {},
     "model": "",
     "title": "Next store 4 in 1 Orange Lemon Juicer - Modern Acrylic Hand Juicer - Stainless Steel Cheese Grater and Fruit Peel with Insert Bowl and Juice Seed Filter",
@@ -3001,7 +3019,7 @@
   {
     "asin": "B0B17CT838",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop عصارة",
+    "name": "عصارة",
     "specs": {},
     "model": "",
     "title": "Generic Premium Stainless Steel Manual Juicer, Heavy Duty Fruit Press Squeezer, Easy Use, Rust Resistant",
@@ -3067,7 +3085,7 @@
   {
     "asin": "B09WQKX9JB",
     "brand": "Migecon",
-    "name": "Migecon عصارة حمضيات",
+    "name": "Citrus عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3112,7 +3130,7 @@
   {
     "asin": "B0B1BGPD62",
     "brand": "غير محدد",
-    "name": "عصارة حمضيات",
+    "name": "Heavy عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3134,7 +3152,7 @@
   {
     "asin": "B0BSTDRQ2M",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop عصارة",
+    "name": "Orange عصارة",
     "specs": {},
     "model": "",
     "title": "Orange Jumbo Juicer Aluminum Stainless Steel Lux Material Tell",
@@ -3154,7 +3172,7 @@
   {
     "asin": "B00E2HT2Z6",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop عصارة حمضيات",
+    "name": "عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3198,7 +3216,7 @@
   {
     "asin": "B07K3TZ479",
     "brand": "OldPAPA",
-    "name": "OldPAPA عصارة حمضيات",
+    "name": "Manual عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3241,7 +3259,7 @@
   {
     "asin": "B0DHS4684Q",
     "brand": "Juypal Hogar",
-    "name": "Juypal Hogar عصارة حمضيات",
+    "name": "Juypal عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3285,7 +3303,7 @@
   {
     "asin": "B0DHRXXH9Q",
     "brand": "Juypal Hogar",
-    "name": "Juypal Hogar عصارة حمضيات",
+    "name": "Juypal عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3331,7 +3349,7 @@
   {
     "asin": "B0DHS4VFZH",
     "brand": "Juypal Hogar",
-    "name": "Juypal Hogar عصارة حمضيات",
+    "name": "Juypal عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3420,7 +3438,7 @@
   {
     "asin": "B0CKZH8BG7",
     "brand": "bama",
-    "name": "bama عصارة حمضيات",
+    "name": "Bama عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3444,7 +3462,7 @@
   {
     "asin": "B09KGX8DXX",
     "brand": "AUTOYSUR",
-    "name": "AUTOYSUR عصارة حمضيات",
+    "name": "Lemon عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3532,7 +3550,7 @@
   {
     "asin": "B089MDPDZG",
     "brand": "DRAMA HOME",
-    "name": "DRAMA HOME عصارة حمضيات",
+    "name": "AIQI عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3598,7 +3616,7 @@
   {
     "asin": "B0CBGF44NC",
     "brand": "Spaceshoop",
-    "name": "Spaceshoop عصارة",
+    "name": "Stainless عصارة",
     "specs": {},
     "model": "ETC140009",
     "title": "Stainless steel manual juicer- detachable & easy clean, alloy fruit hand squeezer- adjustable, heavy duty fruit press squeezer for lemon orange pomegranate etc140009",
@@ -3618,7 +3636,7 @@
   {
     "asin": "B0DVT5XM47",
     "brand": "Winning Star",
-    "name": "Winning Star عصارة حمضيات",
+    "name": "Winning عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3663,7 +3681,7 @@
   {
     "asin": "B0HCC83VFB",
     "brand": "غير محدد",
-    "name": "عصارة حمضيات",
+    "name": "Manual عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3729,7 +3747,7 @@
   {
     "asin": "B0GXWFMGTT",
     "brand": "Homagator",
-    "name": "Homagator عصارة حمضيات",
+    "name": "Winning عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -3751,7 +3769,7 @@
   {
     "asin": "B0DSXYQY6S",
     "brand": "Nama",
-    "name": "Nama عصارة",
+    "name": "NAMA عصارة",
     "specs": {},
     "model": "",
     "title": "NAMA J2 Cold Juicer Squeezer, Automatic Feeding for Hands Free Operation, No-Residue Chewing Squeezer for More Juice, Less",
@@ -3816,7 +3834,7 @@
   {
     "asin": "B07GC76DHD",
     "brand": "Gastroback",
-    "name": "Gastroback عصارة 1500وات",
+    "name": "GASTROBACK عصارة 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -3860,7 +3878,7 @@
   {
     "asin": "B0HM81VZG9",
     "brand": "عام",
-    "name": "عام عصارة",
+    "name": "Paldo عصارة",
     "specs": {},
     "model": "",
     "title": "Paldo Pororo Penguin Zero Apple Flavour Juice Drink – 235ML",
@@ -3880,7 +3898,7 @@
   {
     "asin": "B0HM6DJT77",
     "brand": "عام",
-    "name": "عام عصارة",
+    "name": "OKF عصارة",
     "specs": {},
     "model": "",
     "title": "OKF Tropical smoothie Juice Drink 350ml - Made in Korea",
@@ -3900,7 +3918,7 @@
   {
     "asin": "B0HM5H145J",
     "brand": "عام",
-    "name": "عام عصارة",
+    "name": "OKF عصارة",
     "specs": {},
     "model": "",
     "title": "OKF Red Fruit Smoothie Juice Drink 350ml - Made in Korea",
@@ -3920,7 +3938,7 @@
   {
     "asin": "B0HM8FMLBM",
     "brand": "عام",
-    "name": "عام عصارة",
+    "name": "Paldo عصارة",
     "specs": {},
     "model": "",
     "title": "Paldo Pororo Peach Flavor Juice Drink 235ml",
@@ -3960,7 +3978,7 @@
   {
     "asin": "B0H2NMFXGW",
     "brand": "ATTAR AYURVEDA",
-    "name": "ATTAR AYURVEDA عصارة",
+    "name": "Attar عصارة",
     "specs": {},
     "model": "",
     "title": "Attar Tropical Fruit Juice - 20 Sachets Each 40 gm",
@@ -3982,7 +4000,7 @@
   {
     "asin": "B0CB74L5HV",
     "brand": "Bloom Nutrition",
-    "name": "Bloom Nutrition عصارة",
+    "name": "Bloom عصارة",
     "specs": {},
     "model": "",
     "title": "Bloom Green Juice Powder Strawberry-Kiwi Flavor 181g 30 Services",
@@ -4132,7 +4150,7 @@
   {
     "asin": "B09NNYHY61",
     "brand": "Fruit",
-    "name": "عصارة",
+    "name": "Fruit عصارة",
     "specs": {},
     "model": "LN-RLTZ-VVP2",
     "title": "Fruit juicer,Aluminium Manual Juicer Alloy Fruit Hand Squeezer Heavy Duty Lemon Orange Juicer Manual Fruit Press Squeezer Fruit Juicer Extractor Tool (LN-RLTZ-VVP2)",
@@ -4307,7 +4325,7 @@
   {
     "asin": "B00ZPYGZL4",
     "brand": "Lemon",
-    "name": "TIYOORTA عصارة حمضيات",
+    "name": "Lemon عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4372,7 +4390,7 @@
   {
     "asin": "B0FFTHXFNK",
     "brand": "Manual",
-    "name": "عصارة حمضيات",
+    "name": "Manual عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4416,7 +4434,7 @@
   {
     "asin": "B0DRZCN6RX",
     "brand": "Citrus",
-    "name": "عصارة حمضيات",
+    "name": "Citrus عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4482,7 +4500,7 @@
   {
     "asin": "B09B2R1P2P",
     "brand": "Portable",
-    "name": "elyassin عصارة",
+    "name": "عصارة",
     "specs": {},
     "model": "",
     "title": "Portable USB Electric Juicer 6 Blades Protein Shaker",
@@ -4502,7 +4520,7 @@
   {
     "asin": "B0B8Z9BKJT",
     "brand": "Twist",
-    "name": "Spaceshoop عصارة",
+    "name": "Twist عصارة",
     "specs": {},
     "model": "",
     "title": "Twist Space and Juicer",
@@ -4544,7 +4562,7 @@
   {
     "asin": "B08YNNYCKV",
     "brand": "Stainless",
-    "name": "عصارة",
+    "name": "Stainless عصارة",
     "specs": {},
     "model": "",
     "title": "Stainless steel - hand juicer",
@@ -4559,7 +4577,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 268
   },
   {
     "asin": "B0CVV8YLS2",
@@ -4608,7 +4627,7 @@
   {
     "asin": "B0DRZBLM3J",
     "brand": "Citrus",
-    "name": "عصارة حمضيات",
+    "name": "Citrus عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4652,7 +4671,7 @@
   {
     "asin": "B0CBGGR2XY",
     "brand": "Lemon",
-    "name": "عصارة حمضيات",
+    "name": "Lemon عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4674,7 +4693,7 @@
   {
     "asin": "B0F1DG2Y4Q",
     "brand": "Citrus",
-    "name": "عصارة حمضيات",
+    "name": "Citrus عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4716,7 +4735,7 @@
   {
     "asin": "B0F3W54D4T",
     "brand": "Efficient",
-    "name": "عصارة",
+    "name": "Efficient عصارة",
     "specs": {},
     "model": "",
     "title": "Efficient Juicer - The Most Efficient Juicer on the Market with Cutting-Edge Airtight Features and Oversized Design for Quick Use",
@@ -4736,7 +4755,7 @@
   {
     "asin": "B0BW6MVTNT",
     "brand": "one",
-    "name": "عصارة",
+    "name": "one عصارة",
     "specs": {},
     "model": "",
     "title": "one year warranty_Stainless Steel - Hand Juicer",
@@ -4776,7 +4795,7 @@
   {
     "asin": "B08XWBF1N2",
     "brand": "Manual",
-    "name": "عصارة",
+    "name": "Manual عصارة",
     "specs": {},
     "model": "",
     "title": "Manual Juicer Stainless Steel Portable, Lemon Orange Squeezer Manual Heavy Duty Fruit and Vegetable Juicer for Healthy Juicing, Cocktails, Cooking",
@@ -4813,7 +4832,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 299
   },
   {
     "asin": "B0F9THTX44",
@@ -4838,7 +4858,7 @@
   {
     "asin": "B0GN3Z8VF3",
     "brand": "Next",
-    "name": "Next store عصارة",
+    "name": "Next عصارة",
     "specs": {},
     "model": "",
     "title": "Next Store Metal Manual Fruit Press Juicer Pomegranate Orange Lemon Juice Press Powerful Juicer Machine Long Handle Removable Inner Liner",
@@ -4858,7 +4878,7 @@
   {
     "asin": "B0B12Y1CQS",
     "brand": "Stainless",
-    "name": "عصارة حمضيات",
+    "name": "Stainless عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4880,7 +4900,7 @@
   {
     "asin": "B0B24YRJQ2",
     "brand": "Manual",
-    "name": "عصارة حمضيات",
+    "name": "Manual عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -4966,7 +4986,7 @@
   {
     "asin": "B0H5XG4YZ1",
     "brand": "Rechargeable",
-    "name": "عصارة",
+    "name": "Rechargeable عصارة",
     "specs": {},
     "model": "",
     "title": "Rechargeable Electric Orange Juicer, Portable Cordless Orange Juicer with USB Charging Cable, Easy to Use and Clean, Fruit Juicer, Lemon, Grapefruit",
@@ -5096,7 +5116,7 @@
   {
     "asin": "B0HBN3DHV4",
     "brand": "Stainless",
-    "name": "عصارة حمضيات",
+    "name": "Stainless عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5138,7 +5158,7 @@
   {
     "asin": "B09ZPLNT2Z",
     "brand": "Dasfie",
-    "name": "عصارة حمضيات",
+    "name": "Dasfie عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5204,7 +5224,7 @@
   {
     "asin": "B0B4G61CVZ",
     "brand": "Yameem",
-    "name": "Yameem يميم عصارة",
+    "name": "Yameem عصارة",
     "specs": {},
     "model": "",
     "title": "Yameem Wireless Juicer, Multifunctional Protable Electric Orange Juicer Usb Charging Cordless One Button Operation Fruit Juice Squeezer for Oranges Apples Pomegranates Pears",
@@ -5246,7 +5266,7 @@
   {
     "asin": "B0BD8HT6DP",
     "brand": "Portable",
-    "name": "BASTEC عصارة حمضيات",
+    "name": "عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5356,7 +5376,7 @@
   {
     "asin": "B0GGJ2WSBN",
     "brand": "Electric",
-    "name": "One Life عصارة حمضيات",
+    "name": "One عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5442,7 +5462,7 @@
   {
     "asin": "B0H46CJWWS",
     "brand": "Luma",
-    "name": "Homagator عصارة حمضيات",
+    "name": "Luma عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5592,7 +5612,7 @@
   {
     "asin": "B091BPHZDF",
     "brand": "Stainless",
-    "name": "عصارة",
+    "name": "Stainless عصارة",
     "specs": {},
     "model": "",
     "title": "Stainless Steel Fruit Squeeze Juicer For Lemon And Orange",
@@ -5634,7 +5654,7 @@
   {
     "asin": "B0BVRC2NW4",
     "brand": "Orange",
-    "name": "JOYIT عصارة حمضيات",
+    "name": "Orange عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -5764,7 +5784,7 @@
   {
     "asin": "B0GXLB96LN",
     "brand": "KJ1085",
-    "name": "عصارة",
+    "name": "KJ1085 عصارة",
     "specs": {},
     "model": "KJ1085",
     "title": "KJ1085 Orange Juicer Electric Orange Juicer Home Use",
@@ -5828,7 +5848,7 @@
   {
     "asin": "B0HQYMC2KP",
     "brand": "JAMAKY",
-    "name": "عصارة حمضيات 700وات",
+    "name": "JAMAKY عصارة حمضيات 700وات",
     "specs": {
       "watt": "700",
       "type": "حمضيات"
@@ -6070,7 +6090,7 @@
   {
     "asin": "B0CN1KJVYW",
     "brand": "Stainless",
-    "name": "عصارة 130وات",
+    "name": "Stainless عصارة 130وات",
     "specs": {
       "watt": "130"
     },
@@ -6227,7 +6247,7 @@
   {
     "asin": "B0BM4GR6TN",
     "brand": "Juicer",
-    "name": "NUTRIPRO عصارة 500وات",
+    "name": "NutriPro عصارة 500وات",
     "specs": {
       "watt": "500"
     },
@@ -6271,7 +6291,7 @@
   {
     "asin": "B0DV7DSTFN",
     "brand": "SK-01009",
-    "name": "سوكاني عصارة 800وات",
+    "name": "SK-01009 عصارة 800وات",
     "specs": {
       "watt": "800"
     },
@@ -6339,7 +6359,7 @@
   {
     "asin": "B0GM957R3C",
     "brand": "Masticating",
-    "name": "عصارة",
+    "name": "Masticating عصارة",
     "specs": {},
     "model": "",
     "title": "Masticating Juicer with 83mm Wide Feed Chute, Cold Press Juicing Machine for Whole Fruits and Vegetables, BPA-Free Electric Juicer with Cleaning Brush",
@@ -6405,7 +6425,7 @@
   {
     "asin": "B0HL6FV8MZ",
     "brand": "Slow",
-    "name": "عصارة بطيء 300وات",
+    "name": "Slow عصارة بطيء 300وات",
     "specs": {
       "watt": "300",
       "type": "بطيء"
@@ -6472,7 +6492,7 @@
   {
     "asin": "B09BP234ZW",
     "brand": "f900",
-    "name": "FRIDJA عصارة حمضيات",
+    "name": "Fridja عصارة حمضيات",
     "specs": {
       "type": "حمضيات"
     },
@@ -6626,7 +6646,7 @@
   {
     "asin": "B07BL2B2NS",
     "brand": "f1900",
-    "name": "FRIDJA عصارة بطيء 240وات",
+    "name": "Fridja عصارة بطيء 240وات",
     "specs": {
       "watt": "240",
       "type": "بطيء"
@@ -6669,7 +6689,7 @@
   {
     "asin": "B07Q9RC569",
     "brand": "The",
-    "name": "Sage عصارة",
+    "name": "The عصارة",
     "specs": {},
     "model": "",
     "title": "The Nutri Juicer Cold Plus",
@@ -6709,7 +6729,7 @@
   {
     "asin": "B0CMXXXHTZ",
     "brand": "f2500",
-    "name": "FRIDJA عصارة بطيء 250وات",
+    "name": "Fridja عصارة بطيء 250وات",
     "specs": {
       "watt": "250",
       "type": "بطيء"
