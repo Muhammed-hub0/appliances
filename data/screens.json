@@ -2,7 +2,7 @@
   {
     "asin": "B0HFKGLYKW",
     "brand": "سيلفر",
-    "name": "شاشة 20بوصة P2018H",
+    "name": "شاشة 20بوصة",
     "specs": {
       "size": "20"
     },
@@ -112,7 +112,7 @@
   {
     "asin": "B0DBL6LF7C",
     "brand": "MSI",
-    "name": "MSI شاشة MP225",
+    "name": "MSI شاشة",
     "specs": {},
     "model": "MP225",
     "title": "MSI Pro MP225 | 1920 x 1080 Full HD Monitor",
@@ -329,7 +329,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4999
   },
   {
     "asin": "B0DVRCZZC6",
@@ -356,7 +357,7 @@
   {
     "asin": "B0GT67337H",
     "brand": "Xiaomi",
-    "name": "شاومي شاشة A24I",
+    "name": "شاومي شاشة",
     "specs": {},
     "model": "A24I",
     "title": "Xiaomi Monitor A24i 2026, 23.8-Inch FHD IPS Monitor, 144Hz Refresh Rate, 99% sRGB, Delta E < 1 Color Accuracy, HDR10 Support, 3-Side Borderless Design",
@@ -437,7 +438,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5199
   },
   {
     "asin": "B09GR22KWT",
@@ -530,7 +532,7 @@
   {
     "asin": "B0GGCBYVBR",
     "brand": "Msi",
-    "name": "MSI شاشة 24بوصة",
+    "name": "msi شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -706,7 +708,7 @@
   {
     "asin": "B086H4W8QS",
     "brand": "Viewsonic",
-    "name": "ViewSonic شاشة VA2432H",
+    "name": "Viewsonic شاشة",
     "specs": {},
     "model": "VA2432H",
     "title": "Viewsonic VA2432h 24-inch, FHD (1920 x 1080), 1ms MPRT, 100Hz, IPS Panel Gaming Monitor, Local Warranty",
@@ -726,7 +728,7 @@
   {
     "asin": "B0CN5R7GF8",
     "brand": "Redragon",
-    "name": "Redragon شاشة GM24X5IPS",
+    "name": "Redragon شاشة",
     "specs": {},
     "model": "GM24X5IPS",
     "title": "Redragon Azur GM24X5IPS 24-inch FHD (1920 x 1080), 180Hz Refresh Rate, 1ms MPRT, IPS Panel Gaming Monitor with AMD FreeSync, Blur-Free Gaming with Vibrant Colors, Local Warranty",
@@ -763,12 +765,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6439
   },
   {
     "asin": "B086H54VDR",
     "brand": "ViewSonic",
-    "name": "ViewSonic شاشة VA2718-SH-2",
+    "name": "ViewSonic شاشة",
     "specs": {},
     "model": "VA2718-SH-2",
     "title": "ViewSonic 27” 1080p IPS Monitor VA2718-SH-2",
@@ -854,7 +857,7 @@
   {
     "asin": "B0DMMDFV1C",
     "brand": "تلفزيون",
-    "name": "شاشة 32بوصة UT32SH-V1",
+    "name": "تلفزيون شاشة 32بوصة",
     "specs": {
       "size": "32"
     },
@@ -920,7 +923,7 @@
   {
     "asin": "B0F4X1SC29",
     "brand": "Great",
-    "name": "Great voell شاشة 24بوصة",
+    "name": "Great شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -942,7 +945,7 @@
   {
     "asin": "B0FKC4DRWJ",
     "brand": "Xiaomi",
-    "name": "شاومي شاشة G27I",
+    "name": "شاومي شاشة",
     "specs": {},
     "model": "G27I",
     "title": "Xiaomi Gaming Monitor G27i 2026, 27-Inch FHD Fast IPS Gaming Monitor, 200Hz Refresh Rate, 1ms GTG, HDR400, FreeSync™ Premium, 95% DCI-P3, Low Blue Light",
@@ -1044,7 +1047,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7999
   },
   {
     "asin": "B091NZJQZJ",
@@ -1093,7 +1097,7 @@
   {
     "asin": "B0H4RWKBXB",
     "brand": "P2422H",
-    "name": "شاشة 24بوصة P2422H",
+    "name": "P2422H شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -1157,7 +1161,7 @@
   {
     "asin": "B0FFNGZM53",
     "brand": "ASUS",
-    "name": "ASUS شاشة 1920X1080",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "1920X1080",
     "title": "ASUS TUF Gaming Series 5 VG279Q5R Gaming Monitor: 27-inch, Full HD(1920x1080), 200Hz, Fast IPS, ELMB, 0.3ms GTG (min.), Stereo speaker, DisplayWidget Center, AI Visual - Black",
@@ -1177,7 +1181,7 @@
   {
     "asin": "B08Z6Z1WDC",
     "brand": "SkyLine",
-    "name": "Skyline شاشة 43بوصة",
+    "name": "SkyLine شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1194,12 +1198,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8500
   },
   {
     "asin": "B0F8QKXR4H",
     "brand": "Great",
-    "name": "Great voell شاشة 24بوصة",
+    "name": "Great شاشة 24بوصة",
     "specs": {
       "size": "24"
     },
@@ -1260,12 +1265,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8950
   },
   {
     "asin": "B0D63NZTS8",
     "brand": "Dell",
-    "name": "Dell شاشة P2425H",
+    "name": "Dell شاشة",
     "specs": {},
     "model": "P2425H",
     "title": "Dell P Series P2425H Computer Monitor 61 Cm (24) 1920 X, DELL-P2425H",
@@ -1280,12 +1286,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9090
   },
   {
     "asin": "B08Z4BXZ9J",
     "brand": "SkyLine",
-    "name": "Skyline شاشة 43بوصة",
+    "name": "SkyLine شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1324,7 +1331,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9199
   },
   {
     "asin": "B08X6DC2GG",
@@ -1438,12 +1446,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9499
   },
   {
     "asin": "B0D3MQ2LYW",
     "brand": "Samsung",
-    "name": "سامسونج شاشة G55C",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "G55C",
     "title": "Samsung 32-Inch G55C, VA 2K QHD Curved Gaming Monitor, 165hz Refresh rate, 1ms MPRT, Supports AMD FreeSync, Local Warranty",
@@ -1458,7 +1467,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9599
   },
   {
     "asin": "B0GCFKQFTF",
@@ -1480,7 +1490,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9619
   },
   {
     "asin": "B098V13J4Q",
@@ -1529,7 +1540,7 @@
   {
     "asin": "B0D6427TDN",
     "brand": "DELL",
-    "name": "Dell شاشة 27بوصة",
+    "name": "DELL شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -1575,7 +1586,7 @@
   {
     "asin": "B0CXY5WZ6W",
     "brand": "Gronex",
-    "name": "GRONEX شاشة 43بوصة",
+    "name": "Gronex شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1597,7 +1608,7 @@
   {
     "asin": "B0DCW8RPP6",
     "brand": "43",
-    "name": "GRONIX شاشة 43بوصة",
+    "name": "Gronix شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1619,7 +1630,7 @@
   {
     "asin": "B0HNKTQKVP",
     "brand": "تلفزيون",
-    "name": "عام شاشة 43بوصة",
+    "name": "تلفزيون شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1658,12 +1669,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 10200
   },
   {
     "asin": "B09BG4G5FN",
     "brand": "Jac",
-    "name": "JAC شاشة 43بوصة",
+    "name": "Jac شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1751,7 +1763,7 @@
   {
     "asin": "B0DCXDPZT8",
     "brand": "Mirage",
-    "name": "MIRGE شاشة 43بوصة",
+    "name": "Mirage شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1834,7 +1846,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 10799
   },
   {
     "asin": "B0CLSY4S29",
@@ -1861,7 +1874,7 @@
   {
     "asin": "B0CW31P73L",
     "brand": "Pluto",
-    "name": "PLUTO شاشة 43بوصة",
+    "name": "Pluto شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1975,7 +1988,7 @@
   {
     "asin": "B0DCW977TY",
     "brand": "43",
-    "name": "GRONIX شاشة 43بوصة",
+    "name": "Gronix شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -2146,12 +2159,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 13099
   },
   {
     "asin": "B0CW9NPPHQ",
     "brand": "SAMSUNG",
-    "name": "سامسونج شاشة G50D",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "G50D",
     "title": "SAMSUNG Odyssey G50D, 32-Inch Fast IPS, 2K QHD (2560 x 1440), Refresh Rate 180Hz & Response Time 1ms(GTG) Gaming Computer Monitor, AMD FreeSync, G-Sync Compatible",
@@ -2171,7 +2185,7 @@
   {
     "asin": "B0BZTBVKKW",
     "brand": "ViewSonic",
-    "name": "ViewSonic شاشة VX2728J",
+    "name": "ViewSonic شاشة",
     "specs": {},
     "model": "VX2728J",
     "title": "ViewSonic Omni VX2728J 27-inch, 2K QHD,180Hz Fast IPS Gaming Monitor with AMD Free sync, 0.5ms MPRT, Ergonomically designed, Local Warranty",
@@ -2213,7 +2227,7 @@
   {
     "asin": "B0HR238BD9",
     "brand": "LAVVENTO",
-    "name": "شاشة 14بوصة V14",
+    "name": "LAVVENTO شاشة 14بوصة",
     "specs": {
       "size": "14"
     },
@@ -2252,7 +2266,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 13999
   },
   {
     "asin": "B0DS6L6KL1",
@@ -2299,7 +2314,7 @@
   {
     "asin": "B0CH9Y9SV3",
     "brand": "Portable",
-    "name": "ARZOPA شاشة 17.3بوصة",
+    "name": "شاشة 17.3بوصة",
     "specs": {
       "size": "17.3"
     },
@@ -2649,7 +2664,7 @@
   {
     "asin": "B0HNKXGP6J",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model)",
@@ -2664,7 +2679,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 16999
   },
   {
     "asin": "B0CX9CT3ZF",
@@ -2801,7 +2817,7 @@
   {
     "asin": "B0GMXGRM8H",
     "brand": "V2Com",
-    "name": "V2COM شاشة 23.8بوصة",
+    "name": "V2Com شاشة 23.8بوصة",
     "specs": {
       "size": "23.8"
     },
@@ -2818,12 +2834,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 17999
   },
   {
     "asin": "B0DXCDLPL7",
     "brand": "V2Com",
-    "name": "V2COM شاشة 15.6بوصة",
+    "name": "V2Com شاشة 15.6بوصة",
     "specs": {
       "size": "15.6"
     },
@@ -2840,7 +2857,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 17999
   },
   {
     "asin": "B0D7VZCP6S",
@@ -2904,7 +2922,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 18399
   },
   {
     "asin": "B0GRBS6XPZ",
@@ -2926,7 +2945,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 18499
   },
   {
     "asin": "B0HHHX8RTZ",
@@ -3042,7 +3062,7 @@
   {
     "asin": "B0GCDJYR7Z",
     "brand": "ASUS",
-    "name": "ASUS شاشة MB16NCG",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "MB16NCG",
     "title": "ASUS ZenScreen MB16NCG Portable Monitor",
@@ -3062,7 +3082,7 @@
   {
     "asin": "B0CZWTBDW6",
     "brand": "Hisense",
-    "name": "هايسنس شاشة HDR10",
+    "name": "هايسنس شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 55-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 55A6N",
@@ -3077,7 +3097,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 19999
   },
   {
     "asin": "B0H68QXJWF",
@@ -3126,7 +3147,7 @@
   {
     "asin": "B0CQX9FJCC",
     "brand": "VA270-H",
-    "name": "ViewSonic شاشة 27بوصة",
+    "name": "VIEWSONIC شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -3172,7 +3193,7 @@
   {
     "asin": "B0DJD6WMZS",
     "brand": "Sponsored",
-    "name": "HYUNDAI شاشة 55بوصة",
+    "name": "Hyundai شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -3189,7 +3210,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 20499
   },
   {
     "asin": "B0101V2HTY",
@@ -3257,12 +3279,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 20999
   },
   {
     "asin": "B0HNKVL26F",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model)",
@@ -3277,7 +3300,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 20999
   },
   {
     "asin": "B0FP43VQH4",
@@ -3393,7 +3417,7 @@
   {
     "asin": "B0GP6PSJ48",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة M450RP",
+    "name": "توشيبا شاشة",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 55-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI-Powered Image Upscaling",
@@ -3408,7 +3432,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 21999
   },
   {
     "asin": "B0GRBJTM54",
@@ -3479,7 +3504,7 @@
   {
     "asin": "B0GP6SHG8T",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة M450RP",
+    "name": "توشيبا شاشة",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 58-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI-Powered Image Upscaling",
@@ -3494,7 +3519,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 22499
   },
   {
     "asin": "B0HN2P7HPR",
@@ -3538,7 +3564,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 22629
   },
   {
     "asin": "B0H68JT4HK",
@@ -3671,7 +3698,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 24999
   },
   {
     "asin": "B0DP7P6947",
@@ -3698,7 +3726,7 @@
   {
     "asin": "B09CD3G35R",
     "brand": "ASUS",
-    "name": "ASUS شاشة 27بوصة",
+    "name": "ROG شاشة 27بوصة",
     "specs": {
       "size": "27"
     },
@@ -3765,7 +3793,7 @@
   {
     "asin": "B0FSYP46GY",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة C350RP",
+    "name": "توشيبا شاشة",
     "specs": {},
     "model": "C350RP",
     "title": "Toshiba 65-Inch C350RP 4K Ultra HD Smart VIDAA TV, Dolby Vision Atmos, AI HDR Enhancer, Game Mode",
@@ -3780,7 +3808,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 25999
   },
   {
     "asin": "B0HDD9S9ZN",
@@ -3824,7 +3853,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 26999
   },
   {
     "asin": "B0F4RKN8RK",
@@ -3851,7 +3881,7 @@
   {
     "asin": "B0BQPSX5CR",
     "brand": "ASUS",
-    "name": "ASUS شاشة PA279CRV",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "PA279CRV",
     "title": "ASUS ProArt Display PA279CRV Professional Monitor – 27-inch",
@@ -3871,7 +3901,7 @@
   {
     "asin": "B0GRBXS25N",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 55-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA55M70HAUXEG (2026 Model)",
@@ -3886,7 +3916,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 27999
   },
   {
     "asin": "B0FFH59BM8",
@@ -3935,7 +3966,7 @@
   {
     "asin": "B0FSLL84K3",
     "brand": "Toshiba",
-    "name": "توشيبا شاشة M450RP",
+    "name": "توشيبا شاشة",
     "specs": {},
     "model": "M450RP",
     "title": "Toshiba 65-Inch M450RP QLED Ultra HD Smart VIDAA TV, Quantum Dot Color Technology, Voice Control, Dolby Vision Atmos, AI Scaler",
@@ -3950,7 +3981,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 28499
   },
   {
     "asin": "B0FHL13YY9",
@@ -4068,7 +4100,7 @@
   {
     "asin": "B0F4DCJ7K6",
     "brand": "Hisense",
-    "name": "هايسنس شاشة HDR10",
+    "name": "هايسنس شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 65-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 65A6Q (Free Installation)",
@@ -4110,7 +4142,7 @@
   {
     "asin": "B0HSY96JCH",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model) + Samsung Galaxy A18 4G Smartphone, 4GB RAM, 128GB Storage, Black",
@@ -4213,7 +4245,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 32999
   },
   {
     "asin": "B0FQCN522R",
@@ -4257,7 +4290,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 34889
   },
   {
     "asin": "B0FKMRFW8N",
@@ -4286,7 +4320,7 @@
   {
     "asin": "B0HSY8K214",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model) + Samsung Galaxy A18 4G Smartphone, 4GB RAM, 128GB Storage, Black",
@@ -4301,7 +4335,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 35239
   },
   {
     "asin": "B0FQCMNYN9",
@@ -4328,7 +4363,7 @@
   {
     "asin": "B0FRGRTZFK",
     "brand": "ELARABY",
-    "name": "Kajito شاشة 55بوصة",
+    "name": "KAJITO شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -4372,7 +4407,7 @@
   {
     "asin": "B0GRBND7VB",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 65-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA65M70HAUXEG (2026 Model)",
@@ -4409,7 +4444,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 35999
   },
   {
     "asin": "B0F4RJHZ4L",
@@ -4480,7 +4516,7 @@
   {
     "asin": "B0G2Y647PL",
     "brand": "BenQ",
-    "name": "شاشة MA320UP",
+    "name": "شاشة",
     "specs": {},
     "model": "MA320UP",
     "title": "BenQ MA320UP 32” Nano Gloss 4K Monitor for MacBook Pro/Air/Neo, UHD 3840x2160, USB‑C 90W, 550 Nits, Mac Color Match, Integrated Mac Controls, 97% P3 Colors, Ergonomic Design, Silver, 3‑Year Warranty",
@@ -4500,7 +4536,7 @@
   {
     "asin": "B0HSYHNPD7",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 43-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA43M60HAUXEG (2026 Model) + Samsung Galaxy A27 5G Smartphone, 8GB RAM, 128GB Storage, Light Pink",
@@ -4515,7 +4551,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 39449
   },
   {
     "asin": "B0D2N4GW5N",
@@ -4566,7 +4603,7 @@
   {
     "asin": "B0HSYGVHVK",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 50-inch Mini LED Full HD Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA50M60HAUXEG (2026 Model) + Samsung Galaxy A17 5G Smartphone, 8GB RAM, 256GB Storage, Black",
@@ -4833,7 +4870,7 @@
   {
     "asin": "B0FRGRD1NB",
     "brand": "ELARABY",
-    "name": "Kajito شاشة 65بوصة",
+    "name": "KAJITO شاشة 65بوصة",
     "specs": {
       "size": "65"
     },
@@ -4897,7 +4934,7 @@
   {
     "asin": "B0GRBM2ZRK",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 75-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA75M70HAUXEG (2026 Model)",
@@ -4939,7 +4976,7 @@
   {
     "asin": "B0D52RJ9YZ",
     "brand": "Hisense",
-    "name": "هايسنس شاشة HDR10",
+    "name": "هايسنس شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Hisense 85-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 85A6N (Free Installation)",
@@ -4981,7 +5018,7 @@
   {
     "asin": "B0F13V37YH",
     "brand": "ASUS",
-    "name": "ASUS شاشة XG27UCDMG",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "XG27UCDMG",
     "title": "ASUS ROG Strix XG27UCDMG Gaming Monitor: 27-inch (26.5-inch viewable) 4K panel, 240Hz, 0.03ms(GTG), Anti-Flicker 2.0, custom heatsink, G-SYNC compatible - Black",
@@ -5111,7 +5148,7 @@
   {
     "asin": "B09BNTQY84",
     "brand": "ASUS",
-    "name": "ASUS شاشة XG32UQWMS",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "XG32UQWMS",
     "title": "ASUS ROG Strix XG32UQWMS 32 Zoll 4K WOLED 240Hz Dual Mode Gaming Monitor",
@@ -5153,7 +5190,7 @@
   {
     "asin": "B0FRG2L16Z",
     "brand": "ELARABY",
-    "name": "Kajito شاشة 75بوصة",
+    "name": "KAJITO شاشة 75بوصة",
     "specs": {
       "size": "75"
     },
@@ -5175,7 +5212,7 @@
   {
     "asin": "B0CVPL8YPS",
     "brand": "Sony",
-    "name": "Sony شاشة K-55S30",
+    "name": "Sony شاشة",
     "specs": {},
     "model": "K-55S30",
     "title": "Sony 55-Inch 4K Ultra HD BRAVIA 3 LED Smart TV with Google TV, LED Flat Screen, Dolby Vision HDR, Google TV, Exclusive PS5 Features, (K-55S30)",
@@ -5217,7 +5254,7 @@
   {
     "asin": "B0FRGPNLWS",
     "brand": "ELARABY",
-    "name": "Kajito شاشة 55بوصة",
+    "name": "KAJITO شاشة 55بوصة",
     "specs": {
       "size": "55"
     },
@@ -5257,7 +5294,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 69999
   },
   {
     "asin": "B0D2N2MF6L",
@@ -5301,7 +5339,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 71799
   },
   {
     "asin": "B09MBVNWQV",
@@ -5328,7 +5367,7 @@
   {
     "asin": "B0GRBJNKP6",
     "brand": "Samsung",
-    "name": "سامسونج شاشة HDR10",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "HDR10",
     "title": "Samsung 85-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA85M70HAUXEG (2026 Model)",
@@ -5480,7 +5519,7 @@
   {
     "asin": "B0DXMXY3SC",
     "brand": "Samsung",
-    "name": "سامسونج شاشة QN70F",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "QN70F",
     "title": "Samsung 55-Inch Class Neo QLED QN70F 4K Mini LED Smart TV (2025 Model) NQ4 AI Gen2 Processor, Quantum Matrix Technology Slim, Motion Xcelerator 144Hz, Samsung Vision AI, Alexa Built-in",
@@ -5502,7 +5541,7 @@
   {
     "asin": "B0FRGJFJQR",
     "brand": "ELARABY",
-    "name": "Kajito شاشة 65بوصة",
+    "name": "KAJITO شاشة 65بوصة",
     "specs": {
       "size": "65"
     },
@@ -5678,7 +5717,7 @@
   {
     "asin": "B0HC7T2MHG",
     "brand": "Odyssey",
-    "name": "شاشة 32بوصة G80SD",
+    "name": "Odyssey شاشة 32بوصة",
     "specs": {
       "size": "32"
     },
@@ -5808,7 +5847,7 @@
   {
     "asin": "B0CDTW2CNR",
     "brand": "Samsung",
-    "name": "سامسونج شاشة G95NC",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "G95NC",
     "title": "Samsung G95NC Neo 57-Inch Odyssey Curved Gaming Monitor, 240hz Refresh Rate, Dual UHD Monitor, 1ms GTG, Local Warranty",
@@ -5889,7 +5928,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 199999
   },
   {
     "asin": "B0FCSMRL5S",
@@ -6133,7 +6173,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 26999
   },
   {
     "asin": "B0H4YLJ87C",
@@ -6221,7 +6262,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 69999
   },
   {
     "asin": "B0HKSGZ8ZR",
@@ -6381,7 +6423,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 56499
   },
   {
     "asin": "B0D472JZJB",
@@ -6612,7 +6655,7 @@
   {
     "asin": "B0CZ1RNXCY",
     "brand": "Dell",
-    "name": "Dell شاشة 23.8بوصة",
+    "name": "Dell-S2425H-Grey شاشة 23.8بوصة",
     "specs": {
       "size": "23.8"
     },
@@ -6680,7 +6723,7 @@
   {
     "asin": "B0HJ5DWFSK",
     "brand": "ATA",
-    "name": "ATA شاشة ATA43PLS",
+    "name": "ATA شاشة",
     "specs": {},
     "model": "ATA43PLS",
     "title": "ATA 43-Inch FHD Frameless Smart LED TV - ATA43PLS",
@@ -6695,12 +6738,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9729
   },
   {
     "asin": "B0HJ5C4H78",
     "brand": "ATA",
-    "name": "ATA شاشة ATA32HLN",
+    "name": "ATA شاشة",
     "specs": {},
     "model": "ATA32HLN",
     "title": "ATA 32-Inch HD Frameless Standard LED TV - ATA32HLN",
@@ -6741,7 +6785,7 @@
   {
     "asin": "B0HKVX8VYT",
     "brand": "غير محدد",
-    "name": "شاشة",
+    "name": "MDF شاشة",
     "specs": {},
     "model": "",
     "title": "MDF TV Table 160x45x30cm | MDF wood, modern design",
@@ -6805,7 +6849,7 @@
   {
     "asin": "1032731575",
     "brand": "Routledge",
-    "name": "Routledge شاشة",
+    "name": "The شاشة",
     "specs": {},
     "model": "",
     "title": "The Art of Directing: Making Magic in Film and Television",
@@ -6825,7 +6869,7 @@
   {
     "asin": "B099PQ8N69",
     "brand": "Domani",
-    "name": "Domani شاشة T058",
+    "name": "Domani شاشة",
     "specs": {},
     "model": "T058",
     "title": "Domani tv unite white*blue - t058",
@@ -6845,7 +6889,7 @@
   {
     "asin": "B0CRLDTF7S",
     "brand": "V2COM",
-    "name": "V2COM شاشة",
+    "name": "V2Com شاشة",
     "specs": {},
     "model": "",
     "title": "V2Com S2 1920x1080 FHD IPS Display Portable Monitor, 14-Inch Size",
@@ -6865,7 +6909,7 @@
   {
     "asin": "B0G2Y5RCNY",
     "brand": "BenQ",
-    "name": "BenQ شاشة MA270UP",
+    "name": "BenQ شاشة",
     "specs": {},
     "model": "MA270UP",
     "title": "BenQ MA270UP 27” Nano Gloss 4K Monitor for MacBook Pro/Air/Neo, UHD 3840x2160, Dual USB‑C 90W, Mac Color Match, USB Hub, Mac Brightness & Volume Control, Height & Tilt Adjust, Gray, 3‑Year Warranty",
@@ -6885,7 +6929,7 @@
   {
     "asin": "B0FZC5LC1K",
     "brand": "Zero Trade",
-    "name": "Zero Trade شاشة",
+    "name": "Pluto شاشة",
     "specs": {},
     "model": "",
     "title": "Pluto 85-Inch Shatterproof Smart LED TV with Built-in Receiver, 1366x768 Pixels Resolution, Black",
@@ -7033,7 +7077,7 @@
   {
     "asin": "B0H4WB9S1B",
     "brand": "Desktop",
-    "name": "شاشة",
+    "name": "Desktop شاشة",
     "specs": {},
     "model": "",
     "title": "Desktop Computer Monitor, Black, Wide HD Flat Screen",
@@ -7053,7 +7097,7 @@
   {
     "asin": "B0H4VXC9FD",
     "brand": "Computer",
-    "name": "شاشة",
+    "name": "Computer شاشة",
     "specs": {},
     "model": "",
     "title": "Computer Monitor, LCD Type, Black, Office and Home Use",
@@ -7073,7 +7117,7 @@
   {
     "asin": "1032012986",
     "brand": "The",
-    "name": "Routledge شاشة",
+    "name": "The شاشة",
     "specs": {},
     "model": "",
     "title": "The Business of Television: Updated and Expanded Second Edition",
@@ -7113,7 +7157,7 @@
   {
     "asin": "B0DPQDPPFG",
     "brand": "Retro",
-    "name": "cirfand شاشة",
+    "name": "Retro شاشة",
     "specs": {},
     "model": "",
     "title": "Retro Console - 2-In-1 Professional Game , 4k Hd With 40,000+ Built-In Retro Games, Smart Tv For Indoor & Outdoor, Christmas Gift For Kids",
@@ -7133,7 +7177,7 @@
   {
     "asin": "1405161558",
     "brand": "The",
-    "name": "WILEY شاشة",
+    "name": "The شاشة",
     "specs": {},
     "model": "",
     "title": "The Small Screen: How Television Equips Us to Live in the Information Age",
@@ -7173,7 +7217,7 @@
   {
     "asin": "B09F9BYG34",
     "brand": "Horus",
-    "name": "Horus X شاشة",
+    "name": "Horus شاشة",
     "specs": {},
     "model": "",
     "title": "Horus X ® • Gaming Glasses • Anti Blue Light Glasses PC Screen | Anti Fatigue & Eye Migraine | One Clear",
@@ -7251,12 +7295,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6662
   },
   {
     "asin": "B0HM3S4PFC",
     "brand": "ARM32VA4WS",
-    "name": "Armadillo شاشة ARM32VA4WS",
+    "name": "Armadillo شاشة",
     "specs": {},
     "model": "ARM32VA4WS",
     "title": "Armadillo ARM32VA4WS 32-Inch HD Smart LED TV Frameless",
@@ -7298,7 +7343,7 @@
   {
     "asin": "B0HJ58VYCS",
     "brand": "ATA",
-    "name": "ATA شاشة ATA43PLN",
+    "name": "ATA شاشة",
     "specs": {},
     "model": "ATA43PLN",
     "title": "ATA 43-Inch FHD Frameless Standard LED TV - ATA43PLN",
@@ -7430,7 +7475,7 @@
   {
     "asin": "B0HJ3YM4BY",
     "brand": "43-Inch",
-    "name": "ATA شاشة ATA43FLG",
+    "name": "ATA شاشة",
     "specs": {},
     "model": "ATA43FLG",
     "title": "ATA 43-Inch FHD Frameless Smart Google TV - ATA43FLG",
@@ -7470,7 +7515,7 @@
   {
     "asin": "B0DDTR3NPW",
     "brand": "eufy",
-    "name": "eufy Security شاشة E20",
+    "name": "eufy شاشة",
     "specs": {},
     "model": "E20",
     "title": "eufy Baby Monitor E20 with 2K Camera, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Ultra-Clear Night View, Pan-Tilt, 4× Zoom, Portable Camera with Built-In Battery, ANR, Smart Alerts",
@@ -7512,7 +7557,7 @@
   {
     "asin": "B0DDXCWMRK",
     "brand": "eufy",
-    "name": "eufy Security شاشة E21",
+    "name": "eufy شاشة",
     "specs": {},
     "model": "E21",
     "title": "eufy Security eufy Baby Monitor E21 with 4K UHD Camera, 5'' 720p Display, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Pan-Tilt, 8× Zoom, Portable Camera with Built-in Battery, ANR",
@@ -7549,7 +7594,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 17670
   },
   {
     "asin": "B0HPKT4MZ1",
@@ -7700,7 +7746,7 @@
   {
     "asin": "B0FH34GXDP",
     "brand": "Q1",
-    "name": "V2COM شاشة",
+    "name": "Q1 شاشة",
     "specs": {},
     "model": "",
     "title": "Q1 V2com Expanded Monitor",
@@ -7784,7 +7830,7 @@
   {
     "asin": "B0H2FKCV97",
     "brand": "S80",
-    "name": "هاير شاشة S80",
+    "name": "هاير شاشة",
     "specs": {
       "size": "85"
     },
@@ -7962,7 +8008,7 @@
   {
     "asin": "B0FLWQJ5TN",
     "brand": "غير محدد",
-    "name": "شاشة S575",
+    "name": "for شاشة",
     "specs": {},
     "model": "S575",
     "title": "for JeDEL S575 Rainbow Desktop Speakers, 6W 2.0 Channel Stereo USB Powered Computer Speakers with RGB Lighting, 3.5mm Audio Input for PC, Laptop, Desktop & Monitor",
@@ -7984,7 +8030,7 @@
   {
     "asin": "B0HFTJ2P4W",
     "brand": "غير محدد",
-    "name": "شاشة",
+    "name": "Wrist شاشة",
     "specs": {},
     "model": "",
     "title": "Wrist Blood Pressure Monitor, Blood Pressure Monitor with LCD Display, Portable USB Charging, Adjustable Strap, 2 x 99 Memory for Home and Travel Use - Black",
@@ -8112,7 +8158,7 @@
   {
     "asin": "B0CW9HZKYW",
     "brand": "سامسونج",
-    "name": "سامسونج شاشة G50D",
+    "name": "سامسونج شاشة",
     "specs": {},
     "model": "G50D",
     "title": "SAMSUNG Odyssey G50D, 27-Inch Fast IPS panel, 2K QHD (2560 x 1440), Refresh Rate 180Hz & Response Time 1ms(GTG) Gaming Computer Monitor, AMD FreeSync, G-Sync Compatible, 3 Years Local Warranty",
@@ -8266,7 +8312,7 @@
   {
     "asin": "B097TTBGV3",
     "brand": "غير محدد",
-    "name": "شاشة 7بوصة",
+    "name": "Car شاشة 7بوصة",
     "specs": {
       "size": "7"
     },
@@ -8288,7 +8334,7 @@
   {
     "asin": "B0FTTD3YW3",
     "brand": "غير محدد",
-    "name": "شاشة",
+    "name": "Blulory شاشة",
     "specs": {},
     "model": "",
     "title": "Blulory 4K Smart Video Game TV Stick,Video Game Consoles,10,000 Games 32/64GB Retro Classic Gamin 2.4G Wireless Gamepads Controller (64G,10000+ Games)",
@@ -8328,7 +8374,7 @@
   {
     "asin": "B0HJ3R1KLL",
     "brand": "ATA",
-    "name": "ATA شاشة ATA55ULG",
+    "name": "ATA شاشة",
     "specs": {},
     "model": "ATA55ULG",
     "title": "ATA 55-Inch 4K UHD Frameless Smart Google TV - ATA55ULG",
@@ -8372,7 +8418,7 @@
   {
     "asin": "B0DJD581PP",
     "brand": "HYUNDAI",
-    "name": "HYUNDAI شاشة 50بوصة",
+    "name": "Hyundai شاشة 50بوصة",
     "specs": {
       "size": "50"
     },
@@ -8396,7 +8442,7 @@
   {
     "asin": "B0HKTRQ1HL",
     "brand": "غير محدد",
-    "name": "شاشة",
+    "name": "Original شاشة",
     "specs": {},
     "model": "",
     "title": "Original Remote for Mini HD IPTV Receivers | Original Press Buttons, Support VOD and YouTube, International IPTV, Volume and Mute Button, Android TV Compatible",
@@ -8416,7 +8462,7 @@
   {
     "asin": "B091J8JYGS",
     "brand": "غير محدد",
-    "name": "شاشة",
+    "name": "Color شاشة",
     "specs": {},
     "model": "",
     "title": "Color lcd bluetooth mp5 car monitor",
@@ -8456,7 +8502,7 @@
   {
     "asin": "B0HM9HRGCZ",
     "brand": "Armadillo",
-    "name": "Armadillo شاشة ARM43KA1SWS",
+    "name": "Armadillo شاشة",
     "specs": {},
     "model": "ARM43KA1SWS",
     "title": "Armadillo 43-Inch FHD Smart TV with Built-In Receiver ARM43KA1SWS",
@@ -8476,7 +8522,7 @@
   {
     "asin": "B0F8QJSFYP",
     "brand": "ASUS",
-    "name": "ASUS شاشة 1920X1080",
+    "name": "ASUS شاشة",
     "specs": {},
     "model": "1920X1080",
     "title": "ASUS TUF Gaming VG249QE5A Gaming Monitor: 23.8-inch, Full HD(1920x1080), Overclock to 146Hz(Above 144Hz), IPS, ELMB Sync, 1ms MPRT, Stereo speaker, Variable Overdrive - Black",

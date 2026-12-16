@@ -21,7 +21,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7040
   },
   {
     "asin": "B0DC6BBRKW",
@@ -45,7 +46,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9999
   },
   {
     "asin": "B0CWP7M17B",
@@ -94,7 +96,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11999
   },
   {
     "asin": "B0DC68KYSS",
@@ -118,7 +121,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6599
   },
   {
     "asin": "B0F2J2RGMS",
@@ -142,7 +146,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5555
   },
   {
     "asin": "B0DJQXKM7L",
@@ -167,7 +172,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-15",
+    "list": 7741
   },
   {
     "asin": "B0HQT5CDGC",
@@ -313,7 +319,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-05"
+    "lastSeenOut": "2026-12-05",
+    "list": 7760.55
   },
   {
     "asin": "B0FCS4NLY7",
@@ -361,7 +368,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-13"
+    "lastSeenOut": "2026-12-13",
+    "list": 5259
   },
   {
     "asin": "B0GD7K4M6Z",
@@ -454,7 +462,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3999
   },
   {
     "asin": "B0C99Q42K7",
@@ -574,7 +583,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 4362
   },
   {
     "asin": "B0BKYGXN9V",
@@ -668,7 +678,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4541
   },
   {
     "asin": "B09QJWQFB6",
@@ -691,7 +702,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5400
   },
   {
     "asin": "B01L93HM20",
@@ -715,7 +727,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4705
   },
   {
     "asin": "B0CW681BVJ",
@@ -738,7 +751,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-09",
+    "list": 4705
   },
   {
     "asin": "B09CQCF1FH",
@@ -833,7 +847,8 @@
     "missCount": 0,
     "oosCount": 0,
     "lastSeenOut": "2026-12-07",
-    "reason": null
+    "reason": null,
+    "list": 8229.38
   },
   {
     "asin": "B0GY9N6ZR6",
@@ -999,7 +1014,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-11-29",
+    "list": 8999
   },
   {
     "asin": "B091NRLB9V",
@@ -1021,7 +1037,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4806.96
   },
   {
     "asin": "B09S18BFPH",
@@ -1298,7 +1315,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8521
   },
   {
     "asin": "B0C53F58XL",
@@ -1343,7 +1361,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-15",
+    "list": 8100
   },
   {
     "asin": "B0DXLJL5K6",
@@ -1463,7 +1482,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7999
   },
   {
     "asin": "B0FV8JH3S2",
@@ -1655,7 +1675,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-08"
+    "lastSeenOut": "2026-12-08",
+    "list": 12019
   },
   {
     "asin": "B0C4Q9131G",
@@ -1685,7 +1706,7 @@
   {
     "asin": "B0FXBFHBDP",
     "brand": "NC",
-    "name": "نيوتريكوك قلاية",
+    "name": "NC قلاية",
     "specs": {},
     "model": "AFS330",
     "title": "NC AIR FRYER SLIM XXXLNC-AFS330",
@@ -1773,7 +1794,7 @@
   {
     "asin": "B0FV3C1ZB1",
     "brand": "NC",
-    "name": "نيوتريكوك قلاية 30لتر",
+    "name": "NC قلاية 30لتر",
     "specs": {
       "cap": "30"
     },
@@ -1814,7 +1835,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-30"
+    "lastSeenOut": "2026-11-30",
+    "list": 15999
   },
   {
     "asin": "B0DQLM3KFX",
@@ -1903,7 +1925,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 19717.5
   },
   {
     "asin": "B0C7QP7951",
@@ -1972,7 +1995,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 17499
   },
   {
     "asin": "B0HRCKKR69",
@@ -2115,7 +2139,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 7239
   },
   {
     "asin": "B0D9W76ZDV",
@@ -2183,7 +2208,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4999
   },
   {
     "asin": "B0DJ8PQNRZ",
@@ -2257,7 +2283,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6110
   },
   {
     "asin": "B0FXTW9724",
@@ -2375,7 +2402,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 9995
   },
   {
     "asin": "B0CBBB83KB",
@@ -2402,7 +2430,7 @@
   {
     "asin": "B0GDF8W3XL",
     "brand": "NC",
-    "name": "نيوتريكوك قلاية",
+    "name": "NC قلاية",
     "specs": {},
     "model": "AFDS330",
     "title": "NC DUOSTACK AIR FRYER PRO 9.6LNC-AFDS330",
@@ -2417,7 +2445,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11999
   },
   {
     "asin": "B0FSKXFH69",
@@ -2464,7 +2493,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 8759
   },
   {
     "asin": "B0DQLPD1CG",
@@ -2537,7 +2567,7 @@
   {
     "asin": "B0DSLCV151",
     "brand": "كينوود",
-    "name": "إل جي قلاية 5لتر",
+    "name": "كينوود قلاية 5لتر",
     "specs": {
       "cap": "5"
     },
@@ -2609,7 +2639,7 @@
   {
     "asin": "B0DXD96SY7",
     "brand": "Air",
-    "name": "Rafal قلاية 5لتر 1450وات",
+    "name": "قلاية 5لتر 1450وات",
     "specs": {
       "cap": "5",
       "watt": "1450"
@@ -2714,7 +2744,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 14800
   },
   {
     "asin": "B0BQRL7F8N",
@@ -2737,7 +2768,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-11"
+    "lastSeenOut": "2026-12-11",
+    "list": 18999
   },
   {
     "asin": "B0C4ZXCR5J",
@@ -2828,7 +2860,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7721
   },
   {
     "asin": "B08KQHCCDK",
@@ -2876,7 +2909,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-11"
+    "lastSeenOut": "2026-12-11",
+    "list": 23940
   },
   {
     "asin": "B0HMXH8KYF",
@@ -2951,7 +2985,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-09",
+    "list": 2899
   },
   {
     "asin": "B0H6MGMGZJ",
@@ -3266,7 +3301,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5999
   },
   {
     "asin": "B0C99ML17F",
@@ -3317,7 +3353,7 @@
   {
     "asin": "B09PJLNPW8",
     "brand": "بلاك أند ديكر",
-    "name": "بلاك قلاية 4لتر",
+    "name": "قلاية 4لتر",
     "specs": {
       "cap": "4"
     },
@@ -3339,7 +3375,7 @@
   {
     "asin": "B0DWXXHH8D",
     "brand": "فريش",
-    "name": "فريش قلاية 25لتر",
+    "name": "oven قلاية 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -3400,7 +3436,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 26999
   },
   {
     "asin": "B0DW996VGV",
@@ -3561,7 +3598,7 @@
   {
     "asin": "B0CW1ZPM6B",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON ELECTRIC قلاية 3.2لتر",
+    "name": "EDISON قلاية 3.2لتر 1400وات",
     "specs": {
       "cap": "3.2",
       "watt": "1400",
@@ -3703,7 +3740,7 @@
   {
     "asin": "B0CW21CZ2N",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON ELECTRIC قلاية 22لتر",
+    "name": "EDISON قلاية 22لتر 1900وات",
     "specs": {
       "cap": "22",
       "watt": "1900"
@@ -3745,7 +3782,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5250
   },
   {
     "asin": "B0D6WHHJCW",
@@ -3768,7 +3806,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 6999
   },
   {
     "asin": "B0BVKNGX9Y",
@@ -3886,7 +3925,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5276
   },
   {
     "asin": "B0BWKLDVDQ",
@@ -4175,7 +4215,7 @@
   {
     "asin": "B09MLXH6R8",
     "brand": "Heinrichs",
-    "name": "Heinrichs قلاية 12لتر 1800وات",
+    "name": "HEINRICHS قلاية 12لتر 1800وات",
     "specs": {
       "cap": "12",
       "watt": "1800",
@@ -4318,7 +4358,7 @@
   {
     "asin": "B0HK2FRB6M",
     "brand": "جاماكي",
-    "name": "قلاية 5لتر 1800وات",
+    "name": "JAMAKY قلاية 5لتر 1800وات",
     "specs": {
       "cap": "5",
       "watt": "1800"
@@ -4506,7 +4546,7 @@
   {
     "asin": "B0CW1YGGZ5",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON ELECTRIC قلاية 22لتر",
+    "name": "EDISON قلاية 22لتر 1900وات",
     "specs": {
       "cap": "22",
       "watt": "1900"
@@ -4547,7 +4587,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-07",
+    "list": 23999
   },
   {
     "asin": "B0G1519N3S",
@@ -4575,7 +4616,7 @@
   {
     "asin": "B0CW3LK2Z6",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON ELECTRIC قلاية 6.5لتر",
+    "name": "EDISON قلاية 6.5لتر 1800وات",
     "specs": {
       "cap": "6.5",
       "watt": "1800"
@@ -4738,7 +4779,7 @@
   {
     "asin": "B0D3FTKSXN",
     "brand": "Daga",
-    "name": "Daga قلاية",
+    "name": "قلاية",
     "specs": {},
     "model": "",
     "title": "Air Fryer Crispy Bread Maker, Premium Multi-Purpose Air Fryer with Grill Mesh Tray, Non-Stick Square Pan Design, Oven Safe",
@@ -5168,7 +5209,7 @@
   {
     "asin": "B0DRN5WW2J",
     "brand": "جاماكي",
-    "name": "قلاية 10لتر 2000وات تاتش",
+    "name": "Jamaky قلاية 10لتر 2000وات",
     "specs": {
       "cap": "10",
       "watt": "2000",
@@ -5289,7 +5330,7 @@
   {
     "asin": "B0F6LJYHFS",
     "brand": "جاماكي",
-    "name": "قلاية 6.5لتر 1600وات تاتش",
+    "name": "Jmaki قلاية 6.5لتر 1600وات",
     "specs": {
       "cap": "6.5",
       "watt": "1600",
@@ -5452,7 +5493,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3977.04
   },
   {
     "asin": "B0FJFT1PN9",
@@ -5503,7 +5545,7 @@
   {
     "asin": "B0DRN3VD87",
     "brand": "جاماكي",
-    "name": "قلاية 8.5لتر 1800وات تاتش",
+    "name": "Jamaky قلاية 8.5لتر 1800وات",
     "specs": {
       "cap": "8.5",
       "watt": "1800",
@@ -5802,7 +5844,7 @@
   {
     "asin": "B0CXN576L6",
     "brand": "SONAI",
-    "name": "SONAI قلاية",
+    "name": "Sonai قلاية",
     "specs": {},
     "model": "",
     "title": "Sonai Air Fryer Cook Master pro classic",
@@ -5984,7 +6026,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "large"
+    "type": "large",
+    "list": 5554
   },
   {
     "asin": "B0GY8PHTVM",
@@ -6085,7 +6128,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "large"
+    "type": "large",
+    "list": 5299
   },
   {
     "asin": "B0D83X79JT",
@@ -6297,7 +6341,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1341
   },
   {
     "asin": "B0HMHZPD5R",
@@ -6569,7 +6614,7 @@
   {
     "asin": "B0H78TGYTG",
     "brand": "6L",
-    "name": "قلاية 6لتر 2400وات تاتش",
+    "name": "6L قلاية 6لتر 2400وات",
     "specs": {
       "cap": "6",
       "watt": "2400",
@@ -6640,7 +6685,7 @@
   {
     "asin": "B0FM8HNC8Y",
     "brand": "Next",
-    "name": "Next store قلاية 6لتر",
+    "name": "Next قلاية 6لتر 2400وات",
     "specs": {
       "cap": "6",
       "watt": "2400",
@@ -6659,7 +6704,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2322.74
   },
   {
     "asin": "B0D5PHLJ2J",
@@ -6965,7 +7011,7 @@
   {
     "asin": "B0H46LKWTY",
     "brand": "Sponsored",
-    "name": "HOMA قلاية 8لتر 2000وات",
+    "name": "Luma قلاية 8لتر 2000وات",
     "specs": {
       "cap": "8",
       "watt": "2000",
@@ -7011,7 +7057,7 @@
   {
     "asin": "B0H46MYGS6",
     "brand": "Luma",
-    "name": "HOMA قلاية 11لتر 2600وات",
+    "name": "Luma قلاية 11لتر 2600وات",
     "specs": {
       "cap": "11",
       "watt": "2600",
@@ -7314,7 +7360,7 @@
   {
     "asin": "B0H582J8ZB",
     "brand": "Winning",
-    "name": "Homagator قلاية 5.5لتر 1400وات",
+    "name": "Winning قلاية 5.5لتر 1400وات",
     "specs": {
       "cap": "5.5",
       "watt": "1400"
@@ -7426,12 +7472,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4795
   },
   {
     "asin": "B0BKYF1ZNW",
     "brand": "Sk-8014",
-    "name": "سوكاني قلاية 8لتر 1800وات",
+    "name": "Sk-8014 قلاية 8لتر 1800وات",
     "specs": {
       "cap": "8",
       "watt": "1800"
@@ -7662,7 +7709,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5135
   },
   {
     "asin": "B0CH58XVNG",
@@ -7707,7 +7755,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5100
   },
   {
     "asin": "B0GY12ML63",
@@ -7800,7 +7849,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5588
   },
   {
     "asin": "B0C5MC7S1Z",
@@ -7901,7 +7951,7 @@
   {
     "asin": "B0H5RGDRG6",
     "brand": "كينوود",
-    "name": "قلاية 7لتر 1800وات رقمي",
+    "name": "كينوود قلاية 7لتر 1800وات",
     "specs": {
       "cap": "7",
       "watt": "1800",
@@ -7968,7 +8018,7 @@
   {
     "asin": "B08GL7X2KB",
     "brand": "Touch",
-    "name": "Touch Elzenouki قلاية 8لتر",
+    "name": "Touch قلاية 8لتر 2400وات",
     "specs": {
       "cap": "8",
       "watt": "2400",
@@ -8334,7 +8384,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7976
   },
   {
     "asin": "B08H7RKSM7",
@@ -8356,7 +8407,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7999
   },
   {
     "asin": "B09VH72FL2",
@@ -8543,7 +8595,7 @@
   {
     "asin": "B0CWSB7DWX",
     "brand": "Edison",
-    "name": "قلاية 14.5لتر",
+    "name": "Edison قلاية 14.5لتر",
     "specs": {
       "cap": "14.5"
     },
@@ -8565,7 +8617,7 @@
   {
     "asin": "B0CR554S18",
     "brand": "Edison",
-    "name": "قلاية 14.5لتر 1700وات",
+    "name": "Edison قلاية 14.5لتر 1700وات",
     "specs": {
       "cap": "14.5",
       "watt": "1700"
@@ -8636,7 +8688,7 @@
   {
     "asin": "B0CPT7V4SG",
     "brand": "Edison",
-    "name": "قلاية 9لتر 1750وات",
+    "name": "Edison قلاية 9لتر 1750وات",
     "specs": {
       "cap": "9",
       "watt": "1750"
@@ -8705,7 +8757,7 @@
   {
     "asin": "B0CWNXKY9B",
     "brand": "Airfryer",
-    "name": "فيليبس قلاية 4.2لتر 1500وات",
+    "name": "Airfryer قلاية 4.2لتر 1500وات",
     "specs": {
       "cap": "4.2",
       "watt": "1500",
