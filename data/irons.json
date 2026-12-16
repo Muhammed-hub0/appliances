@@ -45,7 +45,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2299
   },
   {
     "asin": "B08ZT3235D",
@@ -68,7 +69,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4289
   },
   {
     "asin": "B0GTXG1SZL",
@@ -190,7 +192,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-13"
+    "lastSeenOut": "2026-12-13",
+    "list": 1316.24
   },
   {
     "asin": "B0BYP9F59M",
@@ -330,7 +333,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1999
   },
   {
     "asin": "B08WRX5DDM",
@@ -376,7 +380,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2657
   },
   {
     "asin": "B0FNRVW7P2",
@@ -447,7 +452,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2099
   },
   {
     "asin": "B07PPZ2P7V",
@@ -568,7 +574,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-15",
+    "list": 3600
   },
   {
     "asin": "B09XMWY9D1",
@@ -640,7 +647,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-14",
+    "list": 6999
   },
   {
     "asin": "B0BKGL6K7L",
@@ -710,7 +718,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2784
   },
   {
     "asin": "B0FKBLDKZL",
@@ -733,7 +742,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1319
   },
   {
     "asin": "B09QX46RPQ",
@@ -779,7 +789,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2899
   },
   {
     "asin": "B0H2416QWM",
@@ -803,7 +814,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-05"
+    "lastSeenOut": "2026-12-05",
+    "list": 1999
   },
   {
     "asin": "B0FH5FXHS4",
@@ -849,12 +861,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2199
   },
   {
     "asin": "B0DSCCQKV1",
     "brand": "براون",
-    "name": "براون مكواة بخار 2000وات",
+    "name": "كينوود مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -965,7 +978,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-11"
+    "lastSeenOut": "2026-12-11",
+    "list": 2654.73
   },
   {
     "asin": "B08WJN6WJ7",
@@ -1103,7 +1117,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4022
   },
   {
     "asin": "B0BZMNRCSZ",
@@ -1125,7 +1140,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2810.04
   },
   {
     "asin": "B07MMJWBTC",
@@ -1147,7 +1163,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1583
   },
   {
     "asin": "B0B6J4BY6P",
@@ -1169,7 +1186,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2470
   },
   {
     "asin": "B0DYL6YWWV",
@@ -1270,7 +1288,7 @@
   {
     "asin": "B0DZV4YQZK",
     "brand": "SIVOLT",
-    "name": "SIVOLT مكواة بخار 2200وات",
+    "name": "Iron مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -1293,7 +1311,7 @@
   {
     "asin": "B0H7C3BRPS",
     "brand": "Next store",
-    "name": "Next store مكواة بخار",
+    "name": "Next مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -1358,12 +1376,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1040.58
   },
   {
     "asin": "B08YY2GPKT",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki مكواة جاف",
+    "name": "Touch مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -1412,7 +1431,7 @@
   {
     "asin": "B08GL9B9ZC",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki مكواة جاف",
+    "name": "Touch مكواة جاف 1600وات",
     "specs": {
       "watt": "1600",
       "type": "جاف"
@@ -1459,7 +1478,7 @@
   {
     "asin": "B09DQ1622L",
     "brand": "SONAI",
-    "name": "SONAI مكواة بخار",
+    "name": "Sonai مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -1476,12 +1495,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2999
   },
   {
     "asin": "B0CLVM6GJ8",
     "brand": "Amsaro",
-    "name": "Amsaro مكواة بخار",
+    "name": "AMSARO مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -1661,7 +1681,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4500
   },
   {
     "asin": "B09K6RKQM8",
@@ -1733,7 +1754,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2199
   },
   {
     "asin": "B0GZ35V417",
@@ -1827,7 +1849,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2099
   },
   {
     "asin": "B0CNTJK4XK",
@@ -1962,7 +1985,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7771
   },
   {
     "asin": "B0BKYFPPW5",
@@ -1984,7 +2008,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1104
   },
   {
     "asin": "B01KZOAKFK",
@@ -2029,12 +2054,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1352.09
   },
   {
     "asin": "B0HMX31B2T",
     "brand": "PLUTO",
-    "name": "PLUTO مكواة بخار 2400وات",
+    "name": "Pluto مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -2057,7 +2083,7 @@
   {
     "asin": "B091CZZ81C",
     "brand": "Otherworlds Inc",
-    "name": "Otherworlds Inc مكواة بخار",
+    "name": "مكواة بخار 700وات",
     "specs": {
       "watt": "700",
       "type": "بخار"
@@ -2103,7 +2129,7 @@
   {
     "asin": "B08GL8Y6BW",
     "brand": "Touch Elzenouki",
-    "name": "Touch Elzenouki مكواة بخار",
+    "name": "Touch مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -2172,7 +2198,7 @@
   {
     "asin": "B09YVMHFSZ",
     "brand": "TZS First Austria",
-    "name": "TZS First Austria مكواة",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -2244,7 +2270,7 @@
   {
     "asin": "B0H8JP9W1J",
     "brand": "Next store",
-    "name": "Next store مكواة بخار",
+    "name": "Next مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -2289,7 +2315,7 @@
   {
     "asin": "B0D7ZZLW7G",
     "brand": "GreenVillage enterprise",
-    "name": "GreenVillage enterprise مكواة بخار",
+    "name": "GreenVillage مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -2311,7 +2337,7 @@
   {
     "asin": "B0BV6WN4F9",
     "brand": "لينجي",
-    "name": "Generic Value Products مكواة",
+    "name": "LinJie مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -2425,7 +2451,7 @@
   {
     "asin": "B0HR5VZ2WF",
     "brand": "غير محدد",
-    "name": "مكواة",
+    "name": "Freesia مكواة",
     "specs": {},
     "model": "6PCS",
     "title": "Freesia Scented Candle - Luxurious smokeless soy wax blend infused with dried floral accents, encased in a stylish travel tin and decorative iron box, offering 5-6 hours of calming fragrance. (6pcs)",
@@ -2445,7 +2471,7 @@
   {
     "asin": "B0HQVBSNPN",
     "brand": "غير محدد",
-    "name": "مكواة",
+    "name": "Heat مكواة",
     "specs": {},
     "model": "",
     "title": "Heat Protector Pad - High quality Teflon coated protector for the sole of the electric iron, non-stick ensures a smooth ironing experience and prevents unwanted shine on clothes",
@@ -2465,7 +2491,7 @@
   {
     "asin": "B07G99NX1P",
     "brand": "PH PandaHall",
-    "name": "PH PandaHall مكواة",
+    "name": "PandaHall مكواة",
     "specs": {},
     "model": "",
     "title": "PandaHall Elite 49.6 inch(1.26m) Metal Bag Strap Chain, Unwelded Iron Box Chains with Alloy Clasps, Light Gold",
@@ -2485,7 +2511,7 @@
   {
     "asin": "B091D3Y8R8",
     "brand": "غير محدد",
-    "name": "مكواة",
+    "name": "Iron مكواة",
     "specs": {},
     "model": "",
     "title": "Iron Box Wooden Jigsaw Puzzle Kit Tangram Wooden Puzzle Toys",
@@ -2525,7 +2551,7 @@
   {
     "asin": "B0DP4YXSM5",
     "brand": "Winning Star",
-    "name": "Winning Star مكواة",
+    "name": "Winning مكواة",
     "specs": {
       "type": "بخار"
     },
@@ -2687,7 +2713,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2555.93
   },
   {
     "asin": "B0H245BSP4",
@@ -2711,7 +2738,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-05"
+    "lastSeenOut": "2026-12-05",
+    "list": 1999
   },
   {
     "asin": "B0G3Q95D4N",
@@ -2739,7 +2767,7 @@
   {
     "asin": "B0DVZ9V4H8",
     "brand": "Winning Star",
-    "name": "Winning Star مكواة بخار",
+    "name": "Winning مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -2851,7 +2879,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1325
   },
   {
     "asin": "B083X28L25",
@@ -2899,7 +2928,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1759
   },
   {
     "asin": "B0CP87S5YL",
@@ -2921,7 +2951,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2394
   },
   {
     "asin": "B0G1BJF81M",
@@ -2972,7 +3003,7 @@
   {
     "asin": "B0GH14HCZT",
     "brand": "Home Store",
-    "name": "Home Store مكواة بخار",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -3110,7 +3141,7 @@
   {
     "asin": "B0B2DHVD81",
     "brand": "SHEETLA ENTERPRISES",
-    "name": "SHEETLA ENTERPRISES مكواة بخار",
+    "name": "SHEETLA مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -3271,7 +3302,7 @@
   {
     "asin": "B0DPVQDGZM",
     "brand": "Wonka",
-    "name": "Wonka مكواة بخار",
+    "name": "Travel مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -3339,7 +3370,7 @@
   {
     "asin": "B0GN478CYQ",
     "brand": "Junior Imagine The Best",
-    "name": "Junior Imagine The Best مكواة",
+    "name": "Junior مكواة بخار 1800وات",
     "specs": {
       "watt": "1800",
       "type": "بخار"
@@ -3429,7 +3460,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2153
   },
   {
     "asin": "B0D8JKZDJ4",
@@ -3456,7 +3488,7 @@
   {
     "asin": "B0BNDRTTRT",
     "brand": "Generic Value Products",
-    "name": "Generic Value Products مكواة",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -3549,7 +3581,7 @@
   {
     "asin": "B0DVZ9CFWT",
     "brand": "Winning Star",
-    "name": "Winning Star مكواة بخار",
+    "name": "Winning مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -3593,7 +3625,7 @@
   {
     "asin": "B0GH1HDTHW",
     "brand": "Home Store",
-    "name": "Home Store مكواة بخار",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -3616,7 +3648,7 @@
   {
     "asin": "B0CQYD5BCQ",
     "brand": "Epic Gear",
-    "name": "Epic Gear مكواة بخار",
+    "name": "Epicgear مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -3709,7 +3741,7 @@
   {
     "asin": "B0H3L68RXQ",
     "brand": "Homagator",
-    "name": "Homagator مكواة بخار 2700وات",
+    "name": "Luma مكواة بخار 2700وات",
     "specs": {
       "watt": "2700",
       "type": "بخار"
@@ -3778,7 +3810,7 @@
   {
     "asin": "B0H3LFJ7D1",
     "brand": "Homagator",
-    "name": "Homagator مكواة بخار 2700وات",
+    "name": "Luma مكواة بخار 2700وات",
     "specs": {
       "watt": "2700",
       "type": "بخار"
@@ -3870,7 +3902,7 @@
   {
     "asin": "B0HQDLXNZ9",
     "brand": "جاماكي",
-    "name": "مكواة بخار 2800وات",
+    "name": "Jmaki مكواة بخار 2800وات",
     "specs": {
       "watt": "2800",
       "type": "بخار"
@@ -3917,7 +3949,7 @@
   {
     "asin": "B0G3YXB4XB",
     "brand": "Loma",
-    "name": "مكواة بخار 1500وات",
+    "name": "Loma مكواة بخار 1500وات",
     "specs": {
       "watt": "1500",
       "type": "بخار"
@@ -3959,12 +3991,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 649
   },
   {
     "asin": "B0HR65L79Z",
     "brand": "غير محدد",
-    "name": "مكواة",
+    "name": "Travel مكواة",
     "specs": {},
     "model": "4PCS",
     "title": "Travel Soy Wax Candle - Portable freesia-scented candle with dried flowers, smokeless formula, and a chic iron box for protection and style, ideal for short trips with 5-6 hour burn duration. (4pcs)",
@@ -3984,7 +4017,7 @@
   {
     "asin": "B0HR5VWL7H",
     "brand": "غير محدد",
-    "name": "مكواة",
+    "name": "Freesia مكواة",
     "specs": {},
     "model": "4PCS",
     "title": "Freesia Scented Candle - Luxurious smokeless soy wax blend infused with dried floral accents, encased in a stylish travel tin and decorative iron box, offering 5-6 hours of calming fragrance. (4pcs)",
@@ -4075,7 +4108,7 @@
   {
     "asin": "B0HN4KS9QY",
     "brand": "NUJAIN",
-    "name": "NUJAIN مكواة بخار",
+    "name": "Handheld مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -4210,7 +4243,7 @@
   {
     "asin": "B0GNHS6FPP",
     "brand": "Next store",
-    "name": "Next store مكواة بخار",
+    "name": "Next مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -4279,7 +4312,7 @@
   {
     "asin": "B0DGY6W36W",
     "brand": "جاك",
-    "name": "مكواة بخار 1500وات",
+    "name": "Jack مكواة بخار 1500وات",
     "specs": {
       "watt": "1500",
       "type": "بخار"
@@ -4346,7 +4379,7 @@
   {
     "asin": "B0GNHC75K3",
     "brand": "Next store",
-    "name": "Next store مكواة بخار",
+    "name": "Next مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -4674,7 +4707,7 @@
   {
     "asin": "B0H3L7YWRT",
     "brand": "Homagator",
-    "name": "Homagator مكواة بخار 2200وات",
+    "name": "Luma مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -4698,7 +4731,7 @@
   {
     "asin": "B0HMX8DNC4",
     "brand": "PLUTO",
-    "name": "PLUTO مكواة بخار 2300وات",
+    "name": "Pluto مكواة بخار 2300وات",
     "specs": {
       "watt": "2300",
       "type": "بخار"
@@ -4809,7 +4842,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 6780.3
   },
   {
     "asin": "B0BYF967Y9",
@@ -4977,7 +5011,7 @@
   {
     "asin": "B0F144PS31",
     "brand": "Wonka",
-    "name": "Wonka مكواة بخار",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5000,7 +5034,7 @@
   {
     "asin": "B0DPVPTDCS",
     "brand": "Wonka",
-    "name": "Wonka مكواة بخار",
+    "name": "Travel مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5207,7 +5241,7 @@
   {
     "asin": "B0B4NBQBJY",
     "brand": "ORLOV-Professional",
-    "name": "مكواة بخار",
+    "name": "ORLOV-Professional مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5295,7 +5329,7 @@
   {
     "asin": "B0D419XR8H",
     "brand": "PRISHWI",
-    "name": "مكواة بخار",
+    "name": "PRISHWI مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5317,7 +5351,7 @@
   {
     "asin": "B0D42479WN",
     "brand": "Mini",
-    "name": "مكواة بخار",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5339,7 +5373,7 @@
   {
     "asin": "B0D5BYCG8W",
     "brand": "PureIron",
-    "name": "مكواة بخار",
+    "name": "PureIron مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5361,7 +5395,7 @@
   {
     "asin": "B0D5Y7SRRJ",
     "brand": "Stainless",
-    "name": "مكواة بخار",
+    "name": "Stainless مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5383,7 +5417,7 @@
   {
     "asin": "B0BHHY3BBV",
     "brand": "Upgraded",
-    "name": "مكواة بخار",
+    "name": "Upgraded مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5405,7 +5439,7 @@
   {
     "asin": "B0F4RVGZ3H",
     "brand": "Smile",
-    "name": "مكواة جاف 1200وات",
+    "name": "Smile مكواة جاف 1200وات",
     "specs": {
       "watt": "1200",
       "type": "جاف"
@@ -5428,7 +5462,7 @@
   {
     "asin": "B0HNGZ9KW7",
     "brand": "JAMAKY",
-    "name": "مكواة جاف 2000وات",
+    "name": "JAMAKY مكواة جاف 2000وات",
     "specs": {
       "watt": "2000",
       "type": "جاف"
@@ -5451,7 +5485,7 @@
   {
     "asin": "B0HKJF6MLK",
     "brand": "Mini",
-    "name": "مكواة",
+    "name": "Mini مكواة",
     "specs": {},
     "model": "",
     "title": "Mini Electric Iron for Clothes, Travel and Crafts, Compact, Red",
@@ -5471,7 +5505,7 @@
   {
     "asin": "B09QLKC4DR",
     "brand": "Folding",
-    "name": "مكواة بخار",
+    "name": "Folding مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5493,7 +5527,7 @@
   {
     "asin": "B0HJMSMNNC",
     "brand": "ORVICA",
-    "name": "مكواة بخار 2400وات",
+    "name": "ORVICA مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -5518,7 +5552,7 @@
   {
     "asin": "B0HJMV6FTL",
     "brand": "ORVICA",
-    "name": "مكواة بخار 2400وات",
+    "name": "ORVICA مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -5543,7 +5577,7 @@
   {
     "asin": "B0HG7W2MW1",
     "brand": "Mini",
-    "name": "مكواة بخار",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5588,7 +5622,7 @@
   {
     "asin": "B0F4PT8CT5",
     "brand": "Dry",
-    "name": "مكواة جاف 1800وات",
+    "name": "Dry مكواة جاف 1800وات",
     "specs": {
       "watt": "1800",
       "type": "جاف"
@@ -5611,7 +5645,7 @@
   {
     "asin": "B0H3L7FPQL",
     "brand": "LumaBella",
-    "name": "Homagator مكواة بخار 2000وات",
+    "name": "LumaBella مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5658,7 +5692,7 @@
   {
     "asin": "B0F143RLC8",
     "brand": "Steam",
-    "name": "مكواة بخار",
+    "name": "Steam مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5704,7 +5738,7 @@
   {
     "asin": "B0DF7NWXF9",
     "brand": "Steam",
-    "name": "JAMAKY مكواة بخار 1200وات",
+    "name": "Jamaky مكواة بخار 1200وات",
     "specs": {
       "watt": "1200",
       "type": "بخار"
@@ -5727,7 +5761,7 @@
   {
     "asin": "B0HNDVSHCK",
     "brand": "Bright",
-    "name": "مكواة بخار 2200وات",
+    "name": "Bright مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -5773,7 +5807,7 @@
   {
     "asin": "B0FPB9NHJ5",
     "brand": "City",
-    "name": "مكواة جاف 1000وات",
+    "name": "City مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -5821,7 +5855,7 @@
   {
     "asin": "B0FP9XCFGW",
     "brand": "Sponsored",
-    "name": "مكواة بخار 2000وات",
+    "name": "Steam مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5846,7 +5880,7 @@
   {
     "asin": "B0GTR3NZNR",
     "brand": "Steam",
-    "name": "مكواة بخار 2000وات",
+    "name": "Steam مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -5892,7 +5926,7 @@
   {
     "asin": "B0FXSVPLWN",
     "brand": "Mini",
-    "name": "مكواة بخار",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -5914,7 +5948,7 @@
   {
     "asin": "B091JTP769",
     "brand": "Touch",
-    "name": "Touch Elzenouki مكواة جاف",
+    "name": "Touch مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -5960,7 +5994,7 @@
   {
     "asin": "B0H3L99YML",
     "brand": "LumaBella",
-    "name": "Homagator مكواة بخار 2000وات",
+    "name": "LumaBella مكواة بخار 2000وات",
     "specs": {
       "watt": "2000",
       "type": "بخار"
@@ -6008,7 +6042,7 @@
   {
     "asin": "B0GQ9ZNXJS",
     "brand": "2800W",
-    "name": "مكواة بخار 2800وات",
+    "name": "2800W مكواة بخار 2800وات",
     "specs": {
       "watt": "2800",
       "type": "بخار"
@@ -6031,7 +6065,7 @@
   {
     "asin": "B0D6PNB1ZS",
     "brand": "Smile",
-    "name": "مكواة جاف 1000وات",
+    "name": "Smile مكواة جاف 1000وات",
     "specs": {
       "watt": "1000",
       "type": "جاف"
@@ -6077,7 +6111,7 @@
   {
     "asin": "B0HP65HNQP",
     "brand": "FLAMNGO",
-    "name": "الثريا مكواة بخار 2200وات",
+    "name": "FLAMNGO مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6215,7 +6249,7 @@
   {
     "asin": "B0DF7N3DBH",
     "brand": "JMK1019",
-    "name": "JAMAKY مكواة بخار 3000وات",
+    "name": "Jamaky مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
@@ -6238,7 +6272,7 @@
   {
     "asin": "B0CWMP1Z46",
     "brand": "Sponsored",
-    "name": "مكواة بخار 2600وات",
+    "name": "Steam مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -6263,7 +6297,7 @@
   {
     "asin": "B0FP7D31WC",
     "brand": "Sponsored",
-    "name": "مكواة بخار 2600وات",
+    "name": "Steam مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -6309,7 +6343,7 @@
   {
     "asin": "B08GL9287W",
     "brand": "Touch",
-    "name": "Touch Elzenouki مكواة بخار",
+    "name": "Touch مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6378,7 +6412,7 @@
   {
     "asin": "B0H3L8RGGC",
     "brand": "LumaBella",
-    "name": "Homagator مكواة بخار 2600وات",
+    "name": "LumaBella مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -6402,7 +6436,7 @@
   {
     "asin": "B0H3L8D5HC",
     "brand": "Luma",
-    "name": "Homagator مكواة بخار 2500وات",
+    "name": "Luma مكواة بخار 2500وات",
     "specs": {
       "watt": "2500",
       "type": "بخار"
@@ -6425,7 +6459,7 @@
   {
     "asin": "B0FQC3CLB3",
     "brand": "3000W",
-    "name": "مكواة بخار 3000وات",
+    "name": "3000W مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
@@ -6471,7 +6505,7 @@
   {
     "asin": "B0DNXPKVQ6",
     "brand": "Steam",
-    "name": "مكواة بخار 2200وات",
+    "name": "Steam مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6517,7 +6551,7 @@
   {
     "asin": "B0HLZSTZSD",
     "brand": "Mini",
-    "name": "مكواة بخار",
+    "name": "Mini مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -6608,7 +6642,7 @@
   {
     "asin": "B0F9TNRX3Q",
     "brand": "Steam",
-    "name": "مكواة بخار 2200وات",
+    "name": "Steam مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6677,7 +6711,7 @@
   {
     "asin": "B0HDJGYC78",
     "brand": "Professional",
-    "name": "Spaceshoop مكواة بخار 2400وات",
+    "name": "Professional مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -6791,7 +6825,7 @@
   {
     "asin": "B0DSVB9CJQ",
     "brand": "One",
-    "name": "One Life مكواة بخار",
+    "name": "One مكواة بخار 2500وات",
     "specs": {
       "watt": "2500",
       "type": "بخار"
@@ -6859,7 +6893,7 @@
   {
     "asin": "B0HKX2RBDP",
     "brand": "Steam",
-    "name": "مكواة بخار 2200وات",
+    "name": "Steam مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -6974,7 +7008,7 @@
   {
     "asin": "B0DLPHHJVB",
     "brand": "Steam",
-    "name": "مكواة بخار 2200وات",
+    "name": "Steam مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -7043,7 +7077,7 @@
   {
     "asin": "B0HMX4DRDB",
     "brand": "Sponsored",
-    "name": "PLUTO مكواة بخار 2300وات",
+    "name": "Pluto مكواة بخار 2300وات",
     "specs": {
       "watt": "2300",
       "type": "بخار"
@@ -7089,7 +7123,7 @@
   {
     "asin": "B0HCM2M7JS",
     "brand": "Handheld",
-    "name": "مكواة بخار",
+    "name": "Handheld مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -7111,7 +7145,7 @@
   {
     "asin": "B0GH1HRHCN",
     "brand": "Home",
-    "name": "Home Store مكواة بخار",
+    "name": "مكواة بخار 2200وات",
     "specs": {
       "watt": "2200",
       "type": "بخار"
@@ -7158,7 +7192,7 @@
   {
     "asin": "B0CWM6F4HV",
     "brand": "Sponsored",
-    "name": "مكواة بخار 2600وات",
+    "name": "Steam مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -7250,7 +7284,7 @@
   {
     "asin": "B0FN7WS153",
     "brand": "Sponsored",
-    "name": "مكواة بخار 2600وات",
+    "name": "Steam مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -7296,7 +7330,7 @@
   {
     "asin": "B0FTW4KZ9W",
     "brand": "Steam",
-    "name": "مكواة بخار 2600وات",
+    "name": "Steam مكواة بخار 2600وات",
     "specs": {
       "watt": "2600",
       "type": "بخار"
@@ -7365,7 +7399,7 @@
   {
     "asin": "B0GN3G25WZ",
     "brand": "JU2400A",
-    "name": "Junior Imagine The Best مكواة",
+    "name": "Junior مكواة بخار 2400وات",
     "specs": {
       "watt": "2400",
       "type": "بخار"
@@ -7434,7 +7468,7 @@
   {
     "asin": "B09DQ28H8P",
     "brand": "MA-8120",
-    "name": "SONAI مكواة بخار",
+    "name": "Sonai مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -7456,7 +7490,7 @@
   {
     "asin": "B08GLBJ11C",
     "brand": "40450",
-    "name": "Touch Elzenouki مكواة بخار",
+    "name": "Touch مكواة بخار 3000وات",
     "specs": {
       "watt": "3000",
       "type": "بخار"
@@ -7479,7 +7513,7 @@
   {
     "asin": "B0D7TKWT5M",
     "brand": "Sonai",
-    "name": "مكواة بخار",
+    "name": "Sonai مكواة بخار",
     "specs": {
       "type": "بخار"
     },
@@ -7524,7 +7558,7 @@
   {
     "asin": "B0H1GXVZCL",
     "brand": "ST-6153",
-    "name": "Winning Star مكواة بخار",
+    "name": "Winning مكواة بخار 2500وات",
     "specs": {
       "watt": "2500",
       "type": "بخار"
@@ -8074,7 +8108,7 @@
   {
     "asin": "B0HM3VP4KQ",
     "brand": "Series",
-    "name": "بوش مكواة بخار",
+    "name": "Series مكواة بخار",
     "specs": {
       "type": "بخار"
     },
