@@ -365,8 +365,9 @@ tr.alt td{background:var(--surface-alt)}
   .nm{min-width:0;white-space:normal}
   .im{width:52px}
   .im img{width:48px;height:48px}
-  .p{font-size:12px}
-  .lk a{padding:5px 7px;font-size:11px}
+  .p{font-size:12px;white-space:normal}
+  .off{display:block;width:max-content;margin:3px 0 0}
+  .lk a{padding:4px 6px;font-size:10px}
 }
 `;
 
