@@ -42,7 +42,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -58,7 +58,7 @@
     "title": "Black & Decker 14.4V 28.8Wh 2 in 1 Cordless Stick Vacuum, SVA420B-B5 - (International warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5500,
+    "price": 5507.1,
     "img": "https://m.media-amazon.com/images/I/31jukpEtqYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07CB9CM1V?tag=fineartslab-21",
     "active": true,
@@ -87,9 +87,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B09DJDTV29",
@@ -123,7 +124,7 @@
     "title": "Bissell Crosswave OmniFind PowerClean FurGuard 4241K-280W Freestanding Cordless Vacuum, Black/Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 20872,
+    "price": 20786,
     "img": "https://m.media-amazon.com/images/I/31mwdYZzWwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FP4VNJGQ?tag=fineartslab-21",
     "active": true,
@@ -176,7 +177,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -200,7 +201,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -224,7 +225,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-05"
@@ -339,7 +340,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -391,7 +392,7 @@
   {
     "asin": "B0FTT3DPXM",
     "brand": "Bissell",
-    "name": "BISSELL مكنسة لاسلكي 200وات",
+    "name": "Bissell مكنسة لاسلكي 200وات",
     "specs": {
       "watt": "200",
       "type": "لاسلكي"
@@ -431,7 +432,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -455,7 +456,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-06"
@@ -522,12 +523,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5228.73
   },
   {
     "asin": "B0946NS3TP",
     "brand": "KÄRCHER",
-    "name": "Kärcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Kärcher Home & Garden Multi Vacuum Cleaners Wd 1S Classic - 1.098-324, Yellow\"Min 1 year manufacturer warranty\"",
@@ -541,7 +543,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -563,9 +565,11 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "list": 6487.97
+    "list": 6487.97,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0F4X6CTT8",
@@ -587,7 +591,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 10709.94
   },
   {
     "asin": "B0GDXL6G5L",
@@ -652,7 +657,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -720,7 +725,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -745,7 +750,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 20455.62
   },
   {
     "asin": "B0H9SW3MR1",
@@ -855,7 +861,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -879,7 +885,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -903,7 +909,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -1057,7 +1063,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-14",
@@ -1066,7 +1072,7 @@
   {
     "asin": "B0DJ3JLN1J",
     "brand": "INGCO",
-    "name": "INGCO مكنسة لاسلكي",
+    "name": "Ingco مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -1152,7 +1158,7 @@
   {
     "asin": "B0H46K1FPG",
     "brand": "Luma",
-    "name": "Luma مكنسة 900وات",
+    "name": "Homagator مكنسة 900وات",
     "specs": {
       "watt": "900"
     },
@@ -1174,7 +1180,7 @@
   {
     "asin": "B0HFDYXQG7",
     "brand": "JAMAKY",
-    "name": "JAMAKY مكنسة عمودي 2000وات",
+    "name": "مكنسة عمودي 2000وات",
     "specs": {
       "watt": "2000",
       "type": "عمودي"
@@ -1256,7 +1262,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -1264,7 +1270,7 @@
   {
     "asin": "B0G1LG7TF1",
     "brand": "Drum",
-    "name": "Drum مكنسة يدوي 2000وات",
+    "name": "مكنسة يدوي 2000وات",
     "specs": {
       "watt": "2000",
       "type": "يدوي"
@@ -1332,7 +1338,7 @@
   {
     "asin": "B0HCJRPY58",
     "brand": "INGCO",
-    "name": "INGCO مكنسة لاسلكي",
+    "name": "Ingco مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -1376,7 +1382,7 @@
   {
     "asin": "B0H6PQFCLZ",
     "brand": "Upright",
-    "name": "Upright مكنسة عمودي 2200وات",
+    "name": "مكنسة عمودي 2200وات",
     "specs": {
       "watt": "2200",
       "type": "عمودي"
@@ -1395,12 +1401,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-14",
+    "list": 2189
   },
   {
     "asin": "B0GXPWPKT5",
     "brand": "KD2031",
-    "name": "KD2031 مكنسة 600وات",
+    "name": "مكنسة 600وات",
     "specs": {
       "watt": "600"
     },
@@ -1464,7 +1471,7 @@
   {
     "asin": "B0F8QR3VQ3",
     "brand": "Total",
-    "name": "Total مكنسة",
+    "name": "TOTAL مكنسة",
     "specs": {},
     "model": "TVLI20126",
     "title": "Total Vacuum Cleaner 20v With 1 Pcs battery and 1 Pcs charger TVLI20126",
@@ -1484,7 +1491,7 @@
   {
     "asin": "B0FMQ4JNCM",
     "brand": "Sonfer",
-    "name": "Sonfer مكنسة 400وات",
+    "name": "مكنسة 400وات",
     "specs": {
       "watt": "400"
     },
@@ -1506,7 +1513,7 @@
   {
     "asin": "B0FHWGNH49",
     "brand": "SF-2238",
-    "name": "SF-2238 مكنسة عمودي 400وات",
+    "name": "مكنسة عمودي 400وات",
     "specs": {
       "watt": "400",
       "type": "عمودي"
@@ -1537,7 +1544,7 @@
     "title": "ATA Vacuum Cleaner 2200 Watt - Multi Color, Blue, Red and White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2529,
+    "price": 2552.58,
     "img": "https://m.media-amazon.com/images/I/51FIDi7zEHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DK46ZCNS?tag=fineartslab-21",
     "active": true,
@@ -1551,7 +1558,7 @@
   {
     "asin": "B0D2KG89MW",
     "brand": "Car",
-    "name": "Car مكنسة يدوي",
+    "name": "HoldOneLight مكنسة يدوي",
     "specs": {
       "type": "يدوي"
     },
@@ -1596,7 +1603,7 @@
   {
     "asin": "B0GXCCR5DM",
     "brand": "KD2031",
-    "name": "KD2031 مكنسة 600وات",
+    "name": "مكنسة 600وات",
     "specs": {
       "watt": "600"
     },
@@ -1613,7 +1620,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2589
   },
   {
     "asin": "B087QS3KXX",
@@ -1724,12 +1732,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2639
   },
   {
     "asin": "B0FHDNH116",
     "brand": "3",
-    "name": "مكنسة لاسلكي",
+    "name": "Beauty beast مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -1745,7 +1754,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -1776,7 +1785,7 @@
   {
     "asin": "B091J9TKCJ",
     "brand": "NGV-189DS",
-    "name": "JAC مكنسة 1800وات",
+    "name": "jAc مكنسة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -1820,7 +1829,7 @@
   {
     "asin": "B0H467DGV3",
     "brand": "Luma",
-    "name": "Luma مكنسة 2000وات",
+    "name": "Homagator مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -1937,7 +1946,7 @@
     "title": "Sokany 3378-Seller High Quality Vacuum Cleaner, Newest Sales, 2000 Watts, Vacuum Cleaner, Hand Vacuum",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2275,
+    "price": 2206.75,
     "img": "https://m.media-amazon.com/images/I/31koM-gWULL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BWMYVPLH?tag=fineartslab-21",
     "active": true,
@@ -1952,7 +1961,7 @@
   {
     "asin": "B0CNB7W9GZ",
     "brand": "ATA",
-    "name": "ATA مكنسة 2200وات",
+    "name": "مكنسة 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -2020,7 +2029,7 @@
   {
     "asin": "B0992ZLTPP",
     "brand": "Total",
-    "name": "Total مكنسة",
+    "name": "TotalMount مكنسة",
     "specs": {},
     "model": "",
     "title": "Total Vacuum Cleaner TVLI 2001 Li ion item 5479",
@@ -2079,12 +2088,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2916.99
   },
   {
     "asin": "B0DBTJ2FF6",
     "brand": "Car",
-    "name": "Car مكنسة لاسلكي",
+    "name": "NWDEY مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -2126,7 +2136,7 @@
   {
     "asin": "B099MPQ1TX",
     "brand": "Vacuum",
-    "name": "JAC مكنسة 1800وات",
+    "name": "Jac مكنسة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -2212,7 +2222,7 @@
   {
     "asin": "B0FR56W6LZ",
     "brand": "JAC",
-    "name": "JAC مكنسة 2400وات",
+    "name": "مكنسة 2400وات",
     "specs": {
       "watt": "2400"
     },
@@ -2362,9 +2372,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GYLWYXHC",
@@ -2392,7 +2403,7 @@
   {
     "asin": "B0D6PX1LSN",
     "brand": "Smile",
-    "name": "Smile مكنسة 2200وات",
+    "name": "مكنسة 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -2436,7 +2447,7 @@
   {
     "asin": "B0HR66RN38",
     "brand": "BLACK",
-    "name": "مكنسة 2000وات",
+    "name": "Black stone مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -2569,7 +2580,7 @@
   {
     "asin": "B0H588G5HW",
     "brand": "2in1",
-    "name": "Winning مكنسة",
+    "name": "Winning Star مكنسة",
     "specs": {},
     "model": "",
     "title": "Winning Star - 2in1 Vacuum Cleaner with 15000PA Suction and 90° Foldable Design - A1-607",
@@ -2611,7 +2622,7 @@
   {
     "asin": "B0H5F3LZ76",
     "brand": "Beauty",
-    "name": "Beauty مكنسة لاسلكي",
+    "name": "Beauty beast مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -2656,13 +2667,13 @@
   {
     "asin": "B072XPQ5XJ",
     "brand": "BISSELL",
-    "name": "BISSELL مكنسة",
+    "name": "Bissell مكنسة",
     "specs": {},
     "model": "",
     "title": "BISSELL Featherweight, 2-in-1 Vaccum Cleaner, Multi-purpose, Powerful and Lightweight Vacuum, Corded, 2024E",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3270,
+    "price": 3261,
     "img": "https://m.media-amazon.com/images/I/31iOM7Px+zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B072XPQ5XJ?tag=fineartslab-21",
     "active": true,
@@ -2676,7 +2687,7 @@
   {
     "asin": "B0CLS4QZ26",
     "brand": "Vacuum",
-    "name": "مكنسة 2100وات",
+    "name": "Black stone مكنسة 2100وات",
     "specs": {
       "watt": "2100"
     },
@@ -2687,20 +2698,20 @@
     "price": 3399,
     "img": "https://m.media-amazon.com/images/I/31AfwhkXNML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CLS4QZ26?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DPMH4RH5",
     "brand": "Luma",
-    "name": "Luma مكنسة 2800وات",
+    "name": "LumaBella مكنسة 2800وات",
     "specs": {
       "watt": "2800"
     },
@@ -2744,7 +2755,7 @@
   {
     "asin": "B0GWRRQQHR",
     "brand": "Handheld",
-    "name": "Aishini مكنسة لاسلكي",
+    "name": "aishini مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -2766,7 +2777,7 @@
   {
     "asin": "B09NCKR934",
     "brand": "BLACK",
-    "name": "مكنسة",
+    "name": "بلاك مكنسة",
     "specs": {},
     "model": "BCHV001B",
     "title": "BLACK + DECKER BCHV001B, Vacuum, Gray",
@@ -2838,7 +2849,7 @@
     "title": "Kenwood Extreme Silicon Vacuum Cleaner 1800 Watts (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3499.95,
+    "price": 3649.95,
     "img": "https://m.media-amazon.com/images/I/414GS4l2hwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WXCG6BF?tag=fineartslab-21",
     "active": true,
@@ -2848,7 +2859,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-14",
+    "list": 5263.83
   },
   {
     "asin": "B0DSV15Y91",
@@ -2956,7 +2968,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3750
   },
   {
     "asin": "B0CGPVMSMQ",
@@ -3064,12 +3077,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3814.68
   },
   {
     "asin": "B0B88G12XF",
     "brand": "Total",
-    "name": "Total مكنسة",
+    "name": "TOTAL مكنسة",
     "specs": {},
     "model": "TVLI2006",
     "title": "Total Portable 20V Lithium Battery Vacuum Cleaner (TOTAL TVLI2006)",
@@ -3133,7 +3147,7 @@
   {
     "asin": "B0HR696WD2",
     "brand": "BLACK",
-    "name": "مكنسة 2400وات",
+    "name": "Black stone مكنسة 2400وات",
     "specs": {
       "watt": "2400"
     },
@@ -3177,7 +3191,7 @@
   {
     "asin": "B0HR6LJ3QG",
     "brand": "BV-2000",
-    "name": "مكنسة 2000وات",
+    "name": "Black stone مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3194,12 +3208,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3910
   },
   {
     "asin": "B0D8Q4SS17",
     "brand": "INGCO",
-    "name": "INGCO مكنسة لاسلكي 120وات",
+    "name": "Ingco مكنسة لاسلكي 120وات",
     "specs": {
       "watt": "120",
       "type": "لاسلكي"
@@ -3222,7 +3237,7 @@
   {
     "asin": "B0CQTG8F4H",
     "brand": "Karcher",
-    "name": "Karcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -3238,7 +3253,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -3307,7 +3322,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -3338,7 +3353,7 @@
   {
     "asin": "B09YYZ4CXD",
     "brand": "PRIFIX",
-    "name": "PRIFIX مكنسة",
+    "name": "Prifix مكنسة",
     "specs": {},
     "model": "",
     "title": "PRIFIX Carpet-DVC Vacuum Cleaner",
@@ -3373,7 +3388,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3999
   },
   {
     "asin": "B0GYRM71QL",
@@ -3422,7 +3438,7 @@
   {
     "asin": "B0GQVB7YYC",
     "brand": "Wet",
-    "name": "Wet مكنسة 1900وات",
+    "name": "مكنسة 1900وات",
     "specs": {
       "watt": "1900"
     },
@@ -3491,7 +3507,7 @@
   {
     "asin": "B0CFLMC8DG",
     "brand": "Lithium-Ion",
-    "name": "INGCO مكنسة",
+    "name": "Ingco مكنسة",
     "specs": {},
     "model": "CVLI2006",
     "title": "INGCO Lithium-Ion vacuum cleaner CVLI2006 in Pakistan",
@@ -3511,13 +3527,13 @@
   {
     "asin": "B0DV5QVH38",
     "brand": "سيلفر",
-    "name": "مكنسة",
+    "name": "سوكاني مكنسة",
     "specs": {},
     "model": "",
     "title": "Silver SK-13045 Electric Vacuum Cleaner 2 * 1 5m 4500W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3825.47,
+    "price": 3825.09,
     "img": "https://m.media-amazon.com/images/I/31ZMsbmGVCL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DV5QVH38?tag=fineartslab-21",
     "active": true,
@@ -3641,7 +3657,7 @@
   {
     "asin": "B0HR6QDF3S",
     "brand": "BLACK",
-    "name": "مكنسة 2500وات",
+    "name": "Black stone مكنسة 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -3769,7 +3785,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4345.77
   },
   {
     "asin": "B0F48X9W52",
@@ -3867,7 +3884,7 @@
     "title": "Dsp Professional Upright Vacuum Cleaner 600W KD-2040 | KD-2040, 600W Capacity, Vertical Design, Professional Use",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3999,
+    "price": 4489,
     "img": "https://m.media-amazon.com/images/I/41B8XTNFc-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H83GJZW3?tag=fineartslab-21",
     "active": true,
@@ -3889,7 +3906,7 @@
     "title": "Black & Decker 1300W Bagless Multicyclonic Canister Vacuum Cleaner, Black - Vm1480-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4899,
+    "price": 5000,
     "img": "https://m.media-amazon.com/images/I/41n-d1uDq7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07D9WSRFF?tag=fineartslab-21",
     "active": true,
@@ -3967,7 +3984,7 @@
   {
     "asin": "B0HJX5PBFQ",
     "brand": "Sponsored",
-    "name": "Pluto مكنسة 2000وات",
+    "name": "PLUTO مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4030,7 +4047,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-12",
+    "list": 4500
   },
   {
     "asin": "B0BYWKD3FS",
@@ -4099,7 +4117,7 @@
   {
     "asin": "B0HJLJM69T",
     "brand": "ACASIA",
-    "name": "ACASIA مكنسة 2800وات",
+    "name": "Acasia مكنسة 2800وات",
     "specs": {
       "watt": "2800"
     },
@@ -4189,7 +4207,7 @@
   {
     "asin": "B0GN3KC34W",
     "brand": "JN810",
-    "name": "Junior مكنسة 2200وات",
+    "name": "Junior Imagine The Best مكنسة",
     "specs": {
       "watt": "2200"
     },
@@ -4322,7 +4340,7 @@
   {
     "asin": "B0HPMYJ515",
     "brand": "RShea",
-    "name": "RShea مكنسة عمودي 1000وات",
+    "name": "مكنسة عمودي 1000وات",
     "specs": {
       "type": "عمودي",
       "watt": "1000"
@@ -4367,7 +4385,7 @@
   {
     "asin": "B0HQJR96K5",
     "brand": "Sponsored",
-    "name": "SK-13042 مكنسة لاسلكي",
+    "name": "مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -4411,7 +4429,7 @@
   {
     "asin": "B0HF67N197",
     "brand": "Cordless",
-    "name": "Cordless مكنسة لاسلكي 500وات",
+    "name": "مكنسة لاسلكي 500وات",
     "specs": {
       "watt": "500",
       "type": "لاسلكي"
@@ -4562,12 +4580,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5069.99
   },
   {
     "asin": "B07QY946ZZ",
     "brand": "Total",
-    "name": "Total مكنسة 2000وات",
+    "name": "TOTAL مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4584,7 +4603,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5198
   },
   {
     "asin": "B00O8XNTTE",
@@ -4677,7 +4697,7 @@
   {
     "asin": "B01L1UCBEA",
     "brand": "سيلفر",
-    "name": "مكنسة 2200وات",
+    "name": "فريش مكنسة 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -4723,7 +4743,7 @@
   {
     "asin": "B0H2JXQMFZ",
     "brand": "Vacuum",
-    "name": "Vacuum مكنسة 2200وات",
+    "name": "مكنسة 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -4834,7 +4854,7 @@
   {
     "asin": "B0HPMYXDQ9",
     "brand": "RShea",
-    "name": "RShea مكنسة عمودي 1000وات",
+    "name": "مكنسة عمودي 1000وات",
     "specs": {
       "type": "عمودي",
       "watt": "1000"
@@ -4878,7 +4898,7 @@
   {
     "asin": "B08GL8YBVZ",
     "brand": "Touch",
-    "name": "Touch مكنسة 2600وات",
+    "name": "Touch Elzenouki مكنسة 2600وات",
     "specs": {
       "watt": "2600"
     },
@@ -4900,7 +4920,7 @@
   {
     "asin": "B0BK5F64WC",
     "brand": "Generic",
-    "name": "مكنسة 2000وات",
+    "name": "TOTAL مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -5049,7 +5069,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5984
   },
   {
     "asin": "B0H6WH7RKY",
@@ -5092,7 +5113,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3800
   },
   {
     "asin": "B0BG5X4G7F",
@@ -5157,7 +5179,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5181,9 +5203,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B083KJ963K",
@@ -5218,7 +5241,7 @@
     "title": "LG - Bagless Vacuum Cleaner - 2000 Watt - Fantasy Silver - VC5420NHTS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6103,
+    "price": 6111.5,
     "img": "https://m.media-amazon.com/images/I/31esdBjy6HL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6HX6KCJ?tag=fineartslab-21",
     "active": true,
@@ -5268,7 +5291,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5304,7 +5327,7 @@
     "title": "Kenwood VC2786S Vacuum Cleaner, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5031.16,
+    "price": 4528.04,
     "img": "https://m.media-amazon.com/images/I/31RxwXRmeOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086SHQ5Z4?tag=fineartslab-21",
     "active": true,
@@ -5362,7 +5385,7 @@
   {
     "asin": "B0HNT1Z1P1",
     "brand": "VCC4540S36",
-    "name": "VCC4540S36 مكنسة 1800وات",
+    "name": "مكنسة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -5423,7 +5446,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6342
   },
   {
     "asin": "B091J5W66G",
@@ -5443,12 +5467,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6199
   },
   {
     "asin": "B0HDXZLDDY",
     "brand": "Orca",
-    "name": "Orca مكنسة 1900وات",
+    "name": "مكنسة 1900وات",
     "specs": {
       "watt": "1900"
     },
@@ -5508,7 +5533,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5537,7 +5562,7 @@
   {
     "asin": "B0DR79KF7L",
     "brand": "VC5420NNTR",
-    "name": "VC5420NNTR مكنسة 2000وات",
+    "name": "إل جي مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -5633,7 +5658,7 @@
     "title": "Toshiba Vacuum Cleaner VC-DR200ACME(B) 21 L, Blowing Function, Pull Handle On Dust Tank, Precise & Adjustable Airflow, 21L, 2000 W, Black/Aqua",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6990,
+    "price": 6989.42,
     "img": "https://m.media-amazon.com/images/I/51Wl3oRFoqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRRJ9DFQ?tag=fineartslab-21",
     "active": true,
@@ -5686,7 +5711,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7000
   },
   {
     "asin": "B07PDMNDJ1",
@@ -5771,7 +5797,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -5779,7 +5805,7 @@
   {
     "asin": "B0DVSV32NV",
     "brand": "MultiClean",
-    "name": "BISSELL مكنسة 1000وات",
+    "name": "Bissell مكنسة 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -5858,7 +5884,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7534
   },
   {
     "asin": "B09BDN2RVF",
@@ -5902,7 +5929,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7777
   },
   {
     "asin": "B098VRX7PV",
@@ -5935,7 +5963,7 @@
     "title": "Bosch Series 4, Bagged vacuum cleaner, ProHygienic, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7870,
+    "price": 7799,
     "img": "https://m.media-amazon.com/images/I/41jVGlhoMvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DNK7Z4LX?tag=fineartslab-21",
     "active": true,
@@ -5949,7 +5977,7 @@
   {
     "asin": "B071HV1GFD",
     "brand": "Vacuum",
-    "name": "Vacuum مكنسة 1100وات",
+    "name": "KÄRCHER مكنسة 1100وات",
     "specs": {
       "watt": "1100"
     },
@@ -6061,7 +6089,7 @@
   {
     "asin": "B0GC3BNGSH",
     "brand": "Al",
-    "name": "Al مكنسة 500وات",
+    "name": "مكنسة 500وات",
     "specs": {
       "watt": "500"
     },
@@ -6191,7 +6219,7 @@
   {
     "asin": "B0GPQ183NR",
     "brand": "Karcher",
-    "name": "Karcher مكنسة 1800وات",
+    "name": "KÄRCHER مكنسة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -6213,7 +6241,7 @@
   {
     "asin": "B0DKCGNCN3",
     "brand": "Vacuum",
-    "name": "Vacuum مكنسة لاسلكي 200وات",
+    "name": "مكنسة لاسلكي 200وات",
     "specs": {
       "watt": "200",
       "type": "لاسلكي"
@@ -6247,20 +6275,20 @@
     "price": 8699,
     "img": "https://m.media-amazon.com/images/I/31MWHgk0SnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B756JPRY?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DWX2MQ49",
     "brand": "17000Pa",
-    "name": "17000Pa مكنسة يدوي",
+    "name": "BOMIDI مكنسة يدوي",
     "specs": {
       "type": "يدوي"
     },
@@ -6276,7 +6304,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6298,7 +6326,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -6334,7 +6362,7 @@
     "title": "Xiaomi Vacuum Cleaner G20 Lite White EU BHR8195EU",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8345,
+    "price": 8344,
     "img": "https://m.media-amazon.com/images/I/212eSe8R1uL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D15GDCMY?tag=fineartslab-21",
     "active": true,
@@ -6363,7 +6391,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8843
   },
   {
     "asin": "B0B994HQW6",
@@ -6414,7 +6443,7 @@
   {
     "asin": "B09BDM96NC",
     "brand": "Series",
-    "name": "Series مكنسة 2000وات",
+    "name": "بوش مكنسة 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -6529,7 +6558,7 @@
     "title": "Philips Powergo Vacuum Cleaner With Bag, Fc8295/61",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9092.33,
+    "price": 9091.92,
     "img": "https://m.media-amazon.com/images/I/31FQSqn4f9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07GF9TB8P?tag=fineartslab-21",
     "active": true,
@@ -6587,7 +6616,7 @@
   {
     "asin": "B00HZNMZ1M",
     "brand": "Kärcher",
-    "name": "Kärcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Kärcher WD 4 Premium Multi-Purpose Vacuum Cleaner, 1.348-111.0 Black/Yellow",
@@ -6621,13 +6650,15 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HN1HXG8P",
     "brand": "Karcher",
-    "name": "Karcher مكنسة 700وات",
+    "name": "KÄRCHER مكنسة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -6680,7 +6711,7 @@
     "title": "Philips Power Pro Active Power Cyclon 7, 2000W, Bagless Vacuum Cleaner - FC9570/62",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10278.95,
+    "price": 9007.18,
     "img": "https://m.media-amazon.com/images/I/417+L5lGjLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09B8PRRCS?tag=fineartslab-21",
     "active": true,
@@ -6690,7 +6721,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-14",
+    "list": 9599
   },
   {
     "asin": "B0DPVF44YC",
@@ -6734,7 +6766,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -6770,7 +6802,7 @@
     "title": "Bosch Bagless Canister Vacuum Cleaner - Red BGS412234A",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9850,
+    "price": 9290,
     "img": "https://m.media-amazon.com/images/I/31Yj0PCfWKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093814SKT?tag=fineartslab-21",
     "active": true,
@@ -6800,7 +6832,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -6822,7 +6854,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6830,7 +6862,7 @@
   {
     "asin": "B00NQY6A10",
     "brand": "Karcher",
-    "name": "Karcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Karcher WD 1 Canister Vacuum Cleaner, Yellow",
@@ -6886,8 +6918,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B08LSXYF8P",
@@ -7062,12 +7096,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11087.41
   },
   {
     "asin": "B0CRVSL3B3",
     "brand": "Karcher",
-    "name": "Karcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Karcher WD 4 P S V-20/5/22 Vacuum Cleaner",
@@ -7126,7 +7161,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11370.84
   },
   {
     "asin": "B00FLREH9W",
@@ -7169,7 +7205,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -7194,12 +7230,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11770
   },
   {
     "asin": "B0GKK3DX67",
     "brand": "Professional",
-    "name": "Professional مكنسة 800وات",
+    "name": "مكنسة 800وات",
     "specs": {
       "watt": "800"
     },
@@ -7216,7 +7253,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11898
   },
   {
     "asin": "B0DK21WR28",
@@ -7258,7 +7296,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12000
   },
   {
     "asin": "B0CCYR5Y5M",
@@ -7285,7 +7324,7 @@
   {
     "asin": "B00IU9332U",
     "brand": "WD",
-    "name": "Kärcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Kärcher WD 5 Wet & Dry Vacuum Cleaner",
@@ -7299,7 +7338,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -7350,7 +7389,7 @@
   {
     "asin": "B09BDNKLK3",
     "brand": "Vacuum",
-    "name": "CROWN مكنسة 3000وات",
+    "name": "Crown مكنسة 3000وات",
     "specs": {
       "watt": "3000"
     },
@@ -7367,12 +7406,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12350
   },
   {
     "asin": "B0H3QSSQFC",
     "brand": "Siri",
-    "name": "Siri مكنسة 2200وات",
+    "name": "مكنسة 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -7408,7 +7448,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -7567,7 +7607,7 @@
   {
     "asin": "B0BW684V7Z",
     "brand": "PowerPro",
-    "name": "PowerPro مكنسة 1800وات",
+    "name": "مكنسة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -7589,7 +7629,7 @@
   {
     "asin": "B01MEGAK97",
     "brand": "Karcher",
-    "name": "Karcher مكنسة 1000وات",
+    "name": "KÄRCHER مكنسة 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -7611,7 +7651,7 @@
   {
     "asin": "B08N5DT85K",
     "brand": "Karcher",
-    "name": "Karcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -7627,7 +7667,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -7635,7 +7675,7 @@
   {
     "asin": "B0C1F67TMK",
     "brand": "KWD",
-    "name": "Kärcher مكنسة 1000وات",
+    "name": "KÄRCHER مكنسة 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -7742,7 +7782,7 @@
   {
     "asin": "B0D693LTY5",
     "brand": "WDL",
-    "name": "WDL مكنسة 1700وات",
+    "name": "KÄRCHER مكنسة 1700وات",
     "specs": {
       "watt": "1700"
     },
@@ -7764,7 +7804,7 @@
   {
     "asin": "B00IAPM1PY",
     "brand": "Karcher",
-    "name": "Karcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Karcher WD2 Dust & wet vacuum, Black,Yellow",
@@ -7914,7 +7954,7 @@
   {
     "asin": "B07PBSXRG5",
     "brand": "Kaercher",
-    "name": "Kaercher مكنسة",
+    "name": "KÄRCHER Rain System مكنسة",
     "specs": {},
     "model": "",
     "title": "Kaercher 1.723-961.0 VC 1800 Multi-Purpose Vacuum Cleaner",
@@ -7934,7 +7974,7 @@
   {
     "asin": "B07BJ8QGJY",
     "brand": "Karcher",
-    "name": "Karcher مكنسة 1000وات",
+    "name": "KÄRCHER مكنسة 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -8039,7 +8079,7 @@
   {
     "asin": "B0FCYNJCVC",
     "brand": "Kärcher",
-    "name": "Kärcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8104,7 +8144,7 @@
   {
     "asin": "B0DTKF6TFL",
     "brand": "4006K",
-    "name": "BISSELL مكنسة لاسلكي",
+    "name": "Bissell مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8148,7 +8188,7 @@
   {
     "asin": "B0FT2LTJRF",
     "brand": "Cordless",
-    "name": "Cordless مكنسة لاسلكي 650وات",
+    "name": "Fieety مكنسة لاسلكي 650وات",
     "specs": {
       "watt": "650",
       "type": "لاسلكي"
@@ -8157,7 +8197,7 @@
     "title": "Cordless Vacuum Cleaner, 650W/55Kpa/70Mins Cordless Stick Vacuum Cleaners | 180° Foldable Wand & 3.3 Ft Hose, Touch Screen, AUTO-Mode, Wall Mount Charging, Fragrance, for Hardwood Floor/Carpet/Pet Hair",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18999,
+    "price": 15999,
     "img": "https://m.media-amazon.com/images/I/41bXPScAeRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FT2LTJRF?tag=fineartslab-21",
     "active": true,
@@ -8193,7 +8233,7 @@
   {
     "asin": "B0BX3ZP4PG",
     "brand": "BISSELL",
-    "name": "BISSELL مكنسة لاسلكي",
+    "name": "Bissell مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8215,7 +8255,7 @@
   {
     "asin": "B0896X32WV",
     "brand": "Karcher",
-    "name": "Karcher مكنسة",
+    "name": "KÄRCHER مكنسة",
     "specs": {},
     "model": "",
     "title": "Karcher 1.629-806.0 WD 3 AE 17l Wet and Dry Vacuum Clearner Yellow",
@@ -8273,7 +8313,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -8352,13 +8392,13 @@
     "price": 22583.4,
     "img": "https://m.media-amazon.com/images/I/31KJqOVUyGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DXZST2JG?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -8391,7 +8431,7 @@
     "title": "Hoover Streamline Wet & Dry Floor Cleaner, Wash & Vacuum Function, Dual Tank System, Self-Cleaning & LED Display, For Tile & Laminate Floors (CDHF-SLME)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23650,
+    "price": 23550,
     "img": "https://m.media-amazon.com/images/I/31dPfmj75AL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DZH4VDS6?tag=fineartslab-21",
     "active": true,
@@ -8421,7 +8461,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -8473,7 +8513,7 @@
   {
     "asin": "B0F83XMPW8",
     "brand": "Kärcher",
-    "name": "Kärcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8506,13 +8546,13 @@
     "price": 24566,
     "img": "https://m.media-amazon.com/images/I/41ZNu6YnCWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BW4LVTTD?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -8579,7 +8619,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -8631,7 +8671,7 @@
   {
     "asin": "B0F13KXRG8",
     "brand": "Cordless",
-    "name": "Cordless مكنسة لاسلكي 650وات",
+    "name": "Bulelink مكنسة لاسلكي 650وات",
     "specs": {
       "watt": "650",
       "type": "لاسلكي"
@@ -8654,7 +8694,7 @@
   {
     "asin": "B09HSP47HN",
     "brand": "CrossWave",
-    "name": "BISSELL مكنسة لاسلكي",
+    "name": "Bissell مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8714,7 +8754,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -8733,13 +8773,13 @@
     "price": 27647,
     "img": "https://m.media-amazon.com/images/I/215swBWv8nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07NX8XBMP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -8784,7 +8824,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -8835,7 +8875,7 @@
   {
     "asin": "B0CGMG1Y4Y",
     "brand": "Karcher",
-    "name": "Karcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8879,7 +8919,7 @@
   {
     "asin": "B0DV5RRL9F",
     "brand": "H12",
-    "name": "DREAME مكنسة",
+    "name": "dreame مكنسة",
     "specs": {},
     "model": "H12",
     "title": "DREAME H12 Pro FlexReach Vacuum Cleaner, 180° Flat Design, 5 Min Drying, 18,000 Pa Suction, 90 °C Hot Cleaning, 50 Min Continuous Cleaning",
@@ -8893,7 +8933,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -8924,7 +8964,7 @@
   {
     "asin": "B0CC564HYF",
     "brand": "H12",
-    "name": "Dreame مكنسة لاسلكي",
+    "name": "dreame مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -8984,7 +9024,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -9056,7 +9096,7 @@
   {
     "asin": "B0CC2XNVYQ",
     "brand": "R10",
-    "name": "Dreame مكنسة لاسلكي",
+    "name": "dreame مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -9128,7 +9168,7 @@
     "title": "Xiaomi X20 Max Robot Vacuum Cleaner, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 32399,
+    "price": 37659,
     "img": "https://m.media-amazon.com/images/I/31oN7OotXRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DK6QML1L?tag=fineartslab-21",
     "active": true,
@@ -9142,7 +9182,7 @@
   {
     "asin": "B09S9T9S5G",
     "brand": "VC",
-    "name": "Kärcher مكنسة لاسلكي",
+    "name": "KÄRCHER مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -9150,7 +9190,7 @@
     "title": "Kärcher VC 6 Cordless Vacuum Cleaner with LED Lights and Power Lock for Cleaning Floors, Black, yellow, 11986610, Our Family - Yellow",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 32321.65,
+    "price": 32361.18,
     "img": "https://m.media-amazon.com/images/I/21xjy-TyiFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09S9T9S5G?tag=fineartslab-21",
     "active": true,
@@ -9180,7 +9220,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -9224,7 +9264,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -9243,13 +9283,13 @@
     "price": 34068,
     "img": "https://m.media-amazon.com/images/I/31etuY6FBLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPPLWYGX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -9264,7 +9304,7 @@
     "title": "Shark Clean & Empty BU3521EU Cordless Vacuum Cleaner with Auto Empty System, Lightweight Anti Hair Wrap Vacuum Cleaner, Pet & Crevice Nozzles, 40 Minutes Runtime, Charging Station, LED Headlight,",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 34100,
+    "price": 34000,
     "img": "https://m.media-amazon.com/images/I/21UB9gJCAEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5MR8PV8?tag=fineartslab-21",
     "active": true,
@@ -9278,7 +9318,7 @@
   {
     "asin": "B0DJ7LFXC6",
     "brand": "Roborock",
-    "name": "Roborock مكنسة لاسلكي",
+    "name": "roborock مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -9316,7 +9356,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -9338,7 +9378,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -9381,7 +9421,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-10",
     "source": "search-expand",
-    "missCount": 7,
+    "missCount": 8,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -9404,7 +9444,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -9412,13 +9452,13 @@
   {
     "asin": "B0DTTYWLW8",
     "brand": "4000E",
-    "name": "BISSELL مكنسة",
+    "name": "Bissell مكنسة",
     "specs": {},
     "model": "",
     "title": "BISSELL 4000E OMNIFORCE EDGE WET & DRY VACUUM CLEANER- POWERFUL SUCTION & MOP FOR HARD FLOORS AND RUGS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 27336,
+    "price": 27385,
     "img": "https://m.media-amazon.com/images/I/41oLKdQsRQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DTTYWLW8?tag=fineartslab-21",
     "active": true,
@@ -9449,8 +9489,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B07F1ZN8TF",
@@ -9493,7 +9535,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -9515,7 +9557,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -9543,7 +9585,7 @@
   {
     "asin": "B0DT9Y8RWH",
     "brand": "H15",
-    "name": "DREAME مكنسة روبوت",
+    "name": "dreame مكنسة روبوت",
     "specs": {
       "type": "روبوت"
     },
@@ -9560,7 +9602,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 41250
   },
   {
     "asin": "B0CXZZSG5B",
@@ -9621,9 +9664,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "list": 45999
+    "list": 45999,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0BS1Q7RG5",
@@ -9665,7 +9710,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-13"
@@ -9682,13 +9727,13 @@
     "price": 46408.09,
     "img": "https://m.media-amazon.com/images/I/31jCrzTY+VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D7MLR1ZG?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -9726,7 +9771,7 @@
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
     "price": 49598.4,
-    "img": "https://m.media-amazon.com/images/I/31v53JqXEsL._SL500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/31zB1LurQ4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FZWJ5MFS?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
@@ -9739,7 +9784,7 @@
   {
     "asin": "B0D6ZB7CMY",
     "brand": "Dreame",
-    "name": "Dreame مكنسة لاسلكي",
+    "name": "dreame مكنسة لاسلكي",
     "specs": {
       "type": "لاسلكي"
     },
@@ -9818,7 +9863,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -9864,7 +9909,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -10013,13 +10058,13 @@
     "price": 64900,
     "img": "https://m.media-amazon.com/images/I/41n4PkSLQNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BZ17LXP7?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -10042,7 +10087,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -10114,7 +10159,7 @@
   {
     "asin": "B0HSQPFJXZ",
     "brand": "Vacuum",
-    "name": "Tineco مكنسة",
+    "name": "مكنسة",
     "specs": {},
     "model": "",
     "title": "Tineco Floor One S9 Artist ILoop Vacuum Cleaner Floor One S9 Artist - iLoop",

@@ -15,13 +15,13 @@
     "price": 21799,
     "img": "https://m.media-amazon.com/images/I/318Ze+k98rL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FTMJJQB8?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -98,9 +98,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-02"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GDGKR4HT",
@@ -195,7 +196,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
@@ -204,7 +205,7 @@
   {
     "asin": "B0GJPYRBC8",
     "brand": "فريش",
-    "name": "غسالة 5كجم علوي",
+    "name": "فريش غسالة 5كجم علوي",
     "specs": {
       "cap": "5",
       "type": "تحميل علوي"
@@ -213,7 +214,7 @@
     "title": "Fresh Washing Machine Top load 5kg Silver FTM-5S",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7280,
+    "price": 7225,
     "img": "https://m.media-amazon.com/images/I/31bYYsA9p+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GJPYRBC8?tag=fineartslab-21",
     "active": true,
@@ -269,7 +270,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
@@ -278,7 +279,7 @@
   {
     "asin": "B0HKFRBK73",
     "brand": "فريش",
-    "name": "غسالة 7كجم أمامي",
+    "name": "فريش غسالة 7كجم أمامي",
     "specs": {
       "cap": "7",
       "type": "تحميل أمامي"
@@ -310,7 +311,7 @@
     "title": "Toshiba Washing Machine Tw-Bk90Gf4Eg(Mk) Inverter, Steam, Ultra Fine Bubbles, Smart Control (Wifi) 8 Kg Morandi Grey, Automatic",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19690,
+    "price": 19999,
     "img": "https://m.media-amazon.com/images/I/41o2bF4b6sL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDV9FHW8?tag=fineartslab-21",
     "active": true,
@@ -417,7 +418,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -443,10 +444,11 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "front-load",
-    "lastSeenOut": "2026-11-26"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0F62YX1PV",
@@ -463,13 +465,13 @@
     "price": 17199,
     "img": "https://m.media-amazon.com/images/I/416GueIGIZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F62YX1PV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -494,7 +496,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-11",
@@ -577,7 +579,7 @@
   {
     "asin": "B0HC3F3F3Y",
     "brand": "فريش",
-    "name": "غسالة 8كجم علوي",
+    "name": "فريش غسالة 8كجم علوي",
     "specs": {
       "cap": "8",
       "type": "تحميل علوي"
@@ -618,7 +620,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
@@ -644,7 +646,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "type": "mini",
     "lastSeenOut": "2026-12-16",
@@ -670,7 +672,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "type": "front-load",
@@ -699,7 +701,8 @@
     "oosCount": 0,
     "reason": null,
     "type": "top-load",
-    "lastSeenOut": "2026-11-30"
+    "lastSeenOut": "2026-11-30",
+    "list": 24990
   },
   {
     "asin": "B0BJLG3V3N",
@@ -744,7 +747,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "type": "top-load",
     "lastSeenOut": "2026-12-16",
@@ -753,7 +756,7 @@
   {
     "asin": "B0FPFSK7P5",
     "brand": "زانوسي",
-    "name": "غسالة 8كجم أمامي",
+    "name": "زانوسي غسالة 8كجم أمامي",
     "specs": {
       "cap": "8",
       "type": "تحميل أمامي"
@@ -762,7 +765,7 @@
     "title": "Automatic Washing Machine(PERLAMAX), Front Load(New Edition), Digital Multi Programs, Pro-white Steam, 8kg, silver with gray door - ZWF8240SV5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17325,
+    "price": 17200,
     "img": "https://m.media-amazon.com/images/I/51uDMQMrGoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FPFSK7P5?tag=fineartslab-21",
     "active": true,
@@ -844,7 +847,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
@@ -890,20 +893,20 @@
     "price": 18490,
     "img": "https://m.media-amazon.com/images/I/31Y3RPx0y7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H17ZFJBW?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CJ813YHF",
     "brand": "فريش",
-    "name": "غسالة 7كجم أوتوماتيك",
+    "name": "فريش غسالة 7كجم أوتوماتيك",
     "specs": {
       "cap": "7",
       "type": "تحميل علوي"
@@ -936,7 +939,7 @@
     "title": "mirotic Fresh Washing Machine 12KG Semi Automatic FWT-12000NB",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8475,
+    "price": 8426,
     "img": "https://m.media-amazon.com/images/I/31uxtTGNkmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDY19CQF?tag=fineartslab-21",
     "active": true,
@@ -987,13 +990,13 @@
     "price": 14950,
     "img": "https://m.media-amazon.com/images/I/31DITl6+csL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DT15V3WP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "type": "front-load",
     "outOfStockSince": "2026-12-16"
@@ -1018,7 +1021,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "type": "top-load",
     "outOfStockSince": "2026-11-23",
@@ -1027,7 +1030,7 @@
   {
     "asin": "B0H1D61L5C",
     "brand": "فريش",
-    "name": "غسالة علوي",
+    "name": "فريش غسالة علوي",
     "specs": {
       "type": "تحميل علوي"
     },
@@ -1035,7 +1038,7 @@
     "title": "Fresh Top Loading Washing Machine 6 Kilo, Silver, Stainless Steel Drum, 8 Water Levels, Digital Display, Child Lock",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7098,
+    "price": 7072,
     "img": "https://m.media-amazon.com/images/I/11b3SmeqWpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1D61L5C?tag=fineartslab-21",
     "active": true,
@@ -1089,7 +1092,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "top-load",
     "outOfStockSince": "2026-12-01",
@@ -1112,7 +1115,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "type": "twin-tub",
     "outOfStockSince": "2026-11-28",
@@ -1233,7 +1236,7 @@
     "title": "LG Front Load Washing Machine 9kg, 1400 RPM, Platinum Silver, Model F4Y2VYGYP",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 27499,
+    "price": 27399,
     "img": "https://m.media-amazon.com/images/I/31YqvqfDsJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FTMJ3145?tag=fineartslab-21",
     "active": true,
@@ -1310,7 +1313,7 @@
     "title": "Bosch WLZ2421SEG Series 2 Front Load Washing Machine, 8 kg Capacity, 1200 RPM, Silver, Stainless Steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18899,
+    "price": 19399,
     "img": "https://m.media-amazon.com/images/I/41jdHdTjlxL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GTS3QR5M?tag=fineartslab-21",
     "active": true,
@@ -1368,7 +1371,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-11-24",
@@ -1513,7 +1516,7 @@
     "title": "HOOVER Washing Machine Fully Automatic 7 Kg Inverter Motor Silver H3WS17TMF3R-ELA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18950,
+    "price": 18899,
     "img": "https://m.media-amazon.com/images/I/31+a6JlxDgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101SJ3P8?tag=fineartslab-21",
     "active": true,
@@ -1529,7 +1532,7 @@
   {
     "asin": "B0FLJXG6QC",
     "brand": "زانوسي",
-    "name": "غسالة 7كجم أمامي",
+    "name": "زانوسي غسالة 7كجم أمامي",
     "specs": {
       "cap": "7",
       "type": "تحميل أمامي"
@@ -1619,7 +1622,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "type": "twin-tub",
     "outOfStockSince": "2026-11-28",
@@ -1647,12 +1650,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "front-load"
+    "type": "front-load",
+    "list": 36311.4
   },
   {
     "asin": "B0CV843LTV",
     "brand": "فريش",
-    "name": "غسالة 9كجم 1400rpm",
+    "name": "فريش غسالة 9كجم 1400rpm",
     "specs": {
       "cap": "9",
       "spin": "1400",
@@ -1718,9 +1722,11 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "front-load"
+    "type": "front-load",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HJ9GMZP3",
@@ -1792,7 +1798,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "type": "top-load",
     "lastSeenOut": "2026-12-16",
@@ -1801,7 +1807,7 @@
   {
     "asin": "B09N6YP9F3",
     "brand": "شارب",
-    "name": "غسالة 9كجم أوتوماتيك",
+    "name": "شارب غسالة 9كجم أوتوماتيك",
     "specs": {
       "cap": "9",
       "type": "أوتوماتيك"
@@ -1818,7 +1824,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "type": "top-load",
     "outOfStockSince": "2026-12-02",
@@ -1891,7 +1897,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-03",
@@ -1972,7 +1978,7 @@
   {
     "asin": "B089G8YGV2",
     "brand": "شارب",
-    "name": "غسالة 7كجم أوتوماتيك",
+    "name": "شارب غسالة 7كجم أوتوماتيك",
     "specs": {
       "cap": "7",
       "type": "أوتوماتيك"
@@ -2013,7 +2019,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-01",
@@ -2045,7 +2051,7 @@
   {
     "asin": "B0CQPKQRGB",
     "brand": "فريش",
-    "name": "غسالة 1200rpm",
+    "name": "فريش غسالة 1200rpm",
     "specs": {
       "spin": "1200"
     },
@@ -2061,7 +2067,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-11-29",
@@ -2118,7 +2124,7 @@
   {
     "asin": "B0GZ1243W2",
     "brand": "هامبورج",
-    "name": "HAMBURG غسالة 10كجم نصفأوتوماتيك",
+    "name": "غسالة 10كجم نصفأوتوماتيك",
     "specs": {
       "cap": "10",
       "type": "نصف أوتوماتيك"
@@ -2166,7 +2172,7 @@
   {
     "asin": "B0GYZKHJK4",
     "brand": "هامبورج",
-    "name": "HAMBORG غسالة 12كجم نصفأوتوماتيك",
+    "name": "غسالة 12كجم نصفأوتوماتيك",
     "specs": {
       "cap": "12",
       "type": "نصف أوتوماتيك"
@@ -2190,7 +2196,7 @@
   {
     "asin": "B091HYGLDL",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -2212,7 +2218,7 @@
   {
     "asin": "B0FHBVN2HM",
     "brand": "غير محدد",
-    "name": "خرطوم غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -2228,7 +2234,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -2259,7 +2265,7 @@
   {
     "asin": "B0FLPZM42K",
     "brand": "ngfhf",
-    "name": "Shoe غسالة",
+    "name": "ngfhf غسالة",
     "specs": {},
     "model": "",
     "title": "Shoe Washing Machine Bag Laundry Shoe Bag for Washer and Dryer Reusable 2pc Shoe Cleaning Bags for Sneakers 360° Deep Cleaning Machine for All Shoes Types With Self-locking Zipper",
@@ -2356,7 +2362,7 @@
   {
     "asin": "B0GNN5C3VT",
     "brand": "توشيبا",
-    "name": "غسالة 8.5كجم أمامي",
+    "name": "توشيبا غسالة 8.5كجم أمامي",
     "specs": {
       "cap": "8.5",
       "type": "تحميل أمامي"
@@ -2373,7 +2379,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-10",
@@ -2498,7 +2504,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "type": "top-load",
@@ -2794,7 +2800,7 @@
   {
     "asin": "B0DSR5ZJT7",
     "brand": "فريش",
-    "name": "غسالة 8كجم أمامي",
+    "name": "فريش غسالة 8كجم أمامي",
     "specs": {
       "cap": "8",
       "type": "تحميل أمامي"
@@ -2837,7 +2843,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "front-load"
+    "type": "front-load",
+    "list": 24999
   },
   {
     "asin": "B08X6H8DZL",
@@ -2883,7 +2890,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-03",
@@ -2970,7 +2977,7 @@
   {
     "asin": "B0FLJXW8P1",
     "brand": "زانوسي",
-    "name": "غسالة 7كجم أمامي",
+    "name": "زانوسي غسالة 7كجم أمامي",
     "specs": {
       "cap": "7",
       "type": "تحميل أمامي"
@@ -2987,7 +2994,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "type": "front-load",
     "lastSeenOut": "2026-12-16",
@@ -3021,7 +3028,7 @@
   {
     "asin": "B0FLK8ST8K",
     "brand": "زانوسي",
-    "name": "Automatic غسالة 8كجم أمامي",
+    "name": "زانوسي غسالة 8كجم أمامي",
     "specs": {
       "cap": "8",
       "type": "تحميل أمامي"
@@ -3069,7 +3076,7 @@
   {
     "asin": "B0FLK472JQ",
     "brand": "زانوسي",
-    "name": "غسالة 8كجم أمامي",
+    "name": "زانوسي غسالة 8كجم أمامي",
     "specs": {
       "cap": "8",
       "type": "تحميل أمامي"
@@ -3086,7 +3093,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-10",
@@ -3143,7 +3150,7 @@
   {
     "asin": "B0D28257HF",
     "brand": "فريش",
-    "name": "غسالة 14كجم علوي",
+    "name": "فريش غسالة 14كجم علوي",
     "specs": {
       "cap": "14",
       "type": "تحميل علوي"
@@ -3184,7 +3191,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "type": "front-load",
     "outOfStockSince": "2026-12-11",
@@ -3251,7 +3258,7 @@
     "title": "Ocean Inverter Front Load Full Automatic Washing Machine With Dryer, 9 kg, Silver - OWD 9614 WT S,Made in Turkey",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 34290,
+    "price": 34733,
     "img": "https://m.media-amazon.com/images/I/41+dp-40TtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D6RYGB4H?tag=fineartslab-21",
     "active": true,
@@ -3265,7 +3272,7 @@
   {
     "asin": "B091D4LD8X",
     "brand": "غير محدد",
-    "name": "Key غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3332,7 +3339,7 @@
   {
     "asin": "B0H3LJWSP4",
     "brand": "غير محدد",
-    "name": "Chiba غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3371,7 +3378,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -3379,7 +3386,7 @@
   {
     "asin": "B0FW6D3GF6",
     "brand": "غير محدد",
-    "name": "Aviya غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3401,7 +3408,7 @@
   {
     "asin": "B0DGXR4K5Z",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3423,7 +3430,7 @@
   {
     "asin": "B0FJZMKT18",
     "brand": "غير محدد",
-    "name": "3M غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3445,7 +3452,7 @@
   {
     "asin": "B0GYG3FZD8",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3461,7 +3468,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "filtered",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -3490,7 +3497,7 @@
   {
     "asin": "B0FS4GPH8Y",
     "brand": "غير محدد",
-    "name": "Heavy غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3513,7 +3520,7 @@
   {
     "asin": "B0GK79YNSP",
     "brand": "غير محدد",
-    "name": "Floating غسالة نصفأوتوماتيك",
+    "name": "غسالة نصفأوتوماتيك",
     "specs": {
       "type": "نصف أوتوماتيك"
     },
@@ -3535,7 +3542,7 @@
   {
     "asin": "B0FFYS93SF",
     "brand": "غير محدد",
-    "name": "Water غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3558,7 +3565,7 @@
   {
     "asin": "B0FHBYJB24",
     "brand": "غير محدد",
-    "name": "17m غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3580,7 +3587,7 @@
   {
     "asin": "B0FJZHL7JZ",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3602,7 +3609,7 @@
   {
     "asin": "B0FHBYK1WY",
     "brand": "غير محدد",
-    "name": "Water غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3624,7 +3631,7 @@
   {
     "asin": "B091CBSC51",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3669,7 +3676,7 @@
   {
     "asin": "B0GKVWGWHR",
     "brand": "Next store",
-    "name": "Next غسالة",
+    "name": "Next store غسالة",
     "specs": {},
     "model": "",
     "title": "Next Store Washing Machine Shoe Washing Bag Mesh Shoe Cleaning Protection Net Padded Laundry Bag with Foam Loops Durable Zipper Keep Shoes Noise Prevention",
@@ -3695,7 +3702,7 @@
     "title": "SOLEJAZZ Washing Machine Base with Brake, Movable Adjustable Base for Washer, Dryer, Refrigerator, Load 300kgs, Grey",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 167,
+    "price": 165,
     "img": "https://m.media-amazon.com/images/I/31Es4ZJc7kL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B4ZMDM7Q?tag=fineartslab-21",
     "active": false,
@@ -3704,12 +3711,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 196
   },
   {
     "asin": "B0D361HQTC",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3717,7 +3725,7 @@
     "title": "Automatic Washing Machine Lifter | With Wheel Brake Extendable Adjustable | For Various Washing Machines | By generic",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 243.83,
+    "price": 243.15,
     "img": "https://m.media-amazon.com/images/I/31gwg1+Ov6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D361HQTC?tag=fineartslab-21",
     "active": false,
@@ -3727,12 +3735,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 285
   },
   {
     "asin": "B0FXYFGH82",
     "brand": "غير محدد",
-    "name": "Water غسالة نصفأوتوماتيك",
+    "name": "غسالة نصفأوتوماتيك",
     "specs": {
       "type": "نصف أوتوماتيك"
     },
@@ -3754,7 +3763,7 @@
   {
     "asin": "B091CV82G9",
     "brand": "غير محدد",
-    "name": "Top غسالة 12كجم علوي",
+    "name": "غسالة 12كجم علوي",
     "specs": {
       "cap": "12",
       "type": "تحميل علوي"
@@ -3778,7 +3787,7 @@
   {
     "asin": "B0FJZHGGHM",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3822,7 +3831,7 @@
   {
     "asin": "B091J5QPXR",
     "brand": "غير محدد",
-    "name": "Water غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3868,7 +3877,7 @@
   {
     "asin": "B0FXJB2K9X",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3890,7 +3899,7 @@
   {
     "asin": "B0FXT2965L",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3912,7 +3921,7 @@
   {
     "asin": "B0DLDRG2CJ",
     "brand": "غير محدد",
-    "name": "Tarpaulin غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3934,7 +3943,7 @@
   {
     "asin": "B0HN83S4R7",
     "brand": "غير محدد",
-    "name": "Water غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -3978,7 +3987,7 @@
   {
     "asin": "B0GCPM4CLL",
     "brand": "غير محدد",
-    "name": "Automatic غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4000,7 +4009,7 @@
   {
     "asin": "B0FQ2YFC87",
     "brand": "18KG",
-    "name": "18KG غسالة",
+    "name": "Wonka غسالة",
     "specs": {},
     "model": "",
     "title": "1.8KG Foldable Electric Washing Machine – Portable Design with Powerful Motor for Quick Cleaning – Direct Start with Powerful Motor and Low Noise Ideal for Small Spaces, Travel, Students",
@@ -4020,7 +4029,7 @@
   {
     "asin": "B0FYNYYBGW",
     "brand": "Underwear",
-    "name": "Underwear غسالة",
+    "name": "Joviyvay غسالة",
     "specs": {},
     "model": "",
     "title": "Underwear Washing Machine, Mini Portable Washing Machine, Upgraded Mini Washing Machines, Rechargeable Cordless Washing Machine, Clothes Cup for Bra, Underwear, Socks (3L White)",
@@ -4079,7 +4088,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -4124,7 +4133,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -4149,7 +4158,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -4199,7 +4208,7 @@
   {
     "asin": "B0FL6K91FC",
     "brand": "Roliwils",
-    "name": "Roliwils غسالة أوتوماتيك",
+    "name": "Rolitwils غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4241,7 +4250,7 @@
   {
     "asin": "B0G4XD4X3V",
     "brand": "ATA",
-    "name": "ATA غسالة 10كجم",
+    "name": "غسالة 10كجم",
     "specs": {
       "cap": "10"
     },
@@ -4271,7 +4280,7 @@
     "title": "Fresh Washing Machine - 10 Kg, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3948.9,
+    "price": 3948.8,
     "img": "https://m.media-amazon.com/images/I/31V33xLecgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091P1D477?tag=fineartslab-21",
     "active": true,
@@ -4285,7 +4294,7 @@
   {
     "asin": "B0DMTJ6FDQ",
     "brand": "Jack",
-    "name": "Jack غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4301,7 +4310,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -4315,7 +4324,7 @@
     "title": "Fresh Duetto Washing Machine- 5 Kilogram",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5290,
+    "price": 5220,
     "img": "https://m.media-amazon.com/images/I/31eTdfGu6tS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091K4FSMH?tag=fineartslab-21",
     "active": true,
@@ -4329,7 +4338,7 @@
   {
     "asin": "B0DHLQTT29",
     "brand": "Washing",
-    "name": "Washing غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4351,7 +4360,7 @@
   {
     "asin": "B0DHLTJ3GR",
     "brand": "Washing",
-    "name": "Washing غسالة أوتوماتيك",
+    "name": "غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4454,7 +4463,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -4462,7 +4471,7 @@
   {
     "asin": "B0GL9YRF2Q",
     "brand": "JACK",
-    "name": "JACK غسالة نصفأوتوماتيك",
+    "name": "غسالة نصفأوتوماتيك",
     "specs": {
       "type": "نصف أوتوماتيك"
     },
@@ -4507,7 +4516,7 @@
   {
     "asin": "B0D9M82KCW",
     "brand": "Half",
-    "name": "Half غسالة أوتوماتيك",
+    "name": "Passap غسالة أوتوماتيك",
     "specs": {
       "type": "أوتوماتيك"
     },
@@ -4568,7 +4577,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -4593,7 +4602,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -4716,7 +4725,7 @@
   {
     "asin": "B0GV7YPKDQ",
     "brand": "سيلفر",
-    "name": "غسالة علوي",
+    "name": "فريش غسالة علوي",
     "specs": {
       "type": "تحميل علوي"
     },
@@ -4738,7 +4747,7 @@
   {
     "asin": "B0GHH6SQJV",
     "brand": "سيلفر",
-    "name": "غسالة 12كجم علوي",
+    "name": "فريش غسالة 12كجم علوي",
     "specs": {
       "cap": "12",
       "type": "تحميل علوي"
@@ -4853,7 +4862,7 @@
   {
     "asin": "B0D9PMD9D2",
     "brand": "سيلفر",
-    "name": "غسالة 13كجم علوي",
+    "name": "فريش غسالة 13كجم علوي",
     "specs": {
       "cap": "13",
       "type": "تحميل علوي"
@@ -4894,7 +4903,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 15841
   },
   {
     "asin": "B0H184SH8L",
@@ -5093,7 +5103,7 @@
     "title": "CANDY Washing Machine Fully Automatic Capacity 7 Kg, Drain Pump, Steam Function, Easy Iron, Rapid Wash, 3D Wash, KG Detector, Smart, Italian Technology (El Araby Warranty) Black CSS1072DC3B-ELA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18015,
+    "price": 18016,
     "img": "https://m.media-amazon.com/images/I/31uFmtFRRLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BLZ2C2F8?tag=fineartslab-21",
     "active": true,
@@ -5124,7 +5134,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -5132,7 +5142,7 @@
   {
     "asin": "B0DBLCYN8W",
     "brand": "سيلفر",
-    "name": "غسالة 8كجم 1200rpm",
+    "name": "فريش غسالة 8كجم 1200rpm",
     "specs": {
       "cap": "8",
       "spin": "1200"
@@ -5234,7 +5244,7 @@
     "title": "LG 13kg Smart Top Load Washing Machine T13V1TEHGX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19499,
+    "price": 19299,
     "img": "https://m.media-amazon.com/images/I/21qM2XhLTML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY935WS4?tag=fineartslab-21",
     "active": true,
@@ -5409,7 +5419,7 @@
   {
     "asin": "B0DSQLWLRZ",
     "brand": "سيلفر",
-    "name": "غسالة 9كجم أمامي 1400rpm",
+    "name": "فريش غسالة 9كجم أمامي",
     "specs": {
       "cap": "9",
       "spin": "1400",
@@ -5456,7 +5466,7 @@
   {
     "asin": "B0HJXRC2TL",
     "brand": "سيلفر",
-    "name": "غسالة 9كجم أوتوماتيك",
+    "name": "هاير غسالة 9كجم أوتوماتيك",
     "specs": {
       "cap": "9",
       "type": "أوتوماتيك"
@@ -5550,7 +5560,7 @@
   {
     "asin": "B01KXFIUF8",
     "brand": "سيلفر",
-    "name": "غسالة 9كجم 1400rpm",
+    "name": "فريش غسالة 9كجم 1400rpm",
     "specs": {
       "cap": "9",
       "spin": "1400"
@@ -5705,7 +5715,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -5713,7 +5723,7 @@
   {
     "asin": "B09W41LCH1",
     "brand": "سيلفر",
-    "name": "غسالة 9كجم",
+    "name": "توشيبا غسالة 9كجم",
     "specs": {
       "cap": "9"
     },
@@ -5827,7 +5837,7 @@
   {
     "asin": "B0HJ6L8K5Y",
     "brand": "سيلفر",
-    "name": "غسالة 10كجم 1400rpm",
+    "name": "هاير غسالة 10كجم 1400rpm",
     "specs": {
       "cap": "10",
       "spin": "1400"
@@ -5845,7 +5855,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 24999
   },
   {
     "asin": "B0D8ZX48F3",
@@ -5867,7 +5878,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6087,7 +6098,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 32999
   },
   {
     "asin": "B0GY922Z1X",
@@ -6130,7 +6142,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -6199,7 +6211,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 9,
+    "missCount": 10,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6223,7 +6235,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -6295,7 +6307,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6303,7 +6315,7 @@
   {
     "asin": "B01J5KM4MW",
     "brand": "سيلفر",
-    "name": "غسالة 10كجم أمامي",
+    "name": "بوش غسالة 10كجم أمامي",
     "specs": {
       "cap": "10",
       "type": "تحميل أمامي"
@@ -6326,7 +6338,7 @@
   {
     "asin": "B0DSQM8JJR",
     "brand": "سيلفر",
-    "name": "غسالة 10كجم أمامي",
+    "name": "فريش غسالة 10كجم أمامي",
     "specs": {
       "cap": "10",
       "type": "تحميل أمامي"
@@ -6433,7 +6445,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 43188
   },
   {
     "asin": "B0DDJLG8L8",
@@ -6460,7 +6473,7 @@
   {
     "asin": "B0HCP5WXQ2",
     "brand": "New",
-    "name": "غسالة 25كجم علوي",
+    "name": "إل جي غسالة 25كجم",
     "specs": {
       "cap": "25",
       "type": "تحميل علوي"
@@ -6477,8 +6490,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HCPF1GG7",
@@ -6492,7 +6507,7 @@
     "title": "LG Top Load Washing Machine 23kg T23X5EHHSTX – AI DD™, TurboWash™, Steam™, ThinQ™ Wi-Fi, Inverter Direct Drive, Onyx Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 44749,
+    "price": 44990,
     "img": "https://m.media-amazon.com/images/I/21j-xN1WjYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HCPF1GG7?tag=fineartslab-21",
     "active": true,
@@ -6501,7 +6516,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 50000
   },
   {
     "asin": "B0CR6FD1LD",

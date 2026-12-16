@@ -11,7 +11,7 @@
     "title": "TORNADO Electric Water Heater 50 L Enamel Tank Anti-Rust, 1800 Watt, LED Lamp, Overheating Sensor, Dry Heating Sensor, Faster Heating, White TEEE-50MW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5354.44,
+    "price": 6149,
     "img": "https://m.media-amazon.com/images/I/21x4FFE0MVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B9NT1KJ5?tag=fineartslab-21",
     "active": true,
@@ -43,7 +43,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -68,7 +68,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -138,9 +138,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B01KVAWVX2",
@@ -161,7 +162,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-27"
@@ -208,7 +209,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -232,7 +233,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -294,7 +295,7 @@
     "title": "TORNADO Electric Water Heater 40 L Enamel LED lamp Silver TEEE-40MS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5247.56,
+    "price": 6249,
     "img": "https://m.media-amazon.com/images/I/310pYwW5oFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S9HMW?tag=fineartslab-21",
     "active": true,
@@ -304,8 +305,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28",
-    "list": 5799
+    "lastSeenOut": "2026-11-28"
   },
   {
     "asin": "B0DFMCGL7C",
@@ -348,7 +348,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -420,7 +420,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -525,7 +525,7 @@
     "title": "سخان مياه كهربائي ريلاكس من فريش، سعة 60 لتر - لون أبيض. | تصميم عملي وأنيق، سهل التشغيل، يوفر الراحة في الاستخدام اليومي مع إمكانية متابعة درجة حرارة المياه بسهولة.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4300,
+    "price": 4250,
     "img": "https://m.media-amazon.com/images/I/11dqnajqOmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQPZCF6B?tag=fineartslab-21",
     "active": true,
@@ -577,7 +577,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -585,7 +585,7 @@
   {
     "asin": "B0GWJM3WGM",
     "brand": "فريش",
-    "name": "سخان 6لتر",
+    "name": "فريش سخان 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -607,7 +607,7 @@
   {
     "asin": "B09HLN9R6P",
     "brand": "فريش",
-    "name": "سخان 10لتر",
+    "name": "فريش سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -615,7 +615,7 @@
     "title": "Fresh natural Gas Water Heater 10 liter - Silver/with Adapter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6100,
+    "price": 6608.9,
     "img": "https://m.media-amazon.com/images/I/31KzFk7MhFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HLN9R6P?tag=fineartslab-21",
     "active": true,
@@ -658,7 +658,7 @@
     "title": "Fresh Electric Water Heater Venus 50 Litre",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3324,
+    "price": 3299,
     "img": "https://m.media-amazon.com/images/I/31x3+gp05YL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KVAXF6O?tag=fineartslab-21",
     "active": true,
@@ -700,7 +700,7 @@
     "title": "Fresh Instant Water Heater 13.5 KW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8000,
+    "price": 8250,
     "img": "https://m.media-amazon.com/images/I/21odGrJaflL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BHWS52ZH?tag=fineartslab-21",
     "active": true,
@@ -722,7 +722,7 @@
     "title": "Ariston AURES Multi Electric Instantaneous Water Heater 9.5kW, Multi-Point, Compact Size, ELCB System, User-Friendly and A Energy Rated. Manufactured to be Installed in UK – 3195216.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10793,
+    "price": 10793.05,
     "img": "https://m.media-amazon.com/images/I/31UlHayp+aL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BQ7KZ62P?tag=fineartslab-21",
     "active": true,
@@ -791,7 +791,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-28"
@@ -837,7 +837,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -845,7 +845,7 @@
   {
     "asin": "B0CNZK65L6",
     "brand": "Atlantic Shopping",
-    "name": "Atlantic سخان 30لتر 1200وات",
+    "name": "Atlantic Shopping سخان 30لتر",
     "specs": {
       "cap": "30",
       "watt": "1200"
@@ -862,7 +862,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -870,7 +870,7 @@
   {
     "asin": "B0CN5T356K",
     "brand": "Atlantic Shopping",
-    "name": "Atlantic سخان 50لتر 1500وات",
+    "name": "Atlantic Shopping سخان 50لتر",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -893,7 +893,7 @@
   {
     "asin": "B0H4DP9ZHZ",
     "brand": "Atlantic Shopping",
-    "name": "سخان 80لتر 1500وات",
+    "name": "Atlantic Shopping سخان 80لتر",
     "specs": {
       "cap": "80",
       "watt": "1500"
@@ -918,7 +918,7 @@
   {
     "asin": "B0C3DZTDH1",
     "brand": "Atlantic Shopping",
-    "name": "Atlantic سخان 1500وات",
+    "name": "Atlantic Shopping سخان 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -964,7 +964,7 @@
   {
     "asin": "B09691DXQ7",
     "brand": "Super Star",
-    "name": "Super سخان 30لتر",
+    "name": "Super Star سخان 30لتر",
     "specs": {
       "cap": "30"
     },
@@ -997,20 +997,20 @@
     "price": 28840,
     "img": "https://m.media-amazon.com/images/I/11yD4ZKgu5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G3PWP99F?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B09BDP8R65",
     "brand": "NOVASERVIS",
-    "name": "Nova سخان 50لتر",
+    "name": "NOVASERVIS سخان 50لتر",
     "specs": {
       "cap": "50"
     },
@@ -1055,7 +1055,7 @@
   {
     "asin": "B0HQ54N4DS",
     "brand": "غير محدد",
-    "name": "3000W سخان 3000وات",
+    "name": "سخان 3000وات",
     "specs": {
       "watt": "3000"
     },
@@ -1071,7 +1071,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -1079,7 +1079,7 @@
   {
     "asin": "B0HNJ4SH4C",
     "brand": "Longlife",
-    "name": "Long سخان 10لتر",
+    "name": "سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -1102,7 +1102,7 @@
   {
     "asin": "B0HN94Y21J",
     "brand": "عام",
-    "name": "سخان 1500وات",
+    "name": "عام سخان 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -1118,7 +1118,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -1140,9 +1140,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0FBK9PMHB",
@@ -1167,7 +1168,7 @@
   {
     "asin": "B0GFY54V1Z",
     "brand": "غير محدد",
-    "name": "Instant سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Instant Electric Water Heater for Faucet with Digital Display",
@@ -1187,7 +1188,7 @@
   {
     "asin": "B0DNMTTMRG",
     "brand": "adbeni",
-    "name": "Adbeni سخان",
+    "name": "adbeni سخان",
     "specs": {},
     "model": "",
     "title": "Adbeni Imported Electric Water Heater | Tankless Instant Hot Water Faucet | Digital Display, Fast Heating Tap for Kitchen & Bathroom | Electric Water Geyser for Efficient Hot Water Supply",
@@ -1207,7 +1208,7 @@
   {
     "asin": "B0F5J98RP6",
     "brand": "BOMAN",
-    "name": "سخان",
+    "name": "BOMAN سخان",
     "specs": {},
     "model": "WZL13",
     "title": "سخان مياه كهربائي فوري WZL13 بقدرة 12 كيلو وات من بومان، زجاجى black بضمان برايم جروب",
@@ -1247,7 +1248,7 @@
   {
     "asin": "B07CSSY8H1",
     "brand": "Aura",
-    "name": "AURA سخان",
+    "name": "Aura سخان",
     "specs": {},
     "model": "",
     "title": "AURA Ihlas microcontrol electric water heater 5 safe",
@@ -1268,7 +1269,7 @@
   {
     "asin": "B0FBKD5LKK",
     "brand": "BOMAN",
-    "name": "سخان",
+    "name": "BOMAN سخان",
     "specs": {},
     "model": "WZL13",
     "title": "سخان مياه كهربائي فوري WZL13 بقدرة 12 كيلو وات من بومان، زجاجى white gold بضمان برايم جروب",
@@ -1283,7 +1284,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 14270
   },
   {
     "asin": "B0FBKCDRZY",
@@ -1347,7 +1349,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -1386,7 +1388,7 @@
     "title": "TORNADO Gas Water Heater 10 L Natural Gas White GH-MP10SN-W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10499.99,
+    "price": 9800,
     "img": "https://m.media-amazon.com/images/I/31CE8qEvXbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S4RCM?tag=fineartslab-21",
     "active": true,
@@ -1409,7 +1411,7 @@
     "title": "TORNADO Gas Water Heater 6 L Petroleum Gas White GHE-C06CTE-W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4999,
+    "price": 5759,
     "img": "https://m.media-amazon.com/images/I/21p8RsHlsJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S5CAS?tag=fineartslab-21",
     "active": true,
@@ -1432,14 +1434,13 @@
     "price": 14550,
     "img": "https://m.media-amazon.com/images/I/21sa5z+ucAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B092DZ9KDW?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-08",
+    "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-08",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -1472,7 +1473,7 @@
     "title": "Beko Natural Gas Water Heater - 6 Litres - With Chimney - Digital Screen - USB Adaptor - Full Safety (White)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4249,
+    "price": 4099,
     "img": "https://m.media-amazon.com/images/I/21YZgwY9TPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9ZVGW7L?tag=fineartslab-21",
     "active": true,
@@ -1482,7 +1483,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-12",
+    "list": 4249
   },
   {
     "asin": "B0957GN7Z6",
@@ -1501,14 +1503,15 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GRVV6MP1",
     "brand": "Atlantic",
-    "name": "Atlantic سخان 50لتر 1500وات",
+    "name": "سخان 50لتر 1500وات",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -1531,7 +1534,7 @@
   {
     "asin": "B098TZPS39",
     "brand": "AFI",
-    "name": "Atlantic سخان 50لتر 1500وات",
+    "name": "AFI سخان 50لتر 1500وات",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -1577,7 +1580,7 @@
   {
     "asin": "B0HJ14X7BR",
     "brand": "Purity101",
-    "name": "Purity سخان 5لتر",
+    "name": "Purity101 سخان 5لتر",
     "specs": {
       "cap": "5"
     },
@@ -1599,7 +1602,7 @@
   {
     "asin": "B0HJ16C8NW",
     "brand": "Purity101",
-    "name": "Purity سخان 5لتر",
+    "name": "Purity101 سخان 5لتر",
     "specs": {
       "cap": "5"
     },
@@ -1607,7 +1610,7 @@
     "title": "Purity P101 7kW Digital Instant Water Heater with Remote - Black | ECO Mode, Memory Function, Freeze Protection, 30°C–55°C Range, 5 L/min Flow Rate",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7789.15,
+    "price": 7788.91,
     "img": "https://m.media-amazon.com/images/I/21iKNNtiL-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJ16C8NW?tag=fineartslab-21",
     "active": true,
@@ -1621,7 +1624,7 @@
   {
     "asin": "B0H1HB5KQ3",
     "brand": "City Greens",
-    "name": "City سخان 500وات",
+    "name": "City Greens سخان 500وات",
     "specs": {
       "watt": "500"
     },
@@ -1643,7 +1646,7 @@
   {
     "asin": "B0CV2C3BFL",
     "brand": "Atlantic Shopping",
-    "name": "Atlantic سخان 25لتر",
+    "name": "Atlantic Shopping سخان 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -1665,7 +1668,7 @@
   {
     "asin": "B0FVY6LH71",
     "brand": "Rich Home",
-    "name": "Rich سخان 50لتر",
+    "name": "Rich Home سخان 50لتر",
     "specs": {
       "cap": "50"
     },
@@ -1681,7 +1684,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -1689,7 +1692,7 @@
   {
     "asin": "B0HNJ5SSDL",
     "brand": "Longlife",
-    "name": "Long سخان 10لتر",
+    "name": "سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -1735,7 +1738,7 @@
   {
     "asin": "B0923S4SSW",
     "brand": "AFI",
-    "name": "Atlantic سخان 30لتر",
+    "name": "AFI سخان 30لتر",
     "specs": {
       "cap": "30"
     },
@@ -1757,7 +1760,7 @@
   {
     "asin": "B0HNJ6YFFB",
     "brand": "Longlife",
-    "name": "Longlife سخان 10لتر",
+    "name": "سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -1780,7 +1783,7 @@
   {
     "asin": "B0CN9LZPSX",
     "brand": "Long Life",
-    "name": "Long سخان 10لتر",
+    "name": "Long Life سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -1796,7 +1799,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -1826,7 +1829,7 @@
   {
     "asin": "B0D428NVZW",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DCE- S 10/12 Plus |Gold|220 V|Accurate temperature selection from 20 °C to 60 °C|3I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -1840,7 +1843,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -1862,13 +1865,15 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0D9FRYZMW",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron |Instant Water Heater |DCE- C 10/12 trend|Sea|220V |Outlet temperature fixed at 55 °C, Energy-Saving| 2i Technology |15-Year Lifespan |2 years Warranty| Energy Class A| Made in Germany",
@@ -1882,7 +1887,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1904,13 +1909,15 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0GRR1N37B",
     "brand": "غير محدد",
-    "name": "Copper سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Copper Water Heater with Thermostat, Electric Heater for Heaters, High Quality Copper Connector",
@@ -1931,7 +1938,7 @@
   {
     "asin": "B0D9FQFK3M",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DCE- X 10/12 Premium |Sand|220 V|Temperature adjustment 0.5 °C,Digital Display|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -1945,7 +1952,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-06"
@@ -1953,7 +1960,7 @@
   {
     "asin": "B0D42823HW",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DCE- X 10/12 Premium |Gold|220 V|Temperature adjustment 0.5 °C,Digital Display|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -1962,13 +1969,13 @@
     "price": 27155.81,
     "img": "https://m.media-amazon.com/images/I/31ddTW8BV6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D42823HW?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -1996,7 +2003,7 @@
   {
     "asin": "B0CSZ1BJXJ",
     "brand": "NARDI",
-    "name": "Nardi-Instant سخان",
+    "name": "NARDI سخان",
     "specs": {},
     "model": "",
     "title": "Nardi-Instant Electric Water Heater-7 kw",
@@ -2005,20 +2012,20 @@
     "price": 5520.78,
     "img": "https://m.media-amazon.com/images/I/31239pebmjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CSZ1BJXJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DLL38R92",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron |Instant Water Heater |DCE- C 10/12 trend|Pearl|220V |Outlet temperature fixed at 55 °C, Energy-Saving| 2i Technology |15Year Lifespan |2 years Warranty| Energy Class A| Made in Germany",
@@ -2032,7 +2039,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-01"
@@ -2040,7 +2047,7 @@
   {
     "asin": "B0CMGR7BKM",
     "brand": "veito",
-    "name": "Veito سخان",
+    "name": "veito سخان",
     "specs": {},
     "model": "",
     "title": "Veito Electric Instant Tankless Water Heater flow 12 White",
@@ -2054,7 +2061,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -2177,7 +2184,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-11"
@@ -2205,7 +2212,7 @@
   {
     "asin": "B0FBKD33P9",
     "brand": "BOMAN",
-    "name": "سخان",
+    "name": "BOMAN سخان",
     "specs": {},
     "model": "WZL13",
     "title": "سخان مياه كهربائي فوري WZL13 بقدرة 12 كيلو وات من بومان، زجاجى White بضمان برايم جروب",
@@ -2285,7 +2292,7 @@
   {
     "asin": "B08HX4GQDG",
     "brand": "RUDRAKSHA",
-    "name": "Rudraksha سخان",
+    "name": "RUDRAKSHA سخان",
     "specs": {},
     "model": "",
     "title": "Rudraksha® Geyser Connection Installation Kit 1 Set of Connection Pipe 24inch, 1 PTFE Tape, 1 Fastener Kit",
@@ -2320,7 +2327,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12900
   },
   {
     "asin": "B0HN4X3Z99",
@@ -2351,7 +2359,7 @@
     "title": "Purity101 Electric Instant Water Heater, 9kW Tankless High-Efficiency Digital System, with Remote Control – P101 9k (White)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10429.15,
+    "price": 10390,
     "img": "https://m.media-amazon.com/images/I/21XokPGxASL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4NKQP9C?tag=fineartslab-21",
     "active": true,
@@ -2375,13 +2383,13 @@
     "price": 7390,
     "img": "https://m.media-amazon.com/images/I/21KfZhDwRZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP9WT1HL?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -2475,7 +2483,7 @@
     "title": "Purity101 Electric Instant Water Heater, 11kW Tankless High-Performance Digital System, with Remote Control – P101 11k (Grey)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12399,
+    "price": 12438.91,
     "img": "https://m.media-amazon.com/images/I/31oKBNd9CZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4P1GH5W?tag=fineartslab-21",
     "active": true,
@@ -2484,12 +2492,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12900
   },
   {
     "asin": "B0DZTRWYHG",
     "brand": "INSTA",
-    "name": "INSTA سخان",
+    "name": "Insta-Hot سخان",
     "specs": {},
     "model": "",
     "title": "INSTA IH-12 Electric Water Heater, 12 KW, 220-240V, 41.8x24x7 cm, Temperature Range 30-55°C",
@@ -2509,7 +2518,7 @@
   {
     "asin": "B07SK1SLDP",
     "brand": "TAVALAX",
-    "name": "Tavalax سخان",
+    "name": "TAVALAX سخان",
     "specs": {},
     "model": "",
     "title": "Tavalax Fast Electric Water Heater & Small Instantaneous Water Heater & Boiler & Electric Tankless Water Heater & Electric Tap (Limited Edition)",
@@ -2529,7 +2538,7 @@
   {
     "asin": "B0HL3YFH4N",
     "brand": "BOMAN",
-    "name": "Bowman سخان",
+    "name": "BOMAN سخان",
     "specs": {},
     "model": "",
     "title": "Bowman DSK-85EL-Black Instant Electric Water Heater 8.5KW Black Prime Group Warranty",
@@ -2544,12 +2553,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8699
   },
   {
     "asin": "B099SDCWG3",
     "brand": "MCGRAWHILL",
-    "name": "Closed سخان",
+    "name": "MCGRAWHILL سخان",
     "specs": {},
     "model": "",
     "title": "Closed Feedwater Heaters for Power Generation: A Working Guide ,Ed. :1",
@@ -2583,7 +2593,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -2607,9 +2617,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B098TVSTYJ",
@@ -2645,7 +2656,7 @@
     "title": "TORNADO Electric Water Heater 30 L Enamel LED lamp Silver TEEE-30MS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5819.19,
+    "price": 5799,
     "img": "https://m.media-amazon.com/images/I/41r9uVliz5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S995W?tag=fineartslab-21",
     "active": true,
@@ -2705,7 +2716,7 @@
   {
     "asin": "B091JFLP2N",
     "brand": "BOMAN",
-    "name": "Bowman سخان",
+    "name": "BOMAN سخان",
     "specs": {},
     "model": "",
     "title": "Bowman DSK-85EL Instant Electric Water Heater 8.5KW Prime Group Warranty",
@@ -2725,7 +2736,7 @@
   {
     "asin": "B0HN92S9T6",
     "brand": "عام",
-    "name": "سخان 1500وات",
+    "name": "عام سخان 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -2762,7 +2773,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 10100
   },
   {
     "asin": "B0F5X5GMWH",
@@ -2787,7 +2799,7 @@
   {
     "asin": "B0GV8Y9TNK",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHB-E 27 |Gold|380 V|Temperature selection 30-60 °C,Output control|3I Technology|15-Yr Lifespan|2 Yr Warranty|Energy Class A| Made in Germany",
@@ -2894,7 +2906,7 @@
   {
     "asin": "B0D9FRGZHY",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DCE- X 10/12 Premium |Sea|220 V|Temperature adjustment 0.5 °C,Digital Display|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -2908,7 +2920,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -2916,7 +2928,7 @@
   {
     "asin": "B0HCJQDNBG",
     "brand": "Thermoflow",
-    "name": "ThermoFlow سخان",
+    "name": "Thermoflow سخان",
     "specs": {},
     "model": "ELEX12",
     "title": "ThermoFlow ELEX12 Instant Electric Water Heater 12KW Black by Prime Group Warranty",
@@ -3022,7 +3034,7 @@
   {
     "asin": "B0GV95SL1W",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | PHB 18 | White | 380 V | Two Adjustable Stages | Hydraulically Controlled | 15-Yr Lifespan | 2 Yr Warranty | Energy Class A | Made in Germany",
@@ -3042,7 +3054,7 @@
   {
     "asin": "B0CN3VL6T2",
     "brand": "Atlantic Shopping",
-    "name": "سخان 80لتر 2000وات",
+    "name": "Atlantic Shopping سخان 80لتر",
     "specs": {
       "cap": "80",
       "watt": "2000"
@@ -3065,7 +3077,7 @@
   {
     "asin": "B0D426YH42",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHE 27 KW |Dark Gray|380 V|Temperature adjustment 0.5 °C,Digital Display,I-Menu,2 Memory|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -3152,7 +3164,7 @@
   {
     "asin": "B0HCNZFMWG",
     "brand": "Thermoflow",
-    "name": "ThermoFlow سخان",
+    "name": "Thermoflow سخان",
     "specs": {},
     "model": "ELEX10",
     "title": "ThermoFlow ELEX10 10KW Instant Electric Water Heater, White with Prime Group Warranty",
@@ -3172,7 +3184,7 @@
   {
     "asin": "B09HL2KZSN",
     "brand": "فريش",
-    "name": "سخان 6لتر",
+    "name": "فريش سخان 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -3180,7 +3192,7 @@
     "title": "Fresh natural Gas Water Heater 6 liter - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4549,
+    "price": 4725,
     "img": "https://m.media-amazon.com/images/I/31wZu1GrSCL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HL2KZSN?tag=fineartslab-21",
     "active": true,
@@ -3217,7 +3229,7 @@
   {
     "asin": "B0CQXBTVLC",
     "brand": "LIFEJXWEN",
-    "name": "سخان 3000وات",
+    "name": "LIFEJXWEN سخان 3000وات",
     "specs": {
       "watt": "3000"
     },
@@ -3239,7 +3251,7 @@
   {
     "asin": "B0D425B2TD",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHE 27 KW |Rose Gold|380 V|Temperature adjustment 0.5 °C,Digital Display,I-Menu,2 Memory|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -3253,9 +3265,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0G3PXBB8X",
@@ -3320,7 +3333,7 @@
   {
     "asin": "B0GRR63KLD",
     "brand": "غير محدد",
-    "name": "Water سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Water Heater Thermostat, Copper Rod, Heater Temperature Control",
@@ -3360,7 +3373,7 @@
   {
     "asin": "B0GKQLPYKZ",
     "brand": "غير محدد",
-    "name": "HEATER سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "HEATER Electric Water Heater Copper Element Gold Head 2 Heating Elements",
@@ -3421,7 +3434,7 @@
   {
     "asin": "B091BQCJ3X",
     "brand": "غير محدد",
-    "name": "Instant سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Instant Electric Water Heater Heating Faucet",
@@ -3441,7 +3454,7 @@
   {
     "asin": "B0D427ZTQP",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHE 18/21/24 |Dark Gray |380 V|Temperature adjustment 0.5 °C,Digital Display,I-Menu,2 Memory|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -3455,9 +3468,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DG595YD3",
@@ -3498,7 +3512,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -3546,7 +3560,7 @@
   {
     "asin": "B0GWFF3BDD",
     "brand": "غير محدد",
-    "name": "Premium سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Premium Design Smart Electric Water Kettle with Direct Pour Out – Instant Water Heater with Touch Screen & Precise Temperature Control – Fast & Elegant Tea & Coffee Brewing with Easy & Professional",
@@ -3580,7 +3594,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -3588,7 +3602,7 @@
   {
     "asin": "B0969C4G76",
     "brand": "veito",
-    "name": "VEITO سخان",
+    "name": "veito سخان",
     "specs": {},
     "model": "",
     "title": "VEITO ELECTRICAL INSTANT WATER HEATER 24 KW DIGITAL BLUE S",
@@ -3671,7 +3685,7 @@
   {
     "asin": "B0H5K83WWL",
     "brand": "غير محدد",
-    "name": "SS35HD سخان",
+    "name": "سخان",
     "specs": {},
     "model": "SS35HD",
     "title": "SS35HD 3.5L Electric Water Boiler Large Capacity Home Use Practical Hot Drink Kettle",
@@ -3686,7 +3700,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 2000
   },
   {
     "asin": "B091FT5JF7",
@@ -3731,7 +3746,7 @@
   {
     "asin": "B0HG9S4V7R",
     "brand": "غير محدد",
-    "name": "Car سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Car Boiler, Hot Water Boiler Electric Kettle Travel Water Heating Kettle for Cars Trucks (24V, 1L) by Moka Store",
@@ -3852,13 +3867,13 @@
     "price": 8000,
     "img": "https://m.media-amazon.com/images/I/31HCjSMzy-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HKZBCVD?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -3879,7 +3894,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -3887,7 +3902,7 @@
   {
     "asin": "B0C4361ZZV",
     "brand": "Levon",
-    "name": "Levon سخان 50لتر 1500وات",
+    "name": "Lev سخان 50لتر 1500وات",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -3904,7 +3919,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -3926,7 +3941,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -3950,7 +3965,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -3958,7 +3973,7 @@
   {
     "asin": "B0HJ15VX9M",
     "brand": "Purity101",
-    "name": "Purity سخان 5لتر",
+    "name": "Purity101 سخان 5لتر",
     "specs": {
       "cap": "5"
     },
@@ -3980,7 +3995,7 @@
   {
     "asin": "B0DK711YKZ",
     "brand": "STRATG",
-    "name": "StraTG سخان",
+    "name": "STRATG سخان",
     "specs": {},
     "model": "",
     "title": "StraTG AC/DC Power Supply Adapter 3V 2A | Universal Adapter for CCTV Cameras & Gas Water Heater Ignition | Output Overvoltage, Short Circuit, and Surge Protection",
@@ -4000,7 +4015,7 @@
   {
     "asin": "B0H6VDD25Z",
     "brand": "INSTA",
-    "name": "INSTA سخان",
+    "name": "سخان",
     "specs": {},
     "model": "WHITE",
     "title": "INSTA COMFORT+ Instant Water Heater – 12 KW (White) | Heater",
@@ -4014,13 +4029,15 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0CV2QHB3T",
     "brand": "Atlantic Shopping",
-    "name": "Atlantic سخان 40لتر",
+    "name": "Atlantic Shopping سخان 40لتر",
     "specs": {
       "cap": "40"
     },
@@ -4064,7 +4081,7 @@
   {
     "asin": "B0DM2CSWNK",
     "brand": "غير محدد",
-    "name": "Aquarium سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Aquarium Submersible Heater with Temperature Adjustment, Glass, for Fish Tank Water Heater 50w",
@@ -4203,7 +4220,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -4211,7 +4228,7 @@
   {
     "asin": "B0H6V3CB64",
     "brand": "INSTA",
-    "name": "INSTA سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "INSTA ESSENTIAL Instant Water Heater – 9 KW",
@@ -4231,7 +4248,7 @@
   {
     "asin": "B0DLL6Y6TS",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | PHB 13 | White | 380 V | Two Adjustable Stages | Hydraulically Controlled | 15-Yr Lifespan | 2 Yr Warranty | Energy Class A | Made in Germany",
@@ -4267,7 +4284,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -4316,7 +4333,7 @@
   {
     "asin": "B0H3QP1R3H",
     "brand": "غير محدد",
-    "name": "Brass سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Brass Water Heater Hose 60cm EPDM -1/2 x 1/2 NPT- 3 Pieces",
@@ -4350,7 +4367,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -4358,7 +4375,7 @@
   {
     "asin": "B0CNVLX9Z4",
     "brand": "فريش",
-    "name": "سخان 6لتر",
+    "name": "فريش سخان 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -4403,7 +4420,7 @@
   {
     "asin": "B0D9FQ72NX",
     "brand": "Stiebel Eltron",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DCE- S 10/12 Plus |Sand|220 V|Accurate temperature selection from 20 °C to 60 °C|3I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -4417,7 +4434,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -4447,7 +4464,7 @@
   {
     "asin": "B08YP2F4LF",
     "brand": "غير محدد",
-    "name": "Instant سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "Instant Electric Water Heater Heating Faucet",
@@ -4467,7 +4484,7 @@
   {
     "asin": "B0HSLV2TSH",
     "brand": "Foldable",
-    "name": "Foldable سخان 600وات",
+    "name": "سخان 600وات",
     "specs": {
       "watt": "600"
     },
@@ -4532,7 +4549,7 @@
   {
     "asin": "B0HFWTHX31",
     "brand": "حنفية",
-    "name": "حنفية سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "حنفية كهربائية لتسخين فوري للمياه مع شاشة ديجيتال لعرض درجة الحرارة، سخان مياه فوري بدون خزان للمطبخ والحمام",
@@ -4553,7 +4570,7 @@
   {
     "asin": "B0HL4B4T71",
     "brand": "1800W",
-    "name": "1800W سخان 1800وات",
+    "name": "سخان 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -4589,7 +4606,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -4613,7 +4630,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -4688,7 +4705,7 @@
   {
     "asin": "B0C3FFFRL9",
     "brand": "Atlantic",
-    "name": "Atlantic سخان 50لتر 1500وات",
+    "name": "Atlantic Shopping سخان 50لتر",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -4722,13 +4739,13 @@
     "price": 4199,
     "img": "https://m.media-amazon.com/images/I/21b5AESI-nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B06XQZPR9M?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -4758,7 +4775,7 @@
   {
     "asin": "B0CNM2PMC2",
     "brand": "Atlantic",
-    "name": "Atlantic سخان 50لتر 1500وات",
+    "name": "Atlantic Shopping سخان 50لتر",
     "specs": {
       "cap": "50",
       "watt": "1500"
@@ -4767,7 +4784,7 @@
     "title": "Atlantic Electric Water Heater Concept 50 Liter,1500 Watt, Vertical, Glass-lined inner tank - 8414050",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3297,
+    "price": 4499,
     "img": "https://m.media-amazon.com/images/I/21QJ6CxlsXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CNM2PMC2?tag=fineartslab-21",
     "active": true,
@@ -4781,7 +4798,7 @@
   {
     "asin": "B09HKZLKTT",
     "brand": "سيلفر",
-    "name": "سخان 6لتر",
+    "name": "فريش سخان 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -4789,17 +4806,16 @@
     "title": "Fresh natural Gas Water Heater 6 liter - Silver with Adapter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4725,
+    "price": 4680,
     "img": "https://m.media-amazon.com/images/I/31SeeNj4X6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HKZLKTT?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -4872,7 +4888,7 @@
   {
     "asin": "B08Z47Q7H8",
     "brand": "سيلفر",
-    "name": "سخان 6لتر",
+    "name": "فريش سخان 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -4996,14 +5012,13 @@
     "price": 4950,
     "img": "https://m.media-amazon.com/images/I/31v6B2psjxL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D8LJYHPY?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-11",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-12",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -5092,7 +5107,7 @@
   {
     "asin": "B0CSYVPDF6",
     "brand": "Gas",
-    "name": "Nardi-Gas سخان 10لتر",
+    "name": "Nardi سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -5130,8 +5145,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B098V1KF7Q",
@@ -5152,7 +5169,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -5176,7 +5193,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -5218,20 +5235,20 @@
     "price": 5235,
     "img": "https://m.media-amazon.com/images/I/31BS0nQl+dL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C96YBC6N?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-09",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-10",
-    "lastSeenOut": "2026-12-16"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-16",
+    "list": 5499
   },
   {
     "asin": "B099CHVCC1",
     "brand": "Nova",
-    "name": "Nova سخان 10لتر",
+    "name": "NOVASERVIS سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -5297,7 +5314,7 @@
   {
     "asin": "B0HNJ8PFB9",
     "brand": "Longlife",
-    "name": "Longlife سخان 10لتر",
+    "name": "سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -5350,7 +5367,7 @@
     "title": "TORNADO Electric Water Heater 40 L Enamel Digital White TEEE-40DW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5999,
+    "price": 5950,
     "img": "https://m.media-amazon.com/images/I/21j16vuDOQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BMLDS1FB?tag=fineartslab-21",
     "active": true,
@@ -5364,7 +5381,7 @@
   {
     "asin": "B08Z49CV7Y",
     "brand": "سيلفر",
-    "name": "سخان 10لتر",
+    "name": "فريش سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -5465,20 +5482,20 @@
     "price": 5999,
     "img": "https://m.media-amazon.com/images/I/21NoSZaNB5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YXYR571?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B09HKYTF56",
     "brand": "سيلفر",
-    "name": "سخان 10لتر",
+    "name": "فريش سخان 10لتر",
     "specs": {
       "cap": "10"
     },
@@ -5685,7 +5702,7 @@
     "title": "Kiriazi Kh 10/1 Star Natural Gas Water Heater - 10 L",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7199,
+    "price": 6799,
     "img": "https://m.media-amazon.com/images/I/11JPJifqqXS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NZ271V?tag=fineartslab-21",
     "active": true,
@@ -5695,7 +5712,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-13"
+    "lastSeenOut": "2026-12-13",
+    "list": 7699
   },
   {
     "asin": "B0DHPSM9KC",
@@ -5747,7 +5765,7 @@
   {
     "asin": "B076SLL2B8",
     "brand": "SMEG",
-    "name": "SMEG سخان 2400وات",
+    "name": "Smeg سخان 2400وات",
     "specs": {
       "watt": "2400"
     },
@@ -5769,7 +5787,7 @@
   {
     "asin": "B0G99C2P9P",
     "brand": "Cemsan",
-    "name": "Cemsan سخان",
+    "name": "Purity101 سخان",
     "specs": {},
     "model": "",
     "title": "Cemsan Speed E 7.5 Digital Instant Water Heater, Electric, 37x24x10 cm, Digital Timer with Temperature Control, 7.5 kW, 220V Single Phase, Class A Energy Rating",
@@ -5820,20 +5838,20 @@
     "price": 8499,
     "img": "https://m.media-amazon.com/images/I/214gG0FRYhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BPHSZGGN?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0GKHVGFXG",
     "brand": "80L",
-    "name": "80L سخان 80لتر 1500وات",
+    "name": "سخان 80لتر 1500وات",
     "specs": {
       "cap": "80",
       "watt": "1500"
@@ -5871,7 +5889,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 10990
   },
   {
     "asin": "B091NYZ74C",
@@ -5887,13 +5906,13 @@
     "price": 10999,
     "img": "https://m.media-amazon.com/images/I/21JaC3zbyzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYZ74C?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -5922,7 +5941,7 @@
   {
     "asin": "B0G44PDC99",
     "brand": "Hyundai",
-    "name": "Hyundai سخان",
+    "name": "HYUNDAI سخان",
     "specs": {},
     "model": "Q0912",
     "title": "Hyundai Instant Electric Water Heater 12kW – Digital Touch Control, Multi-Point Supply, Overheat & Dry Heating Protection – 55°C Max Temperature, White, Q0912",
@@ -5936,7 +5955,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5964,7 +5983,7 @@
   {
     "asin": "B0H6V547W1",
     "brand": "INSTA",
-    "name": "INSTA سخان",
+    "name": "سخان",
     "specs": {},
     "model": "",
     "title": "INSTA COMFORT Instant Water Heater – 11 KW",
@@ -6004,7 +6023,7 @@
   {
     "asin": "B0HS1K6W1R",
     "brand": "INSTA",
-    "name": "INSTA سخان",
+    "name": "سخان",
     "specs": {},
     "model": "BLACK",
     "title": "INSTA COMFORT+ Instant Water Heater – 12 KW (Black) | Heater",
@@ -6024,7 +6043,7 @@
   {
     "asin": "B0DLL7CM2V",
     "brand": "Stiebel",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | PHB 24 | White | 380 V | Two Adjustable Stages | Hydraulically Controlled | 15-Yr Lifespan | 2 Yr Warranty | Energy Class A | Made in Germany",
@@ -6084,7 +6103,7 @@
   {
     "asin": "B0CK6QG3GV",
     "brand": "Staple",
-    "name": "Staple سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Staple Elton BM DCE-Plus Water Heater, 10/12 kg Capacity, Rose Gold",
@@ -6144,7 +6163,7 @@
   {
     "asin": "B0D42741YR",
     "brand": "Stiebel",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHE 18/21/24 |Rose Gold |380 V|Temperature adjustment 0.5 °C,Digital Display,I-Menu,2 Memory|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -6164,7 +6183,7 @@
   {
     "asin": "B0DLL38ZXC",
     "brand": "Instant",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron | Instant Water Heater | DHE 18/21/24 |Pearl|380 V|Temperature adjustment 0.5 °C,Digital Display,I-Menu,2 Memory|4I Tech|15-Yr Lifespan|2 Yr Warranty|Energy Class A|Made in Germany",
@@ -6184,7 +6203,7 @@
   {
     "asin": "B0CK6RC7JT",
     "brand": "Staple",
-    "name": "Staple سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Staple Elton BM DHE Water Heater, 18-21-24 kg Capacity, Grey",
@@ -6244,7 +6263,7 @@
   {
     "asin": "B0FM7ZZJ62",
     "brand": "Premium",
-    "name": "Stiebel سخان",
+    "name": "Stiebel Eltron سخان",
     "specs": {},
     "model": "",
     "title": "Stiebel Eltron Premium Hot & Pure Water Set – DHE 27 kW Instantaneous Water Heater (Made in Germany, Dark Grey, 15-Year Lifespan) + 5-Stage Long-Life Filter (8-Year Lifespan)",
@@ -6400,7 +6419,7 @@
   {
     "asin": "B0H65K7Y7Z",
     "brand": "Gas",
-    "name": "Gas سخان 10لتر",
+    "name": "سخان 10لتر",
     "specs": {
       "cap": "10"
     },

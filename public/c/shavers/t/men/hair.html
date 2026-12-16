@@ -64,6 +64,7 @@ tr.alt td{background:var(--surface-alt)}
 .nm a:hover{color:var(--a)}
 .sp{white-space:nowrap}
 .p{font-weight:800;white-space:nowrap;color:var(--win)}
+.off{display:inline-block;margin-inline-start:5px;padding:1px 6px;border-radius:7px;background:#b3261e;color:#fff;font-size:11px;font-weight:800;vertical-align:middle}
 .w{color:var(--muted);font-size:12px}
 .im{width:90px;text-align:center}
 .lk a{display:inline-block;padding:6px 10px;border-radius:9px;background:var(--a);color:#fff;font-size:12px;white-space:nowrap}
@@ -80,8 +81,9 @@ tr.alt td{background:var(--surface-alt)}
   .nm{min-width:0;white-space:normal}
   .im{width:52px}
   .im img{width:48px;height:48px}
-  .p{font-size:12px}
-  .lk a{padding:5px 7px;font-size:11px}
+  .p{font-size:12px;white-space:normal}
+  .off{display:block;width:max-content;margin:3px 0 0}
+  .lk a{padding:4px 6px;font-size:10px}
 }
 </style></head><body>
 <header class="top"><div class="wrap head">
@@ -100,6 +102,7 @@ tr.alt td{background:var(--surface-alt)}
 <img class="banner" src="../../../../assets/banner.jpg" alt="مشترياتك صح" style="width:100%;border-radius:16px;border:1px solid var(--line)">
 <div class="bar surface-card">
   <div class="fld"><label for="fBrand">البراند</label><select id="fBrand"><option value="">الكل</option></select></div>
+  <div class="fld"><label for="fSort">الترتيب</label><select id="fSort"><option value="disc">أعلى خصم</option><option value="saving">أكبر توفير (ج.م)</option><option value="price-asc">السعر: الأقل أولًا</option><option value="price-desc">السعر: الأعلى أولًا</option></select></div>
   <div class="fld"><label for="fMin">السعر من</label><input id="fMin" type="number" inputmode="numeric" placeholder="0" min="0"></div>
   <div class="fld"><label for="fMax">السعر إلى</label><input id="fMax" type="number" inputmode="numeric" placeholder="∞" min="0"></div>
   <button id="fReset" class="reset" type="button">مسح الفلاتر</button>
@@ -108,7 +111,7 @@ tr.alt td{background:var(--surface-alt)}
 <div class="tablewrap"><table id="tbl" class="surface-card">
 <thead><tr><th></th><th>الصورة</th><th>الاسم</th><th>البراند</th><th>السعر</th><th>الرابط</th></tr></thead>
 <tbody>
-<tr data-brand='KANBI' data-price='199.5'>
+<tr data-brand='KANBI' data-price='199.5' data-list='0'>
 <td class='n'>1</td>
 <td class='im'><a href='../../p/B0CVTX3Y5N.html'><img src='https://m.media-amazon.com/images/I/41QX5t6W+wL._SL500_.jpg' loading='lazy' alt='KANBI حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CVTX3Y5N.html'>KANBI حلاقة رجالي مقص</a></td>
@@ -117,16 +120,16 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>199.50 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CVTX3Y5N?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='239.5'>
+<tr data-brand='كيمي' data-price='240' data-list='0'>
 <td class='n'>2</td>
 <td class='im'><a href='../../p/B0922WQ87D.html'><img src='https://m.media-amazon.com/images/I/31sQ3u09kJL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0922WQ87D.html'>كيمي حلاقة</a></td>
 <td class='w'>كيمي</td>
 
-<td class='p'>239.50 ج.م</td>
+<td class='p'>240.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0922WQ87D?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='ANTUSH NATURAL' data-price='240'>
+<tr data-brand='ANTUSH NATURAL' data-price='240' data-list='0'>
 <td class='n'>3</td>
 <td class='im'><a href='../../p/B0F2SQY9RN.html'><img src='https://m.media-amazon.com/images/I/51FsuNXwJeL._SL500_.jpg' loading='lazy' alt='ANTUSH NATURAL حلاقة رجالي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F2SQY9RN.html'>ANTUSH NATURAL حلاقة رجالي</a></td>
@@ -135,7 +138,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>240.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F2SQY9RN?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='250'>
+<tr data-brand='كيمي' data-price='250' data-list='0'>
 <td class='n'>4</td>
 <td class='im'><a href='../../p/B08X5Y7764.html'><img src='https://m.media-amazon.com/images/I/216wakz9DNL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B08X5Y7764.html'>كيمي حلاقة رجالي مقص</a></td>
@@ -144,16 +147,16 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>250.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B08X5Y7764?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Das Dnails' data-price='261'>
+<tr data-brand='Das Dnails' data-price='261' data-list='290'>
 <td class='n'>5</td>
 <td class='im'><a href='../../p/B0FN743HGH.html'><img src='https://m.media-amazon.com/images/I/415j-GISEHL._SL500_.jpg' loading='lazy' alt='Das Dnails حلاقة نسائي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FN743HGH.html'>Das Dnails حلاقة نسائي</a></td>
 <td class='w'>Das Dnails</td>
 
-<td class='p'>261.00 ج.م</td>
+<td class='p'>261.00 ج.م<span class="off" title="السعر قبل الخصم 290.00 ج.م">-10%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FN743HGH?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='PDSPM' data-price='263.53'>
+<tr data-brand='PDSPM' data-price='263.53' data-list='0'>
 <td class='n'>6</td>
 <td class='im'><a href='../../p/B0BTHZ35NW.html'><img src='https://m.media-amazon.com/images/I/61TtqHwrddL._SL500_.jpg' loading='lazy' alt='PDSPM حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BTHZ35NW.html'>PDSPM حلاقة رجالي مقص</a></td>
@@ -162,16 +165,16 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>263.53 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BTHZ35NW?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='271.8'>
+<tr data-brand='كيمي' data-price='269' data-list='0'>
 <td class='n'>7</td>
 <td class='im'><a href='../../p/B0C7P7KNQ2.html'><img src='https://m.media-amazon.com/images/I/31nbChBwpJL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة نسائي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0C7P7KNQ2.html'>كيمي حلاقة نسائي مقص</a></td>
 <td class='w'>كيمي</td>
 
-<td class='p'>271.80 ج.م</td>
+<td class='p'>269.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0C7P7KNQ2?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Trimpocket' data-price='278'>
+<tr data-brand='Trimpocket' data-price='278' data-list='0'>
 <td class='n'>8</td>
 <td class='im'><a href='../../p/B0H6CQQXW4.html'><img src='https://m.media-amazon.com/images/I/31heoj8LRfL._SL500_.jpg' loading='lazy' alt='حلاقة نسائي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0H6CQQXW4.html'>حلاقة نسائي مقص</a></td>
@@ -180,7 +183,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>278.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0H6CQQXW4?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Trimpocket' data-price='279'>
+<tr data-brand='Trimpocket' data-price='279' data-list='0'>
 <td class='n'>9</td>
 <td class='im'><a href='../../p/B0H6CL69H2.html'><img src='https://m.media-amazon.com/images/I/311o93gdxYL._SL500_.jpg' loading='lazy' alt='حلاقة نسائي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0H6CL69H2.html'>حلاقة نسائي</a></td>
@@ -189,7 +192,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>279.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0H6CL69H2?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='شارب' data-price='288'>
+<tr data-brand='شارب' data-price='288' data-list='0'>
 <td class='n'>10</td>
 <td class='im'><a href='../../p/B0F2BBMQWT.html'><img src='https://m.media-amazon.com/images/I/41tj0ql2b2L._SL500_.jpg' loading='lazy' alt='كيمي حلاقة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F2BBMQWT.html'>كيمي حلاقة</a></td>
@@ -198,7 +201,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>288.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F2BBMQWT?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='294.15'>
+<tr data-brand='كيمي' data-price='294.15' data-list='0'>
 <td class='n'>11</td>
 <td class='im'><a href='../../p/B096VY9QXR.html'><img src='https://m.media-amazon.com/images/I/219DpNFx9oS._SL500_.jpg' loading='lazy' alt='كيمي حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B096VY9QXR.html'>كيمي حلاقة مقص</a></td>
@@ -207,26 +210,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>294.15 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B096VY9QXR?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='1pc' data-price='299'>
+<tr data-brand='JAVENYIMAN' data-price='313.1' data-list='349'>
 <td class='n'>12</td>
-<td class='im'><a href='../../p/B0DCK5NG3T.html'><img src='https://m.media-amazon.com/images/I/41M405fVAXL._SL500_.jpg' loading='lazy' alt='حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
-<td class='nm'><a href='../../p/B0DCK5NG3T.html'>حلاقة رجالي مقص</a></td>
-<td class='w'>1pc</td>
-
-<td class='p'>299.00 ج.م</td>
-<td class='lk'><a href='https://www.amazon.eg/dp/B0DCK5NG3T?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
-</tr>
-<tr data-brand='JAVENYIMAN' data-price='313.1'>
-<td class='n'>13</td>
 <td class='im'><a href='../../p/B0BFDSF7L1.html'><img src='https://m.media-amazon.com/images/I/41l8fzbPnjL._SL500_.jpg' loading='lazy' alt='JAVENYIMAN حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BFDSF7L1.html'>JAVENYIMAN حلاقة رجالي مقص</a></td>
 <td class='w'>JAVENYIMAN</td>
 
-<td class='p'>313.10 ج.م</td>
+<td class='p'>313.10 ج.م<span class="off" title="السعر قبل الخصم 349.00 ج.م">-10%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BFDSF7L1?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Cronier' data-price='330.37'>
-<td class='n'>14</td>
+<tr data-brand='Cronier' data-price='330.37' data-list='0'>
+<td class='n'>13</td>
 <td class='im'><a href='../../p/B0DPVLFBW9.html'><img src='https://m.media-amazon.com/images/I/41+A6ysPDoL._SL500_.jpg' loading='lazy' alt='Cronier حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DPVLFBW9.html'>Cronier حلاقة رجالي مقص</a></td>
 <td class='w'>Cronier</td>
@@ -234,17 +228,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>330.37 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DPVLFBW9?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='390'>
-<td class='n'>15</td>
+<tr data-brand='VGR' data-price='390' data-list='410'>
+<td class='n'>14</td>
 <td class='im'><a href='../../p/B098W1NCL6.html'><img src='https://m.media-amazon.com/images/I/41L9IkcnnpS._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B098W1NCL6.html'>VGR حلاقة مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>390.00 ج.م</td>
+<td class='p'>390.00 ج.م<span class="off" title="السعر قبل الخصم 410.00 ج.م">-5%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B098W1NCL6?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='394'>
-<td class='n'>16</td>
+<tr data-brand='كيمي' data-price='394' data-list='0'>
+<td class='n'>15</td>
 <td class='im'><a href='../../p/B0FQKYLDPC.html'><img src='https://m.media-amazon.com/images/I/41ciC4JrsgL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FQKYLDPC.html'>كيمي حلاقة رجالي مقص</a></td>
 <td class='w'>كيمي</td>
@@ -252,8 +246,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>394.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FQKYLDPC?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='399'>
-<td class='n'>17</td>
+<tr data-brand='كيمي' data-price='399' data-list='0'>
+<td class='n'>16</td>
 <td class='im'><a href='../../p/B07J4L7T28.html'><img src='https://m.media-amazon.com/images/I/31pb+SQicRL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة نسائي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B07J4L7T28.html'>كيمي حلاقة نسائي مقص</a></td>
 <td class='w'>كيمي</td>
@@ -261,17 +255,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>399.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B07J4L7T28?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='399'>
-<td class='n'>18</td>
+<tr data-brand='VGR' data-price='399' data-list='752'>
+<td class='n'>17</td>
 <td class='im'><a href='../../p/B0CW2233SB.html'><img src='https://m.media-amazon.com/images/I/417ZOc3mVyL._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CW2233SB.html'>VGR حلاقة مقاومللماء</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>399.00 ج.م</td>
+<td class='p'>399.00 ج.م<span class="off" title="السعر قبل الخصم 752.00 ج.م">-47%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CW2233SB?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='409'>
-<td class='n'>19</td>
+<tr data-brand='VGR' data-price='409' data-list='0'>
+<td class='n'>18</td>
 <td class='im'><a href='../../p/B0D18VHGQL.html'><img src='https://m.media-amazon.com/images/I/41f92ZH-6uL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0D18VHGQL.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -279,8 +273,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>409.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0D18VHGQL?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Hair' data-price='415.57'>
-<td class='n'>20</td>
+<tr data-brand='Hair' data-price='415.57' data-list='0'>
+<td class='n'>19</td>
 <td class='im'><a href='../../p/B0CSXFVTV6.html'><img src='https://m.media-amazon.com/images/I/51vQcJq2WbL._SL500_.jpg' loading='lazy' alt='حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CSXFVTV6.html'>حلاقة مقص</a></td>
 <td class='w'>Hair</td>
@@ -288,8 +282,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>415.57 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CSXFVTV6?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='420'>
-<td class='n'>21</td>
+<tr data-brand='VGR' data-price='420' data-list='0'>
+<td class='n'>20</td>
 <td class='im'><a href='../../p/B08T3F72N3.html'><img src='https://m.media-amazon.com/images/I/41DKDbNDrgL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B08T3F72N3.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -297,8 +291,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>420.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B08T3F72N3?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='426.1'>
-<td class='n'>22</td>
+<tr data-brand='VGR' data-price='426.1' data-list='0'>
+<td class='n'>21</td>
 <td class='im'><a href='../../p/B0BQ7BPMJ5.html'><img src='https://m.media-amazon.com/images/I/31AuzPwa9oL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BQ7BPMJ5.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -306,8 +300,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>426.10 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BQ7BPMJ5?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='سوكاني' data-price='436.5'>
-<td class='n'>23</td>
+<tr data-brand='سوكاني' data-price='436.5' data-list='0'>
+<td class='n'>22</td>
 <td class='im'><a href='../../p/B0DGDM2JYZ.html'><img src='https://m.media-amazon.com/images/I/41adJOKosiL._SL500_.jpg' loading='lazy' alt='سوكاني حلاقة نسائي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DGDM2JYZ.html'>سوكاني حلاقة نسائي مقص</a></td>
 <td class='w'>سوكاني</td>
@@ -315,8 +309,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>436.50 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DGDM2JYZ?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='438.95'>
-<td class='n'>24</td>
+<tr data-brand='VGR' data-price='438.95' data-list='0'>
+<td class='n'>23</td>
 <td class='im'><a href='../../p/B0BH4T9BDG.html'><img src='https://m.media-amazon.com/images/I/31notxBJ9gL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BH4T9BDG.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -324,8 +318,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>438.95 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BH4T9BDG?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='440'>
-<td class='n'>25</td>
+<tr data-brand='VGR' data-price='440' data-list='0'>
+<td class='n'>24</td>
 <td class='im'><a href='../../p/B09Z6SWFZL.html'><img src='https://m.media-amazon.com/images/I/418sMojoRjL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B09Z6SWFZL.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -333,44 +327,44 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>440.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B09Z6SWFZL?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='475.66'>
-<td class='n'>26</td>
+<tr data-brand='VGR' data-price='475.66' data-list='547'>
+<td class='n'>25</td>
 <td class='im'><a href='../../p/B0CR1L8Q34.html'><img src='https://m.media-amazon.com/images/I/411dYohhYHL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CR1L8Q34.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>475.66 ج.م</td>
+<td class='p'>475.66 ج.م<span class="off" title="السعر قبل الخصم 547.00 ج.م">-13%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CR1L8Q34?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='509'>
-<td class='n'>27</td>
+<tr data-brand='VGR' data-price='509' data-list='559.6'>
+<td class='n'>26</td>
 <td class='im'><a href='../../p/B09Z1XPWT4.html'><img src='https://m.media-amazon.com/images/I/41O4XszmeHL._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B09Z1XPWT4.html'>VGR حلاقة مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>509.00 ج.م</td>
+<td class='p'>509.00 ج.م<span class="off" title="السعر قبل الخصم 559.60 ج.م">-9%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B09Z1XPWT4?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='527.67'>
-<td class='n'>28</td>
+<tr data-brand='كيمي' data-price='527.67' data-list='558.43'>
+<td class='n'>27</td>
 <td class='im'><a href='../../p/B0BSR22WY1.html'><img src='https://m.media-amazon.com/images/I/21It4GoWHcL._SL500_.jpg' loading='lazy' alt='كيمي حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BSR22WY1.html'>كيمي حلاقة نسائي مقاومللماء</a></td>
 <td class='w'>كيمي</td>
 
-<td class='p'>527.67 ج.م</td>
+<td class='p'>527.67 ج.م<span class="off" title="السعر قبل الخصم 558.43 ج.م">-6%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BSR22WY1?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Malay' data-price='546.73'>
-<td class='n'>29</td>
+<tr data-brand='Malay' data-price='546.73' data-list='612.74'>
+<td class='n'>28</td>
 <td class='im'><a href='../../p/B0BM3LGRZ8.html'><img src='https://m.media-amazon.com/images/I/41TmA+SoqLL._SL500_.jpg' loading='lazy' alt='Malay حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BM3LGRZ8.html'>Malay حلاقة نسائي مقاومللماء</a></td>
 <td class='w'>Malay</td>
 
-<td class='p'>546.73 ج.م</td>
+<td class='p'>546.73 ج.م<span class="off" title="السعر قبل الخصم 612.74 ج.م">-11%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BM3LGRZ8?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='562.98'>
-<td class='n'>30</td>
+<tr data-brand='كيمي' data-price='562.98' data-list='0'>
+<td class='n'>29</td>
 <td class='im'><a href='../../p/B088D6D3B3.html'><img src='https://m.media-amazon.com/images/I/41pJ+D9DD6L._SL500_.jpg' loading='lazy' alt='كيمي حلاقة مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B088D6D3B3.html'>كيمي حلاقة مقاومللماء</a></td>
 <td class='w'>كيمي</td>
@@ -378,8 +372,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>562.98 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B088D6D3B3?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='580'>
-<td class='n'>31</td>
+<tr data-brand='VGR' data-price='580' data-list='0'>
+<td class='n'>30</td>
 <td class='im'><a href='../../p/B09C4SJBFP.html'><img src='https://m.media-amazon.com/images/I/41wGkH6K0UL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B09C4SJBFP.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -387,8 +381,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>580.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B09C4SJBFP?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='سوكاني' data-price='598.7'>
-<td class='n'>32</td>
+<tr data-brand='سوكاني' data-price='598.7' data-list='0'>
+<td class='n'>31</td>
 <td class='im'><a href='../../p/B0FT8VNFKR.html'><img src='https://m.media-amazon.com/images/I/215hHfXhbUL._SL500_.jpg' loading='lazy' alt='سوكاني حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FT8VNFKR.html'>سوكاني حلاقة رجالي مقص</a></td>
 <td class='w'>سوكاني</td>
@@ -396,53 +390,53 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>598.70 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FT8VNFKR?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='601.67'>
-<td class='n'>33</td>
+<tr data-brand='VGR' data-price='601.67' data-list='668.84'>
+<td class='n'>32</td>
 <td class='im'><a href='../../p/B0H1S1Q93H.html'><img src='https://m.media-amazon.com/images/I/41A+D7lFn6L._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0H1S1Q93H.html'>VGR حلاقة مقاومللماء</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>601.67 ج.م</td>
+<td class='p'>601.67 ج.م<span class="off" title="السعر قبل الخصم 668.84 ج.م">-10%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0H1S1Q93H?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='628.95'>
-<td class='n'>34</td>
+<tr data-brand='VGR' data-price='628.95' data-list='650'>
+<td class='n'>33</td>
 <td class='im'><a href='../../p/B0CRB5WYCF.html'><img src='https://m.media-amazon.com/images/I/41LV1XisZZL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CRB5WYCF.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>628.95 ج.م</td>
+<td class='p'>628.95 ج.م<span class="off" title="السعر قبل الخصم 650.00 ج.م">-3%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CRB5WYCF?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='629'>
-<td class='n'>35</td>
+<tr data-brand='VGR' data-price='629' data-list='699'>
+<td class='n'>34</td>
 <td class='im'><a href='../../p/B0GXPYKGWY.html'><img src='https://m.media-amazon.com/images/I/41KO-PRuC5L._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0GXPYKGWY.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>629.00 ج.م</td>
+<td class='p'>629.00 ج.م<span class="off" title="السعر قبل الخصم 699.00 ج.م">-10%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0GXPYKGWY?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='635'>
-<td class='n'>36</td>
+<tr data-brand='VGR' data-price='635' data-list='815'>
+<td class='n'>35</td>
 <td class='im'><a href='../../p/B09ZWB8S5H.html'><img src='https://m.media-amazon.com/images/I/41j2U+Wpm1L._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B09ZWB8S5H.html'>VGR حلاقة مقص</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>635.00 ج.م</td>
+<td class='p'>635.00 ج.م<span class="off" title="السعر قبل الخصم 815.00 ج.م">-22%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B09ZWB8S5H?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='699'>
-<td class='n'>37</td>
+<tr data-brand='VGR' data-price='699' data-list='798'>
+<td class='n'>36</td>
 <td class='im'><a href='../../p/B0H1RXNFLM.html'><img src='https://m.media-amazon.com/images/I/41HHX04SwJL._SL500_.jpg' loading='lazy' alt='VGR حلاقة مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0H1RXNFLM.html'>VGR حلاقة مقاومللماء</a></td>
 <td class='w'>VGR</td>
 
-<td class='p'>699.00 ج.م</td>
+<td class='p'>699.00 ج.م<span class="off" title="السعر قبل الخصم 798.00 ج.م">-12%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0H1RXNFLM?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='699'>
-<td class='n'>38</td>
+<tr data-brand='VGR' data-price='699' data-list='0'>
+<td class='n'>37</td>
 <td class='im'><a href='../../p/B0DNM95ZPH.html'><img src='https://m.media-amazon.com/images/I/41dQ58h0bBL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DNM95ZPH.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -450,8 +444,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>699.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DNM95ZPH?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='719.85'>
-<td class='n'>39</td>
+<tr data-brand='VGR' data-price='719.85' data-list='0'>
+<td class='n'>38</td>
 <td class='im'><a href='../../p/B0BN3RCV1W.html'><img src='https://m.media-amazon.com/images/I/417kj-g+rHL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BN3RCV1W.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -459,8 +453,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>719.85 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BN3RCV1W?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Sponsored' data-price='739.48'>
-<td class='n'>40</td>
+<tr data-brand='Sponsored' data-price='739.48' data-list='0'>
+<td class='n'>39</td>
 <td class='im'><a href='../../p/B0FF9YCVR8.html'><img src='https://m.media-amazon.com/images/I/31UDljObN6L._SL500_.jpg' loading='lazy' alt='حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FF9YCVR8.html'>حلاقة مقص</a></td>
 <td class='w'>Sponsored</td>
@@ -468,17 +462,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>739.48 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FF9YCVR8?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='kemei' data-price='768.5'>
-<td class='n'>41</td>
+<tr data-brand='kemei' data-price='768.5' data-list='889'>
+<td class='n'>40</td>
 <td class='im'><a href='../../p/B0F1V66YJK.html'><img src='https://m.media-amazon.com/images/I/41gTn2dYYvL._SL500_.jpg' loading='lazy' alt='حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F1V66YJK.html'>حلاقة رجالي مقص</a></td>
 <td class='w'>kemei</td>
 
-<td class='p'>768.50 ج.م</td>
+<td class='p'>768.50 ج.م<span class="off" title="السعر قبل الخصم 889.00 ج.م">-14%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F1V66YJK?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='775.41'>
-<td class='n'>42</td>
+<tr data-brand='VGR' data-price='775.41' data-list='0'>
+<td class='n'>41</td>
 <td class='im'><a href='../../p/B0BWTVYB3Q.html'><img src='https://m.media-amazon.com/images/I/41fi642NlxL._SL500_.jpg' loading='lazy' alt='VGR حلاقة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BWTVYB3Q.html'>VGR حلاقة</a></td>
 <td class='w'>VGR</td>
@@ -486,8 +480,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>775.41 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BWTVYB3Q?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='799'>
-<td class='n'>43</td>
+<tr data-brand='VGR' data-price='799' data-list='0'>
+<td class='n'>42</td>
 <td class='im'><a href='../../p/B0BHC4YPD5.html'><img src='https://m.media-amazon.com/images/I/51SDbfd-noL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BHC4YPD5.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -495,8 +489,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>799.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BHC4YPD5?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='كيمي' data-price='883.53'>
-<td class='n'>44</td>
+<tr data-brand='كيمي' data-price='883.53' data-list='0'>
+<td class='n'>43</td>
 <td class='im'><a href='../../p/B0CC9J542N.html'><img src='https://m.media-amazon.com/images/I/51aAymxVk6L._SL500_.jpg' loading='lazy' alt='كيمي حلاقة رجالي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CC9J542N.html'>كيمي حلاقة رجالي</a></td>
 <td class='w'>كيمي</td>
@@ -504,8 +498,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>883.53 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CC9J542N?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='شارب' data-price='900'>
-<td class='n'>45</td>
+<tr data-brand='شارب' data-price='900' data-list='0'>
+<td class='n'>44</td>
 <td class='im'><a href='../../p/B0FSS8FFSY.html'><img src='https://m.media-amazon.com/images/I/51Z8DDXI3LL._SL500_.jpg' loading='lazy' alt='شارب حلاقة رجالي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FSS8FFSY.html'>شارب حلاقة رجالي</a></td>
 <td class='w'>شارب</td>
@@ -513,8 +507,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>900.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FSS8FFSY?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='955'>
-<td class='n'>46</td>
+<tr data-brand='VGR' data-price='955' data-list='0'>
+<td class='n'>45</td>
 <td class='im'><a href='../../p/B0B2B1XBQ6.html'><img src='https://m.media-amazon.com/images/I/41lIrcxk-nL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0B2B1XBQ6.html'>VGR حلاقة رجالي مقص</a></td>
 <td class='w'>VGR</td>
@@ -522,8 +516,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>955.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0B2B1XBQ6?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='1249'>
-<td class='n'>47</td>
+<tr data-brand='VGR' data-price='1249' data-list='0'>
+<td class='n'>46</td>
 <td class='im'><a href='../../p/B0F5Q2V13W.html'><img src='https://m.media-amazon.com/images/I/41kbMWW7RPL._SL500_.jpg' loading='lazy' alt='VGR حلاقة رجالي شبكي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F5Q2V13W.html'>VGR حلاقة رجالي شبكي</a></td>
 <td class='w'>VGR</td>
@@ -531,8 +525,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,249.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F5Q2V13W?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGR' data-price='1249'>
-<td class='n'>48</td>
+<tr data-brand='VGR' data-price='1249' data-list='0'>
+<td class='n'>47</td>
 <td class='im'><a href='../../p/B0FXZWN3MV.html'><img src='https://m.media-amazon.com/images/I/41gsp81Rl0L._SL500_.jpg' loading='lazy' alt='VGR حلاقة شبكي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FXZWN3MV.html'>VGR حلاقة شبكي</a></td>
 <td class='w'>VGR</td>
@@ -540,8 +534,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,249.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FXZWN3MV?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فريش' data-price='1295'>
-<td class='n'>49</td>
+<tr data-brand='فريش' data-price='1295' data-list='0'>
+<td class='n'>48</td>
 <td class='im'><a href='../../p/B0D3D9BL44.html'><img src='https://m.media-amazon.com/images/I/41YJlOQXAVL._SL500_.jpg' loading='lazy' alt='فريش حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0D3D9BL44.html'>فريش حلاقة رجالي مقص</a></td>
 <td class='w'>فريش</td>
@@ -549,8 +543,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,295.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0D3D9BL44?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='سوكاني' data-price='1344'>
-<td class='n'>50</td>
+<tr data-brand='سوكاني' data-price='1344' data-list='0'>
+<td class='n'>49</td>
 <td class='im'><a href='../../p/B0F9Z1K9FS.html'><img src='https://m.media-amazon.com/images/I/41tiTzACmYL._SL500_.jpg' loading='lazy' alt='سوكاني حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F9Z1K9FS.html'>سوكاني حلاقة مقص</a></td>
 <td class='w'>سوكاني</td>
@@ -558,17 +552,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,344.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F9Z1K9FS?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Moser' data-price='1347.12'>
-<td class='n'>51</td>
+<tr data-brand='Moser' data-price='1347.12' data-list='1590'>
+<td class='n'>50</td>
 <td class='im'><a href='../../p/B001EL0VW6.html'><img src='https://m.media-amazon.com/images/I/31Yy0fZDo5L._SL500_.jpg' loading='lazy' alt='Moser حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B001EL0VW6.html'>Moser حلاقة مقص</a></td>
 <td class='w'>Moser</td>
 
-<td class='p'>1,347.12 ج.م</td>
+<td class='p'>1,347.12 ج.م<span class="off" title="السعر قبل الخصم 1,590.00 ج.م">-15%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B001EL0VW6?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Ear' data-price='1499'>
-<td class='n'>52</td>
+<tr data-brand='Ear' data-price='1499' data-list='0'>
+<td class='n'>51</td>
 <td class='im'><a href='../../p/B0GJT5968Z.html'><img src='https://m.media-amazon.com/images/I/31spzk8g9YL._SL500_.jpg' loading='lazy' alt='Wizsofer حلاقة نسائي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0GJT5968Z.html'>Wizsofer حلاقة نسائي مقص</a></td>
 <td class='w'>Ear</td>
@@ -576,8 +570,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,499.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0GJT5968Z?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Aputue' data-price='1833'>
-<td class='n'>53</td>
+<tr data-brand='Aputue' data-price='1833' data-list='0'>
+<td class='n'>52</td>
 <td class='im'><a href='../../p/B0DBQJF62Z.html'><img src='https://m.media-amazon.com/images/I/41lVenhfzLL._SL500_.jpg' loading='lazy' alt='Aputue حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DBQJF62Z.html'>Aputue حلاقة رجالي مقص</a></td>
 <td class='w'>Aputue</td>
@@ -585,17 +579,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,833.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DBQJF62Z?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فيليبس' data-price='1900'>
-<td class='n'>54</td>
+<tr data-brand='فيليبس' data-price='1900' data-list='2039'>
+<td class='n'>53</td>
 <td class='im'><a href='../../p/B0F79XWF8H.html'><img src='https://m.media-amazon.com/images/I/41XLXgZGvGL._SL500_.jpg' loading='lazy' alt='فيليبس حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F79XWF8H.html'>فيليبس حلاقة مقص</a></td>
 <td class='w'>فيليبس</td>
 
-<td class='p'>1,900.00 ج.م</td>
+<td class='p'>1,900.00 ج.م<span class="off" title="السعر قبل الخصم 2,039.00 ج.م">-7%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F79XWF8H?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='OSHIMA' data-price='1976'>
-<td class='n'>55</td>
+<tr data-brand='OSHIMA' data-price='1976' data-list='0'>
+<td class='n'>54</td>
 <td class='im'><a href='../../p/B0DDXFM95Q.html'><img src='https://m.media-amazon.com/images/I/41W4ozdONdL._SL500_.jpg' loading='lazy' alt='OSHIMA حلاقة رجالي 5شفات' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DDXFM95Q.html'>OSHIMA حلاقة رجالي 5شفات</a></td>
 <td class='w'>OSHIMA</td>
@@ -603,8 +597,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,976.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DDXFM95Q?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='ProfiCare' data-price='1999'>
-<td class='n'>56</td>
+<tr data-brand='ProfiCare' data-price='1999' data-list='0'>
+<td class='n'>55</td>
 <td class='im'><a href='../../p/B081729HZ7.html'><img src='https://m.media-amazon.com/images/I/31Bgx97xn5L._SL500_.jpg' loading='lazy' alt='PROFI CARE حلاقة رجالي' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B081729HZ7.html'>PROFI CARE حلاقة رجالي</a></td>
 <td class='w'>ProfiCare</td>
@@ -612,8 +606,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>1,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B081729HZ7?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Oxsaytee' data-price='2271.48'>
-<td class='n'>57</td>
+<tr data-brand='Oxsaytee' data-price='2271.48' data-list='0'>
+<td class='n'>56</td>
 <td class='im'><a href='../../p/B098JXTYMG.html'><img src='https://m.media-amazon.com/images/I/51SCglW3i0L._SL500_.jpg' loading='lazy' alt='Oxsaytee حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B098JXTYMG.html'>Oxsaytee حلاقة رجالي مقاومللماء</a></td>
 <td class='w'>Oxsaytee</td>
@@ -621,8 +615,8 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>2,271.48 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B098JXTYMG?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Porodo' data-price='2400'>
-<td class='n'>58</td>
+<tr data-brand='Porodo' data-price='2400' data-list='0'>
+<td class='n'>57</td>
 <td class='im'><a href='../../p/B0DN5Y25S3.html'><img src='https://m.media-amazon.com/images/I/31Z+JBcPYwL._SL500_.jpg' loading='lazy' alt='Porodo حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DN5Y25S3.html'>Porodo حلاقة رجالي مقص</a></td>
 <td class='w'>Porodo</td>
@@ -630,17 +624,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>2,400.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DN5Y25S3?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='براون' data-price='2424'>
-<td class='n'>59</td>
+<tr data-brand='براون' data-price='2424' data-list='3164'>
+<td class='n'>58</td>
 <td class='im'><a href='../../p/B0842P7BRK.html'><img src='https://m.media-amazon.com/images/I/419zFMS4zCL._SL500_.jpg' loading='lazy' alt='براون حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0842P7BRK.html'>براون حلاقة رجالي مقص</a></td>
 <td class='w'>براون</td>
 
-<td class='p'>2,424.00 ج.م</td>
+<td class='p'>2,424.00 ج.م<span class="off" title="السعر قبل الخصم 3,164.00 ج.م">-23%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0842P7BRK?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Colexy' data-price='2500'>
-<td class='n'>60</td>
+<tr data-brand='Colexy' data-price='2500' data-list='0'>
+<td class='n'>59</td>
 <td class='im'><a href='../../p/B0F5Q935GX.html'><img src='https://m.media-amazon.com/images/I/41U388J6tiL._SL500_.jpg' loading='lazy' alt='Colexy حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F5Q935GX.html'>Colexy حلاقة رجالي مقص</a></td>
 <td class='w'>Colexy</td>
@@ -648,17 +642,17 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>2,500.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F5Q935GX?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فيليبس' data-price='2530.11'>
-<td class='n'>61</td>
+<tr data-brand='فيليبس' data-price='2530.11' data-list='2603.12'>
+<td class='n'>60</td>
 <td class='im'><a href='../../p/B0DFMNNM1S.html'><img src='https://m.media-amazon.com/images/I/41vwbhwvPdL._SL500_.jpg' loading='lazy' alt='فيليبس حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DFMNNM1S.html'>فيليبس حلاقة رجالي مقص</a></td>
 <td class='w'>فيليبس</td>
 
-<td class='p'>2,530.11 ج.م</td>
+<td class='p'>2,530.11 ج.م<span class="off" title="السعر قبل الخصم 2,603.12 ج.م">-3%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DFMNNM1S?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='BaByliss' data-price='2546'>
-<td class='n'>62</td>
+<tr data-brand='BaByliss' data-price='2546' data-list='0'>
+<td class='n'>61</td>
 <td class='im'><a href='../../p/B07WCCK6BB.html'><img src='https://m.media-amazon.com/images/I/41D8tyo8m+L._SL500_.jpg' loading='lazy' alt='BaByliss حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B07WCCK6BB.html'>BaByliss حلاقة رجالي مقص</a></td>
 <td class='w'>BaByliss</td>
@@ -666,16 +660,25 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>2,546.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B07WCCK6BB?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='باناسونيك' data-price='2615.33'>
-<td class='n'>63</td>
+<tr data-brand='باناسونيك' data-price='2615.33' data-list='2699'>
+<td class='n'>62</td>
 <td class='im'><a href='../../p/B0H6GM34R9.html'><img src='https://m.media-amazon.com/images/I/41Y8nggz3wL._SL500_.jpg' loading='lazy' alt='باناسونيك حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0H6GM34R9.html'>باناسونيك حلاقة رجالي مقص</a></td>
 <td class='w'>باناسونيك</td>
 
-<td class='p'>2,615.33 ج.م</td>
+<td class='p'>2,615.33 ج.م<span class="off" title="السعر قبل الخصم 2,699.00 ج.م">-3%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0H6GM34R9?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='bht2000a' data-price='3396.1'>
+<tr data-brand='MANSPOT' data-price='3384.2' data-list='3490'>
+<td class='n'>63</td>
+<td class='im'><a href='../../p/B0DS2FVCGV.html'><img src='https://m.media-amazon.com/images/I/41mRMH4uuwL._SL500_.jpg' loading='lazy' alt='MANSPOT حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
+<td class='nm'><a href='../../p/B0DS2FVCGV.html'>MANSPOT حلاقة رجالي مقاومللماء</a></td>
+<td class='w'>MANSPOT</td>
+
+<td class='p'>3,384.20 ج.م<span class="off" title="السعر قبل الخصم 3,490.00 ج.م">-3%</span></td>
+<td class='lk'><a href='https://www.amazon.eg/dp/B0DS2FVCGV?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
+</tr>
+<tr data-brand='bht2000a' data-price='3396.1' data-list='0'>
 <td class='n'>64</td>
 <td class='im'><a href='../../p/B00IBDVR4G.html'><img src='https://m.media-amazon.com/images/I/31FhVYoFAyL._SL500_.jpg' loading='lazy' alt='ريمينجتون حلاقة مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B00IBDVR4G.html'>ريمينجتون حلاقة مقص</a></td>
@@ -684,7 +687,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,396.10 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B00IBDVR4G?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Oasisgalore' data-price='3499'>
+<tr data-brand='Oasisgalore' data-price='3499' data-list='0'>
 <td class='n'>65</td>
 <td class='im'><a href='../../p/B0FYF7HSC9.html'><img src='https://m.media-amazon.com/images/I/41RX8PNBDQL._SL500_.jpg' loading='lazy' alt='Oasisgalore حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FYF7HSC9.html'>Oasisgalore حلاقة نسائي مقاومللماء</a></td>
@@ -693,7 +696,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,499.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FYF7HSC9?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Meridian' data-price='3499'>
+<tr data-brand='Meridian' data-price='3499' data-list='0'>
 <td class='n'>66</td>
 <td class='im'><a href='../../p/B0DVL8XGMH.html'><img src='https://m.media-amazon.com/images/I/41+YKnOn7ZL._SL500_.jpg' loading='lazy' alt='Meridian حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DVL8XGMH.html'>Meridian حلاقة نسائي مقاومللماء</a></td>
@@ -702,7 +705,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,499.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DVL8XGMH?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='MANSPOT' data-price='3749'>
+<tr data-brand='MANSPOT' data-price='3749' data-list='0'>
 <td class='n'>67</td>
 <td class='im'><a href='../../p/B0FJRH47DF.html'><img src='https://m.media-amazon.com/images/I/41mRMH4uuwL._SL500_.jpg' loading='lazy' alt='MANSPOT حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FJRH47DF.html'>MANSPOT حلاقة رجالي مقص</a></td>
@@ -711,7 +714,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,749.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FJRH47DF?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='OLOV' data-price='3800'>
+<tr data-brand='OLOV' data-price='3800' data-list='0'>
 <td class='n'>68</td>
 <td class='im'><a href='../../p/B09YH1L75X.html'><img src='https://m.media-amazon.com/images/I/31p4s4g0fLL._SL500_.jpg' loading='lazy' alt='OLOV حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B09YH1L75X.html'>OLOV حلاقة رجالي مقاومللماء</a></td>
@@ -720,7 +723,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,800.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B09YH1L75X?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='MANSPOT' data-price='3825'>
+<tr data-brand='MANSPOT' data-price='3825' data-list='0'>
 <td class='n'>69</td>
 <td class='im'><a href='../../p/B0DSBZT59Z.html'><img src='https://m.media-amazon.com/images/I/41tKzDQH-5L._SL500_.jpg' loading='lazy' alt='MANSPOT حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DSBZT59Z.html'>MANSPOT حلاقة نسائي مقاومللماء</a></td>
@@ -729,7 +732,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,825.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DSBZT59Z?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Jack &amp; Rose' data-price='3895'>
+<tr data-brand='Jack &amp; Rose' data-price='3895' data-list='0'>
 <td class='n'>70</td>
 <td class='im'><a href='../../p/B0BRSMLFK9.html'><img src='https://m.media-amazon.com/images/I/51BdS98+e+L._SL500_.jpg' loading='lazy' alt='Jack &amp; Rose حلاقة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BRSMLFK9.html'>Jack &amp; Rose حلاقة</a></td>
@@ -738,7 +741,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,895.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BRSMLFK9?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فيليبس' data-price='3999'>
+<tr data-brand='فيليبس' data-price='3999' data-list='0'>
 <td class='n'>71</td>
 <td class='im'><a href='../../p/B0BQN79PH9.html'><img src='https://m.media-amazon.com/images/I/41KXugG4YiL._SL500_.jpg' loading='lazy' alt='فيليبس حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BQN79PH9.html'>فيليبس حلاقة رجالي مقص</a></td>
@@ -747,7 +750,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BQN79PH9?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Oasisgalore' data-price='3999'>
+<tr data-brand='Oasisgalore' data-price='3999' data-list='0'>
 <td class='n'>72</td>
 <td class='im'><a href='../../p/B0FYFJ8WT5.html'><img src='https://m.media-amazon.com/images/I/41S5j3eM9ZL._SL500_.jpg' loading='lazy' alt='Oasisgalore حلاقة نسائي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0FYFJ8WT5.html'>Oasisgalore حلاقة نسائي مقاومللماء</a></td>
@@ -756,25 +759,25 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>3,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0FYFJ8WT5?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='براون' data-price='4189.6'>
+<tr data-brand='براون' data-price='4189.6' data-list='5499'>
 <td class='n'>73</td>
 <td class='im'><a href='../../p/B0BT539YGS.html'><img src='https://m.media-amazon.com/images/I/51MDtw2qsCL._SL500_.jpg' loading='lazy' alt='براون حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BT539YGS.html'>براون حلاقة رجالي مقص</a></td>
 <td class='w'>براون</td>
 
-<td class='p'>4,189.60 ج.م</td>
+<td class='p'>4,189.60 ج.م<span class="off" title="السعر قبل الخصم 5,499.00 ج.م">-24%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BT539YGS?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فيليبس' data-price='4499'>
+<tr data-brand='فيليبس' data-price='4495.8' data-list='0'>
 <td class='n'>74</td>
 <td class='im'><a href='../../p/B0GGSBCVD1.html'><img src='https://m.media-amazon.com/images/I/31DhSIjSgdL._SL500_.jpg' loading='lazy' alt='فيليبس حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0GGSBCVD1.html'>فيليبس حلاقة رجالي مقص</a></td>
 <td class='w'>فيليبس</td>
 
-<td class='p'>4,499.00 ج.م</td>
+<td class='p'>4,495.80 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0GGSBCVD1?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='باناسونيك' data-price='4723.95'>
+<tr data-brand='باناسونيك' data-price='4723.95' data-list='0'>
 <td class='n'>75</td>
 <td class='im'><a href='../../p/B00U3A1X0S.html'><img src='https://m.media-amazon.com/images/I/31V8ldbI0-L._SL500_.jpg' loading='lazy' alt='باناسونيك حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B00U3A1X0S.html'>باناسونيك حلاقة رجالي مقص</a></td>
@@ -783,7 +786,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>4,723.95 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B00U3A1X0S?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Zesuti' data-price='4803.7'>
+<tr data-brand='Zesuti' data-price='4803.7' data-list='0'>
 <td class='n'>76</td>
 <td class='im'><a href='../../p/B0F8QT3338.html'><img src='https://m.media-amazon.com/images/I/41n5DrwgS5L._SL500_.jpg' loading='lazy' alt='Zesuti حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0F8QT3338.html'>Zesuti حلاقة رجالي مقاومللماء</a></td>
@@ -792,7 +795,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>4,803.70 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0F8QT3338?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='MAXGROOM' data-price='4999'>
+<tr data-brand='MAXGROOM' data-price='4999' data-list='0'>
 <td class='n'>77</td>
 <td class='im'><a href='../../p/B0G5YX4GCW.html'><img src='https://m.media-amazon.com/images/I/413HgIA+aVL._SL500_.jpg' loading='lazy' alt='MAXGROOM حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0G5YX4GCW.html'>MAXGROOM حلاقة رجالي مقاومللماء</a></td>
@@ -801,16 +804,16 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>4,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0G5YX4GCW?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='براون' data-price='5218'>
+<tr data-brand='براون' data-price='5218' data-list='5964'>
 <td class='n'>78</td>
 <td class='im'><a href='../../p/B0BHD8BNTN.html'><img src='https://m.media-amazon.com/images/I/51Xgav87vxL._SL500_.jpg' loading='lazy' alt='براون حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BHD8BNTN.html'>براون حلاقة رجالي مقص</a></td>
 <td class='w'>براون</td>
 
-<td class='p'>5,218.00 ج.م</td>
+<td class='p'>5,218.00 ج.م<span class="off" title="السعر قبل الخصم 5,964.00 ج.م">-13%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BHD8BNTN?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Telfun' data-price='5349'>
+<tr data-brand='Telfun' data-price='5349' data-list='0'>
 <td class='n'>79</td>
 <td class='im'><a href='../../p/B0DN6H99MQ.html'><img src='https://m.media-amazon.com/images/I/51FdoF9jvYL._SL500_.jpg' loading='lazy' alt='Telfun حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DN6H99MQ.html'>Telfun حلاقة رجالي مقاومللماء</a></td>
@@ -819,16 +822,16 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>5,349.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DN6H99MQ?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='براون' data-price='5349'>
+<tr data-brand='براون' data-price='5349' data-list='6191'>
 <td class='n'>80</td>
 <td class='im'><a href='../../p/B0BT52RM8D.html'><img src='https://m.media-amazon.com/images/I/51Zb9VfCHZL._SL500_.jpg' loading='lazy' alt='براون حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0BT52RM8D.html'>براون حلاقة رجالي مقاومللماء</a></td>
 <td class='w'>براون</td>
 
-<td class='p'>5,349.00 ج.م</td>
+<td class='p'>5,349.00 ج.م<span class="off" title="السعر قبل الخصم 6,191.00 ج.م">-14%</span></td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0BT52RM8D?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Hatteker' data-price='5388.9'>
+<tr data-brand='Hatteker' data-price='5388.9' data-list='0'>
 <td class='n'>81</td>
 <td class='im'><a href='../../p/B0DMS4S7FT.html'><img src='https://m.media-amazon.com/images/I/4188uLt+3rL._SL500_.jpg' loading='lazy' alt='Hatteker حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DMS4S7FT.html'>Hatteker حلاقة رجالي مقاومللماء</a></td>
@@ -837,7 +840,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>5,388.90 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DMS4S7FT?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='براون' data-price='5999'>
+<tr data-brand='براون' data-price='5999' data-list='0'>
 <td class='n'>82</td>
 <td class='im'><a href='../../p/B01N95RN0D.html'><img src='https://m.media-amazon.com/images/I/514t9FZ7PtL._SL500_.jpg' loading='lazy' alt='براون حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B01N95RN0D.html'>براون حلاقة رجالي مقاومللماء</a></td>
@@ -846,7 +849,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>5,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B01N95RN0D?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='MANSPOT' data-price='5999'>
+<tr data-brand='MANSPOT' data-price='5999' data-list='0'>
 <td class='n'>83</td>
 <td class='im'><a href='../../p/B0GG9GLTLC.html'><img src='https://m.media-amazon.com/images/I/41XzBVNZ9WL._SL500_.jpg' loading='lazy' alt='MANSPOT حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0GG9GLTLC.html'>MANSPOT حلاقة رجالي مقاومللماء</a></td>
@@ -855,7 +858,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>5,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0GG9GLTLC?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='MAXGROOM' data-price='6999'>
+<tr data-brand='MAXGROOM' data-price='6999' data-list='0'>
 <td class='n'>84</td>
 <td class='im'><a href='../../p/B0GCZYF6ZM.html'><img src='https://m.media-amazon.com/images/I/41KuckAqR9L._SL500_.jpg' loading='lazy' alt='MAXGROOM حلاقة رجالي مقاومللماء' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0GCZYF6ZM.html'>MAXGROOM حلاقة رجالي مقاومللماء</a></td>
@@ -864,7 +867,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>6,999.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0GCZYF6ZM?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='Manscaped Refining The Gentleman' data-price='7499'>
+<tr data-brand='Manscaped Refining The Gentleman' data-price='7499' data-list='0'>
 <td class='n'>85</td>
 <td class='im'><a href='../../p/B0CQB9Y9LR.html'><img src='https://m.media-amazon.com/images/I/41ZLAaJ6L0L._SL500_.jpg' loading='lazy' alt='Manscaped Refining The Gentleman حلاقة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0CQB9Y9LR.html'>Manscaped Refining The Gentleman حلاقة</a></td>
@@ -873,7 +876,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>7,499.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0CQB9Y9LR?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='فيليبس' data-price='9900'>
+<tr data-brand='فيليبس' data-price='9900' data-list='0'>
 <td class='n'>86</td>
 <td class='im'><a href='../../p/B0DMN8KT97.html'><img src='https://m.media-amazon.com/images/I/41HKEhiCnGL._SL500_.jpg' loading='lazy' alt='فيليبس حلاقة رجالي 2شفرة' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DMN8KT97.html'>فيليبس حلاقة رجالي 2شفرة</a></td>
@@ -882,7 +885,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>9,900.00 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DMN8KT97?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='VGRPRO' data-price='11313.5'>
+<tr data-brand='VGRPRO' data-price='11313.5' data-list='0'>
 <td class='n'>87</td>
 <td class='im'><a href='../../p/B0DF71QW53.html'><img src='https://m.media-amazon.com/images/I/51rvw0OaylL._SL500_.jpg' loading='lazy' alt='VGRPRO حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DF71QW53.html'>VGRPRO حلاقة رجالي مقص</a></td>
@@ -891,7 +894,7 @@ tr.alt td{background:var(--surface-alt)}
 <td class='p'>11,313.50 ج.م</td>
 <td class='lk'><a href='https://www.amazon.eg/dp/B0DF71QW53?tag=fineartslab-21' target='_blank' rel='nofollow sponsored'>أمازون</a></td>
 </tr>
-<tr data-brand='ENSSU' data-price='15111.52'>
+<tr data-brand='ENSSU' data-price='15111.52' data-list='0'>
 <td class='n'>88</td>
 <td class='im'><a href='../../p/B0DHXHN96P.html'><img src='https://m.media-amazon.com/images/I/41edhkBqtPL._SL500_.jpg' loading='lazy' alt='ENSSU حلاقة رجالي مقص' style='width:76px;height:76px;object-fit:contain'></a></td>
 <td class='nm'><a href='../../p/B0DHXHN96P.html'>ENSSU حلاقة رجالي مقص</a></td>
@@ -903,7 +906,7 @@ tr.alt td{background:var(--surface-alt)}
 </tbody></table></div>
 <div class="ft">
   <div class="notice">تنويه: يجب مراجعة السعر والمواصفات الفنية من صفحة المنتج على أمازون قبل الشراء.</div>
-  <div>آخر فحص تلقائي: ١٦ ديسمبر ٢٠٢٦ في ٤:٣٠ ص · 88 منتج معروض</div>
+  <div>آخر فحص تلقائي: ١٦ ديسمبر ٢٠٢٦ في ٧:١٨ م · 88 منتج معروض</div>
   <div>كأفلييت أمازون: قد نحصل على عمولة من عمليات الشراء اللي بتحصل عن طريق روابط الصفحة، من غير أي تكلفة إضافية عليك. الأسعار بتتحدث تلقائيًا وقد تختلف لحظة الشراء.</div>
 </div>
 </main>
@@ -978,7 +981,8 @@ tr.alt td{background:var(--surface-alt)}
 
   function apply() {
     var shown = 0;
-    rows.forEach(function (r) {
+    var ordered = tbody ? Array.prototype.slice.call(tbody.children) : rows;
+    ordered.forEach(function (r) {
       var ok = matches(r, null);
       r.style.display = ok ? '' : 'none';
       r.className = ok && (shown % 2 === 1) ? 'alt' : '';
@@ -999,11 +1003,33 @@ tr.alt td{background:var(--surface-alt)}
     el.addEventListener('change', update);
   });
   var reset = document.getElementById('fReset');
+  var sortSel = document.getElementById('fSort');
+  var tbody = document.querySelector('#tbl tbody');
+
+  function rowPrice(r) { var p = parseFloat(r.getAttribute('data-price')); return isNaN(p) ? Infinity : p; }
+  function rowList(r) { var l = parseFloat(r.getAttribute('data-list')); return isNaN(l) ? 0 : l; }
+  function rowDisc(r) { var p = rowPrice(r), l = rowList(r); return (l > p && l > 0) ? (l - p) / l : 0; }
+  function rowSaving(r) { var p = rowPrice(r), l = rowList(r); return (l > p && l > 0) ? (l - p) : 0; }
+
+  function sortRows() {
+    if (!sortSel || !tbody) return;
+    var mode = sortSel.value || 'disc';
+    var cmp;
+    if (mode === 'price-asc') cmp = function (a, b) { return rowPrice(a) - rowPrice(b); };
+    else if (mode === 'price-desc') cmp = function (a, b) { return rowPrice(b) - rowPrice(a); };
+    else if (mode === 'saving') cmp = function (a, b) { return rowSaving(b) - rowSaving(a) || rowDisc(b) - rowDisc(a); };
+    else cmp = function (a, b) { return rowDisc(b) - rowDisc(a) || rowPrice(a) - rowPrice(b); };
+    rows.slice().sort(cmp).forEach(function (r) { tbody.appendChild(r); });
+  }
+
   if (reset) reset.addEventListener('click', function () {
     controls.forEach(function (c) { if (c.el) c.el.value = ''; });
     fMin.value = ''; fMax.value = '';
+    if (sortSel) sortSel.value = 'disc';
     update();
   });
+  if (sortSel) sortSel.addEventListener('change', function () { sortRows(); apply(); });
+  sortRows();
   update();
 })();
 (function () {

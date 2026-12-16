@@ -19,15 +19,16 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "chest",
-    "lastSeenOut": "2026-12-02"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B091J72861",
     "brand": "فريش",
-    "name": "فريزر 255لتر أفقي",
+    "name": "فريش فريزر 255لتر أفقي",
     "specs": {
       "cap": "255",
       "type": "أفقي"
@@ -215,7 +216,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -290,7 +291,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-12-08",
@@ -316,7 +317,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-12-01",
@@ -342,7 +343,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-28",
@@ -392,7 +393,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-05",
@@ -498,7 +499,7 @@
   {
     "asin": "B0DJPNSTQR",
     "brand": "فريش",
-    "name": "فريزر 130لتر عمودي",
+    "name": "فريش فريزر 130لتر عمودي",
     "specs": {
       "cap": "130",
       "type": "عمودي"
@@ -539,7 +540,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-12-01",
@@ -565,7 +566,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-12-15",
@@ -624,7 +625,7 @@
   {
     "asin": "B0DJPNZ6F5",
     "brand": "فريش",
-    "name": "فريزر 230لتر عمودي",
+    "name": "فريش فريزر 230لتر عمودي",
     "specs": {
       "cap": "230",
       "type": "عمودي"
@@ -665,7 +666,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-27",
@@ -674,7 +675,7 @@
   {
     "asin": "B01LVXKFZ1",
     "brand": "فريش",
-    "name": "فريزر أفقي",
+    "name": "فريش فريزر أفقي",
     "specs": {
       "type": "أفقي"
     },
@@ -714,7 +715,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "chest",
     "lastSeenOut": "2026-12-16",
@@ -762,7 +763,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-15",
@@ -810,7 +811,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-24",
@@ -842,7 +843,7 @@
   {
     "asin": "B0C5TS22MY",
     "brand": "فريش",
-    "name": "فريزر 255لتر",
+    "name": "فريش فريزر 255لتر",
     "specs": {
       "cap": "255"
     },
@@ -881,7 +882,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-27",
@@ -906,7 +907,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-08",
@@ -923,7 +924,7 @@
     "title": "Toshiba Deep Freezer 7 Drawer No Frost DF/REF, Fast Freezing/Fast Cooling, Ultra Big Box, Converting digital 238 L Satin Grey",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 27499,
+    "price": 28199,
     "img": "https://m.media-amazon.com/images/I/31ThsKPcumL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CRZ6VTZW?tag=fineartslab-21",
     "active": true,
@@ -1024,16 +1025,15 @@
     "price": 32033,
     "img": "https://m.media-amazon.com/images/I/31HfbnVqLTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYR1YG?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-14",
+    "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "type": "upright",
-    "lastSeenOut": "2026-12-16",
-    "outOfStockSince": "2026-12-15"
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DSWFTR73",
@@ -1054,7 +1054,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-28",
@@ -1177,7 +1177,7 @@
   {
     "asin": "B0D5CZSM5N",
     "brand": "فريش",
-    "name": "فريزر",
+    "name": "فريش فريزر",
     "specs": {},
     "model": "LR250S",
     "title": "Fresh FNU-LR250S 5-Drawer Silver Freezer – Without Handle",
@@ -1205,7 +1205,7 @@
     "title": "Kiriazi e230n5/3 digital freezer 5 drawers- 8 feet, silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 27527.17,
+    "price": 27499,
     "img": "https://m.media-amazon.com/images/I/21xHARfftqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NYZMQ1?tag=fineartslab-21",
     "active": true,
@@ -1436,7 +1436,7 @@
   {
     "asin": "B0FN87LG6V",
     "brand": "WAlaska",
-    "name": "Chest فريزر 377لتر أفقي",
+    "name": "WAlaska فريزر 377لتر أفقي",
     "specs": {
       "cap": "377",
       "type": "أفقي"
@@ -1453,7 +1453,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -1462,7 +1462,7 @@
   {
     "asin": "B0HKW4M7VR",
     "brand": "OTCHA",
-    "name": "OCHA فريزر 170لتر أفقي",
+    "name": "OTCHA فريزر 170لتر أفقي",
     "specs": {
       "cap": "170",
       "type": "أفقي"
@@ -1487,7 +1487,7 @@
   {
     "asin": "B0HL5HTC1L",
     "brand": "OTCHA",
-    "name": "OCHA فريزر 440لتر أفقي",
+    "name": "OTCHA فريزر 440لتر أفقي",
     "specs": {
       "cap": "440",
       "type": "أفقي"
@@ -1504,7 +1504,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-23",
@@ -1653,7 +1653,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "upright",
     "lastSeenOut": "2026-12-16",
@@ -1679,10 +1679,11 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "upright",
-    "lastSeenOut": "2026-12-04"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DTGSLYMS",
@@ -1704,7 +1705,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "upright",
     "lastSeenOut": "2026-12-16",
@@ -1787,7 +1788,7 @@
   {
     "asin": "B0DXGPS7YB",
     "brand": "يونيون اير",
-    "name": "ديب فريزر 185لتر",
+    "name": "فريزر 185لتر",
     "specs": {
       "cap": "185"
     },
@@ -1803,7 +1804,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-24",
@@ -1843,7 +1844,7 @@
     "title": "Deep Freezer Horizontal 400 Liter - Alaska - CH400 (Silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17080.01,
+    "price": 17030.01,
     "img": "https://m.media-amazon.com/images/I/21F7n3QPfPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BPCNTLJB?tag=fineartslab-21",
     "active": true,
@@ -1867,7 +1868,7 @@
     "title": "Deep Freezer Horizontal 200L - Alaska - CH200 (Silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12029,
+    "price": 11999,
     "img": "https://m.media-amazon.com/images/I/41X1UIwB00L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BJQ68K31?tag=fineartslab-21",
     "active": true,
@@ -1930,7 +1931,7 @@
   {
     "asin": "B0BJQG8S4H",
     "brand": "Heinrichs",
-    "name": "3-Drawer فريزر 85لتر",
+    "name": "Heinrichs فريزر 85لتر",
     "specs": {
       "cap": "85"
     },
@@ -1938,7 +1939,7 @@
     "title": "3-Drawer Freezer - 85L Net Capacity, Temp: -18°C ~ -38°C, Airflow, Interchangeable Door Hinge, Energy Class E (WHITE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17873,
+    "price": 17800,
     "img": "https://m.media-amazon.com/images/I/31hmjow73lL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BJQG8S4H?tag=fineartslab-21",
     "active": true,
@@ -1964,13 +1965,13 @@
     "price": 19899,
     "img": "https://m.media-amazon.com/images/I/31KDXCvWHZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09SHXZBZ2?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "chest",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -2017,7 +2018,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "type": "upright",
     "lastSeenOut": "2026-12-16",
@@ -2072,7 +2073,7 @@
   {
     "asin": "B0CQRTF14N",
     "brand": "major appliances",
-    "name": "major فريزر",
+    "name": "major appliances فريزر",
     "specs": {},
     "model": "MT301B",
     "title": "major appliances Deep Freezer 7 Drawer Black 1 Shelf FNU-MT301B",
@@ -2127,7 +2128,7 @@
     "title": "PENGUIN - ES350 BLACK CHEST FREEZER - 317 L - LG compressor",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10876.12,
+    "price": 13900,
     "img": "https://m.media-amazon.com/images/I/31xvHT8t7jL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F7RH3M2G?tag=fineartslab-21",
     "active": true,
@@ -2233,7 +2234,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "type": "chest",
@@ -2259,7 +2260,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -2277,7 +2278,7 @@
     "title": "Fresh FNU-LR251BC Upright Freezer with 5 Drawers and 2 Shelves, 130 Liters Capacity, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 20200,
+    "price": 20433.87,
     "img": "https://m.media-amazon.com/images/I/21UxCXS7kGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJPNPFWY?tag=fineartslab-21",
     "active": true,
@@ -2309,7 +2310,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-27",
@@ -2335,7 +2336,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "type": "upright",
     "lastSeenOut": "2026-12-16",
@@ -2344,7 +2345,7 @@
   {
     "asin": "B0DJPN979Z",
     "brand": "فريش",
-    "name": "فريزر 200لتر عمودي",
+    "name": "فريش فريزر 200لتر عمودي",
     "specs": {
       "cap": "200",
       "type": "عمودي"
@@ -2368,7 +2369,7 @@
   {
     "asin": "B08X5YW8NC",
     "brand": "فريش",
-    "name": "فريزر 230لتر عمودي",
+    "name": "فريش فريزر 230لتر عمودي",
     "specs": {
       "cap": "230",
       "type": "عمودي"
@@ -2433,15 +2434,16 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "upright",
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DSWBWJQ9",
     "brand": "فريش",
-    "name": "فريزر عمودي",
+    "name": "فريش فريزر عمودي",
     "specs": {
       "type": "عمودي"
     },
@@ -2457,7 +2459,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-11-27",
@@ -2659,7 +2661,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "type": "upright",
     "outOfStockSince": "2026-12-04",
@@ -2689,7 +2691,7 @@
   {
     "asin": "B0H599CRZL",
     "brand": "بوش",
-    "name": "Free-standing فريزر",
+    "name": "بوش فريزر",
     "specs": {},
     "model": "",
     "title": "Free-standing Freezer, 172 x 59.5 cm",
@@ -2705,7 +2707,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "upright"
+    "type": "upright",
+    "list": 30999
   },
   {
     "asin": "B08Z7HQYKT",
@@ -2852,7 +2855,7 @@
   {
     "asin": "B0F48ZHD5L",
     "brand": "WAlaska",
-    "name": "Alaska فريزر 270لتر أفقي",
+    "name": "WAlaska فريزر 270لتر أفقي",
     "specs": {
       "cap": "270",
       "type": "أفقي"
@@ -2869,7 +2872,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -2944,7 +2947,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -3042,7 +3045,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-12",
@@ -3099,7 +3102,7 @@
   {
     "asin": "B0HL548HHQ",
     "brand": "OTCHA",
-    "name": "OCHA فريزر 350لتر أفقي",
+    "name": "OTCHA فريزر 350لتر أفقي",
     "specs": {
       "cap": "350",
       "type": "أفقي"
@@ -3123,7 +3126,7 @@
   {
     "asin": "B091J7FQ7G",
     "brand": "Penguin Cold Caps",
-    "name": "Penguin فريزر 404لتر أفقي",
+    "name": "Penguin Cold Caps فريزر",
     "specs": {
       "cap": "404",
       "type": "أفقي"
@@ -3140,7 +3143,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-02"
@@ -3189,7 +3192,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-14",
@@ -3265,7 +3268,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "chest"
+    "type": "chest",
+    "list": 21990
   },
   {
     "asin": "B0D92CCHVF",
@@ -3311,7 +3315,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "type": "upright",
@@ -3362,7 +3366,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-28",
@@ -3434,7 +3438,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -3459,7 +3463,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "type": "chest",
     "lastSeenOut": "2026-12-16",
@@ -3468,7 +3472,7 @@
   {
     "asin": "B0DXG5Z7LW",
     "brand": "يونيون اير",
-    "name": "ديب فريزر 185لتر",
+    "name": "فريزر 185لتر",
     "specs": {
       "cap": "185"
     },
@@ -3484,7 +3488,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -3509,7 +3513,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -3557,7 +3561,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "type": "chest",
     "lastSeenOut": "2026-12-16",
@@ -3581,7 +3585,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-11-27",
     "source": "search",
-    "missCount": 29,
+    "missCount": 30,
     "oosCount": 0,
     "reason": "not-found",
     "type": "upright"
@@ -3589,7 +3593,7 @@
   {
     "asin": "B09WYVT23L",
     "brand": "WAlaska",
-    "name": "Deep فريزر عمودي",
+    "name": "WAlaska فريزر عمودي",
     "specs": {
       "type": "عمودي"
     },
@@ -3659,7 +3663,7 @@
   {
     "asin": "B0GYTHPNJW",
     "brand": "Trust",
-    "name": "Trust فريزر 500لتر",
+    "name": "فريزر 500لتر",
     "specs": {
       "cap": "500"
     },
@@ -3702,7 +3706,7 @@
   {
     "asin": "B091NY6KKH",
     "brand": "فريش",
-    "name": "فريزر أفقي",
+    "name": "فريش فريزر أفقي",
     "specs": {
       "type": "أفقي"
     },
@@ -3791,7 +3795,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-05",
@@ -3824,7 +3828,7 @@
   {
     "asin": "B01LW40C83",
     "brand": "فريش",
-    "name": "فريزر 200لتر أفقي",
+    "name": "فريش فريزر 200لتر أفقي",
     "specs": {
       "cap": "200",
       "type": "أفقي"
@@ -4028,13 +4032,13 @@
     "price": 10339.49,
     "img": "https://m.media-amazon.com/images/I/414dIM+-JzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09QSSC4PQ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "chest",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -4058,7 +4062,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -4084,7 +4088,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -4156,7 +4160,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-11-27",
@@ -4190,7 +4194,7 @@
   {
     "asin": "B0CTKZ75VN",
     "brand": "Rich Home",
-    "name": "Rich فريزر 270لتر",
+    "name": "Rich Home فريزر 270لتر",
     "specs": {
       "cap": "270"
     },
@@ -4213,7 +4217,7 @@
   {
     "asin": "B0CTL1G7D3",
     "brand": "Rich Home",
-    "name": "Deep فريزر",
+    "name": "Rich Home فريزر",
     "specs": {},
     "model": "",
     "title": "Deep Freezer Rich Home Defrost - RH-CFD 350ss - ديب فريزر ريتش هوم",
@@ -4343,7 +4347,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "chest",
     "outOfStockSince": "2026-12-01",
@@ -4396,7 +4400,7 @@
   {
     "asin": "B0GW8MJFBW",
     "brand": "غير محدد",
-    "name": "EVIL فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "EVIL HEATER DEEP FREEZER TRIANGLE 1 COUNT MULTI",
@@ -4460,7 +4464,7 @@
   {
     "asin": "B0BQ5FCPTH",
     "brand": "غير محدد",
-    "name": "Large فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Large Size Adjustable Freezer and Washers Base Heavy Duty 4 Inch Hollow to Floor - Wheel and Brake - Maximum Expansion 80cm x 80cm - Weight Capacity up to 300 lbs",
@@ -4480,7 +4484,7 @@
   {
     "asin": "B0BFCG1D8F",
     "brand": "CARE HOME",
-    "name": "فريزر",
+    "name": "CARE HOME فريزر",
     "specs": {},
     "model": "",
     "title": "Fridge Deodorizer (7 Pack) - Refrigerator Deodorizer Odor Eliminator - More Effective Than Baking Soda – Natural Bamboo Activated Charcoal Fridge Odor Eliminator for Freezers, Coolers and Lunch Boxes",
@@ -4500,7 +4504,7 @@
   {
     "asin": "B07BH79CLF",
     "brand": "DCS Deals",
-    "name": "Pack فريزر",
+    "name": "DCS Deals فريزر",
     "specs": {},
     "model": "",
     "title": "Pack of 40 Round 22 cm (9in) Pans with 50 Plate Lids - Disposable Aluminum Cake Trays - Freezer and Oven Safe - for Baking, Cooking, Storing, and Reheating",
@@ -4514,14 +4518,15 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0H5T4VBWM",
     "brand": "غير محدد",
-    "name": "Dunya فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "GREY",
     "title": "Dunya Round Plastic Bowl with Lid-4 Liters - Large Food Storage Bowl, Clear Lid, BPA-Free, Freezer Safe Used for Fridge, Serving, Salad, Fruit & Meal Prep, 28.8 × 27.8 × 9.7 cm (Grey)",
@@ -4612,7 +4617,7 @@
   {
     "asin": "B09GW7YB71",
     "brand": "Liebherr",
-    "name": "LIEBHERR فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "LIEBHERR Freezer 6 Drawer GNsl 2323 Comfort NoFrost",
@@ -4633,7 +4638,7 @@
   {
     "asin": "B09G1HT1Y1",
     "brand": "Liebherr",
-    "name": "Liebherr فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Liebherr Nufrost 7 Drawer Freezer",
@@ -4674,7 +4679,7 @@
   {
     "asin": "B0CTL1544L",
     "brand": "Rich Home",
-    "name": "Rich فريزر 440لتر",
+    "name": "Rich Home فريزر 440لتر",
     "specs": {
       "cap": "440"
     },
@@ -4744,7 +4749,7 @@
   {
     "asin": "B09J5C52VW",
     "brand": "Tupperware",
-    "name": "فريزر",
+    "name": "Tupperware فريزر",
     "specs": {},
     "model": "",
     "title": "FREEZER MATES II HIGH 1.1L",
@@ -4785,7 +4790,7 @@
   {
     "asin": "B0FL4KBH6T",
     "brand": "غير محدد",
-    "name": "Soups فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Soup's Cubes 1/2 Cup * 6 Silicone Freezer Molds, Perfect for Storing Soups, Sauces, Juices, Desserts, Smoothie Prep and More, Freezer Portion Molds for Meal Prepping - Aqua 1/2 cup",
@@ -4805,7 +4810,7 @@
   {
     "asin": "B089LK3MKJ",
     "brand": "غير محدد",
-    "name": "Ice فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "AH175",
     "title": "Ice Breaker Healthy Ice Tray for Freezer by POP - Make and Serve Ice Without Touching Ice at All - No Spill Silicone Ice Cube Tray with Lid - Ice Cube Maker Makes 18 Ice Cubes, Aqua Blue AH175",
@@ -4866,7 +4871,7 @@
   {
     "asin": "B098TYD2PY",
     "brand": "Tupperware",
-    "name": "فريزر",
+    "name": "Tupperware فريزر",
     "specs": {},
     "model": "",
     "title": "freezer set 450 ml - 2 piece- Tupperware",
@@ -4940,7 +4945,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -4948,7 +4953,7 @@
   {
     "asin": "B07NYZCXTJ",
     "brand": "Leostar",
-    "name": "فريزر",
+    "name": "Leostar فريزر",
     "specs": {},
     "model": "",
     "title": "Other Adjustable freezer/washer holder adjustable freezer/washer holder, 21w x 8.75h x 2.6d",
@@ -4968,7 +4973,7 @@
   {
     "asin": "B0BK3MTCHX",
     "brand": "Spaceshoop",
-    "name": "فريزر",
+    "name": "Spaceshoop فريزر",
     "specs": {},
     "model": "GREY",
     "title": "Generic Ice Trays For Freezer, Portable Ice Ball Maker Ice Mold 2-in-1 Kettle Ice Cube Trays for Freezer with Bin Round Square Diamond Large Mini Ice Cubes New (Grey), one Size",
@@ -4988,7 +4993,7 @@
   {
     "asin": "B0GRSBX6XH",
     "brand": "غير محدد",
-    "name": "Multipurpose فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Multipurpose Refrigerator Lock for Kids Safety, Child Proof Fridge Door Lock with Strong Adhesive Strap for Cabinets, Drawers, Cupboards and Freezer Doors, Heavy Duty Home Safety Lock",
@@ -5008,7 +5013,7 @@
   {
     "asin": "B0H2ZRF8WG",
     "brand": "غير محدد",
-    "name": "Baby فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Baby Proof Refrigerator Lock Strap - Strong Adhesive Child Safety Latch for Fridge Door Cabinets Drawers and Freezer - Durable Multipurpose Safety Lock for Kids",
@@ -5029,7 +5034,7 @@
   {
     "asin": "B0GDGXQDYP",
     "brand": "Next store",
-    "name": "Thermal فريزر",
+    "name": "Next store فريزر",
     "specs": {},
     "model": "",
     "title": "Thermal Glass Set of 4 with Airtight Wood Lid with Spill Proof and Silicone Ventilation Icon, Oven, Microwave, Dishwasher and Freezer Safe — by Next Store",
@@ -5050,7 +5055,7 @@
   {
     "asin": "B0H11F9WGN",
     "brand": "غير محدد",
-    "name": "Imported فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Imported Silicone Ice Cube Tray with Lid – 14 Grid Freezer Mold for Iced Coffee, Cold Beverages, Fruit Ice Cubes, Smoothies & Kitchen Use",
@@ -5070,7 +5075,7 @@
   {
     "asin": "B0CTD2BGJB",
     "brand": "غير محدد",
-    "name": "Stackable فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Stackable Food Preservation Trays with Clear Plastic Lid, Dishwasher and Freezer Safe Trays Reusable Food Storage Trays for Vegetables, Fruits, Meat (2)",
@@ -5090,7 +5095,7 @@
   {
     "asin": "B0DWRVYWWQ",
     "brand": "QHSXMQ",
-    "name": "Ice فريزر",
+    "name": "QHSXMQ فريزر",
     "specs": {},
     "model": "",
     "title": "Ice Mold for Stanley Cup, Silicone Ice Moulds, Ice Cube Tray with Lid for Stanley Cup 20-40oz, Large Ice Trays for Freezer, 4 Compartments Ice Cube Moulds for Cocktails/Whisky/Drinks/Coffee（Grey）",
@@ -5110,7 +5115,7 @@
   {
     "asin": "B0HRSBC7FL",
     "brand": "غير محدد",
-    "name": "Analog فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Analog Refrigerator Freezer Thermometer Stainless Steel | -30°C to 30°C | Hang & Stand | Color-Coded Zones | Food Safety",
@@ -5124,7 +5129,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -5192,7 +5197,7 @@
   {
     "asin": "B0H7XHRRDF",
     "brand": "غير محدد",
-    "name": "Ice فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Ice Boxes 3 Pieces – Ice Cube Trays for Drinks | Easy to Use and Store in Freezer",
@@ -5212,7 +5217,7 @@
   {
     "asin": "B0HJ41LQ3Z",
     "brand": "غير محدد",
-    "name": "SL-0002 فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "SL-0002 Refrigerator Freezer AC Voltage Protector High Low Voltage Protector with Restart Delay LED Indicators EU Plug",
@@ -5267,13 +5272,15 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H5THJS5P",
     "brand": "غير محدد",
-    "name": "Food فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "GREEN",
     "title": "Food Storage Bowl with Lid – 4 Liters BPA-Free Plastic – Freezer Safe Round Ribbed Bowl – Kitchen, Fridge, Serving & Meal Prep – 28.8 × 27.8 × 9.7 cm (Green)",
@@ -5293,7 +5300,7 @@
   {
     "asin": "B0HJFWFM5C",
     "brand": "غير محدد",
-    "name": "Glass فريزر",
+    "name": "فريزر",
     "specs": {},
     "model": "",
     "title": "Glass Jar with Bamboo Lid and Golden Deer Decoration 500ml | Heat Resistant, Tight Silicone Closure, 8 Inch High, For Noodles & Pills, Freezer & Oven Safe",
@@ -5349,7 +5356,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5375,7 +5382,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11334.69
   },
   {
     "asin": "B08Z47R18W",
@@ -5443,7 +5451,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 14531.75
   },
   {
     "asin": "B097LYTQJH",
@@ -5457,13 +5466,13 @@
     "price": 15499,
     "img": "https://m.media-amazon.com/images/I/21ZqhaRP6+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B097LYTQJH?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -5532,7 +5541,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5540,7 +5549,7 @@
   {
     "asin": "B0C4BFXVVT",
     "brand": "إل جي",
-    "name": "إل جي فريزر",
+    "name": "فريش فريزر",
     "specs": {},
     "model": "MT270B",
     "title": "Fresh Freezer 6D Touch/FNU-MT270B LG",
@@ -5642,7 +5651,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5734,7 +5743,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 34290
   },
   {
     "asin": "B08YY2G4Z3",
@@ -5779,7 +5789,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5825,7 +5835,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5833,7 +5843,7 @@
   {
     "asin": "B0GW78X12Z",
     "brand": "Sponsored",
-    "name": "Built-in فريزر 106لتر",
+    "name": "Candor فريزر 106لتر",
     "specs": {
       "cap": "106"
     },

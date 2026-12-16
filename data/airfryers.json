@@ -12,7 +12,7 @@
     "title": "PHILIPS Air Fryer NA231/00 with touch panel, uses up to 90% less fat, 1700W, 6.2 Liter, with Rapid Air Technology (Black),Cooking window, Extra Large-International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6283.4,
+    "price": 6199,
     "img": "https://m.media-amazon.com/images/I/41ptUlLhXUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D1474ZT6?tag=fineartslab-21",
     "active": true,
@@ -72,7 +72,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-13"
+    "lastSeenOut": "2026-12-13",
+    "list": 6930
   },
   {
     "asin": "B0CPGPD4BY",
@@ -87,7 +88,7 @@
     "title": "Philips Dual Basket AirFryer 3000 Series - 2750W, 9L Capacity, 2 Basket Drawers, 8 Presets Touchscreen, Black - NA350/00, (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9290,
+    "price": 9199,
     "img": "https://m.media-amazon.com/images/I/31XOfaMra1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CPGPD4BY?tag=fineartslab-21",
     "active": true,
@@ -198,7 +199,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-04"
+    "lastSeenOut": "2026-12-04",
+    "list": 1449
   },
   {
     "asin": "B0BG9629CQ",
@@ -269,7 +271,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -309,7 +311,7 @@
     "title": "Philips Air Fryer 2000 Series 6.2L – Healthy Frying with RapidAir Technology, 13 Cooking Programs, Touchscreen, Viewing Window, Up to 90% Less Fat, Dishwasher Safe (NA230/09)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6145,
+    "price": 6199,
     "img": "https://m.media-amazon.com/images/I/41A5vRHHj+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CWP7WXB6?tag=fineartslab-21",
     "active": false,
@@ -342,9 +344,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CQVST8JP",
@@ -384,7 +387,7 @@
     "title": "Fresh Air Fryer 5Litres FAF-D1500B, 1500W, With Digital Screen, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3091,
+    "price": 3121,
     "img": "https://m.media-amazon.com/images/I/31VA3ggDt0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GD7K4M6Z?tag=fineartslab-21",
     "active": true,
@@ -416,7 +419,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -440,9 +443,10 @@
     "lastGood": "2026-12-16",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 0,
-    "lastSeenOut": "2026-12-08",
-    "reason": null
+    "oosCount": 1,
+    "lastSeenOut": "2026-12-16",
+    "reason": null,
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0C6QZNL42",
@@ -509,7 +513,7 @@
     "lastGood": "2026-12-09",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-09"
@@ -529,13 +533,13 @@
     "price": 2999.99,
     "img": "https://m.media-amazon.com/images/I/41jasyLNQnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D4ZBVYCP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-16",
     "lastGood": "2026-12-15",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -625,13 +629,13 @@
     "price": 3999,
     "img": "https://m.media-amazon.com/images/I/41NnKbZWx7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HG58R1XJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-16",
     "lastGood": "2026-12-15",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -940,7 +944,7 @@
     "lastGood": "2026-12-14",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -990,7 +994,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5000
   },
   {
     "asin": "B08XQDNG71",
@@ -1154,7 +1159,8 @@
     "missCount": 0,
     "oosCount": 0,
     "lastSeenOut": "2026-12-14",
-    "reason": null
+    "reason": null,
+    "list": 5972.97
   },
   {
     "asin": "B0FFHMBKCL",
@@ -1225,7 +1231,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 8000
   },
   {
     "asin": "B0DRC9MRH3",
@@ -1291,9 +1298,10 @@
     "lastGood": "2026-12-16",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0C8NV1365",
@@ -1385,7 +1393,7 @@
     "lastGood": "2026-11-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -1410,7 +1418,7 @@
     "lastGood": "2026-12-06",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-06"
@@ -1505,7 +1513,7 @@
     "lastGood": "2026-12-13",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-14"
@@ -1530,7 +1538,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1578,9 +1586,10 @@
     "lastGood": "2026-12-16",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0C4C72Y9Y",
@@ -1602,7 +1611,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27"
@@ -1650,7 +1659,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7699.95
   },
   {
     "asin": "B0F89L37HK",
@@ -1698,7 +1708,7 @@
     "lastGood": "2026-11-19",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -1706,7 +1716,7 @@
   {
     "asin": "B0FXBFHBDP",
     "brand": "NC",
-    "name": "NC قلاية",
+    "name": "نيوتريكوك قلاية",
     "specs": {},
     "model": "AFS330",
     "title": "NC AIR FRYER SLIM XXXLNC-AFS330",
@@ -1794,7 +1804,7 @@
   {
     "asin": "B0FV3C1ZB1",
     "brand": "NC",
-    "name": "NC قلاية 30لتر",
+    "name": "نيوتريكوك قلاية 30لتر",
     "specs": {
       "cap": "30"
     },
@@ -1849,7 +1859,7 @@
     "title": "Philips Air Fryer 5000 Series Dual Basket With Steam – 9L Capacity, Rapidair Plus Technology For Juicy Chicken, Crusty Bread, 19 Cooking Programs, Steam Clean Function (Na555/09)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14049.43,
+    "price": 14050,
     "img": "https://m.media-amazon.com/images/I/31nY89ODslL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DQLM3KFX?tag=fineartslab-21",
     "active": true,
@@ -1986,7 +1996,7 @@
     "title": "Ninja MAX Dual Zone Digital Air Fryer, 2 Drawers, 9.5L, 6-in-1, Uses No Oil, Air Fry, Max Crisp, Roast, Bake, Reheat, Dehydrate, Non-Stick, Dishwasher Safe Baskets, Gun Metal Grey DZ400UK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15700.09,
+    "price": 15699.99,
     "img": "https://m.media-amazon.com/images/I/31m8Z23hYWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4KKN7BD?tag=fineartslab-21",
     "active": false,
@@ -2040,9 +2050,10 @@
     "lastGood": "2026-12-16",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GLQ9WQY1",
@@ -2163,7 +2174,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 10290
   },
   {
     "asin": "B0CJVRLY8T",
@@ -2232,7 +2244,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -2430,7 +2442,7 @@
   {
     "asin": "B0GDF8W3XL",
     "brand": "NC",
-    "name": "NC قلاية",
+    "name": "نيوتريكوك قلاية",
     "specs": {},
     "model": "AFDS330",
     "title": "NC DUOSTACK AIR FRYER PRO 9.6LNC-AFDS330",
@@ -2535,7 +2547,7 @@
     "lastGood": "2026-12-06",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-06"
@@ -2559,7 +2571,7 @@
     "lastGood": "2026-12-12",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -2567,7 +2579,7 @@
   {
     "asin": "B0DSLCV151",
     "brand": "كينوود",
-    "name": "كينوود قلاية 5لتر",
+    "name": "إل جي قلاية 5لتر",
     "specs": {
       "cap": "5"
     },
@@ -2607,7 +2619,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -2631,7 +2643,7 @@
     "lastGood": "2026-11-25",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -2639,7 +2651,7 @@
   {
     "asin": "B0DXD96SY7",
     "brand": "Air",
-    "name": "قلاية 5لتر 1450وات",
+    "name": "Rafal قلاية 5لتر 1450وات",
     "specs": {
       "cap": "5",
       "watt": "1450"
@@ -2678,7 +2690,7 @@
     "lastGood": "2026-12-01",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-02"
@@ -2704,7 +2716,8 @@
     "source": "legacy",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4999
   },
   {
     "asin": "B0837H1TCV",
@@ -2715,7 +2728,7 @@
     "title": "NINJA Air Fryer MAX AF160EU",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8715,
+    "price": 8710,
     "img": "https://m.media-amazon.com/images/I/31U4+FaL3GL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0837H1TCV?tag=fineartslab-21",
     "active": true,
@@ -2833,7 +2846,7 @@
     "lastGood": "2026-12-09",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -2883,7 +2896,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-28"
@@ -2899,7 +2912,7 @@
     "title": "Ninja Foodi FlexDrawer Air Fryer, Double Zone with Removable Divider, 10.4L Large Tray, 7-in-1 Air Fryer Without Oil, Fryer, Deep Fryer, Baking, Maximum Crunchy Parts",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19999,
+    "price": 17499,
     "img": "https://m.media-amazon.com/images/I/31g1iafCmzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DFYRN3GC?tag=fineartslab-21",
     "active": true,
@@ -2933,9 +2946,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HJ6CRHHK",
@@ -2958,9 +2972,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CP8WWZFZ",
@@ -3001,7 +3016,7 @@
     "title": "Silver Crest Air Fryer, 6L capacity, 2400W power, digital touch screen for healthy oil-free frying",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1264.65,
+    "price": 1264.62,
     "img": "https://m.media-amazon.com/images/I/419Xk2qmfRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H6MGMGZJ?tag=fineartslab-21",
     "active": true,
@@ -3033,9 +3048,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-07"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CQMYP3LF",
@@ -3082,7 +3098,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 1699
   },
   {
     "asin": "B0C3V86BJB",
@@ -3097,7 +3114,7 @@
     "title": "BLACK+DECKER 12-in-1 Large Air Fryer with Touch Screen with Rapid Hot Air Circulation for Frying, Grilling, Roasting, Baking, 5.8L, 2kg, 1800W, AF5800-B5, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6600,
+    "price": 7212.1,
     "img": "https://m.media-amazon.com/images/I/51KmADEPisL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C3V86BJB?tag=fineartslab-21",
     "active": true,
@@ -3130,7 +3147,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-14"
@@ -3156,7 +3173,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -3277,8 +3294,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0C1J53X89",
@@ -3353,7 +3372,7 @@
   {
     "asin": "B09PJLNPW8",
     "brand": "بلاك أند ديكر",
-    "name": "قلاية 4لتر",
+    "name": "بلاك قلاية 4لتر",
     "specs": {
       "cap": "4"
     },
@@ -3375,7 +3394,7 @@
   {
     "asin": "B0DWXXHH8D",
     "brand": "فريش",
-    "name": "oven قلاية 25لتر",
+    "name": "فريش قلاية 25لتر",
     "specs": {
       "cap": "25"
     },
@@ -3414,7 +3433,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6499
   },
   {
     "asin": "B09PNF7F6W",
@@ -3476,7 +3496,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-16"
@@ -3490,7 +3510,7 @@
     "title": "Black & Decker Xl Air Fryer Aerofry, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4615.88,
+    "price": 4666.6,
     "img": "https://m.media-amazon.com/images/I/31G7nz3FyuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07YRXCBPJ?tag=fineartslab-21",
     "active": true,
@@ -3542,7 +3562,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -3598,7 +3618,7 @@
   {
     "asin": "B0CW1ZPM6B",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON قلاية 3.2لتر 1400وات",
+    "name": "EDISON ELECTRIC قلاية 3.2لتر",
     "specs": {
       "cap": "3.2",
       "watt": "1400",
@@ -3616,7 +3636,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -3740,7 +3760,7 @@
   {
     "asin": "B0CW21CZ2N",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON قلاية 22لتر 1900وات",
+    "name": "EDISON ELECTRIC قلاية 22لتر",
     "specs": {
       "cap": "22",
       "watt": "1900"
@@ -3757,7 +3777,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -3830,7 +3850,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3075.35
   },
   {
     "asin": "B0CQVN6GDY",
@@ -3947,7 +3968,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -4041,7 +4062,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8361
   },
   {
     "asin": "B0GZKCGXC2",
@@ -4110,7 +4132,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -4184,7 +4206,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -4215,7 +4237,7 @@
   {
     "asin": "B09MLXH6R8",
     "brand": "Heinrichs",
-    "name": "HEINRICHS قلاية 12لتر 1800وات",
+    "name": "Heinrichs قلاية 12لتر 1800وات",
     "specs": {
       "cap": "12",
       "watt": "1800",
@@ -4225,7 +4247,7 @@
     "title": "HEINRICHS Hot Air Fryer (12 liter) Mini Oven Air Fryer with Digital LED Display LCD Touch Display, 9 Programmes 1800 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10138.54,
+    "price": 10116.99,
     "img": "https://m.media-amazon.com/images/I/41Qx-UY6smL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09MLXH6R8?tag=fineartslab-21",
     "active": true,
@@ -4327,9 +4349,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HF69SG4T",
@@ -4358,7 +4381,7 @@
   {
     "asin": "B0HK2FRB6M",
     "brand": "جاماكي",
-    "name": "JAMAKY قلاية 5لتر 1800وات",
+    "name": "قلاية 5لتر 1800وات",
     "specs": {
       "cap": "5",
       "watt": "1800"
@@ -4399,7 +4422,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -4491,7 +4514,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -4546,7 +4569,7 @@
   {
     "asin": "B0CW1YGGZ5",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON قلاية 22لتر 1900وات",
+    "name": "EDISON ELECTRIC قلاية 22لتر",
     "specs": {
       "cap": "22",
       "watt": "1900"
@@ -4563,7 +4586,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -4616,7 +4639,7 @@
   {
     "asin": "B0CW3LK2Z6",
     "brand": "EDISON ELECTRIC",
-    "name": "EDISON قلاية 6.5لتر 1800وات",
+    "name": "EDISON ELECTRIC قلاية 6.5لتر",
     "specs": {
       "cap": "6.5",
       "watt": "1800"
@@ -4633,7 +4656,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -4680,9 +4703,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CXTPK12L",
@@ -4771,7 +4795,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -4779,7 +4803,7 @@
   {
     "asin": "B0D3FTKSXN",
     "brand": "Daga",
-    "name": "قلاية",
+    "name": "Daga قلاية",
     "specs": {},
     "model": "",
     "title": "Air Fryer Crispy Bread Maker, Premium Multi-Purpose Air Fryer with Grill Mesh Tray, Non-Stick Square Pan Design, Oven Safe",
@@ -4793,7 +4817,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -4815,7 +4839,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -5026,7 +5050,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4764
   },
   {
     "asin": "B08XRRRSJZ",
@@ -5048,7 +5073,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8999
   },
   {
     "asin": "B0783SSSPY",
@@ -5209,7 +5235,7 @@
   {
     "asin": "B0DRN5WW2J",
     "brand": "جاماكي",
-    "name": "Jamaky قلاية 10لتر 2000وات",
+    "name": "قلاية 10لتر 2000وات تاتش",
     "specs": {
       "cap": "10",
       "watt": "2000",
@@ -5252,7 +5278,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -5302,7 +5328,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4214.99
   },
   {
     "asin": "B0BZWKPNZN",
@@ -5330,7 +5357,7 @@
   {
     "asin": "B0F6LJYHFS",
     "brand": "جاماكي",
-    "name": "Jmaki قلاية 6.5لتر 1600وات",
+    "name": "قلاية 6.5لتر 1600وات تاتش",
     "specs": {
       "cap": "6.5",
       "watt": "1600",
@@ -5348,7 +5375,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -5396,9 +5423,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B09GNYYG9L",
@@ -5444,9 +5472,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CZDFBLJQ",
@@ -5545,7 +5574,7 @@
   {
     "asin": "B0DRN3VD87",
     "brand": "جاماكي",
-    "name": "Jamaky قلاية 8.5لتر 1800وات",
+    "name": "قلاية 8.5لتر 1800وات تاتش",
     "specs": {
       "cap": "8.5",
       "watt": "1800",
@@ -5658,7 +5687,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6031.4
   },
   {
     "asin": "B0G1MVX733",
@@ -5679,8 +5709,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DJF77CTV",
@@ -5703,7 +5735,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 15257.41
   },
   {
     "asin": "B0BMGG34J2",
@@ -5844,7 +5877,7 @@
   {
     "asin": "B0CXN576L6",
     "brand": "SONAI",
-    "name": "Sonai قلاية",
+    "name": "SONAI قلاية",
     "specs": {},
     "model": "",
     "title": "Sonai Air Fryer Cook Master pro classic",
@@ -5999,7 +6032,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "type": "large",
     "outOfStockSince": "2026-12-03",
@@ -6074,7 +6107,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "type": "large",
     "outOfStockSince": "2026-12-08",
@@ -6100,7 +6133,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "compact",
     "outOfStockSince": "2026-12-15",
@@ -6175,7 +6208,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6199,7 +6232,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 9,
+    "missCount": 10,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6238,7 +6271,7 @@
     "title": "Dollar Air Fryer L - 2500W, 50Hz, 6L, 1kg, Analog, Rapid Air Technology, HomeID Connected, Black - HD9200/90",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1179,
+    "price": 1199,
     "img": "https://m.media-amazon.com/images/I/41MX8YSJezL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5JVMLDP?tag=fineartslab-21",
     "active": true,
@@ -6294,8 +6327,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HB5GFGBW",
@@ -6332,7 +6367,7 @@
     "title": "Air Fryer 6 Liter 2400W Multifunction Touch Screen - Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1049,
+    "price": 1040,
     "img": "https://m.media-amazon.com/images/I/517NIw7Y1tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FDGLCR1H?tag=fineartslab-21",
     "active": true,
@@ -6380,7 +6415,7 @@
     "title": "Air Fryer, 6L 2400W Multifunctional Air Fryer, Black, Suitable for Family, Time and Temperature Control, for Cooking, Potatoes, Chicken, Bakery",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1363,
+    "price": 1270,
     "img": "https://m.media-amazon.com/images/I/31UdwV63NnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWPJCBVH?tag=fineartslab-21",
     "active": true,
@@ -6389,7 +6424,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1400
   },
   {
     "asin": "B0G3Q7WG3S",
@@ -6412,9 +6448,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0G4K8FTXB",
@@ -6462,7 +6499,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1399
   },
   {
     "asin": "B0H7KY6QKJ",
@@ -6504,13 +6542,13 @@
     "price": 1499,
     "img": "https://m.media-amazon.com/images/I/31Po5W1pfrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FLKFVM4W?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -6536,7 +6574,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1525
   },
   {
     "asin": "B0F4Q2Q6C4",
@@ -6560,7 +6599,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1780
   },
   {
     "asin": "B0HFX47QFB",
@@ -6583,7 +6623,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6614,7 +6654,7 @@
   {
     "asin": "B0H78TGYTG",
     "brand": "6L",
-    "name": "6L قلاية 6لتر 2400وات",
+    "name": "قلاية 6لتر 2400وات تاتش",
     "specs": {
       "cap": "6",
       "watt": "2400",
@@ -6685,7 +6725,7 @@
   {
     "asin": "B0FM8HNC8Y",
     "brand": "Next",
-    "name": "Next قلاية 6لتر 2400وات",
+    "name": "Next store قلاية 6لتر",
     "specs": {
       "cap": "6",
       "watt": "2400",
@@ -6727,9 +6767,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0H795X4CY",
@@ -6938,7 +6979,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3079.07
   },
   {
     "asin": "B0GQMLSP6G",
@@ -7011,7 +7053,7 @@
   {
     "asin": "B0H46LKWTY",
     "brand": "Sponsored",
-    "name": "Luma قلاية 8لتر 2000وات",
+    "name": "HOMA قلاية 8لتر 2000وات",
     "specs": {
       "cap": "8",
       "watt": "2000",
@@ -7057,7 +7099,7 @@
   {
     "asin": "B0H46MYGS6",
     "brand": "Luma",
-    "name": "Luma قلاية 11لتر 2600وات",
+    "name": "HOMA قلاية 11لتر 2600وات",
     "specs": {
       "cap": "11",
       "watt": "2600",
@@ -7067,7 +7109,7 @@
     "title": "Luma Bella - Digital Air Fryer 11L, 2600W - A1-24",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3821.67,
+    "price": 3789,
     "img": "https://m.media-amazon.com/images/I/41hDVcumikL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H46MYGS6?tag=fineartslab-21",
     "active": true,
@@ -7259,7 +7301,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-14",
+    "list": 4750
   },
   {
     "asin": "B0CZD8GX9D",
@@ -7305,7 +7348,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -7360,7 +7403,7 @@
   {
     "asin": "B0H582J8ZB",
     "brand": "Winning",
-    "name": "Winning قلاية 5.5لتر 1400وات",
+    "name": "Homagator قلاية 5.5لتر 1400وات",
     "specs": {
       "cap": "5.5",
       "watt": "1400"
@@ -7478,7 +7521,7 @@
   {
     "asin": "B0BKYF1ZNW",
     "brand": "Sk-8014",
-    "name": "Sk-8014 قلاية 8لتر 1800وات",
+    "name": "سوكاني قلاية 8لتر 1800وات",
     "specs": {
       "cap": "8",
       "watt": "1800"
@@ -7539,7 +7582,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -7613,9 +7656,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0D3M7KMFY",
@@ -7772,13 +7816,13 @@
     "price": 5420.95,
     "img": "https://m.media-amazon.com/images/I/41wLA+f2s8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY12ML63?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -7817,7 +7861,7 @@
     "title": "MediaTech Healthy Air Fryer XXL, 6 L,Digital Touch Control,See-through Window,Oil-Less Fryer, Easy clean Basket, 12 Preset Functions, Rapid Air Convection,MT-AF35D- Black(2 Years Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6169.36,
+    "price": 6195.76,
     "img": "https://m.media-amazon.com/images/I/31osBbDgWKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DGTX3RZY?tag=fineartslab-21",
     "active": true,
@@ -7891,14 +7935,13 @@
     "price": 5727.18,
     "img": "https://m.media-amazon.com/images/I/31bes8eD4kL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D14BB5XY?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-12",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-13",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -7951,7 +7994,7 @@
   {
     "asin": "B0H5RGDRG6",
     "brand": "كينوود",
-    "name": "كينوود قلاية 7لتر 1800وات",
+    "name": "قلاية 7لتر 1800وات رقمي",
     "specs": {
       "cap": "7",
       "watt": "1800",
@@ -8018,7 +8061,7 @@
   {
     "asin": "B08GL7X2KB",
     "brand": "Touch",
-    "name": "Touch قلاية 8لتر 2400وات",
+    "name": "Touch Elzenouki قلاية 8لتر",
     "specs": {
       "cap": "8",
       "watt": "2400",
@@ -8036,7 +8079,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -8178,7 +8221,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -8351,7 +8394,7 @@
     "title": "KENWOOD Digital Twin Air Fryer 1.7KG+1.7KG 4L+4L XXXL Capacity with DualZone Technology & Dual Frying Baskets for Frying, Grilling, Broiling, Roasting, Baking, Toasting & Reheating HFP70.000BK Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7799,
+    "price": 7750,
     "img": "https://m.media-amazon.com/images/I/41YtK-WVo7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09SZK8BTP?tag=fineartslab-21",
     "active": true,
@@ -8445,7 +8488,7 @@
     "title": "Philips Airfryer XL, 6.2 L, 1700 W, Analogue, 12 Cooking Functions, Rapid Air Technology, Black - NA130/00",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7999,
+    "price": 11599,
     "img": "https://m.media-amazon.com/images/I/41Cce+XIuSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJJYDQ5G?tag=fineartslab-21",
     "active": true,
@@ -8544,7 +8587,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8999
   },
   {
     "asin": "B0D8WKC1HW",
@@ -8566,7 +8610,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9367.37
   },
   {
     "asin": "B0CPMBQCDX",
@@ -8595,7 +8640,7 @@
   {
     "asin": "B0CWSB7DWX",
     "brand": "Edison",
-    "name": "Edison قلاية 14.5لتر",
+    "name": "قلاية 14.5لتر",
     "specs": {
       "cap": "14.5"
     },
@@ -8617,7 +8662,7 @@
   {
     "asin": "B0CR554S18",
     "brand": "Edison",
-    "name": "Edison قلاية 14.5لتر 1700وات",
+    "name": "قلاية 14.5لتر 1700وات",
     "specs": {
       "cap": "14.5",
       "watt": "1700"
@@ -8680,7 +8725,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -8688,7 +8733,7 @@
   {
     "asin": "B0CPT7V4SG",
     "brand": "Edison",
-    "name": "Edison قلاية 9لتر 1750وات",
+    "name": "قلاية 9لتر 1750وات",
     "specs": {
       "cap": "9",
       "watt": "1750"
@@ -8728,7 +8773,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11999
   },
   {
     "asin": "B0DPB6X4LC",
@@ -8757,7 +8803,7 @@
   {
     "asin": "B0CWNXKY9B",
     "brand": "Airfryer",
-    "name": "Airfryer قلاية 4.2لتر 1500وات",
+    "name": "فيليبس قلاية 4.2لتر 1500وات",
     "specs": {
       "cap": "4.2",
       "watt": "1500",
@@ -8834,7 +8880,7 @@
     "title": "Xiaomi Smart Double Stack Air Fryer 12L",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15620,
+    "price": 15600,
     "img": "https://m.media-amazon.com/images/I/21rBpupuZ1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FXGFZYHC?tag=fineartslab-21",
     "active": true,
@@ -8935,7 +8981,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 19330
   },
   {
     "asin": "B09T9HJQN7",

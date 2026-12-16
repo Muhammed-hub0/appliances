@@ -67,7 +67,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -83,7 +83,7 @@
     "title": "Philips HD2510/90 Toaster, 2 Slice Capacity, 6 Levels, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2175,
+    "price": 2200,
     "img": "https://m.media-amazon.com/images/I/416lLZukJoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJJXSRKS?tag=fineartslab-21",
     "active": true,
@@ -160,7 +160,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "type": "4-slice",
     "outOfStockSince": "2026-12-12",
@@ -177,7 +177,7 @@
     "title": "Braun Breakfast HT1010WH Toaster, 2 Slots, 8 Browning Settings, Bun Warmer, 900 Watts, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2290.56,
+    "price": 2288.56,
     "img": "https://m.media-amazon.com/images/I/317Fq96WEwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0926S79HS?tag=fineartslab-21",
     "active": true,
@@ -298,7 +298,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -363,7 +363,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -516,7 +516,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -530,7 +530,7 @@
     "title": "Philips Daily Collection Toaster - White, HD2581, Plastic",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2388,
+    "price": 2300,
     "img": "https://m.media-amazon.com/images/I/21DZFR1+amL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01N7XJPG7?tag=fineartslab-21",
     "active": true,
@@ -554,13 +554,13 @@
     "price": 1749,
     "img": "https://m.media-amazon.com/images/I/41QiRv-QP4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0838HMHB1?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -659,7 +659,7 @@
   {
     "asin": "B0HKGTVZYD",
     "brand": "جاماكي",
-    "name": "JAMAKY محمصة 2شرائح 760وات",
+    "name": "محمصة 2شرائح 760وات",
     "specs": {
       "slots": "2",
       "watt": "760"
@@ -676,7 +676,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -684,7 +684,7 @@
   {
     "asin": "B07Q5QJPPH",
     "brand": "Profi Cook",
-    "name": "ProfiCook محمصة 2شرائح 850وات",
+    "name": "Profi Cook محمصة 2شرائح",
     "specs": {
       "slots": "2",
       "watt": "850"
@@ -707,7 +707,7 @@
   {
     "asin": "B0GYTVW2JB",
     "brand": "جاماكي",
-    "name": "JMK2701 محمصة 700وات",
+    "name": "محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -731,7 +731,7 @@
   {
     "asin": "B08Y8VNDVZ",
     "brand": "SONAI",
-    "name": "Sonai محمصة 730وات",
+    "name": "SONAI محمصة 730وات",
     "specs": {
       "watt": "730"
     },
@@ -753,7 +753,7 @@
   {
     "asin": "B09KVLCB8C",
     "brand": "SONAI",
-    "name": "Sonai محمصة 870وات",
+    "name": "SONAI محمصة 870وات",
     "specs": {
       "watt": "870"
     },
@@ -798,7 +798,7 @@
   {
     "asin": "B09LMQMC3W",
     "brand": "SONAI",
-    "name": "Sonai محمصة 1400وات",
+    "name": "SONAI محمصة 1400وات",
     "specs": {
       "watt": "1400"
     },
@@ -814,7 +814,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -822,7 +822,7 @@
   {
     "asin": "B0FHGHYDZH",
     "brand": "غير محدد",
-    "name": "Sookani محمصة 700وات",
+    "name": "محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -860,9 +860,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DFD3L63B",
@@ -1097,7 +1098,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -1121,7 +1122,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -1145,7 +1146,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -1298,7 +1299,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -1329,7 +1330,7 @@
   {
     "asin": "B0BR9W7XBB",
     "brand": "KARACA",
-    "name": "Karaca محمصة 4شرائح 1800وات",
+    "name": "KARACA محمصة 4شرائح 1800وات",
     "specs": {
       "slots": "4",
       "watt": "1800"
@@ -1346,9 +1347,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0DNBNTLJV",
@@ -1393,7 +1395,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -1401,7 +1403,7 @@
   {
     "asin": "B0GVPPKJ7R",
     "brand": "غير محدد",
-    "name": "Toaster محمصة 2شرائح 800وات",
+    "name": "محمصة 2شرائح 800وات",
     "specs": {
       "slots": "2",
       "watt": "800"
@@ -1492,7 +1494,7 @@
   {
     "asin": "B0BDMF7NWM",
     "brand": "Heinrichs",
-    "name": "American محمصة 900وات",
+    "name": "Heinrichs محمصة 900وات",
     "specs": {
       "watt": "900"
     },
@@ -1514,7 +1516,7 @@
   {
     "asin": "B0HFMF15CT",
     "brand": "غير محدد",
-    "name": "Danny محمصة 2شرائح",
+    "name": "محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1530,7 +1532,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -1560,7 +1562,7 @@
   {
     "asin": "B0BR9XKL54",
     "brand": "KARACA",
-    "name": "Karaca محمصة 1800وات",
+    "name": "KARACA محمصة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -1576,8 +1578,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B00XNUIGD2",
@@ -1590,7 +1594,7 @@
     "title": "Smeg 50's Style Retro Aesthetic 4 Slice Toaster 6 Presets with 2 Extra Wide Slots, Pastel Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8430.53,
+    "price": 10422.97,
     "img": "https://m.media-amazon.com/images/I/41I0kWiHg+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00XNUIGD2?tag=fineartslab-21",
     "active": true,
@@ -1604,7 +1608,7 @@
   {
     "asin": "B0HP8C8GNK",
     "brand": "Rowlett",
-    "name": "Rowlett محمصة 6شرائح",
+    "name": "محمصة 6شرائح",
     "specs": {
       "slots": "6"
     },
@@ -1649,7 +1653,7 @@
   {
     "asin": "B097LLCHHM",
     "brand": "SONAI",
-    "name": "Sonai محمصة 2شرائح",
+    "name": "SONAI محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1671,7 +1675,7 @@
   {
     "asin": "B010TSW0PA",
     "brand": "Smeg",
-    "name": "SMEG محمصة 2شرائح",
+    "name": "Smeg محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -1687,7 +1691,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-13"
@@ -1828,7 +1832,7 @@
   {
     "asin": "B0D7YSDQFS",
     "brand": "Hazel Quinn",
-    "name": "Hazel محمصة 815وات",
+    "name": "Hazel Quinn محمصة 815وات",
     "specs": {
       "watt": "815"
     },
@@ -1931,9 +1935,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B01EHPISLG",
@@ -1998,7 +2003,7 @@
   {
     "asin": "B07V3NFH2F",
     "brand": "Smeg",
-    "name": "SMEG محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "TSF01GOEU",
     "title": "SMEG Tsf01goeu Toaster 2x2",
@@ -2058,7 +2063,7 @@
   {
     "asin": "B07V5QDV6W",
     "brand": "Smeg",
-    "name": "SMEG محمصة",
+    "name": "Smeg محمصة",
     "specs": {},
     "model": "TSF01RGEU",
     "title": "SMEG Tsf01rgeu Toaster",
@@ -2118,7 +2123,7 @@
   {
     "asin": "B0HP44D16Q",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Saga Green | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2138,7 +2143,7 @@
   {
     "asin": "B0HP3J7Z9R",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Baby Blue | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2158,7 +2163,7 @@
   {
     "asin": "B0HP44LXVD",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Red | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2178,7 +2183,7 @@
   {
     "asin": "B0BMG2TDBD",
     "brand": "Profi Cook",
-    "name": "ProfiCook محمصة 2شرائح 850وات",
+    "name": "Profi Cook محمصة 2شرائح",
     "specs": {
       "slots": "2",
       "watt": "850"
@@ -2225,7 +2230,7 @@
   {
     "asin": "B09KVHQF45",
     "brand": "SONAI",
-    "name": "Sonai محمصة 870وات",
+    "name": "SONAI محمصة 870وات",
     "specs": {
       "watt": "870"
     },
@@ -2247,7 +2252,7 @@
   {
     "asin": "B0GV4LFTB1",
     "brand": "Next store",
-    "name": "Next محمصة",
+    "name": "Next store محمصة",
     "specs": {},
     "model": "",
     "title": "Next store Electric Grill Maker with Non-Stick Coating - Quick Panini Sandwich Maker, Modern Home Toaster and Professional Grill Plates",
@@ -2290,7 +2295,7 @@
   {
     "asin": "B0H18QWV4X",
     "brand": "Homagator",
-    "name": "WINNING محمصة 4شرائح 1200وات",
+    "name": "Homagator محمصة 4شرائح 1200وات",
     "specs": {
       "slots": "4",
       "watt": "1200"
@@ -2307,7 +2312,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -2331,7 +2336,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -2355,7 +2360,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -2383,7 +2388,7 @@
   {
     "asin": "B0FK5D29NF",
     "brand": "غير محدد",
-    "name": "Toaster محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Toaster Jig Glow in The Dark Fishing Hook with Tails for Imagination 90g/Hawk Size 0/3.Tan - Vietnamese",
@@ -2397,7 +2402,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -2427,7 +2432,7 @@
   {
     "asin": "B0HP3T5WTV",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Black | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2447,7 +2452,7 @@
   {
     "asin": "B0HNV1GT23",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster pink | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -2467,7 +2472,7 @@
   {
     "asin": "B0HP6DGLY3",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Summer Bundle Kettle, Toaster, Blender and Juicer _ Cream | Pastel Blue Finish, 4-Piece Set, Retro Style Design, Chrome Accents, Matching Collection",
@@ -2509,7 +2514,7 @@
   {
     "asin": "B0CP61R334",
     "brand": "Smeg",
-    "name": "محمصة 2شرائح",
+    "name": "Smeg محمصة 2شرائح",
     "specs": {
       "slots": "2"
     },
@@ -2551,13 +2556,13 @@
   {
     "asin": "B0GDN82RF5",
     "brand": "zain",
-    "name": "ZAIN محمصة",
+    "name": "zain محمصة",
     "specs": {},
     "model": "",
     "title": "ZAIN Arabic Toaster Spider Car, Kids Toy Vehicle",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 525.36,
+    "price": 472.82,
     "img": "https://m.media-amazon.com/images/I/41iTYOj4t9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GDN82RF5?tag=fineartslab-21",
     "active": false,
@@ -2737,7 +2742,7 @@
   {
     "asin": "B0H9BVP2G4",
     "brand": "JAMAKY",
-    "name": "JAMAKY محمصة 700وات",
+    "name": "محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -2760,7 +2765,7 @@
   {
     "asin": "B0CKX4NJT8",
     "brand": "COOKEEZ",
-    "name": "COOKEEZ محمصة",
+    "name": "COOKEEZ MAKERY محمصة",
     "specs": {},
     "model": "",
     "title": "COOKEEZ MAKERY Toasty Treatz Toaster with Scented Plush, Styles Vary, Ages 5+",
@@ -2802,7 +2807,7 @@
   {
     "asin": "B0HT4NHYDW",
     "brand": "Toast",
-    "name": "Toast محمصة 700وات",
+    "name": "محمصة 700وات",
     "specs": {
       "watt": "700"
     },
@@ -2818,7 +2823,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -2826,7 +2831,7 @@
   {
     "asin": "B0HSPDRMFB",
     "brand": "JMK2705",
-    "name": "JMK2705 محمصة 2شرائح 760وات",
+    "name": "محمصة 2شرائح 760وات",
     "specs": {
       "slots": "2",
       "watt": "760"
@@ -2843,7 +2848,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -2893,7 +2898,7 @@
   {
     "asin": "B0HBRLLKGQ",
     "brand": "Flat",
-    "name": "Flat محمصة 600وات",
+    "name": "محمصة 600وات",
     "specs": {
       "watt": "600"
     },
@@ -2937,7 +2942,7 @@
   {
     "asin": "B0HP8C5LJS",
     "brand": "Toaster",
-    "name": "Toaster محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Toaster with Colorful Motifs, 2 Slots | Art Hand Pattern, Italian Design, Metal Chassis, Daily Use, Multicolor Bright",
@@ -2951,7 +2956,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -2965,17 +2970,16 @@
     "title": "Sokany 907 Portable 7 in 1 Electric Grill Bread Toaster Sand Machine",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3198,
+    "price": 2999,
     "img": "https://m.media-amazon.com/images/I/41WYrnIspcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKYH34MC?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -3013,7 +3017,7 @@
     "title": "BEKO Toaster, 2 Slices, 7 manual Browning levels, 800 Watts, White - TAM 4220 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1975,
+    "price": 2999,
     "img": "https://m.media-amazon.com/images/I/21tGSbUzqwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CKDCJVCL?tag=fineartslab-21",
     "active": true,
@@ -3065,7 +3069,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -3137,7 +3141,7 @@
   {
     "asin": "B0GF7RKGKB",
     "brand": "Al",
-    "name": "Al محمصة 1400وات",
+    "name": "محمصة 1400وات",
     "specs": {
       "watt": "1400"
     },
@@ -3179,7 +3183,7 @@
   {
     "asin": "B0HM2X379S",
     "brand": "Toaster",
-    "name": "Toaster محمصة 950وات",
+    "name": "محمصة 950وات",
     "specs": {
       "watt": "950"
     },
@@ -3217,7 +3221,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -3335,7 +3339,7 @@
   {
     "asin": "B0BPPNF2ZB",
     "brand": "Edison",
-    "name": "Edison محمصة 2100وات",
+    "name": "محمصة 2100وات",
     "specs": {
       "watt": "2100"
     },
@@ -3535,7 +3539,7 @@
   {
     "asin": "B0HSQF6FX4",
     "brand": "Toaster",
-    "name": "Toaster محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "TSF02CREU",
     "title": "Toaster cm - 4-1500 - TSF02CREU",
@@ -3555,7 +3559,7 @@
   {
     "asin": "B0HNV2F959",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster mint Green | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -3575,7 +3579,7 @@
   {
     "asin": "B0HP42KRMR",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Cream | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -3595,7 +3599,7 @@
   {
     "asin": "B0HNV187MT",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Shiny Gold | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -3615,7 +3619,7 @@
   {
     "asin": "B0HP47K2K4",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Gold | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -3635,7 +3639,7 @@
   {
     "asin": "B0HP3X69DT",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster Blue Grey | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",
@@ -3655,7 +3659,7 @@
   {
     "asin": "B0HNV3M2VV",
     "brand": "Smeg",
-    "name": "Smeg محمصة",
+    "name": "محمصة",
     "specs": {},
     "model": "",
     "title": "Smeg Classic Breakfast Set Electric Kettle and Toaster white | 2-Piece Set, Retro 50s Style, Chrome Accents, 2-Slice Toaster, Matching Design",

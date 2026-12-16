@@ -67,7 +67,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-13"
@@ -179,7 +179,7 @@
     "title": "Philips Series 5000 Glass Kettle Stainless Steel, Crystal 2200W 1.7L, Mid Entry Glass Kettle Light Status Indicator Hd9339/81 - International warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3026,
+    "price": 3000,
     "img": "https://m.media-amazon.com/images/I/415gcFszNdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08PT66VV8?tag=fineartslab-21",
     "active": true,
@@ -211,7 +211,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -236,7 +236,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -277,13 +277,13 @@
     "price": 802,
     "img": "https://m.media-amazon.com/images/I/31XlABqelUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08XJRP314?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -312,7 +312,7 @@
   {
     "asin": "B08X6DB7ZS",
     "brand": "فريش",
-    "name": "غلاية 1.7لتر",
+    "name": "فريش غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -328,9 +328,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0D6BVC9CQ",
@@ -343,7 +344,7 @@
     "title": "Mienta - Kettle - EK201837A - 2200W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1355.5,
+    "price": 1359,
     "img": "https://m.media-amazon.com/images/I/418RpEERMkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D6BVC9CQ?tag=fineartslab-21",
     "active": true,
@@ -424,7 +425,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 759.11
   },
   {
     "asin": "B0DDCDYW45",
@@ -447,7 +449,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1797
   },
   {
     "asin": "B0FH4WS3S9",
@@ -540,7 +543,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-05"
@@ -565,7 +568,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -618,7 +621,7 @@
   {
     "asin": "B07NDZMRCP",
     "brand": "بوش",
-    "name": "فيليبس غلاية 1.7لتر",
+    "name": "بوش غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -695,7 +698,7 @@
     "title": "Sokany SK-09045 600 W Glass Electric Coffee Kettle, 800 Ml Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 424.9,
+    "price": 419.9,
     "img": "https://m.media-amazon.com/images/I/31DdjfNU0PL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLQRX22Q?tag=fineartslab-21",
     "active": true,
@@ -752,7 +755,7 @@
   {
     "asin": "B0FSF1WQC8",
     "brand": "نيوتريكوك",
-    "name": "NC غلاية",
+    "name": "نيوتريكوك غلاية",
     "specs": {},
     "model": "USK600",
     "title": "NC EVERYTHING KETTLE WITH DIGITAL DISPLAYNC-USK600",
@@ -766,7 +769,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -791,7 +794,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -799,7 +802,7 @@
   {
     "asin": "B0GSRM9LQN",
     "brand": "PRIME TECH",
-    "name": "PRIME غلاية 2.2لتر 1500وات",
+    "name": "PRIME TECH غلاية 2.2لتر",
     "specs": {
       "cap": "2.2",
       "watt": "1500"
@@ -839,7 +842,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-14"
@@ -859,20 +862,20 @@
     "price": 1099,
     "img": "https://m.media-amazon.com/images/I/210LphPONhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FGXPS36J?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HMRXX465",
     "brand": "PRIME TECH",
-    "name": "Prime غلاية 1.7لتر 1500وات",
+    "name": "PRIME TECH غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "1500"
@@ -896,7 +899,7 @@
   {
     "asin": "B0HK4C5DFB",
     "brand": "PRIME TECH",
-    "name": "PRIME غلاية 1.8لتر 1500وات",
+    "name": "PRIME TECH غلاية 1.8لتر",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -920,7 +923,7 @@
   {
     "asin": "B0FR6M3Z53",
     "brand": "One Life",
-    "name": "One غلاية 1.7لتر 2200وات",
+    "name": "One Life غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -932,13 +935,13 @@
     "price": 1539,
     "img": "https://m.media-amazon.com/images/I/41+5Nshg0kL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FR6M3Z53?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -969,7 +972,7 @@
   {
     "asin": "B0H4W4KB1D",
     "brand": "PRIME TECH",
-    "name": "PRIME غلاية 2لتر 1500وات",
+    "name": "PRIME TECH غلاية 2لتر",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -1002,7 +1005,7 @@
     "title": "Flamngo FM3000 stainless steel electric kettle, 1.5 liters - silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 251.09,
+    "price": 268.36,
     "img": "https://m.media-amazon.com/images/I/41bOo7CbYvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093G3L8PT?tag=fineartslab-21",
     "active": true,
@@ -1040,7 +1043,7 @@
   {
     "asin": "B0H8JNNBKR",
     "brand": "FLAMNGO",
-    "name": "Flamingo غلاية 2.2لتر",
+    "name": "FLAMNGO غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -1085,7 +1088,7 @@
   {
     "asin": "B0H2S821FT",
     "brand": "PRIME TECH",
-    "name": "PRIME غلاية 2.5لتر",
+    "name": "PRIME TECH غلاية 2.5لتر",
     "specs": {
       "cap": "2.5"
     },
@@ -1116,7 +1119,7 @@
     "title": "City electric kettle 10L Stainless steel HMA - 1032 2000W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3830.4,
+    "price": 2899,
     "img": "https://m.media-amazon.com/images/I/31nZkvr6uyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DS153CKT?tag=fineartslab-21",
     "active": true,
@@ -1153,7 +1156,7 @@
   {
     "asin": "B0DTQ5YWHJ",
     "brand": "Spaceshoop",
-    "name": "غلاية 2لتر",
+    "name": "Spaceshoop غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -1175,7 +1178,7 @@
   {
     "asin": "B0DZHZ7C9B",
     "brand": "FLAMNGO",
-    "name": "Granite غلاية 1.5لتر",
+    "name": "FLAMNGO غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -1198,13 +1201,13 @@
   {
     "asin": "B0BRBB2N91",
     "brand": "Spaceshoop",
-    "name": "Travel غلاية",
+    "name": "Spaceshoop غلاية",
     "specs": {},
     "model": "WHITE",
     "title": "Travel Kettle Electric Small Foldable Portable Kettle,Silicone Collapsible Heating Water Boiler Tea Pot for Camping,Easy for Storage with Separable Power Cord (White)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 302.05,
+    "price": 300,
     "img": "https://m.media-amazon.com/images/I/31IGszL5sWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BRBB2N91?tag=fineartslab-21",
     "active": true,
@@ -1231,13 +1234,13 @@
     "price": 1849,
     "img": "https://m.media-amazon.com/images/I/31aNgmxGIWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DYLB3LND?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -1277,7 +1280,7 @@
     "title": "Braun Breakfast1 Collection WK1100BK Kettle, Removable 360° Rotating Base, Limescale Filter, 1.7 Liters Capacity, BPA Free, 2200W, Plastic, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1880,
+    "price": 1849,
     "img": "https://m.media-amazon.com/images/I/318ZvAntHZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093TJV7ZY?tag=fineartslab-21",
     "active": true,
@@ -1378,7 +1381,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -1497,9 +1500,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0D33C9LTL",
@@ -1524,7 +1528,7 @@
   {
     "asin": "B098VXS2KY",
     "brand": "فريش",
-    "name": "Glass غلاية",
+    "name": "فريش غلاية",
     "specs": {},
     "model": "",
     "title": "Glass Electric Kettle HA 932 item 5239,Multicolor",
@@ -1585,7 +1589,7 @@
   {
     "asin": "B09DQ278PX",
     "brand": "SONAI",
-    "name": "Sonai غلاية 1.7لتر 2200وات",
+    "name": "SONAI غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -1626,7 +1630,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-09"
@@ -1634,7 +1638,7 @@
   {
     "asin": "B0FR5YG2LK",
     "brand": "One Life",
-    "name": "One غلاية 1.7لتر 2200وات",
+    "name": "One Life غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -1727,7 +1731,7 @@
   {
     "asin": "B091D1PD6D",
     "brand": "Spaceshoop",
-    "name": "Stainless غلاية 1.5لتر 1500وات",
+    "name": "Spaceshoop غلاية 1.5لتر 1500وات",
     "specs": {
       "cap": "1.5",
       "watt": "1500"
@@ -1796,7 +1800,7 @@
   {
     "asin": "B0BVC2SNHV",
     "brand": "FLAMNGO",
-    "name": "Kettle غلاية 1.8لتر 1500وات",
+    "name": "FLAMNGO غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -1819,7 +1823,7 @@
   {
     "asin": "B0G9XP22LL",
     "brand": "Next store",
-    "name": "Pyrex غلاية 2لتر 1500وات",
+    "name": "Next store غلاية 2لتر",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -1842,7 +1846,7 @@
   {
     "asin": "B0GYLJ4P7W",
     "brand": "HOMA",
-    "name": "غلاية 1.8لتر 1500وات",
+    "name": "HOMA غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -1873,7 +1877,7 @@
     "title": "FLAMNGO Mini Electric Kettle, 600ml, Stainless Steel, 500W, 220-240V",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 281.52,
+    "price": 280,
     "img": "https://m.media-amazon.com/images/I/317lEO3nBoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F7HX2DGR?tag=fineartslab-21",
     "active": true,
@@ -1888,7 +1892,7 @@
   {
     "asin": "B0CPKG6GKM",
     "brand": "OVA",
-    "name": "Portal غلاية 0.5لتر",
+    "name": "OVA غلاية 0.5لتر",
     "specs": {
       "cap": "0.5"
     },
@@ -1918,7 +1922,7 @@
     "title": "TECHZONE Premium Glass Electric Kettle with Digital Temperature Display – 1.5 L Fast Boil Water Kettle for Tea & Coffee, Precise Temperature Control, Safe & Stylish Kitchen Essential",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1071.75,
+    "price": 1056.5,
     "img": "https://m.media-amazon.com/images/I/41DNyHuHZtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G6FNQKC6?tag=fineartslab-21",
     "active": true,
@@ -1933,7 +1937,7 @@
   {
     "asin": "B0DZHYPY41",
     "brand": "FLAMNGO",
-    "name": "Granite غلاية 1.5لتر",
+    "name": "FLAMNGO غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -1955,7 +1959,7 @@
   {
     "asin": "B0FM429KKD",
     "brand": "MediaTech",
-    "name": "Media غلاية 1.7لتر",
+    "name": "MediaTech غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -1977,7 +1981,7 @@
   {
     "asin": "B0FN4PSL1V",
     "brand": "Next store",
-    "name": "Next غلاية 1.5لتر",
+    "name": "Next store غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -1999,7 +2003,7 @@
   {
     "asin": "B0F2262XDY",
     "brand": "FLAMNGO",
-    "name": "Flamingo غلاية 2لتر",
+    "name": "FLAMNGO غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -2043,7 +2047,7 @@
   {
     "asin": "B097DK81GJ",
     "brand": "Spaceshoop",
-    "name": "Stainless غلاية 1.5لتر",
+    "name": "Spaceshoop غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -2065,7 +2069,7 @@
   {
     "asin": "B0HQXTYK8R",
     "brand": "جاماكي",
-    "name": "Jamaky غلاية 0.5لتر",
+    "name": "غلاية 0.5لتر",
     "specs": {
       "cap": "0.5"
     },
@@ -2081,7 +2085,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -2089,7 +2093,7 @@
   {
     "asin": "B0H2SC15R8",
     "brand": "PRIME TECH",
-    "name": "PRIME غلاية 2.5لتر",
+    "name": "PRIME TECH غلاية 2.5لتر",
     "specs": {
       "cap": "2.5"
     },
@@ -2112,7 +2116,7 @@
   {
     "asin": "B0FR5JVYD7",
     "brand": "One Life",
-    "name": "One غلاية 1.7لتر",
+    "name": "One Life غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -2129,12 +2133,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1599
   },
   {
     "asin": "B0DTJFRRSF",
     "brand": "FLAMNGO",
-    "name": "CATEL غلاية 2.2لتر",
+    "name": "FLAMNGO غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -2156,7 +2161,7 @@
   {
     "asin": "B0FSXL98R8",
     "brand": "Next store",
-    "name": "Next غلاية 0.5لتر",
+    "name": "Next store غلاية 0.5لتر",
     "specs": {
       "cap": "0.5"
     },
@@ -2179,7 +2184,7 @@
   {
     "asin": "B0G15351J1",
     "brand": "Black & Power",
-    "name": "غلاية 1.5لتر",
+    "name": "Black & Power غلاية",
     "specs": {
       "cap": "1.5"
     },
@@ -2187,7 +2192,7 @@
     "title": "Black Power stainless steel kettle 1.5 liters",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 249.31,
+    "price": 250,
     "img": "https://m.media-amazon.com/images/I/41BIgZcm7yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G15351J1?tag=fineartslab-21",
     "active": true,
@@ -2201,13 +2206,13 @@
   {
     "asin": "B08LNCSQJT",
     "brand": "Kotak Sales",
-    "name": "Kotak غلاية",
+    "name": "Kotak Sales غلاية",
     "specs": {},
     "model": "MULTICOLOR",
     "title": "Kotak Sales Travel Electric Portable Foldable 600ML Kettle Collapsible Silicon 220V 50Hz for Tea Coffee Hot Water (MultiColor)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 265.59,
+    "price": 286,
     "img": "https://m.media-amazon.com/images/I/31u6gyfYx6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08LNCSQJT?tag=fineartslab-21",
     "active": true,
@@ -2243,7 +2248,7 @@
   {
     "asin": "B0DWYJHSLV",
     "brand": "عام",
-    "name": "Turkish غلاية",
+    "name": "عام غلاية",
     "specs": {},
     "model": "",
     "title": "Turkish Coffee Kettle Greek Stainless Steel Electric Portable Stainless Steel 500ml Capacity",
@@ -2264,13 +2269,13 @@
   {
     "asin": "B08P4J53T6",
     "brand": "LC",
-    "name": "Stainless غلاية",
+    "name": "LC غلاية",
     "specs": {},
     "model": "",
     "title": "Stainless Steel Electric Portable Greek Turkish Coffee Machine Kettle,500Ml",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 314,
+    "price": 329,
     "img": "https://m.media-amazon.com/images/I/31dxzmgDhjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08P4J53T6?tag=fineartslab-21",
     "active": true,
@@ -2279,12 +2284,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 347
   },
   {
     "asin": "B0G821NMHK",
     "brand": "Next store",
-    "name": "Next غلاية",
+    "name": "Next store غلاية",
     "specs": {},
     "model": "",
     "title": "Next Store Multifunctional Electric Coffee Pot and Water Kettle - Fast Kettle, Turkish Coffee, Tea, Herbs - Portable Mini Coffee Maker for Home, Office, Travel",
@@ -2298,9 +2304,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HCHX2VS8",
@@ -2326,7 +2333,7 @@
   {
     "asin": "B0C9QRCGZN",
     "brand": "resgitiati",
-    "name": "Foldable غلاية",
+    "name": "resgitiati غلاية",
     "specs": {},
     "model": "",
     "title": "Foldable Electric Travel Kettle - Portable and Convenient Silicone Collapsible Water Boiler and Tea Pot for Camping - Easy Storage with Detachable Power Cord （White）",
@@ -2361,7 +2368,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-11"
@@ -2369,7 +2376,7 @@
   {
     "asin": "B0G1XQW47D",
     "brand": "عام",
-    "name": "كاتيل غلاية",
+    "name": "عام غلاية",
     "specs": {},
     "model": "",
     "title": "كاتيل غلاية كهربائية بايريكس – زجاج بلوري شفاف مقاوم للحرارة، تصميم عصري متعدد الألوان، غليان سريع وآمن للمطبخ",
@@ -2390,7 +2397,7 @@
   {
     "asin": "B0991WL7FQ",
     "brand": "YYQTGG",
-    "name": "Travel غلاية",
+    "name": "YYQTGG غلاية",
     "specs": {},
     "model": "",
     "title": "Travel Folding Electric Kettle, Folding Electric Knife, Food Rating Silicone Small Electric Kettle by Boiling Water",
@@ -2410,7 +2417,7 @@
   {
     "asin": "B098TZKLCJ",
     "brand": "Nova",
-    "name": "NOVA غلاية",
+    "name": "Nova غلاية",
     "specs": {},
     "model": "",
     "title": "NOVA Electric Kettle - 20 liters",
@@ -2444,7 +2451,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-14"
@@ -2510,13 +2517,13 @@
     "price": 737,
     "img": "https://m.media-amazon.com/images/I/31H-SlIGoBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C19HMH71?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -2540,7 +2547,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -2595,7 +2602,7 @@
   {
     "asin": "B091CVX9HK",
     "brand": "FLAMNGO",
-    "name": "Flamngo غلاية 2.2لتر",
+    "name": "FLAMNGO غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -2617,7 +2624,7 @@
   {
     "asin": "B0DTGMTQC4",
     "brand": "FLAMNGO",
-    "name": "CATEL غلاية 2.2لتر",
+    "name": "FLAMNGO غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -2655,7 +2662,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -2663,7 +2670,7 @@
   {
     "asin": "B0CTMSJQ1J",
     "brand": "SONAI",
-    "name": "Sonai غلاية 1.7لتر 2200وات",
+    "name": "SONAI غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -2680,7 +2687,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -2729,7 +2736,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1929
   },
   {
     "asin": "B0GLQDTCS4",
@@ -2743,7 +2751,7 @@
     "title": "Sokany SK-09087 1500 W Glass Electric Kettle, 1.7 Liter Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 677.28,
+    "price": 675.08,
     "img": "https://m.media-amazon.com/images/I/41sMjpgFlXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLQDTCS4?tag=fineartslab-21",
     "active": true,
@@ -2758,7 +2766,7 @@
   {
     "asin": "B0HCJ3S2TX",
     "brand": "Next store",
-    "name": "Next غلاية",
+    "name": "Next store غلاية",
     "specs": {},
     "model": "",
     "title": "Next store Digital Touch Screen Smart Glass Electric Kettle - Thick Glass Kettle, Precise Temperature Control for Tea and Coffee",
@@ -2893,7 +2901,7 @@
   {
     "asin": "B0BNP12RYR",
     "brand": "resgitiati",
-    "name": "Travel غلاية",
+    "name": "resgitiati غلاية",
     "specs": {},
     "model": "PINK",
     "title": "Travel Kettle Electric Small Foldable Portable Kettle,Silicone Collapsible Heating Water Boiler Tea Pot for Camping,Easy for Storage with Separable Power Cord (Pink)",
@@ -2908,7 +2916,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 350.5
   },
   {
     "asin": "B0GL95GNZK",
@@ -2930,7 +2939,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -2938,7 +2947,7 @@
   {
     "asin": "B0CF2H7T9W",
     "brand": "Spaceshoop",
-    "name": "Turkish غلاية",
+    "name": "Spaceshoop غلاية",
     "specs": {},
     "model": "",
     "title": "Turkish Coffee Maker, Electric Pot Water Kettle Portable, 0.4L Capacity - Random Color - 1 Pcs",
@@ -2997,7 +3006,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -3005,7 +3014,7 @@
   {
     "asin": "B0CYZXHCYD",
     "brand": "CITY",
-    "name": "City غلاية 1.8لتر 1500وات",
+    "name": "CITY غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -3052,7 +3061,7 @@
   {
     "asin": "B0FMP5D9CQ",
     "brand": "SPIDA",
-    "name": "Spida غلاية 4لتر 2300وات",
+    "name": "SPIDA غلاية 4لتر 2300وات",
     "specs": {
       "cap": "4",
       "watt": "2300"
@@ -3069,7 +3078,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -3170,7 +3179,7 @@
   {
     "asin": "B091D2DK3T",
     "brand": "FLAMNGO",
-    "name": "Flamingo غلاية 2.2لتر 1500وات",
+    "name": "FLAMNGO غلاية 2.2لتر 1500وات",
     "specs": {
       "cap": "2.2",
       "watt": "1500"
@@ -3217,7 +3226,7 @@
   {
     "asin": "B0H8NWS82D",
     "brand": "sonfir",
-    "name": "Sonifer غلاية 0.5لتر 1000وات",
+    "name": "sonfir غلاية 0.5لتر 1000وات",
     "specs": {
       "cap": "0.5",
       "watt": "1000"
@@ -3240,7 +3249,7 @@
   {
     "asin": "B0BL38MSRM",
     "brand": "Touch Elzenouki",
-    "name": "Touch غلاية 1.8لتر 1800وات",
+    "name": "Touch Elzenouki غلاية 1.8لتر",
     "specs": {
       "cap": "1.8",
       "watt": "1800"
@@ -3263,7 +3272,7 @@
   {
     "asin": "B0B6WQCBV8",
     "brand": "Profi Cook",
-    "name": "ProfiCook غلاية 1لتر 1600وات",
+    "name": "Profi Cook غلاية 1لتر",
     "specs": {
       "cap": "1",
       "watt": "1600"
@@ -3286,7 +3295,7 @@
   {
     "asin": "B0F5DWHZWV",
     "brand": "elyassin",
-    "name": "Marov غلاية 1.5لتر 1500وات",
+    "name": "elyassin غلاية 1.5لتر 1500وات",
     "specs": {
       "cap": "1.5",
       "watt": "1500"
@@ -3355,7 +3364,7 @@
   {
     "asin": "B0F67DNY9J",
     "brand": "FLAMNGO",
-    "name": "Cattel غلاية 2لتر 1500وات",
+    "name": "FLAMNGO غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -3394,7 +3403,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -3441,7 +3450,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -3465,8 +3474,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0BWFQSVYX",
@@ -3487,7 +3498,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -3495,7 +3506,7 @@
   {
     "asin": "B09B8S5FP2",
     "brand": "CITY",
-    "name": "غلاية",
+    "name": "CITY غلاية",
     "specs": {},
     "model": "",
     "title": "electric kettle,from City",
@@ -3532,7 +3543,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -3554,7 +3565,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -3576,7 +3587,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -3607,7 +3618,7 @@
   {
     "asin": "B0FMP6CG7P",
     "brand": "SPIDA",
-    "name": "Spida غلاية 5لتر 2300وات",
+    "name": "SPIDA غلاية 5لتر 2300وات",
     "specs": {
       "cap": "5",
       "watt": "2300"
@@ -3630,7 +3641,7 @@
   {
     "asin": "B0FMP45DQL",
     "brand": "SPIDA",
-    "name": "Spida غلاية 2لتر 1800وات",
+    "name": "SPIDA غلاية 2لتر 1800وات",
     "specs": {
       "cap": "2",
       "watt": "1800"
@@ -3649,7 +3660,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-10"
+    "lastSeenOut": "2026-12-10",
+    "list": 852
   },
   {
     "asin": "B07937HBB7",
@@ -3675,7 +3687,7 @@
   {
     "asin": "B0FJY24613",
     "brand": "Next store",
-    "name": "Next غلاية 600وات",
+    "name": "Next store غلاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -3697,7 +3709,7 @@
   {
     "asin": "B098TXZDW4",
     "brand": "Elegance",
-    "name": "elegance غلاية",
+    "name": "Elegance غلاية",
     "specs": {},
     "model": "",
     "title": "elegance Electric Kettle",
@@ -3738,7 +3750,7 @@
   {
     "asin": "B0DXQB8478",
     "brand": "نيوتريكوك",
-    "name": "NC غلاية",
+    "name": "نيوتريكوك غلاية",
     "specs": {},
     "model": "USK501",
     "title": "NC EVERYDAY KETTLENC-USK501",
@@ -3758,7 +3770,7 @@
   {
     "asin": "B098VVTVTT",
     "brand": "FLAMNGO",
-    "name": "Pyrex غلاية",
+    "name": "FLAMNGO غلاية",
     "specs": {},
     "model": "",
     "title": "Pyrex Kettle 1.8 Litre From Life,clear",
@@ -3778,7 +3790,7 @@
   {
     "asin": "B09D3Z8FB1",
     "brand": "Smeg",
-    "name": "SMEG غلاية",
+    "name": "Smeg غلاية",
     "specs": {},
     "model": "",
     "title": "SMEG 50's Retro Style 3 Cup Electric Mini Kettle White",
@@ -3818,7 +3830,7 @@
   {
     "asin": "B0DH575NS5",
     "brand": "Green Lion",
-    "name": "LePresso غلاية",
+    "name": "Green Lion غلاية",
     "specs": {},
     "model": "",
     "title": "LePresso Portable Kettle 96W, 300ml Capacity, Stainless Steel Material, Temperature Control, Boil Dry Protection, Car Adapter, Lightweight & Easy to Use - White",
@@ -3839,7 +3851,7 @@
   {
     "asin": "B0FH5LT792",
     "brand": "resgitiati",
-    "name": "Travel غلاية",
+    "name": "resgitiati غلاية",
     "specs": {},
     "model": "WHITE",
     "title": "Travel Kettle Electric Small Foldable Portable Kettle,Silicone Collapsible Heating Water Boiler Tea Pot for Camping,Easy for Storage with Separable Power Cord (White)",
@@ -3859,7 +3871,7 @@
   {
     "asin": "B0DSV4XQNP",
     "brand": "FLAMNGO",
-    "name": "Flamingo غلاية 2لتر 1500وات",
+    "name": "FLAMNGO غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -3882,7 +3894,7 @@
   {
     "asin": "B0HR9PQ9WP",
     "brand": "غير محدد",
-    "name": "4L غلاية 4لتر 1500وات",
+    "name": "غلاية 4لتر 1500وات",
     "specs": {
       "cap": "4",
       "watt": "1500"
@@ -3899,7 +3911,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-02"
@@ -3907,7 +3919,7 @@
   {
     "asin": "B0DSWNC4K9",
     "brand": "FLAMNGO",
-    "name": "Flamingo غلاية 2لتر 1500وات",
+    "name": "FLAMNGO غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -3944,8 +3956,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H2B2VTW4",
@@ -4018,7 +4032,7 @@
   {
     "asin": "B0GPNJYH6S",
     "brand": "FLAMINGO",
-    "name": "Flamingo غلاية 2.2لتر",
+    "name": "غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -4194,9 +4208,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0FBY1DTZV",
@@ -4235,7 +4250,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-14"
@@ -4265,7 +4280,7 @@
   {
     "asin": "B0DMTH6KD1",
     "brand": "FLAMINGO",
-    "name": "Flamingo غلاية 1.5لتر 1500وات",
+    "name": "غلاية 1.5لتر 1500وات",
     "specs": {
       "cap": "1.5",
       "watt": "1500"
@@ -4288,7 +4303,7 @@
   {
     "asin": "B0FMP62DCX",
     "brand": "SPIDA",
-    "name": "Spida غلاية 2لتر 2000وات",
+    "name": "SPIDA غلاية 2لتر 2000وات",
     "specs": {
       "cap": "2",
       "watt": "2000"
@@ -4328,7 +4343,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -4336,7 +4351,7 @@
   {
     "asin": "B0GP1GYV8X",
     "brand": "Spaceshoop",
-    "name": "Murfell غلاية 2لتر",
+    "name": "Spaceshoop غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -4358,7 +4373,7 @@
   {
     "asin": "B0DVTF4YN6",
     "brand": "Winning Star",
-    "name": "Winning غلاية",
+    "name": "Winning Star غلاية",
     "specs": {},
     "model": "",
     "title": "Winning Star Electric Kettle St-6021",
@@ -4372,7 +4387,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -4380,7 +4395,7 @@
   {
     "asin": "B0CWLC5HNF",
     "brand": "Heinrichs",
-    "name": "HeinrichS غلاية 1.7لتر 2200وات",
+    "name": "Heinrichs غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -4403,7 +4418,7 @@
   {
     "asin": "B0H7QCFBLV",
     "brand": "الثريا",
-    "name": "Hosaki غلاية 2.2لتر",
+    "name": "الثريا غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -4425,7 +4440,7 @@
   {
     "asin": "B08X1JPVG9",
     "brand": "AUNMAS",
-    "name": "Foldable غلاية",
+    "name": "AUNMAS غلاية",
     "specs": {},
     "model": "",
     "title": "Foldable Portable Electric Kettle Food Grade Silicone Travel Kettle with Separable Power Cord Water Kettle for Home Camping Travel",
@@ -4490,7 +4505,7 @@
   {
     "asin": "B091NNLLNR",
     "brand": "Touch Elzenouki",
-    "name": "Touch غلاية 1.5لتر",
+    "name": "Touch Elzenouki غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -4583,7 +4598,7 @@
   {
     "asin": "B0GWFC5KY6",
     "brand": "بلاك أند ديكر",
-    "name": "غلاية 1.7لتر 2200وات",
+    "name": "بلاك غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -4600,7 +4615,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -4662,7 +4677,7 @@
     "title": "Sokany SK-1098 Glass Kettle 2L",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1271,
+    "price": 1250,
     "img": "https://m.media-amazon.com/images/I/31GAjiMesaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DQDX2QXD?tag=fineartslab-21",
     "active": true,
@@ -4716,7 +4731,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -4852,7 +4867,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -4883,7 +4898,7 @@
   {
     "asin": "B09D3YPBR8",
     "brand": "Smeg",
-    "name": "SMEG غلاية",
+    "name": "Smeg غلاية",
     "specs": {},
     "model": "",
     "title": "SMEG 50's Retro Style 3 Cup Electric Kettle with Double Wall Anti Slip Base and Water Level Indicator (Pastel Blue)",
@@ -4920,7 +4935,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -4928,7 +4943,7 @@
   {
     "asin": "B0H7CKRWQH",
     "brand": "Next store",
-    "name": "Next غلاية 2لتر 1500وات",
+    "name": "Next store غلاية 2لتر",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -4951,7 +4966,7 @@
   {
     "asin": "B0H7X5JHFF",
     "brand": "Next store",
-    "name": "Next غلاية 1.5لتر",
+    "name": "Next store غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -4982,17 +4997,16 @@
     "title": "Beko 3000W Electric Kettle, 1.7 Liter Capacity, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2999,
+    "price": 3999,
     "img": "https://m.media-amazon.com/images/I/216tgExIzkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CVXQ35X3?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-07",
+    "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-08",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -5040,7 +5054,7 @@
   {
     "asin": "B077PMH82M",
     "brand": "Smeg",
-    "name": "SMEG غلاية",
+    "name": "Smeg غلاية",
     "specs": {},
     "model": "KLF03",
     "title": "SMEG KLF03 Retro Style Electric Kettle Variable Temperature Green",
@@ -5060,7 +5074,7 @@
   {
     "asin": "B0FLDZN15W",
     "brand": "Next store",
-    "name": "Next غلاية",
+    "name": "Next store غلاية",
     "specs": {},
     "model": "PINK",
     "title": "Next store Collapsible Silicone Water Kettle – 600ml – Portable Leak Proof Electric Kettle – Ideal for Travel, Camping and Home Use (Pink)",
@@ -5119,8 +5133,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B097DK41H3",
@@ -5141,7 +5157,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -5173,7 +5189,7 @@
   {
     "asin": "B08X5Z7QWM",
     "brand": "El Dahan",
-    "name": "El غلاية",
+    "name": "El Dahan غلاية",
     "specs": {},
     "model": "",
     "title": "El Dahan stainless steel kettle with handle & heat insulator - 16 cm",
@@ -5194,7 +5210,7 @@
   {
     "asin": "B0HQPHXJN2",
     "brand": "جاماكي",
-    "name": "JAMAKY غلاية 5لتر 2800وات",
+    "name": "غلاية 5لتر 2800وات",
     "specs": {
       "cap": "5",
       "watt": "2800"
@@ -5211,7 +5227,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -5235,7 +5251,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -5267,13 +5283,13 @@
   {
     "asin": "B07MFD97JP",
     "brand": "Ikea",
-    "name": "IKEA غلاية",
+    "name": "Ikea غلاية",
     "specs": {},
     "model": "",
     "title": "IKEA 202.395.95 Vattentät Kettle, Stainless Steel, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2315.59,
+    "price": 2199,
     "img": "https://m.media-amazon.com/images/I/41nbSGZQCVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MFD97JP?tag=fineartslab-21",
     "active": true,
@@ -5287,7 +5303,7 @@
   {
     "asin": "B091J5BVWC",
     "brand": "SONAI",
-    "name": "Sonai غلاية 1.7لتر 2200وات",
+    "name": "SONAI غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -5304,7 +5320,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -5327,12 +5343,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12960.66
   },
   {
     "asin": "B0H2J1W8GG",
     "brand": "Next store",
-    "name": "Next غلاية",
+    "name": "Next store غلاية",
     "specs": {},
     "model": "",
     "title": "Next Store 3 Litre Whistling Tea Kettle - Ribbed Cooker Kettle with Gradient Effect (White & Black) and Heat Insulated Wood Handle",
@@ -5399,7 +5416,7 @@
   {
     "asin": "B0CWDR7625",
     "brand": "Plastic",
-    "name": "Plastic غلاية 1لتر",
+    "name": "غلاية 1لتر",
     "specs": {
       "cap": "1"
     },
@@ -5468,7 +5485,7 @@
   {
     "asin": "B091J4SCGT",
     "brand": "Electrostatic",
-    "name": "Electrostatic غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Electrostatic silicone kettle",
@@ -5483,12 +5500,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 269.9
   },
   {
     "asin": "B09814FLSG",
     "brand": "Electric",
-    "name": "غلاية 1.5لتر",
+    "name": "Spaceshoop غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -5505,12 +5523,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 279
   },
   {
     "asin": "B09J198VL9",
     "brand": "Alcatel",
-    "name": "Alcatel غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Alcatel - kettle - electric silicone - foldable",
@@ -5553,7 +5572,7 @@
   {
     "asin": "B0FKZZRFKJ",
     "brand": "15L",
-    "name": "15L غلاية 1.5لتر",
+    "name": "غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -5615,7 +5634,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 298.82
   },
   {
     "asin": "B0DVRMTZNC",
@@ -5642,7 +5662,7 @@
   {
     "asin": "B0DJWGD2YR",
     "brand": "-",
-    "name": "- غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "- Kettle - Car Electric Tea Kettle 12V 450ml Stainless Steel Car Electric Heating Cup Auto Shut-Off Car Water Heater for Making Hot Water Tea Coffee - By RanaStore",
@@ -5662,7 +5682,7 @@
   {
     "asin": "B0HBKYB9QY",
     "brand": "Stainless",
-    "name": "Stainless غلاية 1.8لتر 1500وات",
+    "name": "غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -5685,7 +5705,7 @@
   {
     "asin": "B0HNTM7QLG",
     "brand": "Foldable",
-    "name": "Foldable غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Foldable Silicone Electric Kettle 3 Colors Food Grade Silicone Travel Kettle, Lightweight, Easy to Store, Fast Heating, Your Coffee Anywhere You Brew Easy to Carry and Use",
@@ -5713,7 +5733,7 @@
     "title": "Electric Kettle 2 Liter Design For Hot Tea, Coffee, Milk, Rice and Other Multipurpose Cooking Foods Kettle (silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 299.9,
+    "price": 310,
     "img": "https://m.media-amazon.com/images/I/41yZHb0dJDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DTQ7HP1N?tag=fineartslab-21",
     "active": true,
@@ -5750,7 +5770,7 @@
   {
     "asin": "B0FWZ39S7T",
     "brand": "05L",
-    "name": "05L غلاية 0.5لتر",
+    "name": "غلاية 0.5لتر",
     "specs": {
       "cap": "0.5"
     },
@@ -5767,7 +5787,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 310.77
   },
   {
     "asin": "B09K7PX8C2",
@@ -5792,7 +5813,7 @@
   {
     "asin": "B09813DVQC",
     "brand": "Turkish",
-    "name": "Turkish غلاية 0.6لتر",
+    "name": "غلاية 0.6لتر",
     "specs": {
       "cap": "0.6"
     },
@@ -5834,7 +5855,7 @@
   {
     "asin": "B091DBPQBC",
     "brand": "Foldable",
-    "name": "Foldable غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Foldable travel electric kettle, blue",
@@ -5865,13 +5886,13 @@
     "price": 249,
     "img": "https://m.media-amazon.com/images/I/41qMcrz0CpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098TZ29X5?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -5983,7 +6004,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 349
   },
   {
     "asin": "B0923178BV",
@@ -6010,7 +6032,7 @@
   {
     "asin": "B0H3LBGCK9",
     "brand": "Luma",
-    "name": "Luma غلاية 2.3لتر 1800وات",
+    "name": "HOMA غلاية 2.3لتر 1800وات",
     "specs": {
       "cap": "2.3",
       "watt": "1800"
@@ -6022,13 +6044,13 @@
     "price": 351.09,
     "img": "https://m.media-amazon.com/images/I/31Z76V+Z5nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3LBGCK9?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -6052,7 +6074,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 325
   },
   {
     "asin": "B0F224MSFN",
@@ -6118,7 +6141,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-12",
+    "list": 375
   },
   {
     "asin": "B091J45C1W",
@@ -6166,7 +6190,7 @@
   {
     "asin": "B0BS3LHPWC",
     "brand": "15L",
-    "name": "15L غلاية 1.5لتر",
+    "name": "غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -6208,7 +6232,7 @@
   {
     "asin": "B0H2S85ZD3",
     "brand": "PRIME",
-    "name": "PRIME غلاية 2.5لتر",
+    "name": "PRIME TECH غلاية 2.5لتر",
     "specs": {
       "cap": "2.5"
     },
@@ -6230,7 +6254,7 @@
   {
     "asin": "B0C7MZW2RZ",
     "brand": "05L",
-    "name": "05L غلاية 0.5لتر 1000وات",
+    "name": "غلاية 0.5لتر 1000وات",
     "specs": {
       "cap": "0.5",
       "watt": "1000"
@@ -6253,7 +6277,7 @@
   {
     "asin": "B091D3TSYT",
     "brand": "Flamngo",
-    "name": "Flamngo غلاية 2لتر",
+    "name": "FLAMNGO غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -6275,7 +6299,7 @@
   {
     "asin": "B0H3L95DBN",
     "brand": "Sponsored",
-    "name": "Luma غلاية 2.3لتر 1500وات",
+    "name": "HOMA غلاية 2.3لتر 1500وات",
     "specs": {
       "cap": "2.3",
       "watt": "1500"
@@ -6284,17 +6308,16 @@
     "title": "Luma Bella - Electric Kettle 2.3L, 1500W - B-3015",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 413.32,
+    "price": 424.08,
     "img": "https://m.media-amazon.com/images/I/314vsQvhQAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L95DBN?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -6323,7 +6346,7 @@
   {
     "asin": "B0HCWPM83G",
     "brand": "Electric",
-    "name": "غلاية 2.3لتر 1500وات",
+    "name": "عام غلاية 2.3لتر 1500وات",
     "specs": {
       "cap": "2.3",
       "watt": "1500"
@@ -6392,7 +6415,7 @@
   {
     "asin": "B0H4647NH9",
     "brand": "Luma",
-    "name": "Luma غلاية 2.3لتر 1500وات",
+    "name": "HOMA غلاية 2.3لتر 1500وات",
     "specs": {
       "cap": "2.3",
       "watt": "1500"
@@ -6482,7 +6505,7 @@
   {
     "asin": "B0CY9568YJ",
     "brand": "Foldable",
-    "name": "Foldable غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Foldable Electric Kettle, Travel Electric Kettle, Portable Kettle,Tea Coffee Mini Water Kettle for Home Travel Assorted Colors",
@@ -6502,7 +6525,7 @@
   {
     "asin": "B0DVTCXCG8",
     "brand": "Electric",
-    "name": "غلاية 1.8لتر 1500وات",
+    "name": "Winning Star غلاية 1.8لتر",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -6571,7 +6594,7 @@
   {
     "asin": "B0D232HNLH",
     "brand": "City",
-    "name": "City غلاية 2.2لتر",
+    "name": "غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -6593,7 +6616,7 @@
   {
     "asin": "B0CYZZCVVX",
     "brand": "City",
-    "name": "City غلاية 1.8لتر 1500وات",
+    "name": "CITY غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -6616,7 +6639,7 @@
   {
     "asin": "B0H87K9PJR",
     "brand": "High",
-    "name": "High غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "High Quality Glass Kettle Portable Electric Kettle Wide Mouth Automatic Shut Off Kettle for Home Kitchen Hotels Multicolor",
@@ -6636,7 +6659,7 @@
   {
     "asin": "B0HPJBRM3G",
     "brand": "A",
-    "name": "A غلاية",
+    "name": "Audible غلاية",
     "specs": {},
     "model": "",
     "title": "A Christmas Wish and a Cranberry Kiss at the Cosy Kettle",
@@ -6650,7 +6673,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -6698,7 +6721,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6706,7 +6729,7 @@
   {
     "asin": "B0F2269L6J",
     "brand": "Flamingo",
-    "name": "Flamingo غلاية 2لتر",
+    "name": "FLAMNGO غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -6728,7 +6751,7 @@
   {
     "asin": "B0H2J5V3FT",
     "brand": "Rival",
-    "name": "Rival غلاية 2.2لتر 1500وات",
+    "name": "غلاية 2.2لتر 1500وات",
     "specs": {
       "cap": "2.2",
       "watt": "1500"
@@ -6771,7 +6794,7 @@
   {
     "asin": "B0CTMT1RXG",
     "brand": "Sonai",
-    "name": "Sonai غلاية 1.7لتر 2200وات",
+    "name": "SONAI غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -6794,7 +6817,7 @@
   {
     "asin": "B0DVTD7ND4",
     "brand": "Electric",
-    "name": "غلاية 1.8لتر 1500وات",
+    "name": "Winning Star غلاية 1.8لتر",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -6840,7 +6863,7 @@
   {
     "asin": "B0F43VZS9S",
     "brand": "Arrow",
-    "name": "Arrow غلاية 2.2لتر",
+    "name": "غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -6851,13 +6874,13 @@
     "price": 599,
     "img": "https://m.media-amazon.com/images/I/31hLOhxrkzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F43VZS9S?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -6884,7 +6907,7 @@
   {
     "asin": "B0FQ611LY4",
     "brand": "Glass",
-    "name": "Glass غلاية 2لتر 1500وات",
+    "name": "غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -6896,20 +6919,20 @@
     "price": 599,
     "img": "https://m.media-amazon.com/images/I/3157QH8TqmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQ611LY4?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0D3M5RVV7",
     "brand": "Sonai",
-    "name": "Sonai غلاية 1.7لتر 2200وات",
+    "name": "SONAI غلاية 1.7لتر 2200وات",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -6932,7 +6955,7 @@
   {
     "asin": "B0F48WJYFM",
     "brand": "Stainless",
-    "name": "Stainless غلاية 1لتر 2000وات",
+    "name": "غلاية 1لتر 2000وات",
     "specs": {
       "cap": "1",
       "watt": "2000"
@@ -6955,7 +6978,7 @@
   {
     "asin": "B0HBKQG1JN",
     "brand": "Glass",
-    "name": "Glass غلاية 1.8لتر",
+    "name": "غلاية 1.8لتر",
     "specs": {
       "cap": "1.8"
     },
@@ -7000,7 +7023,7 @@
   {
     "asin": "B08GL9KFPM",
     "brand": "Touch",
-    "name": "Touch غلاية 1.7لتر 2200وات",
+    "name": "Touch Elzenouki غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -7018,12 +7041,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 619
   },
   {
     "asin": "B0H46FMXCN",
     "brand": "Luma",
-    "name": "Luma غلاية 2لتر 1500وات",
+    "name": "HOMA غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -7032,7 +7056,7 @@
     "title": "Luma Bella - Electric Kettle 2L, 1500W - A1-42",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 612,
+    "price": 729,
     "img": "https://m.media-amazon.com/images/I/41lGZwTWBhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H46FMXCN?tag=fineartslab-21",
     "active": true,
@@ -7062,7 +7086,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -7088,7 +7112,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 664
   },
   {
     "asin": "B0F7HWPK8Q",
@@ -7115,7 +7140,7 @@
   {
     "asin": "B091J6V9VB",
     "brand": "Sonai",
-    "name": "Sonai غلاية",
+    "name": "SONAI غلاية",
     "specs": {},
     "model": "",
     "title": "Sonai MAR-3000 Plastic Electric Kettle , Red",
@@ -7135,7 +7160,7 @@
   {
     "asin": "B0CTMSZYHD",
     "brand": "Sonai",
-    "name": "Sonai غلاية 1.2لتر 1100وات",
+    "name": "SONAI غلاية 1.2لتر 1100وات",
     "specs": {
       "cap": "1.2",
       "watt": "1100"
@@ -7144,7 +7169,7 @@
     "title": "Sonai Kettle Plastic, 1100 Watt, 1,2 Liter, Black - Mar-2200",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 679,
+    "price": 690,
     "img": "https://m.media-amazon.com/images/I/31hUfj8masL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CTMSZYHD?tag=fineartslab-21",
     "active": true,
@@ -7158,7 +7183,7 @@
   {
     "asin": "B0CL78FM1K",
     "brand": "Ultra",
-    "name": "Ultra غلاية 1لتر 1200وات",
+    "name": "ULTRA غلاية 1لتر 1200وات",
     "specs": {
       "cap": "1",
       "watt": "1200"
@@ -7225,7 +7250,7 @@
   {
     "asin": "B091NZ7X4Y",
     "brand": "Electric",
-    "name": "Sonai غلاية 1لتر",
+    "name": "SONAI غلاية 1لتر",
     "specs": {
       "cap": "1"
     },
@@ -7247,7 +7272,7 @@
   {
     "asin": "B0HBKTB6F9",
     "brand": "Borosilicate",
-    "name": "Borosilicate غلاية 1.8لتر 1500وات",
+    "name": "غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -7292,7 +7317,7 @@
   {
     "asin": "B0DSV4NPP4",
     "brand": "City",
-    "name": "City غلاية 1.8لتر 1500وات",
+    "name": "غلاية 1.8لتر 1500وات",
     "specs": {
       "cap": "1.8",
       "watt": "1500"
@@ -7304,20 +7329,20 @@
     "price": 700.99,
     "img": "https://m.media-amazon.com/images/I/310ZIv5ZLvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DSV4NPP4?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GY271GG3",
     "brand": "Sponsored",
-    "name": "Heated غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Heated Kettle - Premium heated kettle with built-in infuser and removable filter, designed for ceramic electric stoves, 20-ounce capacity, and a set of matching cups for refined serving.",
@@ -7337,7 +7362,7 @@
   {
     "asin": "B0HF7WZSF8",
     "brand": "Sponsored",
-    "name": "Next غلاية 3لتر 1500وات",
+    "name": "Next store غلاية 3لتر",
     "specs": {
       "cap": "3",
       "watt": "1500"
@@ -7384,7 +7409,7 @@
   {
     "asin": "B0CVW7B3HD",
     "brand": "Sponsored",
-    "name": "Fast غلاية 2.3لتر 1500وات",
+    "name": "غلاية 2.3لتر 1500وات",
     "specs": {
       "cap": "2.3",
       "watt": "1500"
@@ -7401,13 +7426,15 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B091J3VZ7K",
     "brand": "Flamngo",
-    "name": "Flamngo غلاية 2.2لتر",
+    "name": "FLAMNGO غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -7449,7 +7476,7 @@
   {
     "asin": "B0FF3BXD5C",
     "brand": "JMKY",
-    "name": "JMKY غلاية 2لتر",
+    "name": "غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -7471,7 +7498,7 @@
   {
     "asin": "B0D92P4Q9F",
     "brand": "ONE",
-    "name": "ONE غلاية 1.7لتر 2200وات",
+    "name": "One Life غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -7540,7 +7567,7 @@
   {
     "asin": "B0FF37TVBW",
     "brand": "Double",
-    "name": "Double غلاية 0.8لتر",
+    "name": "غلاية 0.8لتر",
     "specs": {
       "cap": "0.8"
     },
@@ -7669,7 +7696,7 @@
   {
     "asin": "B0GWN5ZH3H",
     "brand": "CATEL",
-    "name": "CATEL غلاية 2.2لتر",
+    "name": "غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -7677,7 +7704,7 @@
     "title": "CATEL Pyrex 2.2L Black and Blue Flamingo Electric Kettle Fast and Safe Water Heating (Black)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 665.05,
+    "price": 598.55,
     "img": "https://m.media-amazon.com/images/I/41L1tt1UEUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWN5ZH3H?tag=fineartslab-21",
     "active": true,
@@ -7697,7 +7724,7 @@
     "title": "HOME Plastic kettle OT3009",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 847.87,
+    "price": 999,
     "img": "https://m.media-amazon.com/images/I/41M-rCD+SSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09DPZ7LBH?tag=fineartslab-21",
     "active": true,
@@ -7733,7 +7760,7 @@
   {
     "asin": "B0H2FBSCB9",
     "brand": "Kettle",
-    "name": "Kettle غلاية 2لتر",
+    "name": "غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -7755,7 +7782,7 @@
   {
     "asin": "B0FR53YFS4",
     "brand": "One",
-    "name": "One غلاية 1.7لتر 2200وات",
+    "name": "One Life غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "2200"
@@ -7801,7 +7828,7 @@
   {
     "asin": "B0HP6H3ZYS",
     "brand": "Turkish",
-    "name": "Turkish غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Turkish Coffee Kettle - Electric Multi Color PP | Auto Shut-Off, 5 Cup Capacity, 220V, 350g, Travel Friendly",
@@ -7853,18 +7880,17 @@
     "title": "Pluto Glass Electric Kettle, 1.7L Capacity, 1850-2200W, 360 Degree Rotational Base, Stainless Steel Housing, Boil Dry Protection, Auto Shut-Off",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 925,
+    "price": 950,
     "img": "https://m.media-amazon.com/images/I/41eJ9Zhpv3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GJQ6THGW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-16",
-    "outOfStockSince": "2026-12-16"
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0GTMRKCYX",
@@ -7911,7 +7937,7 @@
   {
     "asin": "B091J5YKH5",
     "brand": "سيلفر",
-    "name": "غلاية 1.7لتر",
+    "name": "فريش غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -7927,9 +7953,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0979M17WP",
@@ -7952,7 +7979,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 976
   },
   {
     "asin": "B0GQM7KS4S",
@@ -7973,7 +8001,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -7981,7 +8009,7 @@
   {
     "asin": "B0GZL7ZMRV",
     "brand": "Sponsored",
-    "name": "Stainless غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Stainless Steel Electric Kettle, Black Color, Practical and Fast to Prepare Hot Drinks",
@@ -8001,7 +8029,7 @@
   {
     "asin": "B0HSM795QX",
     "brand": "Stainless",
-    "name": "Stainless غلاية 1.8لتر",
+    "name": "غلاية 1.8لتر",
     "specs": {
       "cap": "1.8"
     },
@@ -8023,7 +8051,7 @@
   {
     "asin": "B0FPKC27XS",
     "brand": "Glass",
-    "name": "Glass غلاية 1.5لتر",
+    "name": "غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -8031,7 +8059,7 @@
     "title": "Glass Electric Tea Kettle with Digital Display, 1.5 Liter Capacity, White and Gold",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 992.75,
+    "price": 1590,
     "img": "https://m.media-amazon.com/images/I/61qaTxWPQVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FPKC27XS?tag=fineartslab-21",
     "active": true,
@@ -8045,7 +8073,7 @@
   {
     "asin": "B0DVTCR2R5",
     "brand": "Electric",
-    "name": "غلاية 1.7لتر 1500وات",
+    "name": "Winning Star غلاية 1.7لتر",
     "specs": {
       "cap": "1.7",
       "watt": "1500"
@@ -8068,7 +8096,7 @@
   {
     "asin": "B0DJ94F5K2",
     "brand": "Electric",
-    "name": "Winning غلاية 1.8لتر",
+    "name": "Winning Star غلاية 1.8لتر",
     "specs": {
       "cap": "1.8"
     },
@@ -8090,7 +8118,7 @@
   {
     "asin": "B0HCWVGF7B",
     "brand": "Sponsored",
-    "name": "Whistle غلاية 2.5لتر",
+    "name": "غلاية 2.5لتر",
     "specs": {
       "cap": "2.5"
     },
@@ -8124,13 +8152,13 @@
     "price": 1295.41,
     "img": "https://m.media-amazon.com/images/I/31jpoLsq9dL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GH178F45?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -8228,7 +8256,7 @@
   {
     "asin": "B0GQ68XXRJ",
     "brand": "Glass",
-    "name": "Glass غلاية 1.8لتر",
+    "name": "غلاية 1.8لتر",
     "specs": {
       "cap": "1.8"
     },
@@ -8365,7 +8393,7 @@
     "title": "DSP Electric Plastic Kettle 1.7 Litre KK1111 ( International warranty )",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1210,
+    "price": 1200,
     "img": "https://m.media-amazon.com/images/I/410MRMz2KaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YY1F8GY?tag=fineartslab-21",
     "active": true,
@@ -8391,20 +8419,20 @@
     "price": 1227.68,
     "img": "https://m.media-amazon.com/images/I/41rmsa0P3ZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GH1BS7FY?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0GP1R4X3N",
     "brand": "Murfell",
-    "name": "Murfell غلاية 2لتر",
+    "name": "Spaceshoop غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -8438,13 +8466,13 @@
     "price": 1258.47,
     "img": "https://m.media-amazon.com/images/I/31vBbJ7IbSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GGZPMW9C?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -8518,7 +8546,7 @@
   {
     "asin": "B0G2ZZLPBW",
     "brand": "Glass",
-    "name": "Glass غلاية 1.5لتر",
+    "name": "غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -8526,7 +8554,7 @@
     "title": "Glass Electric Tea Kettle with Digital Display, 1.5 Liter Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1623.82,
+    "price": 1299,
     "img": "https://m.media-amazon.com/images/I/41hRnXGs3mL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G2ZZLPBW?tag=fineartslab-21",
     "active": true,
@@ -8563,7 +8591,7 @@
   {
     "asin": "B0GCGMPSTT",
     "brand": "Glass",
-    "name": "Glass غلاية 1.5لتر 800وات",
+    "name": "غلاية 1.5لتر 800وات",
     "specs": {
       "cap": "1.5",
       "watt": "800"
@@ -8610,7 +8638,7 @@
   {
     "asin": "B0FYYJPHD6",
     "brand": "Sponsored",
-    "name": "Glass غلاية 1.5لتر",
+    "name": "غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -8633,7 +8661,7 @@
   {
     "asin": "B0HR1L3124",
     "brand": "Katelle",
-    "name": "Katelle غلاية 1.5لتر",
+    "name": "RAF غلاية 1.5لتر",
     "specs": {
       "cap": "1.5"
     },
@@ -8667,13 +8695,13 @@
     "price": 1360.75,
     "img": "https://m.media-amazon.com/images/I/314IhUxgBfL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GH159G22?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -8702,7 +8730,7 @@
   {
     "asin": "B0GQNXGYSX",
     "brand": "KATEL",
-    "name": "KATEL غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "KATEL Electric Kettle, Transparent Glass Stainless Steel Kettle with Digital Display, Temperature Control, Keep Warm Function",
@@ -8711,20 +8739,20 @@
     "price": 1399,
     "img": "https://m.media-amazon.com/images/I/41wwr5OCTkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GQNXGYSX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HKS4HNZY",
     "brand": "Glass",
-    "name": "Glass غلاية 2لتر",
+    "name": "غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -8762,7 +8790,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -8793,7 +8821,7 @@
   {
     "asin": "B0H1RB9G8J",
     "brand": "Sponsored",
-    "name": "A37-200 غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "A37-200",
     "title": "A37-200 Digital Electric Kettle, Stainless Steel, Green, Smart Display",
@@ -8813,7 +8841,7 @@
   {
     "asin": "B0HCJCBKJD",
     "brand": "Electric",
-    "name": "غلاية 2لتر",
+    "name": "Spaceshoop غلاية 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -8835,7 +8863,7 @@
   {
     "asin": "B0HFNSBGM5",
     "brand": "DL",
-    "name": "DL غلاية 3لتر",
+    "name": "غلاية 3لتر",
     "specs": {
       "cap": "3"
     },
@@ -8852,12 +8880,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1500
   },
   {
     "asin": "B0GWNDZMKC",
     "brand": "Flamingo",
-    "name": "Flamingo غلاية 2.2لتر",
+    "name": "غلاية 2.2لتر",
     "specs": {
       "cap": "2.2"
     },
@@ -8945,7 +8974,7 @@
   {
     "asin": "B0GWDP21VJ",
     "brand": "Sponsored",
-    "name": "Steel غلاية 2لتر 1500وات",
+    "name": "غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -9074,7 +9103,7 @@
   {
     "asin": "B0HCK5SF33",
     "brand": "2200W",
-    "name": "2200W غلاية 2200وات",
+    "name": "غلاية 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -9090,7 +9119,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -9228,7 +9257,7 @@
   {
     "asin": "B0FM45X56V",
     "brand": "Media",
-    "name": "Media غلاية 1.7لتر",
+    "name": "MediaTech غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -9250,7 +9279,7 @@
   {
     "asin": "B0HJWN7R8B",
     "brand": "1500W",
-    "name": "1500W غلاية 2لتر 1500وات",
+    "name": "غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -9293,7 +9322,7 @@
   {
     "asin": "B0HJRL85K2",
     "brand": "1500W",
-    "name": "1500W غلاية 2لتر 1500وات",
+    "name": "غلاية 2لتر 1500وات",
     "specs": {
       "cap": "2",
       "watt": "1500"
@@ -9333,7 +9362,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -9358,7 +9387,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -9443,15 +9472,15 @@
     "price": 2399,
     "img": "https://m.media-amazon.com/images/I/31zWWdQoEmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DGRNB4J4?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-13",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-16",
-    "outOfStockSince": "2026-12-14"
+    "list": 2599
   },
   {
     "asin": "B0HC1T15PS",
@@ -9500,7 +9529,7 @@
   {
     "asin": "B0FKNC54N9",
     "brand": "Kettles",
-    "name": "Kettles غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Kettles for restaurants and cafes professional electric heating fast and continuous heating ideal for commercial use 20 HMA-1034",
@@ -9520,7 +9549,7 @@
   {
     "asin": "B0HR1L13Y6",
     "brand": "Katelle",
-    "name": "Katelle غلاية 2لتر 2200وات",
+    "name": "RAF غلاية 2لتر 2200وات",
     "specs": {
       "cap": "2",
       "watt": "2200"
@@ -9543,7 +9572,7 @@
   {
     "asin": "B0FKNBX65L",
     "brand": "Kettle",
-    "name": "Kettle غلاية",
+    "name": "غلاية",
     "specs": {},
     "model": "",
     "title": "Kettle, Restaurants and Cafes Professional Electric Kettle Fast Heating Continuous Perfect Commercial Use (25)",
@@ -9586,7 +9615,7 @@
   {
     "asin": "B0B98V6QL3",
     "brand": "جري",
-    "name": "جري غلاية 1.5لتر 2200وات",
+    "name": "راسل غلاية 1.5لتر 2200وات",
     "specs": {
       "cap": "1.5",
       "watt": "2200"
@@ -9724,7 +9753,7 @@
   {
     "asin": "B09P394Z24",
     "brand": "SEVERIN",
-    "name": "SEVERIN غلاية 1.7لتر",
+    "name": "Severin غلاية 1.7لتر",
     "specs": {
       "cap": "1.7"
     },
@@ -9830,7 +9859,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 11163.17
   },
   {
     "asin": "B0793G8TT3",

@@ -91,7 +91,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3795.54
   },
   {
     "asin": "B0D31321CD",
@@ -152,7 +153,7 @@
     "title": "Fresh 30cm Wall-Mounted Extractor Fan with Two-Way Grille | Wall-Mounted, Two-Way Grille, 30cm Size",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1239,
+    "price": 1235,
     "img": "https://m.media-amazon.com/images/I/316PLgp+5gL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP6S2JM2?tag=fineartslab-21",
     "active": true,
@@ -230,7 +231,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -250,13 +251,13 @@
     "price": 1999,
     "img": "https://m.media-amazon.com/images/I/51SND7qw5rL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PNK9WV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-26",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -280,7 +281,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -305,9 +306,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HLR2B2VM",
@@ -422,7 +424,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 14499
   },
   {
     "asin": "B0CNNQWS4R",
@@ -490,7 +493,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -515,7 +518,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -602,7 +605,7 @@
     "title": "KUMTEL Built-in Cooker Hood 60cm Rustic Pyramid Range Hood Black DA6-835-BL-Rustiq",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5900,
+    "price": 5490,
     "img": "https://m.media-amazon.com/images/I/21d2CE593lL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FWRSBK28?tag=fineartslab-21",
     "active": true,
@@ -669,7 +672,7 @@
     "title": "Fresh Glass Bathroom Ventilation Fan, 6 Inch - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 775,
+    "price": 790,
     "img": "https://m.media-amazon.com/images/I/21+8bGeiCzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CJ7ZPKKT?tag=fineartslab-21",
     "active": true,
@@ -700,12 +703,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 6999
   },
   {
     "asin": "B0CZJCV2CQ",
     "brand": "غير محدد",
-    "name": "First شفاط 35بوصة حائط",
+    "name": "شفاط 35بوصة حائط",
     "specs": {
       "size": "35",
       "type": "حائط"
@@ -746,7 +750,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -777,7 +781,7 @@
   {
     "asin": "B0FY4FR5YN",
     "brand": "غير محدد",
-    "name": "laverda شفاط 37بوصة مطبخ",
+    "name": "شفاط 37بوصة مطبخ",
     "specs": {
       "size": "37",
       "type": "مطبخ"
@@ -848,7 +852,7 @@
   {
     "asin": "B091J7F7RN",
     "brand": "SONAI",
-    "name": "Sonai شفاط 25بوصة تهوية/حمام",
+    "name": "SONAI شفاط 25بوصة تهوية/حمام",
     "specs": {
       "size": "25",
       "type": "تهوية / حمام"
@@ -865,7 +869,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -896,7 +900,7 @@
   {
     "asin": "B0CZJBHCL9",
     "brand": "غير محدد",
-    "name": "First شفاط 30بوصة حائط",
+    "name": "شفاط 30بوصة حائط",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -920,7 +924,7 @@
   {
     "asin": "B091DSHSDW",
     "brand": "Touch Elzenouki",
-    "name": "Touch شفاط 30بوصة تهوية/حمام",
+    "name": "Touch Elzenouki شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "تهوية / حمام"
@@ -943,7 +947,7 @@
   {
     "asin": "B0GRJ2Y5LS",
     "brand": "Sanshe Sharm",
-    "name": "Sanshe شفاط 30بوصة حائط",
+    "name": "Sanshe Sharm شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -960,7 +964,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -991,7 +995,7 @@
   {
     "asin": "B0G2T7FG67",
     "brand": "Sian Tech",
-    "name": "شفاط شفاط 25بوصة مطبخ",
+    "name": "Sian Tech شفاط 25بوصة",
     "specs": {
       "size": "25",
       "type": "مطبخ"
@@ -1014,7 +1018,7 @@
   {
     "asin": "B0HDT43T41",
     "brand": "LEP MAXEL",
-    "name": "Maxel شفاط 30بوصة حائط",
+    "name": "LEP MAXEL شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -1062,7 +1066,7 @@
   {
     "asin": "B091J5SWGB",
     "brand": "First One",
-    "name": "First شفاط 20بوصة حائط",
+    "name": "First One شفاط 20بوصة",
     "specs": {
       "size": "20",
       "type": "حائط"
@@ -1086,7 +1090,7 @@
   {
     "asin": "B0G2TCFLGJ",
     "brand": "Sian Tech",
-    "name": "شفاط شفاط 30بوصة مطبخ",
+    "name": "Sian Tech شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "مطبخ"
@@ -1103,7 +1107,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -1111,7 +1115,7 @@
   {
     "asin": "B0GS6FZXC8",
     "brand": "Sanshe Sharm",
-    "name": "Sanshe شفاط 15بوصة تهوية/حمام",
+    "name": "Sanshe Sharm شفاط 15بوصة",
     "specs": {
       "size": "15",
       "type": "تهوية / حمام"
@@ -1180,7 +1184,7 @@
   {
     "asin": "B0G2TC5G38",
     "brand": "Sian Tech",
-    "name": "شفاط شفاط 20بوصة مطبخ",
+    "name": "Sian Tech شفاط 20بوصة",
     "specs": {
       "size": "20",
       "type": "مطبخ"
@@ -1198,12 +1202,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1057
   },
   {
     "asin": "B0DKDBLV9X",
     "brand": "غير محدد",
-    "name": "شفاط شفاط 30بوصة مطبخ",
+    "name": "شفاط 30بوصة مطبخ",
     "specs": {
       "size": "30",
       "type": "مطبخ"
@@ -1266,7 +1271,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -1292,7 +1297,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7079
   },
   {
     "asin": "B00K7CS28S",
@@ -1306,7 +1312,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Under-Cabinet, 305 m³/h Suction Power, 3-Speed, LED Lighting, Black, TCH04 BK19A 741 (Made in Turkey)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8499,
+    "price": 8999,
     "img": "https://m.media-amazon.com/images/I/216fZt++K6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00K7CS28S?tag=fineartslab-21",
     "active": true,
@@ -1337,7 +1343,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -1377,7 +1383,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount, 380 m³/h Suction Power, 3-Speed, LED Lighting, Black Stainless Steel -VALUE PB BK A90- Made in Italy",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10499,
+    "price": 10999,
     "img": "https://m.media-amazon.com/images/I/21OjxGp5i1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G1YYPMQH?tag=fineartslab-21",
     "active": true,
@@ -1391,7 +1397,7 @@
   {
     "asin": "B0GKWPRZSD",
     "brand": "غير محدد",
-    "name": "Teva شفاط 90بوصة مطبخ",
+    "name": "شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -1408,7 +1414,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -1456,8 +1462,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B082WRPBJ2",
@@ -1508,7 +1516,7 @@
   {
     "asin": "B0994X169V",
     "brand": "Turbo Air",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -1531,7 +1539,7 @@
   {
     "asin": "B0C1TP6TGK",
     "brand": "Star Max Pro",
-    "name": "STARMAX- شفاط 90بوصة مطبخ",
+    "name": "Star Max Pro شفاط",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -1549,7 +1557,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5149
   },
   {
     "asin": "B0G1T3M44F",
@@ -1563,7 +1572,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount, 740 m³/h Suction Power, 3 Speed Settings + Intensive Mode, LED Lighting, Stainless Steel, STRIP SMART LED EV8 X A90/2 (Made in Turkey)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17499,
+    "price": 18499,
     "img": "https://m.media-amazon.com/images/I/21+VEi6K39L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G1T3M44F?tag=fineartslab-21",
     "active": true,
@@ -1600,7 +1609,7 @@
   {
     "asin": "B0G2SSJFXF",
     "brand": "Grand Electronic",
-    "name": "Grand شفاط 30بوصة مطبخ",
+    "name": "Grand Electronic شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "مطبخ"
@@ -1646,7 +1655,7 @@
   {
     "asin": "B0DJBV9BYQ",
     "brand": "غير محدد",
-    "name": "شفاط شفاط 25بوصة تهوية/حمام",
+    "name": "شفاط 25بوصة تهوية/حمام",
     "specs": {
       "size": "25",
       "type": "تهوية / حمام"
@@ -1669,7 +1678,7 @@
   {
     "asin": "B0DJBTP8HQ",
     "brand": "غير محدد",
-    "name": "غطاء شفاط 40بوصة تهوية/حمام",
+    "name": "شفاط 40بوصة تهوية/حمام",
     "specs": {
       "size": "40",
       "type": "تهوية / حمام"
@@ -1692,7 +1701,7 @@
   {
     "asin": "B0DJBV2WFR",
     "brand": "غير محدد",
-    "name": "شفاط شفاط 30بوصة تهوية/حمام",
+    "name": "شفاط 30بوصة تهوية/حمام",
     "specs": {
       "size": "30",
       "type": "تهوية / حمام"
@@ -1715,7 +1724,7 @@
   {
     "asin": "B0FSK42FXH",
     "brand": "غير محدد",
-    "name": "شفاط شفاط 15بوصة حائط",
+    "name": "شفاط 15بوصة حائط",
     "specs": {
       "size": "15",
       "type": "حائط"
@@ -1739,7 +1748,7 @@
   {
     "asin": "B0DJBTCQ17",
     "brand": "غير محدد",
-    "name": "شفاط شفاط 35بوصة تهوية/حمام",
+    "name": "شفاط 35بوصة تهوية/حمام",
     "specs": {
       "size": "35",
       "type": "تهوية / حمام"
@@ -1803,7 +1812,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -1834,7 +1843,7 @@
   {
     "asin": "B0DF5LJ9QS",
     "brand": "zeven",
-    "name": "Bathroom شفاط تهوية/حمام",
+    "name": "zeven شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -1856,7 +1865,7 @@
   {
     "asin": "B0HBXX4RYH",
     "brand": "RADIALIGHT",
-    "name": "Aurora شفاط تهوية/حمام",
+    "name": "RADIALIGHT شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -1864,7 +1873,7 @@
     "title": "Aurora GIULIA 150 Bathroom Extractor Fan 230V - Quiet Recessed Ventilation Fan with Automatic Shutter & Quick Fix Grip, 38 dB, 320 m³/h, Thermal Cut-Out Protection - Made in Spain",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5327.94,
+    "price": 5990,
     "img": "https://m.media-amazon.com/images/I/21KNutRy3fL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HBXX4RYH?tag=fineartslab-21",
     "active": true,
@@ -1901,7 +1910,7 @@
   {
     "asin": "B0FXVTSY76",
     "brand": "غير محدد",
-    "name": "Extractor شفاط مطبخ",
+    "name": "شفاط مطبخ",
     "specs": {
       "type": "مطبخ"
     },
@@ -1923,7 +1932,7 @@
   {
     "asin": "B0DDL6BW6X",
     "brand": "غير محدد",
-    "name": "Fan شفاط حائط",
+    "name": "شفاط حائط",
     "specs": {
       "type": "حائط"
     },
@@ -1990,7 +1999,7 @@
   {
     "asin": "B09DQ17SPT",
     "brand": "SONAI",
-    "name": "Sonai شفاط تهوية/حمام",
+    "name": "SONAI شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -2012,7 +2021,7 @@
   {
     "asin": "B0DW6D3P99",
     "brand": "غير محدد",
-    "name": "Ventilation شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -2121,7 +2130,7 @@
   {
     "asin": "B0FR2JT91B",
     "brand": "غير محدد",
-    "name": "VENTS شفاط",
+    "name": "شفاط",
     "specs": {},
     "model": "",
     "title": "VENTS 100 LD Exhaust Fan, 100 mm Diameter, 88 m³/h Airflow, White",
@@ -2153,14 +2162,14 @@
     "price": 2299,
     "img": "https://m.media-amazon.com/images/I/31OIxaR5pAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09YZ212FB?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-27",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "lastSeenOut": "2026-12-16",
-    "reason": null,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16"
   },
   {
@@ -2212,7 +2221,7 @@
   {
     "asin": "B0CDNR38TM",
     "brand": "غير محدد",
-    "name": "First شفاط 35بوصة حائط",
+    "name": "شفاط 35بوصة حائط",
     "specs": {
       "size": "35",
       "type": "حائط"
@@ -2283,7 +2292,7 @@
   {
     "asin": "B0DXFWT1N4",
     "brand": "غير محدد",
-    "name": "Rival شفاط 60بوصة مطبخ",
+    "name": "شفاط 60بوصة مطبخ",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -2306,7 +2315,7 @@
   {
     "asin": "B0HLZQLSXT",
     "brand": "غير محدد",
-    "name": "Flexible شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -2344,7 +2353,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -2352,7 +2361,7 @@
   {
     "asin": "B0DW6C7R3Q",
     "brand": "غير محدد",
-    "name": "Ventilation شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -2374,7 +2383,7 @@
   {
     "asin": "B0DDL5H4KB",
     "brand": "غير محدد",
-    "name": "شفاط شفاط مطبخ",
+    "name": "شفاط مطبخ",
     "specs": {
       "type": "مطبخ"
     },
@@ -2479,7 +2488,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -2509,7 +2518,7 @@
   {
     "asin": "B0FMP7ZD2N",
     "brand": "غير محدد",
-    "name": "Concord شفاط مطبخ",
+    "name": "شفاط مطبخ",
     "specs": {
       "type": "مطبخ"
     },
@@ -2531,7 +2540,7 @@
   {
     "asin": "B0DDL8587C",
     "brand": "غير محدد",
-    "name": "شفاط شفاط سقف",
+    "name": "شفاط سقف",
     "specs": {
       "type": "سقف"
     },
@@ -2553,7 +2562,7 @@
   {
     "asin": "B0FR253MN6",
     "brand": "غير محدد",
-    "name": "VENTS شفاط",
+    "name": "شفاط",
     "specs": {},
     "model": "",
     "title": "VENTS VKO1 Exhaust Fan, 305 m³/h, 150 mm Diameter",
@@ -2608,14 +2617,14 @@
     "price": 1899,
     "img": "https://m.media-amazon.com/images/I/51VShZa3SeL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BLZ9Q59H?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-28",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "lastSeenOut": "2026-12-16",
-    "reason": null,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16"
   },
   {
@@ -2639,7 +2648,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4950
   },
   {
     "asin": "B0FMQ5WNJH",
@@ -2684,7 +2694,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7890
   },
   {
     "asin": "B07S952DMV",
@@ -2698,7 +2709,7 @@
     "title": "Faber Kitchen Cooker Hood, 60 cm Wall-Mount, 380 m³/h Suction Power, 3-Speed, LED Lighting, Black - VALUE PB BK A60 (Made in Italy)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9299,
+    "price": 9499,
     "img": "https://m.media-amazon.com/images/I/2156sQtzURL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07S952DMV?tag=fineartslab-21",
     "active": true,
@@ -2721,7 +2732,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Island, 710 m³/h, 3 Speed Settings + Intensive Mode T-shape Design, Touch Control, LED Lights, Stainless Steel & Black Glass, SSTILO GLASS SMART ISOLA A90",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 48999,
+    "price": 49999,
     "img": "https://m.media-amazon.com/images/I/21eFqLONp4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G1KMTYZK?tag=fineartslab-21",
     "active": true,
@@ -2753,12 +2764,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "blocked": true
+    "blocked": true,
+    "list": 550
   },
   {
     "asin": "B0FR1XW93S",
     "brand": "غير محدد",
-    "name": "VENTS شفاط",
+    "name": "شفاط",
     "specs": {},
     "model": "",
     "title": "VENTS VKO1 Exhaust Fan, 190 m³/h, 125 mm Diameter",
@@ -2790,13 +2802,13 @@
     "price": 2093,
     "img": "https://m.media-amazon.com/images/I/31J9yILlqnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09YYWZXGZ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-29",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -2812,7 +2824,7 @@
     "title": "TORNADO Kitchen Ventilating Fan Diameter 25 cm, Oil Drawer, Installing Frame Dimensions 30 x 30 cm, 2 Directions, Silent Action, Body Metal (5 Years Full Free Warranty) Creamy TVH-25CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2497,
+    "price": 2499,
     "img": "https://m.media-amazon.com/images/I/41ylZPdnUvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PN8MTJ?tag=fineartslab-21",
     "active": true,
@@ -2850,7 +2862,7 @@
   {
     "asin": "B0FFGZC76X",
     "brand": "Purity",
-    "name": "شفاط 90بوصة حائط",
+    "name": "Purity شفاط 90بوصة حائط",
     "specs": {
       "size": "90",
       "type": "حائط"
@@ -2868,7 +2880,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4890
   },
   {
     "asin": "B0D2WCPFKY",
@@ -2890,7 +2903,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -2938,7 +2951,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -2962,7 +2975,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -2970,7 +2983,7 @@
   {
     "asin": "B0HN1WQ5JT",
     "brand": "غير محدد",
-    "name": "شفاط شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3009,7 +3022,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -3017,7 +3030,7 @@
   {
     "asin": "B0FVY6Y87Y",
     "brand": "غير محدد",
-    "name": "شفاط شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3081,7 +3094,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1938
   },
   {
     "asin": "B0D311GGKZ",
@@ -3102,7 +3116,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -3126,7 +3140,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -3146,13 +3160,13 @@
     "price": 1899,
     "img": "https://m.media-amazon.com/images/I/518INtzzEtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PR8H3R?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-02",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -3198,7 +3212,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -3206,7 +3220,7 @@
   {
     "asin": "B0FM46BVBR",
     "brand": "غير محدد",
-    "name": "Exhaust شفاط 30بوصة",
+    "name": "شفاط 30بوصة",
     "specs": {
       "size": "30"
     },
@@ -3228,7 +3242,7 @@
   {
     "asin": "B0FR2DWBJT",
     "brand": "غير محدد",
-    "name": "VENTS شفاط",
+    "name": "شفاط",
     "specs": {},
     "model": "",
     "title": "VENTS 100 D Exhaust Fan, 100 mm Diameter, 95 m³/h Airflow, White",
@@ -3287,7 +3301,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -3318,7 +3332,7 @@
   {
     "asin": "B0HMXJDV54",
     "brand": "غير محدد",
-    "name": "Walsan شفاط تهوية/حمام",
+    "name": "شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3363,7 +3377,7 @@
   {
     "asin": "B0H7NX67Q8",
     "brand": "غير محدد",
-    "name": "Heavy-Duty شفاط 60بوصة حائط",
+    "name": "شفاط 60بوصة حائط",
     "specs": {
       "size": "60",
       "type": "حائط"
@@ -3386,7 +3400,7 @@
   {
     "asin": "B09MGBW1NX",
     "brand": "بوش",
-    "name": "Series شفاط مطبخ",
+    "name": "بوش شفاط مطبخ",
     "specs": {
       "type": "مطبخ"
     },
@@ -3403,7 +3417,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12705
   },
   {
     "asin": "B0HV4JJK4W",
@@ -3453,7 +3468,7 @@
   {
     "asin": "B0GRJ9TW5G",
     "brand": "Sanshe Sharm",
-    "name": "Sanshe شفاط 30بوصة حائط",
+    "name": "Sanshe Sharm شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -3470,7 +3485,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -3500,7 +3515,7 @@
   {
     "asin": "B0HSKLLW89",
     "brand": "غير محدد",
-    "name": "Turkish-made شفاط 20بوصة",
+    "name": "شفاط 20بوصة",
     "specs": {
       "size": "20"
     },
@@ -3730,7 +3745,7 @@
   {
     "asin": "B0DF5MBNJQ",
     "brand": "Bathroom",
-    "name": "Bathroom شفاط تهوية/حمام",
+    "name": "zeven شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3752,7 +3767,7 @@
   {
     "asin": "B0DF5KPTCT",
     "brand": "Bathroom",
-    "name": "Bathroom شفاط تهوية/حمام",
+    "name": "zeven شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3774,7 +3789,7 @@
   {
     "asin": "B0GJLYQR2N",
     "brand": "Bathroom",
-    "name": "Bathroom شفاط تهوية/حمام",
+    "name": "zeven شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3796,7 +3811,7 @@
   {
     "asin": "B0FMP7Z6BZ",
     "brand": "Sponsored",
-    "name": "Concord شفاط مطبخ",
+    "name": "شفاط مطبخ",
     "specs": {
       "type": "مطبخ"
     },
@@ -3818,7 +3833,7 @@
   {
     "asin": "B0DF5JCNRQ",
     "brand": "Bathroom",
-    "name": "Bathroom شفاط تهوية/حمام",
+    "name": "zeven شفاط تهوية/حمام",
     "specs": {
       "type": "تهوية / حمام"
     },
@@ -3863,7 +3878,7 @@
   {
     "asin": "B0G2T97DTK",
     "brand": "شفاط",
-    "name": "شفاط شفاط 20بوصة مطبخ",
+    "name": "Sian Tech شفاط 20بوصة",
     "specs": {
       "size": "20",
       "type": "مطبخ"
@@ -3881,12 +3896,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 897
   },
   {
     "asin": "B0GS62NB7Z",
     "brand": "Glass",
-    "name": "Sanshe شفاط 20بوصة تهوية/حمام",
+    "name": "Sanshe Sharm شفاط 20بوصة",
     "specs": {
       "size": "20",
       "type": "تهوية / حمام"
@@ -3976,7 +3992,7 @@
   {
     "asin": "B0HDT3QP86",
     "brand": "Maxel",
-    "name": "Maxel شفاط 30بوصة حائط",
+    "name": "LEP MAXEL شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -3988,13 +4004,13 @@
     "price": 1364.09,
     "img": "https://m.media-amazon.com/images/I/41eRCTas4yL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HDT3QP86?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -4024,7 +4040,7 @@
   {
     "asin": "B0FXGGBYZY",
     "brand": "Kitchen",
-    "name": "شفاط 60بوصة حائط",
+    "name": "Purity شفاط 60بوصة حائط",
     "specs": {
       "size": "60",
       "type": "حائط"
@@ -4047,7 +4063,7 @@
   {
     "asin": "B0DJBTG9VZ",
     "brand": "شفاط",
-    "name": "شفاط شفاط 45بوصة تهوية/حمام",
+    "name": "شفاط 45بوصة تهوية/حمام",
     "specs": {
       "size": "45",
       "type": "تهوية / حمام"
@@ -4070,7 +4086,7 @@
   {
     "asin": "B0GJ68F594",
     "brand": "Kitchen",
-    "name": "شفاط 90بوصة حائط",
+    "name": "Purity شفاط 90بوصة حائط",
     "specs": {
       "size": "90",
       "type": "حائط"
@@ -4088,7 +4104,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4790
   },
   {
     "asin": "B0HBRT9457",
@@ -4157,12 +4174,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5295
   },
   {
     "asin": "B0HPY4HL84",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 60بوصة مطبخ",
+    "name": "TurboLine شفاط 60بوصة مطبخ",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4201,9 +4219,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0H4HKTNR8",
@@ -4245,12 +4264,11 @@
     "url": "https://www.amazon.eg/dp/B0FSF6FPJJ?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -4296,13 +4314,15 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HJHDQTCM",
     "brand": "Turbo",
-    "name": "Turbo شفاط 60بوصة مطبخ",
+    "name": "شفاط 60بوصة مطبخ",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4325,7 +4345,7 @@
   {
     "asin": "B0993W79HJ",
     "brand": "Turbo",
-    "name": "Turbo شفاط 60بوصة مطبخ",
+    "name": "Turbo Air شفاط 60بوصة",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4394,7 +4414,7 @@
   {
     "asin": "B0HPYLTZY7",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 90بوصة مطبخ",
+    "name": "TurboLine شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4417,7 +4437,7 @@
   {
     "asin": "B0FSF4BVNT",
     "brand": "Elica",
-    "name": "Elica شفاط 60بوصة مطبخ",
+    "name": "شفاط 60بوصة مطبخ",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4441,7 +4461,7 @@
   {
     "asin": "B0HPYG5PPR",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 90بوصة مطبخ",
+    "name": "TurboLine شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4464,7 +4484,7 @@
   {
     "asin": "B0HPYLKPTH",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 80بوصة مطبخ",
+    "name": "TurboLine شفاط 80بوصة مطبخ",
     "specs": {
       "size": "80",
       "type": "مطبخ"
@@ -4482,12 +4502,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 6547
   },
   {
     "asin": "B0FSF7N4G2",
     "brand": "Elica",
-    "name": "Elica شفاط 90بوصة مطبخ",
+    "name": "شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4572,7 +4593,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -4580,7 +4601,7 @@
   {
     "asin": "B0HJH8HFSR",
     "brand": "Turbo",
-    "name": "Turbo شفاط 80بوصة مطبخ",
+    "name": "شفاط 80بوصة مطبخ",
     "specs": {
       "size": "80",
       "type": "مطبخ"
@@ -4603,7 +4624,7 @@
   {
     "asin": "B0HJHBF7JS",
     "brand": "Turbo",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4626,7 +4647,7 @@
   {
     "asin": "B0FMYQCTJN",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 90بوصة مطبخ",
+    "name": "شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4666,13 +4687,15 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B00X5LZD4O",
     "brand": "Fagor",
-    "name": "Fagor شفاط 60بوصة مطبخ",
+    "name": "Fagor Commercial شفاط 60بوصة",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4718,7 +4741,7 @@
   {
     "asin": "B0HPYW87MN",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 60بوصة مطبخ",
+    "name": "TurboLine شفاط 60بوصة مطبخ",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -4741,7 +4764,7 @@
   {
     "asin": "B08Z5RW2Z7",
     "brand": "سيلفر",
-    "name": "شفاط 90بوصة مطبخ",
+    "name": "بيكو شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4759,12 +4782,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9541.87
   },
   {
     "asin": "B09238XN46",
     "brand": "Turbo",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4782,7 +4806,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 9899
   },
   {
     "asin": "B0DY4GTXTJ",
@@ -4842,7 +4867,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount, 380 m³/h Suction Power, 3-Speed, LED Lighting, Stainless Steel, Made in Italy (VALUE PB X A90)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10499,
+    "price": 10999,
     "img": "https://m.media-amazon.com/images/I/21lmFJZqfnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07S8546R8?tag=fineartslab-21",
     "active": true,
@@ -4856,7 +4881,7 @@
   {
     "asin": "B0CB88285J",
     "brand": "Turbuline",
-    "name": "Turbuline شفاط 90بوصة تهوية/حمام",
+    "name": "TurboLine شفاط 90بوصة تهوية/حمام",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4874,12 +4899,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 10999
   },
   {
     "asin": "B0CB6T2VTZ",
     "brand": "Pyramid",
-    "name": "TURBOLINE شفاط 90بوصة مطبخ",
+    "name": "TurboLine شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4897,12 +4923,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 10999
   },
   {
     "asin": "B09BDLG8F1",
     "brand": "PURITY",
-    "name": "PURITY شفاط حائط",
+    "name": "Purity101 شفاط حائط",
     "specs": {
       "type": "حائط"
     },
@@ -4918,7 +4945,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -4949,7 +4976,7 @@
   {
     "asin": "B08WJMS1VR",
     "brand": "Turbo",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -4972,7 +4999,7 @@
   {
     "asin": "B0FMQ41ZZX",
     "brand": "Hans",
-    "name": "Hans شفاط 90بوصة حائط",
+    "name": "شفاط 90بوصة حائط",
     "specs": {
       "size": "90",
       "type": "حائط"
@@ -4989,7 +5016,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -5037,7 +5064,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5045,7 +5072,7 @@
   {
     "asin": "B0DXQ1MYTN",
     "brand": "Kitchen",
-    "name": "شفاط 90بوصة مطبخ",
+    "name": "Ecomatic شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -5085,7 +5112,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -5116,7 +5143,7 @@
   {
     "asin": "B0972GKW1Z",
     "brand": "Turbo",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -5139,7 +5166,7 @@
   {
     "asin": "B09234WKH5",
     "brand": "Turboair",
-    "name": "Turboair شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -5202,8 +5229,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B002HMYPG4",
@@ -5248,7 +5277,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -5256,7 +5285,7 @@
   {
     "asin": "B0923BTRXS",
     "brand": "Turbo",
-    "name": "Turbo شفاط 60بوصة مطبخ",
+    "name": "Turbo Air شفاط 60بوصة",
     "specs": {
       "size": "60",
       "type": "مطبخ"
@@ -5310,7 +5339,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount T-Shape, 430 m³/h Suction Power, 3 Speed Settings, LED Lighting, Stainless Steel, Made in Italy -STILO SMART X A90-",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 17999,
+    "price": 18999,
     "img": "https://m.media-amazon.com/images/I/21DUWUtCm9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G1YT21WR?tag=fineartslab-21",
     "active": true,
@@ -5324,7 +5353,7 @@
   {
     "asin": "B091BN2X77",
     "brand": "Turbo",
-    "name": "Turbo شفاط 90بوصة مطبخ",
+    "name": "Turbo Air شفاط 90بوصة",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -5342,7 +5371,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 19248.9
   },
   {
     "asin": "B096TYBHV1",
@@ -5356,7 +5386,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount T-Shape, 420 m³/h Suction Power, 3-Speed, LED Lighting, Stainless Steel/Glass, NICE LED SRM X/V NS A90 (Made in Italy)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 22499,
+    "price": 23999,
     "img": "https://m.media-amazon.com/images/I/11WTdaHLh-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096TYBHV1?tag=fineartslab-21",
     "active": true,
@@ -5379,7 +5409,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm T-Shape Curved Wall-Mount, 420 m³/h Suction Power, 3-Speed, LED Lighting, Stainless Steel/Glass, RAY SRM LED X/V NS A90 (Made in Italy)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 24999,
+    "price": 25999,
     "img": "https://m.media-amazon.com/images/I/21fX+yIc16L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096TWFVP6?tag=fineartslab-21",
     "active": true,
@@ -5402,7 +5432,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm Wall-Mount T-Shape, 710 m³/h Suction Power, 3-Speed + 1 Intensive, LED Lighting, Black Extra Matt, STILO COMFORT BK MATT A90 (Made in Italy)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 25499,
+    "price": 26999,
     "img": "https://m.media-amazon.com/images/I/21GYqgO8YPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091J2WNXZ?tag=fineartslab-21",
     "active": true,
@@ -5425,7 +5455,7 @@
     "title": "Faber Kitchen Cooker Hood, 90 cm T-Shape Wall-Mount, 710 m³/h Suction Power, 3 Speed + Intensive, LED Lighting, Stainless Steel/Black Glass, STILO GLASS SMART A90 (𝗠𝗮𝗱𝗲 𝗶𝗻 𝗜𝘁𝗮𝗹𝘆)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 26499,
+    "price": 27999,
     "img": "https://m.media-amazon.com/images/I/316GjNNW58L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C7GJ2H9V?tag=fineartslab-21",
     "active": true,
@@ -5479,13 +5509,15 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DKY47PGQ",
     "brand": "Built-In",
-    "name": "Built-In شفاط 90بوصة مطبخ",
+    "name": "شفاط 90بوصة مطبخ",
     "specs": {
       "size": "90",
       "type": "مطبخ"
@@ -5554,7 +5586,7 @@
   {
     "asin": "B0GRHQ63C9",
     "brand": "Sanshe Sharm",
-    "name": "Sanshe شفاط 30بوصة حائط",
+    "name": "Sanshe Sharm شفاط 30بوصة",
     "specs": {
       "size": "30",
       "type": "حائط"
@@ -5645,7 +5677,7 @@
   {
     "asin": "B0FR289XY6",
     "brand": "غير محدد",
-    "name": "VENTS شفاط",
+    "name": "شفاط",
     "specs": {},
     "model": "",
     "title": "VENTS 100 Base Exhaust Fan, 100 mm Diameter, 100 m³/h Flow Rate, White",
@@ -5711,7 +5743,7 @@
   {
     "asin": "B08YY2XF3Q",
     "brand": "Touch Elzenouki",
-    "name": "Touch شفاط 25بوصة تهوية/حمام",
+    "name": "Touch Elzenouki شفاط 25بوصة",
     "specs": {
       "size": "25",
       "type": "تهوية / حمام"
@@ -5723,13 +5755,13 @@
     "price": 909,
     "img": "https://m.media-amazon.com/images/I/41xRoOslvRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08YY2XF3Q?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -5755,5 +5787,67 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null
+  },
+  {
+    "asin": "B0F61MH5P7",
+    "brand": "تورنيدو",
+    "name": "تورنيدو شفاط 30بوصة تهوية/حمام",
+    "specs": {
+      "size": "30",
+      "type": "تهوية / حمام"
+    },
+    "model": "",
+    "title": "TORNADO Kitchen Ventilating Fan Diameter 30 cm, Oil Drawer, Installing Frame Dimensions 35 x 35 cm, 2 Directions, Silent Action, Body Metal (5 Years Full Free Warranty) Creamy TVH-30CM",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 1798,
+    "img": "https://m.media-amazon.com/images/I/41p7yfM1sIL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0F61MH5P7?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HWFLJ9BT",
+    "brand": "غير محدد",
+    "name": "غير محدد شفاط 25بوصة",
+    "specs": {
+      "size": "25"
+    },
+    "model": "",
+    "title": "Sanshe sharm Round glass extractor fan, 25cm, white â€“ 25 * 25cm â€“ 220V â€“ Full copper motor â€“ 3-year warranty â€“ Sanchi Sharm",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 2160.32,
+    "img": "https://m.media-amazon.com/images/I/41jZcUiFUXL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HWFLJ9BT?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HBWZD3VH",
+    "brand": "RADIALIGHT",
+    "name": "RADIALIGHT شفاط",
+    "specs": {},
+    "model": "",
+    "title": "Aurora Exhaust Fan 98 m³/h without Timer GENO 100, White, Ultra-Slim Recessed Design - Made in Spain",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 2990,
+    "img": "https://m.media-amazon.com/images/I/31pRjNJcKsL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HBWZD3VH?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
   }
 ]

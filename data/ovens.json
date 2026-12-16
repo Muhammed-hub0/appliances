@@ -45,7 +45,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -95,7 +95,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -143,7 +143,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -160,7 +160,7 @@
     "title": "Fresh Grand 75L Electric Oven, 2200W, Full Size – Model FR-7502RCL | 55 Litre Capacity, Model FR-5504RCL, Electric Powered, Black Finish",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5990,
+    "price": 6016,
     "img": "https://m.media-amazon.com/images/I/41mqKRoazqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQ4MJ75Z?tag=fineartslab-21",
     "active": true,
@@ -238,7 +238,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -263,9 +263,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0C2CLLVC8",
@@ -287,7 +288,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -336,7 +337,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -392,7 +393,7 @@
   {
     "asin": "B09VC6P1MQ",
     "brand": "فريش",
-    "name": "فرن 65لتر",
+    "name": "فريش فرن 65لتر",
     "specs": {
       "cap": "65"
     },
@@ -476,7 +477,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24"
@@ -567,9 +568,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-11-29"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CZLF8NT1",
@@ -582,7 +584,7 @@
     "title": "SOKANY Electric Pizza Oven, Electric Pizza Maker, Pizza Oven for Home, 220 °C, 1000 Watt, Plate Made of Fireproof Stone with 23 cm, Red-08013",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1197.9,
+    "price": 1197,
     "img": "https://m.media-amazon.com/images/I/41ZrZLqOT6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZLF8NT1?tag=fineartslab-21",
     "active": true,
@@ -649,13 +651,13 @@
     "price": 25117,
     "img": "https://m.media-amazon.com/images/I/41VN6yDqT7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJF7QRZQ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -721,7 +723,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -747,7 +749,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-13"
@@ -827,7 +829,7 @@
   {
     "asin": "B0HNWRQHMV",
     "brand": "Nauticall",
-    "name": "Nauticall فرن كونفكشن 2000وات",
+    "name": "فرن كونفكشن 2000وات",
     "specs": {
       "type": "كونفكشن",
       "watt": "2000"
@@ -844,7 +846,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -899,7 +901,7 @@
   {
     "asin": "B0HRR8VD6Y",
     "brand": "كاى",
-    "name": "Kai فرن 40لتر 1200وات",
+    "name": "فرن 40لتر 1200وات",
     "specs": {
       "cap": "40",
       "watt": "1200"
@@ -939,7 +941,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-05"
@@ -963,7 +965,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-11"
@@ -971,7 +973,7 @@
   {
     "asin": "B09N2L8P1B",
     "brand": "Touch Elzenouki",
-    "name": "Touch فرن 36لتر",
+    "name": "Touch Elzenouki فرن 36لتر",
     "specs": {
       "cap": "36"
     },
@@ -1038,7 +1040,7 @@
   {
     "asin": "B0922NZKM7",
     "brand": "CAIYUAN",
-    "name": "فرن توستر",
+    "name": "CAIYUAN فرن توستر",
     "specs": {
       "type": "توستر"
     },
@@ -1060,7 +1062,7 @@
   {
     "asin": "B0HLCPLG3R",
     "brand": "غير محدد",
-    "name": "HI-7100 فرن 40لتر",
+    "name": "فرن 40لتر",
     "specs": {
       "cap": "40"
     },
@@ -1105,7 +1107,7 @@
   {
     "asin": "B0D2BCW3TX",
     "brand": "H-Home",
-    "name": "فرن 40لتر",
+    "name": "H-Home فرن 40لتر",
     "specs": {
       "cap": "40"
     },
@@ -1133,7 +1135,7 @@
     "title": "nuovva Copper Crisper Tray Non-Stick Oven Baking Tray with Elevated Mesh Crisping Grill Basket 2 Piece Set –",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 256.15,
+    "price": 256.67,
     "img": "https://m.media-amazon.com/images/I/41qa86gOuML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B077XFYDGB?tag=fineartslab-21",
     "active": false,
@@ -1142,12 +1144,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 350
   },
   {
     "asin": "B0B5R2ZY3T",
     "brand": "شارب",
-    "name": "فرن 45لتر كونفكشن 1400وات",
+    "name": "شارب فرن 45لتر كونفكشن",
     "specs": {
       "cap": "45",
       "type": "كونفكشن",
@@ -1190,7 +1193,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-05"
@@ -1238,7 +1241,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -1263,7 +1266,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16"
@@ -1383,12 +1386,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 34329.38
   },
   {
     "asin": "B01KXFI6AM",
     "brand": "فريش",
-    "name": "فرن 56لتر",
+    "name": "فريش فرن 56لتر",
     "specs": {
       "cap": "56"
     },
@@ -1448,7 +1452,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -1489,13 +1493,13 @@
     "price": 46199,
     "img": "https://m.media-amazon.com/images/I/41n05hgtGiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJF86JQH?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -1579,7 +1583,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-01"
@@ -1681,7 +1685,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -1703,7 +1707,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-02"
@@ -1732,7 +1736,7 @@
   {
     "asin": "B0GDMMP5Q4",
     "brand": "Grouhy",
-    "name": "Grohe فرن 48لتر 2000وات",
+    "name": "Grouhy فرن 48لتر 2000وات",
     "specs": {
       "cap": "48",
       "watt": "2000"
@@ -1755,7 +1759,7 @@
   {
     "asin": "B0D1VQRF2M",
     "brand": "SONAI",
-    "name": "Sonai فرن 50لتر 2000وات",
+    "name": "SONAI فرن 50لتر 2000وات",
     "specs": {
       "cap": "50",
       "watt": "2000"
@@ -1778,7 +1782,7 @@
   {
     "asin": "B0DVT9RDH3",
     "brand": "Winning Star",
-    "name": "فرن 60لتر 1900وات",
+    "name": "Winning Star فرن 60لتر",
     "specs": {
       "cap": "60",
       "watt": "1900"
@@ -1801,7 +1805,7 @@
   {
     "asin": "B0DVT8MR65",
     "brand": "Winning Star",
-    "name": "فرن 40لتر 1600وات",
+    "name": "Winning Star فرن 40لتر",
     "specs": {
       "cap": "40",
       "watt": "1600"
@@ -1960,12 +1964,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-12"
+    "lastSeenOut": "2026-12-12",
+    "list": 14500
   },
   {
     "asin": "B0CCPS7YLF",
     "brand": "FLAMINGO",
-    "name": "Flamingo فرن 40لتر",
+    "name": "FLAMINGO فرن 40لتر",
     "specs": {
       "cap": "40"
     },
@@ -1988,7 +1993,7 @@
   {
     "asin": "B0GXPY4NXF",
     "brand": "Belo Forni",
-    "name": "Belo فرن 2200وات",
+    "name": "Belo Forni فرن 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -2026,7 +2031,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -2080,7 +2085,7 @@
   {
     "asin": "B0HNWL84TW",
     "brand": "Nauticall",
-    "name": "Nauticall فرن 1600وات",
+    "name": "فرن 1600وات",
     "specs": {
       "watt": "1600"
     },
@@ -2118,7 +2123,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -2142,7 +2147,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -2150,7 +2155,7 @@
   {
     "asin": "B097DL6KG6",
     "brand": "CARINO",
-    "name": "Carino فرن",
+    "name": "CARINO فرن",
     "specs": {},
     "model": "DN42A",
     "title": "Carino DN42A Electric Oven",
@@ -2176,7 +2181,7 @@
     "title": "Pyrex 8023510 Set of 3 Borosilicate Glass Oven Plates – Extreme Resistance – Made in France",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1776,
+    "price": 1750,
     "img": "https://m.media-amazon.com/images/I/41AusQ2jLXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B076H44LDP?tag=fineartslab-21",
     "active": true,
@@ -2248,7 +2253,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -2362,7 +2367,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -2499,7 +2504,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01"
@@ -2524,7 +2529,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -2532,7 +2537,7 @@
   {
     "asin": "B097DK3CYD",
     "brand": "CARINO",
-    "name": "Carino فرن",
+    "name": "CARINO فرن",
     "specs": {},
     "model": "DN42A-RM",
     "title": "Carino DN42A-RM Electric Oven With Grill",
@@ -2568,7 +2573,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -2576,7 +2581,7 @@
   {
     "asin": "B01KXFFNNU",
     "brand": "فريش",
-    "name": "فرن 56لتر غاز",
+    "name": "فريش فرن 56لتر غاز",
     "specs": {
       "cap": "56",
       "type": "غاز"
@@ -2659,7 +2664,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -2684,7 +2689,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -2692,7 +2697,7 @@
   {
     "asin": "B0H583T874",
     "brand": "Homagator",
-    "name": "Winning فرن 60لتر 2000وات",
+    "name": "Homagator فرن 60لتر 2000وات",
     "specs": {
       "cap": "60",
       "watt": "2000"
@@ -2723,7 +2728,7 @@
     "title": "Fresh Built-In 90 cm Gas Oven With Electric Grill",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23499,
+    "price": 23556.3,
     "img": "https://m.media-amazon.com/images/I/31hAQ5Bo-wL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9WB2JHB?tag=fineartslab-21",
     "active": true,
@@ -2737,7 +2742,7 @@
   {
     "asin": "B0GVC7YFGS",
     "brand": "Volura",
-    "name": "Double فرن 3500وات",
+    "name": "Volura فرن 3500وات",
     "specs": {
       "watt": "3500"
     },
@@ -2753,7 +2758,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -2802,7 +2807,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 16119
   },
   {
     "asin": "B0CT8J8ZS8",
@@ -2823,7 +2829,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -2848,7 +2854,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -2893,7 +2899,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -2918,7 +2924,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -2940,7 +2946,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -3038,7 +3044,7 @@
   {
     "asin": "B0DF5YDYC8",
     "brand": "غير محدد",
-    "name": "Large فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3103,7 +3109,7 @@
   {
     "asin": "B0CJMW4448",
     "brand": "FRANKE",
-    "name": "Franke فرن 71لتر 3300وات",
+    "name": "FRANKE فرن 71لتر 3300وات",
     "specs": {
       "cap": "71",
       "watt": "3300"
@@ -3120,7 +3126,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -3148,7 +3154,7 @@
   {
     "asin": "B0DWKSZSMZ",
     "brand": "غير محدد",
-    "name": "Oven فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Oven Liner - Strong Teflon Mats for Improved Cleaning and Extreme Heat Resistance, Ideal for All Types of Ovens and Grills, Dishwasher Safe and Reusable(2 Pack)",
@@ -3190,7 +3196,7 @@
   {
     "asin": "B0DWKT4WKV",
     "brand": "غير محدد",
-    "name": "Oven فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Oven Liner - Strong Teflon Mats for Improved Cleaning and Extreme Heat Resistance, Ideal for All Types of Ovens and Grills, Dishwasher Safe and Reusable(1 Pack)",
@@ -3253,7 +3259,7 @@
   {
     "asin": "B0DF5YTB94",
     "brand": "غير محدد",
-    "name": "Large فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3337,7 +3343,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -3365,7 +3371,7 @@
   {
     "asin": "B0FV8K7YJN",
     "brand": "اوشين",
-    "name": "Ocean فرن 69لتر غاز",
+    "name": "فرن 69لتر غاز",
     "specs": {
       "cap": "69",
       "type": "غاز"
@@ -3382,7 +3388,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -3472,7 +3478,7 @@
   {
     "asin": "B0HCMB4W9K",
     "brand": "HIGH QUALITY هاي كواليتي",
-    "name": "BBQ فرن غاز",
+    "name": "HIGH QUALITY هاي كواليتي فرن",
     "specs": {
       "type": "غاز"
     },
@@ -3503,13 +3509,13 @@
     "price": 1790,
     "img": "https://m.media-amazon.com/images/I/41-y22C0Z3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZJMNDH1?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
@@ -3542,7 +3548,7 @@
     "title": "Tefal tempo flame oven tray, size 28 cm, red - 220094028",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1000.9,
+    "price": 1273.08,
     "img": "https://m.media-amazon.com/images/I/31RoFFSQhGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09JPKMYQR?tag=fineartslab-21",
     "active": false,
@@ -3556,7 +3562,7 @@
   {
     "asin": "B0FXNK119X",
     "brand": "غير محدد",
-    "name": "Square فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Square Non-Stick Pizza Baking Pan 23x23 cm Perfect for Homemade Crispy Pizza Electric and Standard Oven Compatible Easy Clean Durable for Every Kitchen",
@@ -3576,7 +3582,7 @@
   {
     "asin": "B0DF5ZNDRR",
     "brand": "غير محدد",
-    "name": "Large فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3598,7 +3604,7 @@
   {
     "asin": "B0DGFMY9QS",
     "brand": "غير محدد",
-    "name": "Reusable فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "\"Reusable Non-Stick Teflon Grill Mats – Versatile for Grilling, Baking, Electric Grill or Oven – Perfect Solution for Healthy and Clean Grilling - FASHION.HOME is the Ultimate Supplier!\" (Black, 2pec)",
@@ -3632,7 +3638,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-16"
@@ -3640,7 +3646,7 @@
   {
     "asin": "B0GYK5DYB2",
     "brand": "غير محدد",
-    "name": "Stainless فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3656,7 +3662,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -3684,7 +3690,7 @@
   {
     "asin": "B0DGFM1T39",
     "brand": "H-Home",
-    "name": "Reusable فرن",
+    "name": "H-Home فرن",
     "specs": {},
     "model": "",
     "title": "\"Reusable Non-Stick Teflon Grill Mats – Versatile for Grilling, Baking, Electric Grill or Oven – Perfect Solution for Healthy and Clean Grilling - FASHION.HOME is the Ultimate Supplier!\" (Black, 6pec)",
@@ -3719,12 +3725,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 1699
   },
   {
     "asin": "B0DGFMM4CD",
     "brand": "غير محدد",
-    "name": "Reusable فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "\"Reusable Non-Stick Teflon Grill Mats – Versatile for Grilling, Baking, Electric Grill or Oven – Perfect Solution for Healthy and Clean Grilling - FASHION.HOME is the Ultimate Supplier!\" (Black, 4pec)",
@@ -3758,7 +3765,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -3766,7 +3773,7 @@
   {
     "asin": "B0DF5W2PP8",
     "brand": "غير محدد",
-    "name": "Premium فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3788,7 +3795,7 @@
   {
     "asin": "B0HCZM7QFG",
     "brand": "غير محدد",
-    "name": "Premium فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Premium Silicone Stove Top Cover for Electric Glass Cooktop, Heat Resistant Kitchen Counter Protector Mat, Non-Slip Reusable Surface Cover, Scratch Guard, Easy to Clean, Multipurpose Grill & Oven Mat",
@@ -3845,7 +3852,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3499
   },
   {
     "asin": "B01KVAZLZC",
@@ -3959,7 +3967,7 @@
   {
     "asin": "B0DXPMLMPW",
     "brand": "Novstuf",
-    "name": "فرن",
+    "name": "Novstuf فرن",
     "specs": {},
     "model": "BLACK",
     "title": "4 Oven Rack Protectors, Silicone Oven Guards for Inside The Oven Heat Resistant Oven Shelf Edge Guards Safety Protection Bracket Protective Covers Baking Edge Shields for Protect Against Burns (Black)",
@@ -4000,7 +4008,7 @@
   {
     "asin": "B0GWR51JYC",
     "brand": "غير محدد",
-    "name": "Toaster فرن توستر",
+    "name": "فرن توستر",
     "specs": {
       "type": "توستر"
     },
@@ -4022,7 +4030,7 @@
   {
     "asin": "B07MYRPJ7K",
     "brand": "Bastwe",
-    "name": "Cookie فرن",
+    "name": "Bastwe فرن",
     "specs": {
       "cap": "15.95",
       "type": "توستر"
@@ -4039,7 +4047,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
@@ -4047,7 +4055,7 @@
   {
     "asin": "B0F6D4GTY9",
     "brand": "Volger",
-    "name": "فرن 65لتر",
+    "name": "Volger فرن 65لتر",
     "specs": {
       "cap": "65"
     },
@@ -4123,7 +4131,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -4131,7 +4139,7 @@
   {
     "asin": "B0F13CMQKG",
     "brand": "OvenCrisp",
-    "name": "فرن",
+    "name": "OvenCrisp فرن",
     "specs": {},
     "model": "X11",
     "title": "Air Fryer Basket for Oven, 15.6\"x11.6\" XL Stainless Steel Crisper Tray | Oven Air Fryer Basket and Tray Set With 30PCS Parchment Papers, Stainless Steel Air Fryer Pan for Frying Baking",
@@ -4151,7 +4159,7 @@
   {
     "asin": "B07MYT9F7Q",
     "brand": "Bastwe",
-    "name": "Set فرن",
+    "name": "Bastwe فرن",
     "specs": {},
     "model": "",
     "title": "Set of 3 Bastwe Commercial Grade Stainless Steel Sheet Pans, Professional Oven Tray, Healthy and Non-Toxic, Rust-Free and Mirror Finish, Easy to Clean and Can be Washed in the",
@@ -4295,7 +4303,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-04"
+    "lastSeenOut": "2026-12-04",
+    "list": 30904
   },
   {
     "asin": "B0BCQ84MYR",
@@ -4316,7 +4325,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-11"
@@ -4338,7 +4347,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-16"
@@ -4346,7 +4355,7 @@
   {
     "asin": "B091J5CXV3",
     "brand": "غير محدد",
-    "name": "Stainless فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Stainless steel oven seat thermometer",
@@ -4361,12 +4370,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 260
   },
   {
     "asin": "B0FNDG9WN5",
     "brand": "غير محدد",
-    "name": "لمبة فرن غاز",
+    "name": "فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4404,12 +4414,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 432.58
   },
   {
     "asin": "B0FH5TVZW8",
     "brand": "غير محدد",
-    "name": "Premium فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Premium Heavy Duty Nonstick Baking Sheet Tray 260°C Heat‑Resistant Dishwasher Safe Oven Pan Nonstick Oven Tray Black Color Durable Performance Baking Pan Rugged Bakeware (Medium 38x25 cm)",
@@ -4465,7 +4476,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-11"
@@ -4509,7 +4520,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-16"
@@ -4534,7 +4545,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -4542,7 +4553,7 @@
   {
     "asin": "B07WHLK32Z",
     "brand": "غير محدد",
-    "name": "KF فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "KF Teflon Sheet for Heat Press, Nonstick Oven Liners, Heat Resistant Craft Mat Transfer Sheet 3 Pack(16 x 12 inch)",
@@ -4639,7 +4650,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 1649
   },
   {
     "asin": "B0BDXNWH29",
@@ -4660,7 +4672,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": "filtered",
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 1345.2
   },
   {
     "asin": "B07RW51DXK",
@@ -4707,7 +4720,7 @@
   {
     "asin": "B08YNM6ZTB",
     "brand": "غير محدد",
-    "name": "Oven فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Oven Tray Roasting pan with grill rack, stainless steel16x13 \"",
@@ -4741,7 +4754,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -4784,7 +4797,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 350.55
   },
   {
     "asin": "B0H764RYFC",
@@ -4823,7 +4837,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -4837,7 +4851,7 @@
     "title": "Nouval Granite plus oven tray 28",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 818.4,
+    "price": 817,
     "img": "https://m.media-amazon.com/images/I/21Ddk5nggqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09G789LTC?tag=fineartslab-21",
     "active": false,
@@ -4877,7 +4891,7 @@
     "title": "Nouval Lux Round Oven Tray Aluminum 36 Cm",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 830.6,
+    "price": 607,
     "img": "https://m.media-amazon.com/images/I/312tSlQ+T9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJMWLK9?tag=fineartslab-21",
     "active": false,
@@ -4911,7 +4925,7 @@
   {
     "asin": "B08WJJGVKK",
     "brand": "غير محدد",
-    "name": "جوانتي فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "جوانتي سيليكون حراري للفرن من الياسين - متعدد الالوان",
@@ -4931,7 +4945,7 @@
   {
     "asin": "B092LX1ZYV",
     "brand": "GRANDI",
-    "name": "Grandi فرن",
+    "name": "GRANDI فرن",
     "specs": {},
     "model": "",
     "title": "Grandi Cook Pop Granite Rectangular Oven Tray Set, 2 Pieces, 25 -30 cm - Purple and White",
@@ -4966,7 +4980,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 380
   },
   {
     "asin": "B08WJN6CWX",
@@ -4985,7 +5000,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -5008,12 +5023,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 700.61
   },
   {
     "asin": "B0DW1FQTC5",
     "brand": "غير محدد",
-    "name": "صج فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "صج فرن مدور مقاس 35 سم طول القطر لعمل اهى الخبز بيتزا والفوافل فى الفرن",
@@ -5033,7 +5049,7 @@
   {
     "asin": "B0DW1RXGB5",
     "brand": "غير محدد",
-    "name": "صج فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "صج فرن مدور مقاس 45 سم طول القطر لعمل اهى الخبز بيتزا والفوافل فى الفرن",
@@ -5053,7 +5069,7 @@
   {
     "asin": "B0HDLHLLKQ",
     "brand": "غير محدد",
-    "name": "3-Piece فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "3-Piece Metal Mesh Cooking Trays, Air Fryer Basket Set, Oven Baking Trays for Roasting, Grilling, Draining, Vegetables, Chicken and Snacks",
@@ -5107,9 +5123,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0HH6SR6LD",
@@ -5128,7 +5145,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-27"
@@ -5156,7 +5173,7 @@
   {
     "asin": "B09DWGSTD5",
     "brand": "GRANDI",
-    "name": "Grandi فرن",
+    "name": "GRANDI فرن",
     "specs": {},
     "model": "",
     "title": "Grandi Cook Marble Round Oven tray Set 22-26-28 Marbel Blue",
@@ -5176,7 +5193,7 @@
   {
     "asin": "B08WJMTJ5Q",
     "brand": "El Dahan",
-    "name": "Eldahan فرن",
+    "name": "El Dahan فرن",
     "specs": {},
     "model": "",
     "title": "Eldahan Round Oven Tray With Ring 28 cm",
@@ -5210,7 +5227,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -5234,12 +5251,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-15",
+    "list": 394
   },
   {
     "asin": "B0H3J6TT62",
     "brand": "غير محدد",
-    "name": "Oven فرن",
+    "name": "فرن",
     "specs": {},
     "model": "6PCS",
     "title": "Oven Rack Protector Covers Set of 2, Heat Resistant Silicone Edge Guards for Oven Shelves, Protect Hands from Hot Metal Racks, Easy Install Reusable Kitchen Safety Solution (6pcs)",
@@ -5253,7 +5271,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -5261,7 +5279,7 @@
   {
     "asin": "B0HCL4HX6X",
     "brand": "DOWNTOWN",
-    "name": "Downtown فرن",
+    "name": "DOWNTOWN فرن",
     "specs": {},
     "model": "",
     "title": "Downtown Gray Perforated Non-Stick Oven Crisper Tray, Heavy Gauge Steel Baking Pan with Ceramic Reinforced Coating, Air Flow Crisping Tray for Potatoes, Vegetables, Chicken, Baking and Roasting",
@@ -5276,12 +5294,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 599
   },
   {
     "asin": "B0DTJ6KNSG",
     "brand": "غير محدد",
-    "name": "صج فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "صج فرن مقاس 40 * 40",
@@ -5301,7 +5320,7 @@
   {
     "asin": "B0FNQS9X7H",
     "brand": "غير محدد",
-    "name": "Oven فرن",
+    "name": "فرن",
     "specs": {},
     "model": "",
     "title": "Oven Pan - Stainless Steel Construction with Drainage Racks, Non-Stick Surface, 5cm Deep Edges, Perfect for Cooking, Baking, and Healthy Meal Prep",
@@ -5366,7 +5385,7 @@
   {
     "asin": "B0HC4KWFFH",
     "brand": "Fulgor Milano",
-    "name": "Fulgor فرن 58لتر غاز",
+    "name": "Fulgor Milano فرن 58لتر",
     "specs": {
       "cap": "58",
       "type": "غاز"
@@ -5443,7 +5462,7 @@
     "title": "Home Electric oven IV8800 White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1479.57,
+    "price": 1479.49,
     "img": "https://m.media-amazon.com/images/I/41EAp66HaUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B2MJJW5S?tag=fineartslab-21",
     "active": true,
@@ -5495,7 +5514,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -5549,7 +5568,7 @@
   {
     "asin": "B0GS3K9C47",
     "brand": "Mini",
-    "name": "Mini فرن توستر",
+    "name": "Volura فرن توستر",
     "specs": {
       "type": "توستر"
     },
@@ -5571,7 +5590,7 @@
   {
     "asin": "B0GYT9MLY3",
     "brand": "40L",
-    "name": "40L فرن 40لتر",
+    "name": "فرن 40لتر",
     "specs": {
       "cap": "40"
     },
@@ -5637,7 +5656,7 @@
   {
     "asin": "B09NP7SZ2X",
     "brand": "Acai",
-    "name": "Acai فرن 55لتر",
+    "name": "فرن 55لتر",
     "specs": {
       "cap": "55"
     },
@@ -5659,7 +5678,7 @@
   {
     "asin": "B07P97GRG3",
     "brand": "Neoflame",
-    "name": "Neoflame فرن",
+    "name": "Neoflam فرن",
     "specs": {},
     "model": "",
     "title": "Neoflame Round Oven Granite Warm Marble",
@@ -5701,7 +5720,7 @@
   {
     "asin": "B09N2LKRQ4",
     "brand": "Touch",
-    "name": "Touch فرن 45لتر 2000وات",
+    "name": "Touch Elzenouki فرن 45لتر",
     "specs": {
       "cap": "45",
       "watt": "2000"
@@ -5744,7 +5763,7 @@
   {
     "asin": "B0HTHB479J",
     "brand": "Highway",
-    "name": "Highway فرن 25لتر توستر",
+    "name": "فرن 25لتر توستر",
     "specs": {
       "cap": "25",
       "type": "توستر"
@@ -5761,7 +5780,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -5769,7 +5788,7 @@
   {
     "asin": "B09N2LJQ8P",
     "brand": "Touch",
-    "name": "Touch فرن 50لتر 2000وات",
+    "name": "Touch Elzenouki فرن 50لتر",
     "specs": {
       "cap": "50",
       "watt": "2000"
@@ -5786,7 +5805,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-16"
@@ -5817,7 +5836,7 @@
   {
     "asin": "B0HSSB55LT",
     "brand": "Turkish",
-    "name": "Turkish فرن 48لتر",
+    "name": "Passap فرن 48لتر",
     "specs": {
       "cap": "48"
     },
@@ -5907,7 +5926,7 @@
   {
     "asin": "B0HS2HG5NQ",
     "brand": "Pearla",
-    "name": "Pearla فرن 70لتر",
+    "name": "فرن 70لتر",
     "specs": {
       "cap": "70"
     },
@@ -5952,7 +5971,7 @@
   {
     "asin": "B0HSS2ZRDM",
     "brand": "Turkish",
-    "name": "Turkish فرن 48لتر",
+    "name": "Passap فرن 48لتر",
     "specs": {
       "cap": "48"
     },
@@ -5996,7 +6015,7 @@
   {
     "asin": "B0BHTHW2KP",
     "brand": "Levon",
-    "name": "Levon فرن 45لتر",
+    "name": "LEVON فرن 45لتر",
     "specs": {
       "cap": "45"
     },
@@ -6061,7 +6080,7 @@
   {
     "asin": "B0HCDBTYDY",
     "brand": "فرن",
-    "name": "فرن غاز",
+    "name": "يونيون فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6099,7 +6118,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6130,7 +6149,7 @@
   {
     "asin": "B0CNTPQ3TH",
     "brand": "Hans",
-    "name": "Hans فرن غاز",
+    "name": "Hans Grill فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6152,7 +6171,7 @@
   {
     "asin": "B07HHDQBHC",
     "brand": "Design",
-    "name": "GASTROBACK فرن غاز 1500وات",
+    "name": "Gastroback فرن غاز 1500وات",
     "specs": {
       "watt": "1500",
       "type": "غاز"
@@ -6198,7 +6217,7 @@
   {
     "asin": "B0CNTRZJW7",
     "brand": "Hans",
-    "name": "Hans فرن غاز",
+    "name": "Hans Grill فرن غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6289,7 +6308,7 @@
   {
     "asin": "B09RSGY32W",
     "brand": "GASTROBACK",
-    "name": "GASTROBACK فرن 22لتر غاز",
+    "name": "Gastroback فرن 22لتر غاز",
     "specs": {
       "cap": "22",
       "type": "غاز"
@@ -6437,7 +6456,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6467,7 +6486,7 @@
   {
     "asin": "B0F8B5QZDP",
     "brand": "BIG",
-    "name": "BIG فرن",
+    "name": "BIG HORN فرن",
     "specs": {},
     "model": "",
     "title": "BIG HORN OUTDOORS Indoor Pizza Oven 35cm Electric Table Pizza Oven with 6 Preset Modes Perfect Pizza Baking Machine for Home Pizza Oven with Pizza Stone and Pizza Peel",
@@ -6481,7 +6500,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-16"
@@ -6506,7 +6525,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 24000
   },
   {
     "asin": "B0FHJMT1FB",
@@ -6528,12 +6548,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 24889
   },
   {
     "asin": "B0FL84YFJ1",
     "brand": "FRANKI",
-    "name": "FRANKI فرن 71لتر مدمج",
+    "name": "فرن 71لتر مدمج",
     "specs": {
       "cap": "71",
       "type": "مدمج"
@@ -6579,7 +6600,7 @@
   {
     "asin": "B0BW62CBHW",
     "brand": "Built-in",
-    "name": "Franke فرن 71لتر",
+    "name": "FRANKE فرن 71لتر",
     "specs": {
       "cap": "71"
     },
@@ -6595,7 +6616,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-16"
@@ -6603,7 +6624,7 @@
   {
     "asin": "B0FV7ZBDCH",
     "brand": "OOGR",
-    "name": "OOGR فرن 69لتر",
+    "name": "فرن 69لتر",
     "specs": {
       "cap": "69"
     },
@@ -6716,7 +6737,7 @@
   {
     "asin": "B0F6D6JG95",
     "brand": "فرن",
-    "name": "فرن 65لتر",
+    "name": "Volger فرن 65لتر",
     "specs": {
       "cap": "65"
     },
@@ -6733,7 +6754,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 31535.25
   },
   {
     "asin": "B09MC2ZK3X",
@@ -6776,7 +6798,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6824,7 +6846,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 38699
   },
   {
     "asin": "B0D1P9F261",
@@ -6870,7 +6893,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 51500
   },
   {
     "asin": "B0HSTGDBVC",

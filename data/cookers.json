@@ -130,7 +130,7 @@
     "title": "Midea Gas Cooker, 5 Burners, 90 cm, Stainless Steel Front with Silver Sides, Cast Iron Pan Support, XpressGrill Infrared Burner",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 16025,
+    "price": 15999,
     "img": "https://m.media-amazon.com/images/I/21s3HdsejgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GTW5N31X?tag=fineartslab-21",
     "active": true,
@@ -162,7 +162,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -210,7 +210,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-11-26"
@@ -234,7 +234,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -258,7 +258,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -282,7 +282,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -306,7 +306,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-04"
@@ -322,7 +322,7 @@
     "title": "Kiriazi -8900- Cooker 5 burners - Stainless Steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15799,
+    "price": 15999,
     "img": "https://m.media-amazon.com/images/I/311ulEj2DoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096L78VYF?tag=fineartslab-21",
     "active": true,
@@ -336,7 +336,7 @@
   {
     "asin": "B0FD8L33BB",
     "brand": "زانوسي",
-    "name": "بوتاجاز غاز",
+    "name": "زانوسي بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -392,15 +392,14 @@
     "price": 11363,
     "img": "https://m.media-amazon.com/images/I/41+CLk-DyuS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B096L7WZ9N?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-14",
+    "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-16",
-    "outOfStockSince": "2026-12-15"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H55L54QX",
@@ -528,12 +527,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1590.76
   },
   {
     "asin": "B0HKMXVCZH",
     "brand": "Chef Cook",
-    "name": "Chef بوتاجاز 4بوات غاز",
+    "name": "Chef Cook بوتاجاز 4بوات",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -550,7 +550,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -592,7 +592,7 @@
     "title": "Universal Stand Gas Cooker, Stainless Steel, 5 Burners, Built-in Oven, Glass Cover, Fan",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10525,
+    "price": 10524,
     "img": "https://m.media-amazon.com/images/I/41DxpZCqC2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GCGRX6WW?tag=fineartslab-21",
     "active": true,
@@ -606,7 +606,7 @@
   {
     "asin": "B0HMM28D5L",
     "brand": "تكنو شيف",
-    "name": "TECHNO بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -630,7 +630,7 @@
   {
     "asin": "B0GHPMMZW1",
     "brand": "Ronak Pro",
-    "name": "Gas بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -653,7 +653,7 @@
   {
     "asin": "B0HD7KG4Z7",
     "brand": "Prifix",
-    "name": "Prefix بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -712,20 +712,20 @@
     "price": 2275,
     "img": "https://m.media-amazon.com/images/I/315m8YLqouL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F9B29CBB?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H5MC43JR",
     "brand": "غير محدد",
-    "name": "Gas بوتاجاز 2بوات غاز",
+    "name": "بوتاجاز 2بوات غاز",
     "specs": {
       "burners": "2",
       "type": "غاز"
@@ -742,7 +742,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -790,7 +790,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -798,7 +798,7 @@
   {
     "asin": "B0BKWFM4Y7",
     "brand": "World",
-    "name": "4Burner بوتاجاز 4بوات غاز",
+    "name": "World بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -821,7 +821,7 @@
   {
     "asin": "B0GN4LGP3Z",
     "brand": "Chef Cook",
-    "name": "Chef بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -843,7 +843,7 @@
   {
     "asin": "B0B3DVZDMP",
     "brand": "Al Ahram Gas",
-    "name": "Al بوتاجاز غاز",
+    "name": "Al Ahram Gas بوتاجاز",
     "specs": {
       "type": "غاز"
     },
@@ -904,7 +904,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -912,7 +912,7 @@
   {
     "asin": "B09B8R93Y3",
     "brand": "King Home",
-    "name": "King بوتاجاز غاز",
+    "name": "King Home بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -956,7 +956,7 @@
   {
     "asin": "B0D94LF77J",
     "brand": "Top Home Solutions",
-    "name": "Top بوتاجاز غاز",
+    "name": "Top Home Solutions بوتاجاز",
     "specs": {
       "type": "غاز"
     },
@@ -979,7 +979,7 @@
   {
     "asin": "B07VZBGPNY",
     "brand": "CLUEMART",
-    "name": "SPORTLIMIT بوتاجاز غاز",
+    "name": "CLUEMART بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -987,7 +987,7 @@
     "title": "SPORTLIMIT Cluemart Gas Stove Camping Stove Folding Furnace 2800W Outdoor Stove Picnic Cooking Gas Burners Backpacking Furnace Butane, Red,Aluminium",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 210,
+    "price": 238,
     "img": "https://m.media-amazon.com/images/I/41jd24yE5VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07VZBGPNY?tag=fineartslab-21",
     "active": true,
@@ -1023,7 +1023,7 @@
   {
     "asin": "B005PBW6X8",
     "brand": "Campingaz",
-    "name": "CAMPINGAZ بوتاجاز غاز",
+    "name": "Campingaz بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1045,7 +1045,7 @@
   {
     "asin": "B0963X9K2P",
     "brand": "SD Enriching Beauty",
-    "name": "Sd بوتاجاز غاز",
+    "name": "SD Enriching Beauty بوتاجاز",
     "specs": {
       "type": "غاز"
     },
@@ -1067,7 +1067,7 @@
   {
     "asin": "B0F4ZC4ZWW",
     "brand": "Natural Sky",
-    "name": "Natural بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1083,7 +1083,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -1091,7 +1091,7 @@
   {
     "asin": "B096L7NTCM",
     "brand": "Natural Sky",
-    "name": "Natural بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1114,7 +1114,7 @@
   {
     "asin": "B0H6FG9GD8",
     "brand": "Homagator",
-    "name": "Winning بوتاجاز غاز",
+    "name": "Homagator بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1136,7 +1136,7 @@
   {
     "asin": "B07HBBZVZG",
     "brand": "Maxsun",
-    "name": "maxsun بوتاجاز غاز",
+    "name": "Maxsun بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1198,7 +1198,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -1228,7 +1228,7 @@
   {
     "asin": "B0CH564DYQ",
     "brand": "THE VENTI",
-    "name": "THE بوتاجاز غاز",
+    "name": "THE VENTI بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1266,7 +1266,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-16"
@@ -1274,7 +1274,7 @@
   {
     "asin": "B0B7747CLQ",
     "brand": "Kerplunk",
-    "name": "Shivam بوتاجاز غاز",
+    "name": "Kerplunk بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1296,7 +1296,7 @@
   {
     "asin": "B0HNGZ8D1W",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1362,7 +1362,7 @@
   {
     "asin": "B0HNNRTPJ6",
     "brand": "غير محدد",
-    "name": "Cooker بوتاجاز 4بوات",
+    "name": "بوتاجاز 4بوات",
     "specs": {
       "burners": "4"
     },
@@ -1384,7 +1384,7 @@
   {
     "asin": "B0D9P3KWQT",
     "brand": "first cook",
-    "name": "First بوتاجاز 5بوات",
+    "name": "first cook بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -1464,7 +1464,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1556,7 +1556,7 @@
   {
     "asin": "B0CNSCRPL7",
     "brand": "Grand Electronic",
-    "name": "Grand بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "NORMAL",
     "title": "Grand Electronic Consumption Saving 3 Eye Self-Ignition Flat Cooker (NORMAL)",
@@ -1593,7 +1593,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -1688,7 +1688,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-08"
@@ -1762,7 +1762,7 @@
   {
     "asin": "B0FD8SGHNP",
     "brand": "زانوسي",
-    "name": "بوتاجاز غاز",
+    "name": "زانوسي بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -1847,7 +1847,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3603.38
   },
   {
     "asin": "B0BBRQR4S9",
@@ -1887,7 +1888,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -1975,7 +1976,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -2006,7 +2007,7 @@
   {
     "asin": "B0GBMYZQCP",
     "brand": "Royal Master",
-    "name": "Royal بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -2046,7 +2047,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -2071,9 +2072,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-14"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0H4CQM4SL",
@@ -2124,7 +2126,7 @@
   {
     "asin": "B0DS2T9KGW",
     "brand": "غير محدد",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2184,7 +2186,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -2192,7 +2194,7 @@
   {
     "asin": "B0FLRKXK83",
     "brand": "Natural Sky",
-    "name": "Natural بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2214,7 +2216,7 @@
   {
     "asin": "B0G5BHJFHN",
     "brand": "Al Ahram",
-    "name": "Al بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -2237,7 +2239,7 @@
   {
     "asin": "B0HK15M4MN",
     "brand": "Carnival",
-    "name": "Carnival بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2259,7 +2261,7 @@
   {
     "asin": "B096L5QJJG",
     "brand": "Natural Sky",
-    "name": "Natural بوتاجاز غاز",
+    "name": "Natural Sky بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2369,7 +2371,7 @@
   {
     "asin": "B0C866WV27",
     "brand": "Royal Gas",
-    "name": "Royal بوتاجاز غاز",
+    "name": "Royal Gas بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2437,7 +2439,7 @@
   {
     "asin": "B0B5LP478G",
     "brand": "UDEE",
-    "name": "UDee بوتاجاز غاز",
+    "name": "UDEE بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2459,7 +2461,7 @@
   {
     "asin": "B0HMRHPV3K",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2481,7 +2483,7 @@
   {
     "asin": "B0DTV3ZMD5",
     "brand": "Black Fire",
-    "name": "Camping بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2498,12 +2500,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 730
   },
   {
     "asin": "B0CQK1QJ71",
     "brand": "clhjinruoliu",
-    "name": "Camping بوتاجاز غاز",
+    "name": "clhjinruoliu بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2525,7 +2528,7 @@
   {
     "asin": "B091D2WYDW",
     "brand": "ARTC",
-    "name": "Mini بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2548,7 +2551,7 @@
   {
     "asin": "B0HC7M6H56",
     "brand": "غير محدد",
-    "name": "Square بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2571,7 +2574,7 @@
   {
     "asin": "B0963VWXBK",
     "brand": "KOSTECH",
-    "name": "Kostech بوتاجاز غاز",
+    "name": "KOSTECH بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2593,7 +2596,7 @@
   {
     "asin": "B0DY547F6S",
     "brand": "Spaceshoop",
-    "name": "بوتاجاز غاز",
+    "name": "Spaceshoop بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2623,7 +2626,7 @@
     "title": "kovar 2800w-K-202 Portable Camping Mini Gas Stove",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 240,
+    "price": 232.13,
     "img": "https://m.media-amazon.com/images/I/41QnLcJFKrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091Q6SGDW?tag=fineartslab-21",
     "active": true,
@@ -2637,7 +2640,7 @@
   {
     "asin": "B0CPVYDZX6",
     "brand": "Maky Store",
-    "name": "maky بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2703,7 +2706,7 @@
   {
     "asin": "B0DLWR5JCY",
     "brand": "غير محدد",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -2808,7 +2811,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -2816,7 +2819,7 @@
   {
     "asin": "B0CK1GFDS2",
     "brand": "Global",
-    "name": "بوتاجاز",
+    "name": "Global بوتاجاز",
     "specs": {},
     "model": "",
     "title": "بوتاجاز Global 4 شله 55 * 55 سطح استانلس جناب فضى",
@@ -2856,7 +2859,7 @@
   {
     "asin": "B0994NX9TC",
     "brand": "slonegli",
-    "name": "Slonegli بوتاجاز",
+    "name": "slonegli بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Slonegli Backpacking Stove, Portable Camping Stoves, Hiking Stove, Pocket Stove, Mini Camp Stove, Compact Wind Resistant Camping Stove for Backpacking, Hiking, Camping",
@@ -2892,7 +2895,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -2900,7 +2903,7 @@
   {
     "asin": "B0HGBLT2PZ",
     "brand": "Chef Cook",
-    "name": "Chef بوتاجاز 4بوات غاز",
+    "name": "Chef Cook بوتاجاز 4بوات",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -2932,7 +2935,7 @@
     "title": "Bosch Serie 6 Freestanding Gas Cooker, 90 cm, 5 Burners, Stainless Steel, XXL Oven 147L, Catalytic Cleaning, Rotisserie – HGP3I8W50S",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 22260,
+    "price": 22052,
     "img": "https://m.media-amazon.com/images/I/41BnsFipgOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01JGBMNGM?tag=fineartslab-21",
     "active": true,
@@ -2947,7 +2950,7 @@
   {
     "asin": "B0HNHDG2C9",
     "brand": "BluePoint",
-    "name": "بوتاجاز",
+    "name": "BluePoint بوتاجاز",
     "specs": {},
     "model": "",
     "title": "New Smart Cooker, 80 cm, Stainless Steel, BLUEPOINT",
@@ -3037,7 +3040,7 @@
   {
     "asin": "B0H83CML8V",
     "brand": "BluePoint",
-    "name": "Blue بوتاجاز مدمج",
+    "name": "BluePoint بوتاجاز مدمج",
     "specs": {
       "type": "مدمج"
     },
@@ -3045,7 +3048,7 @@
     "title": "Blue Point BP80NSF New Smart Fan Cooker Stainless Steel 80 cm | Self-ignition, Heat Diffusing Fan, Tempered Glass, Built in Grilling, Independent Furnace Light",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6701,
+    "price": 6564,
     "img": "https://m.media-amazon.com/images/I/41U3z1s5t2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H83CML8V?tag=fineartslab-21",
     "active": true,
@@ -3076,7 +3079,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -3123,7 +3126,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-16"
@@ -3131,7 +3134,7 @@
   {
     "asin": "B08SPY7ZS2",
     "brand": "Eyerayo",
-    "name": "Gas بوتاجاز غاز",
+    "name": "Eyerayo بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3193,7 +3196,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -3240,7 +3243,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -3287,7 +3290,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -3317,7 +3320,7 @@
   {
     "asin": "B01KXFL4N8",
     "brand": "فريش",
-    "name": "بوتاجاز غاز",
+    "name": "فريش بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3335,7 +3338,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-30"
+    "lastSeenOut": "2026-11-30",
+    "list": 19600
   },
   {
     "asin": "B0FQKJN6LC",
@@ -3457,7 +3461,7 @@
   {
     "asin": "B0F5SV7W1M",
     "brand": "Carnival",
-    "name": "Carnival بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3473,7 +3477,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -3526,7 +3530,7 @@
   {
     "asin": "B0GWD9RCS7",
     "brand": "Carnival",
-    "name": "INGHOME بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3589,7 +3593,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -3637,7 +3641,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-16"
@@ -3661,7 +3665,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-16"
@@ -3692,7 +3696,7 @@
   {
     "asin": "B09BDMWZY3",
     "brand": "smarticular",
-    "name": "بوتاجاز غاز",
+    "name": "smarticular بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3708,7 +3712,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -3798,20 +3802,20 @@
     "price": 22362,
     "img": "https://m.media-amazon.com/images/I/31biFatxG6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C5KKCCR9?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CM16KR1L",
     "brand": "Tecnogas",
-    "name": "Tecnogas بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -3834,7 +3838,7 @@
   {
     "asin": "B0HBN1ZQFL",
     "brand": "غير محدد",
-    "name": "Royal بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -3850,7 +3854,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -3858,7 +3862,7 @@
   {
     "asin": "B0D586MZN4",
     "brand": "Kitchen Line",
-    "name": "بوتاجاز 4بوات غاز",
+    "name": "Kitchen Line بوتاجاز 4بوات",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -3882,7 +3886,7 @@
   {
     "asin": "B0H1K8Z5Z3",
     "brand": "غير محدد",
-    "name": "Galaxy- بوتاجاز 4بوات",
+    "name": "بوتاجاز 4بوات",
     "specs": {
       "burners": "4"
     },
@@ -3898,7 +3902,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-10"
@@ -3923,7 +3927,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -3947,7 +3951,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-16"
@@ -3972,7 +3976,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -3980,7 +3984,7 @@
   {
     "asin": "B0C866N3TL",
     "brand": "Royal Gas",
-    "name": "Royal بوتاجاز",
+    "name": "Royal Gas بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Royal Caesar Cooker 90 Cast Digital Fan",
@@ -4017,7 +4021,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -4025,7 +4029,7 @@
   {
     "asin": "B0GLDX75FK",
     "brand": "Grand Electronic",
-    "name": "Grand بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "NORMAL",
     "title": "Grand Electronic Consumption Saving 3 Eye Self-Ignition Flat Cooker (NORMAL)",
@@ -4045,7 +4049,7 @@
   {
     "asin": "B0FHF8B3W1",
     "brand": "Carnival",
-    "name": "Carnival بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4067,7 +4071,7 @@
   {
     "asin": "B0FD7QYLSY",
     "brand": "Royal Gas",
-    "name": "Royal بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4105,7 +4109,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -4152,7 +4156,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-16"
@@ -4183,7 +4187,7 @@
   {
     "asin": "B0CS3GLQYC",
     "brand": "Tecnogas",
-    "name": "Cooker بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4222,7 +4226,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -4230,7 +4234,7 @@
   {
     "asin": "B0FHL4CZP5",
     "brand": "Carnival",
-    "name": "Carnival بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4252,7 +4256,7 @@
   {
     "asin": "B01KZODQRY",
     "brand": "فريش",
-    "name": "بوتاجاز 5بوات غاز",
+    "name": "فريش بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -4335,9 +4339,10 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0CHMWNHHW",
@@ -4359,7 +4364,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-03"
@@ -4389,7 +4394,7 @@
   {
     "asin": "B0DTJ9L7JP",
     "brand": "COOKTRON",
-    "name": "Cooktron بوتاجاز كهربائي",
+    "name": "COOKTRON بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -4411,7 +4416,7 @@
   {
     "asin": "B0FMMS1BW1",
     "brand": "غير محدد",
-    "name": "Italian بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Italian Made Cooker Hose, Red, Rubber, 2 Meter, 20 Bar",
@@ -4453,7 +4458,7 @@
   {
     "asin": "B0FJ2S9RY7",
     "brand": "Natural Sky",
-    "name": "Natural بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4475,7 +4480,7 @@
   {
     "asin": "B0GW8YQ548",
     "brand": "غير محدد",
-    "name": "Old بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Old Universal Cooker Key Cap, Thermoplastic, Black",
@@ -4495,7 +4500,7 @@
   {
     "asin": "B0H7RKCCPS",
     "brand": "Next store",
-    "name": "Next بوتاجاز كهربائي",
+    "name": "Next store بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -4518,7 +4523,7 @@
   {
     "asin": "B0HQJC5MBM",
     "brand": "غير محدد",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4534,14 +4539,15 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-06"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GXT5W4QY",
     "brand": "غير محدد",
-    "name": "Old بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Old Universal Cooker Key Cap, Thermoplastic, Black (Black, ٦ اكرة)",
@@ -4561,7 +4567,7 @@
   {
     "asin": "B0HNGY6K9R",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4583,7 +4589,7 @@
   {
     "asin": "B0722DXDZJ",
     "brand": "EEZYCHOIC",
-    "name": "Non-Stick بوتاجاز غاز",
+    "name": "EEZYCHOIC بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4605,7 +4611,7 @@
   {
     "asin": "B0DLWRLSP8",
     "brand": "غير محدد",
-    "name": "Non بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4621,7 +4627,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -4629,7 +4635,7 @@
   {
     "asin": "B0D2RZJTD6",
     "brand": "غير محدد",
-    "name": "Keep بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4645,7 +4651,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -4653,7 +4659,7 @@
   {
     "asin": "B0D485FMDY",
     "brand": "غير محدد",
-    "name": "Easy بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4675,7 +4681,7 @@
   {
     "asin": "B0GCWFN9YB",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4697,7 +4703,7 @@
   {
     "asin": "B0GHZYW139",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4713,7 +4719,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -4721,7 +4727,7 @@
   {
     "asin": "B0D54NS2QY",
     "brand": "غير محدد",
-    "name": "Reusable بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4765,7 +4771,7 @@
   {
     "asin": "B0F322N9N5",
     "brand": "fashion mania",
-    "name": "بوتاجاز",
+    "name": "fashion mania بوتاجاز",
     "specs": {},
     "model": "",
     "title": "4 Pcs Universal Stove Knobs, 12 Pcs ABS Material Sturdy Practical Highly Compatible Multi-function Tool",
@@ -4808,7 +4814,7 @@
   {
     "asin": "B0DR9DRX6H",
     "brand": "غير محدد",
-    "name": "Cooking بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4830,7 +4836,7 @@
   {
     "asin": "B0C6QBBB6N",
     "brand": "Helweet",
-    "name": "Gas بوتاجاز غاز",
+    "name": "Helweet بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4875,7 +4881,7 @@
   {
     "asin": "B0D54QQX68",
     "brand": "غير محدد",
-    "name": "Effortless بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4891,7 +4897,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-16"
@@ -4913,7 +4919,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -4921,7 +4927,7 @@
   {
     "asin": "B0DR9DKSH7",
     "brand": "غير محدد",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -4989,7 +4995,7 @@
   {
     "asin": "B0D54FJCD7",
     "brand": "غير محدد",
-    "name": "Aluminum بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5033,7 +5039,7 @@
   {
     "asin": "B0D54NX6V6",
     "brand": "غير محدد",
-    "name": "Aluminum بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5055,7 +5061,7 @@
   {
     "asin": "B0D5BMSGTH",
     "brand": "CELAR",
-    "name": "Celar بوتاجاز غاز",
+    "name": "CELAR بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5095,12 +5101,13 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 300
   },
   {
     "asin": "B0HQXCLWYH",
     "brand": "غير محدد",
-    "name": "Stove بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Stove Top Lock and Open Switches (Chrome Cooker Switches (5 Piece Set))",
@@ -5164,7 +5171,7 @@
   {
     "asin": "B0FDHKWQHJ",
     "brand": "غير محدد",
-    "name": "Wood بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5249,7 +5256,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "blocked": true
+    "blocked": true,
+    "list": 338.2
   },
   {
     "asin": "B0D6WF7THQ",
@@ -5293,7 +5301,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-11-29",
@@ -5324,7 +5332,7 @@
   {
     "asin": "B0CQRG86KJ",
     "brand": "Tidita",
-    "name": "TIDITA بوتاجاز غاز",
+    "name": "Tidita بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5346,7 +5354,7 @@
   {
     "asin": "B0H7F7RMZB",
     "brand": "غير محدد",
-    "name": "2-Piece بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -5385,7 +5393,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -5409,7 +5417,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-16"
@@ -5417,7 +5425,7 @@
   {
     "asin": "B0CMX6CJHN",
     "brand": "جاماكي",
-    "name": "JMK بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5434,7 +5442,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 2500
   },
   {
     "asin": "B0HL5RD69R",
@@ -5462,7 +5471,7 @@
   {
     "asin": "B0DVTC6XGM",
     "brand": "Winning Star",
-    "name": "بوتاجاز كهربائي",
+    "name": "Winning Star بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5502,7 +5511,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 350
   },
   {
     "asin": "B0CB4R8GBZ",
@@ -5523,7 +5533,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -5576,7 +5586,7 @@
   {
     "asin": "B0HF6K2SCS",
     "brand": "جاماكي",
-    "name": "JMK بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5641,7 +5651,7 @@
   {
     "asin": "B0DPPC9N95",
     "brand": "وانغ شيف",
-    "name": "WANGCHEF بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5659,7 +5669,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-09",
+    "list": 1534
   },
   {
     "asin": "B08TC1Y4FT",
@@ -5708,7 +5719,7 @@
   {
     "asin": "0241636299",
     "brand": "DK",
-    "name": "The بوتاجاز",
+    "name": "DK بوتاجاز",
     "specs": {},
     "model": "",
     "title": "The Slow Cook Book: 200 Oven & Slow Cooker Recipes",
@@ -5742,7 +5753,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -5750,7 +5761,7 @@
   {
     "asin": "B0HC7DSQ3D",
     "brand": "جاماكي",
-    "name": "Jamaky بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5773,7 +5784,7 @@
   {
     "asin": "B0GCZH67WN",
     "brand": "غير محدد",
-    "name": "منظم بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "منظم انبوبة بوتاجاز نحاس",
@@ -5817,7 +5828,7 @@
   {
     "asin": "B0DF88935Z",
     "brand": "غير محدد",
-    "name": "منظم بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "منظم بوبة بوتاجاز +فرشة تنظيف بوتاجاز + إبرة تسليك الفونيا + خرطوم بوبة 2 متر اسود",
@@ -5882,7 +5893,7 @@
   {
     "asin": "B0BVKGZ4RC",
     "brand": "HOT PLATE",
-    "name": "HOT بوتاجاز كهربائي",
+    "name": "HOT PLATE بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -5904,7 +5915,7 @@
   {
     "asin": "B0CD5YG5BF",
     "brand": "AquaFalcon",
-    "name": "بوتاجاز كهربائي",
+    "name": "AquaFalcon بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6010,7 +6021,7 @@
   {
     "asin": "B0G6B18NZ1",
     "brand": "غير محدد",
-    "name": "خرطوم بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6054,7 +6065,7 @@
   {
     "asin": "B0H591HD7X",
     "brand": "Tecno & Tecnogas",
-    "name": "Tecnogas بوتاجاز غاز",
+    "name": "Tecno & Tecnogas بوتاجاز",
     "specs": {
       "type": "غاز"
     },
@@ -6077,7 +6088,7 @@
   {
     "asin": "B0GR5H9SPL",
     "brand": "Practical",
-    "name": "Practical بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Practical and fast heating cooker - ideal for home use and trips - compact space saving design (1000 W)",
@@ -6097,7 +6108,7 @@
   {
     "asin": "B0FVFXSK1N",
     "brand": "2800W",
-    "name": "2800W بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6119,7 +6130,7 @@
   {
     "asin": "B0GMQTRDDP",
     "brand": "one",
-    "name": "one بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6141,7 +6152,7 @@
   {
     "asin": "B07P3VLXSV",
     "brand": "Outdoor",
-    "name": "Outdoor بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6183,7 +6194,7 @@
   {
     "asin": "B0FG8MQ95F",
     "brand": "Stove",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6205,7 +6216,7 @@
   {
     "asin": "B0FG83M2B3",
     "brand": "Stove",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6227,7 +6238,7 @@
   {
     "asin": "B0H59BZ9Q9",
     "brand": "Sponsored",
-    "name": "Single بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6265,7 +6276,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6311,7 +6322,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6319,7 +6330,7 @@
   {
     "asin": "B0FVJ84J22",
     "brand": "Infrared",
-    "name": "Infrared بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Infrared Cooker 2800 Digital Digital Display 11 Levels Touch Screen Cooker Suitable for All Pots and Pans with 2 Heat Insulation Handles",
@@ -6339,7 +6350,7 @@
   {
     "asin": "B0F4ZXTZJP",
     "brand": "Stove",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6361,7 +6372,7 @@
   {
     "asin": "B0FG8KNX7L",
     "brand": "Stove",
-    "name": "Stove بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6383,7 +6394,7 @@
   {
     "asin": "B096R1QJZ7",
     "brand": "Gas",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6448,7 +6459,7 @@
   {
     "asin": "B0FLMMGJ3V",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6470,7 +6481,7 @@
   {
     "asin": "B0FCXTM4BV",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6514,7 +6525,7 @@
   {
     "asin": "B0HM1ZM9YX",
     "brand": "3500W",
-    "name": "3500W بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6536,7 +6547,7 @@
   {
     "asin": "B0HT6P29CM",
     "brand": "Sponsored",
-    "name": "Jamaky بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "JMK7001",
     "title": "Jamaky Infrared Cooker JMK7001 Single Burner 2600W | Digital Controls, Touch Panel, Timer Function, Italian Design, Ceramic Heating Plate",
@@ -6556,7 +6567,7 @@
   {
     "asin": "B0HJBZ5MG4",
     "brand": "Gas",
-    "name": "Gas بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6573,12 +6584,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1099
   },
   {
     "asin": "B0HFG8YNZ6",
     "brand": "Hotplate",
-    "name": "Hotplate بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6600,7 +6612,7 @@
   {
     "asin": "B0GW96G3D4",
     "brand": "7L",
-    "name": "7L بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6622,7 +6634,7 @@
   {
     "asin": "B0GW92328V",
     "brand": "5L",
-    "name": "5L بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6644,7 +6656,7 @@
   {
     "asin": "B0H7JCPS9M",
     "brand": "Infrared",
-    "name": "Infrared بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6652,7 +6664,7 @@
     "title": "Infrared Ceramic Electric Stove, 3500W Digital Electric Cooking Heater, 4 Program Cooking Menu, Automatic Time and Temperature Adjustment, Flat Cooker with LED Display, Works with All Kinds of Pots",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1140,
+    "price": 1200,
     "img": "https://m.media-amazon.com/images/I/51QLfRhrMSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H7JCPS9M?tag=fineartslab-21",
     "active": true,
@@ -6666,7 +6678,7 @@
   {
     "asin": "B0F4Z5QVFJ",
     "brand": "Stove",
-    "name": "Stove بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Stove (Flat Cooker 2.5 Eyes Self Ignition Stainless Steel)",
@@ -6686,7 +6698,7 @@
   {
     "asin": "B0FPBHG9SF",
     "brand": "Infrared",
-    "name": "Infrared بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6703,7 +6715,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1314
   },
   {
     "asin": "B0HJZS7YGM",
@@ -6730,7 +6743,7 @@
   {
     "asin": "B0HNH3WXXN",
     "brand": "Stove",
-    "name": "Stove بوتاجاز 3بوات غاز",
+    "name": "بوتاجاز 3بوات غاز",
     "specs": {
       "burners": "3",
       "type": "غاز"
@@ -6753,7 +6766,7 @@
   {
     "asin": "B0DVT9WBG1",
     "brand": "Electric",
-    "name": "بوتاجاز كهربائي",
+    "name": "Winning Star بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6775,7 +6788,7 @@
   {
     "asin": "B0DFFR685G",
     "brand": "3500W",
-    "name": "3500W بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6792,12 +6805,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1699
   },
   {
     "asin": "B0HJR48RXR",
     "brand": "Sponsored",
-    "name": "Double بوتاجاز كهربائي",
+    "name": "بوتاجاز كهربائي",
     "specs": {
       "type": "كهربائي"
     },
@@ -6841,7 +6855,7 @@
   {
     "asin": "B0HRG4W7GK",
     "brand": "Gas",
-    "name": "Gas بوتاجاز 3بوات غاز",
+    "name": "بوتاجاز 3بوات غاز",
     "specs": {
       "burners": "3",
       "type": "غاز"
@@ -6864,7 +6878,7 @@
   {
     "asin": "B0HP44N5P8",
     "brand": "Flamingo",
-    "name": "Flamingo بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6886,7 +6900,7 @@
   {
     "asin": "B0HH432K77",
     "brand": "Techno",
-    "name": "Techno بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6902,7 +6916,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6910,7 +6924,7 @@
   {
     "asin": "B0HSLRJZN8",
     "brand": "55x55",
-    "name": "TECNO بوتاجاز غاز",
+    "name": "tecno chef بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -6932,7 +6946,7 @@
   {
     "asin": "B0H1KBDFQZ",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز 4بوات",
+    "name": "بوتاجاز 4بوات",
     "specs": {
       "burners": "4"
     },
@@ -6948,7 +6962,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -6956,7 +6970,7 @@
   {
     "asin": "B0DPN5FNSY",
     "brand": "Union",
-    "name": "Union بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -6973,7 +6987,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -6981,7 +6995,7 @@
   {
     "asin": "B0DPN55BS9",
     "brand": "Union",
-    "name": "Union بوتاجاز 4بوات غاز",
+    "name": "بوتاجاز 4بوات غاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -7004,7 +7018,7 @@
   {
     "asin": "B0F6KFG884",
     "brand": "Economical",
-    "name": "Economical بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -7048,7 +7062,7 @@
   {
     "asin": "B0DWV58N9Z",
     "brand": "Union",
-    "name": "Union بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7065,7 +7079,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -7073,7 +7087,7 @@
   {
     "asin": "B0HGB4CVP3",
     "brand": "Chef",
-    "name": "Chef بوتاجاز غاز",
+    "name": "Chef Cook بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -7118,7 +7132,7 @@
   {
     "asin": "B0BG6DXF5F",
     "brand": "Chef",
-    "name": "Chef بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -7140,7 +7154,7 @@
   {
     "asin": "B0HSLX1YM3",
     "brand": "Chef",
-    "name": "Chef بوتاجاز 5بوات غاز",
+    "name": "Chef Cook بوتاجاز 5بوات",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7164,7 +7178,7 @@
   {
     "asin": "B0G26B1C3S",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -7186,7 +7200,7 @@
   {
     "asin": "B0GF84F4D6",
     "brand": "Armacook",
-    "name": "Armacook بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7210,7 +7224,7 @@
   {
     "asin": "B0HPP4J76P",
     "brand": "Gas",
-    "name": "TECNO بوتاجاز غاز",
+    "name": "tecno chef بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -7319,12 +7333,13 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7799
   },
   {
     "asin": "B0D9P3XDKF",
     "brand": "Sponsored",
-    "name": "First بوتاجاز 5بوات",
+    "name": "first cook بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -7346,7 +7361,7 @@
   {
     "asin": "B0HKWZ2HGM",
     "brand": "Real",
-    "name": "Real بوتاجاز",
+    "name": "بوتاجاز",
     "specs": {},
     "model": "",
     "title": "Real Tech Plus Cooker 60 cm - Rooms - Fan - Full Stainless - Plus Model - 602202",
@@ -7357,12 +7372,11 @@
     "url": "https://www.amazon.eg/dp/B0HKWZ2HGM?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -7390,7 +7404,7 @@
   {
     "asin": "B0GF87VGLX",
     "brand": "Chef",
-    "name": "Chef بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -7413,7 +7427,7 @@
   {
     "asin": "B0H7X5KX2T",
     "brand": "Limited",
-    "name": "Real بوتاجاز غاز",
+    "name": "Real Tech بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -7435,7 +7449,7 @@
   {
     "asin": "B0G26DFVYS",
     "brand": "Chef",
-    "name": "Chef بوتاجاز 5بوات",
+    "name": "بوتاجاز 5بوات",
     "specs": {
       "burners": "5"
     },
@@ -7613,7 +7627,7 @@
   {
     "asin": "B0C8GS99BF",
     "brand": "Longlife",
-    "name": "Longlife بوتاجاز 5بوات غاز",
+    "name": "Long Life بوتاجاز 5بوات",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7658,7 +7672,7 @@
   {
     "asin": "B0HQVJ11HJ",
     "brand": "Tecnogas",
-    "name": "Tecnogas بوتاجاز 4بوات غاز",
+    "name": "Tecno & Tecnogas بوتاجاز",
     "specs": {
       "burners": "4",
       "type": "غاز"
@@ -7681,7 +7695,7 @@
   {
     "asin": "B0CQWLXC7Q",
     "brand": "Yun",
-    "name": "Yun بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7772,7 +7786,7 @@
   {
     "asin": "B0CS3L1CSZ",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز غاز",
+    "name": "Tecnogas بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -7811,7 +7825,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
@@ -7930,7 +7944,7 @@
   {
     "asin": "B0GQ5GRLFH",
     "brand": "Yun",
-    "name": "Yun بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7975,7 +7989,7 @@
   {
     "asin": "B0HQVF51T2",
     "brand": "Tecnogas",
-    "name": "Tecnogas بوتاجاز 5بوات غاز",
+    "name": "Tecno & Tecnogas بوتاجاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -7998,7 +8012,7 @@
   {
     "asin": "B0H7X2D5PT",
     "brand": "Gas",
-    "name": "Real بوتاجاز غاز",
+    "name": "Real Tech بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -8066,7 +8080,7 @@
   {
     "asin": "B0G2T9ZRN7",
     "brand": "Royal",
-    "name": "Royal بوتاجاز 5بوات غاز",
+    "name": "بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -8144,7 +8158,7 @@
     "title": "Fresh Professional Control 65x60 Gas Cooker -Full Safty -Stainless",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14485,
+    "price": 14716.54,
     "img": "https://m.media-amazon.com/images/I/31F+97sBr2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091NZ57J9?tag=fineartslab-21",
     "active": true,
@@ -8159,7 +8173,7 @@
   {
     "asin": "B0D6T7TKRR",
     "brand": "Cooker",
-    "name": "Cooker بوتاجاز غاز",
+    "name": "بوتاجاز غاز",
     "specs": {
       "type": "غاز"
     },
@@ -8220,7 +8234,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -8269,7 +8283,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 17581
   },
   {
     "asin": "B0BYTJQ84M",
@@ -8291,7 +8306,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -8321,7 +8336,7 @@
   {
     "asin": "B01KXFIECM",
     "brand": "سيلفر",
-    "name": "بوتاجاز 5بوات غاز",
+    "name": "فريش بوتاجاز 5بوات غاز",
     "specs": {
       "burners": "5",
       "type": "غاز"
@@ -8852,7 +8867,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"

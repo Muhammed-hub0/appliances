@@ -60,14 +60,16 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DS1KHJPC",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "GREEN",
     "title": "Mini Fireplace | Portable Mini Solar Heater - Quiet Electric Heaters for Indoor Use, Home Supplies for Bedroom, Desktop, Living Room (Green)",
@@ -81,9 +83,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0CDMH9YPF",
@@ -99,13 +103,13 @@
     "price": 333,
     "img": "https://m.media-amazon.com/images/I/41jMPLv1mRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDMH9YPF?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "fan",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -113,7 +117,7 @@
   {
     "asin": "B0DS1KSV74",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "WHITE",
     "title": "Mini Fireplace | Portable Mini Solar Heater - Quiet Electric Heaters for Indoor Use, Home Supplies for Bedroom, Desktop, Living Room (White)",
@@ -127,14 +131,16 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0DS1L3D81",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "YELLOW",
     "title": "Mini Fireplace | Portable Mini Solar Heater - Quiet Electric Heaters for Indoor Use, Home Supplies for Bedroom, Desktop, Living Room (Yellow)",
@@ -155,7 +161,7 @@
   {
     "asin": "B0DS1LW9CS",
     "brand": "ANPAP",
-    "name": "ANPAP دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "WHITE",
     "title": "ANPAP Portable Electric Heater, Mini Portable Heater, Warm Air Fan for Home Office Wall Hand Air Heater for Bathroom (White)",
@@ -164,13 +170,13 @@
     "price": 333,
     "img": "https://m.media-amazon.com/images/I/413fWpnlJlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DS1LW9CS?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -212,13 +218,13 @@
     "price": 349,
     "img": "https://m.media-amazon.com/images/I/51BeveayArL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJPV7D2K?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -226,7 +232,7 @@
   {
     "asin": "B0BGJYLWQL",
     "brand": "Electric",
-    "name": "دفاية",
+    "name": "TOMYEUS دفاية",
     "specs": {},
     "model": "",
     "title": "Electric heater سخان صغير من السخان المحمولة ، سخان ميني مصغرة آمنة ، سخان سخان كهربائي لسطح المكتب هادئ ، للاستخدام الداخلي Space heater (Color : Green, Plug Type : UK)",
@@ -240,7 +246,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-15",
@@ -249,7 +255,7 @@
   {
     "asin": "B0CM2VSJ2H",
     "brand": "600W",
-    "name": "600W دفاية 600وات",
+    "name": "Huaxingda دفاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -272,7 +278,7 @@
   {
     "asin": "B0F5116Q9C",
     "brand": "Stove",
-    "name": "Stove دفاية 1000وات",
+    "name": "دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -295,7 +301,7 @@
   {
     "asin": "B0CPTCX83M",
     "brand": "United",
-    "name": "United دفاية 600وات",
+    "name": "دفاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -329,13 +335,13 @@
     "price": 399,
     "img": "https://m.media-amazon.com/images/I/41+8jf50zhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FT16692K?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -364,7 +370,7 @@
   {
     "asin": "B0FT9YZTDT",
     "brand": "دفاية",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاية سرير بوليستر رمادى على رسم قلوب مقاس كبيبر 220 * 200 سم",
@@ -373,13 +379,13 @@
     "price": 425,
     "img": "https://m.media-amazon.com/images/I/41Q7jj0JmiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FT9YZTDT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -387,7 +393,7 @@
   {
     "asin": "B0G2SVX733",
     "brand": "دفاية",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "CASHMERE",
     "title": "دفاية سرير سادة مقاس 220*240 تصميم فاخر وراقي جدا متعدد الالوان (Cashmere)",
@@ -396,13 +402,13 @@
     "price": 420,
     "img": "https://m.media-amazon.com/images/I/21J8PlhK0EL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G2SVX733?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -410,7 +416,7 @@
   {
     "asin": "B0G824NQCN",
     "brand": "Next",
-    "name": "Next دفاية 1000وات",
+    "name": "Next store دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -433,7 +439,7 @@
   {
     "asin": "B0HV5MQM51",
     "brand": "1000W",
-    "name": "1000W دفاية 1000وات",
+    "name": "دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -456,7 +462,7 @@
   {
     "asin": "B0FT8ZL1D8",
     "brand": "Sponsored",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاية حرارية للسرير حمراء مقاس 240x220 سم، بوليستر، برسم قلوب",
@@ -483,7 +489,7 @@
     "title": "Kumtel Halogen Heater,Black,KH 2820",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 450,
+    "price": 499,
     "img": "https://m.media-amazon.com/images/I/41KIKPqEJTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098W6PW75?tag=fineartslab-21",
     "active": true,
@@ -519,7 +525,7 @@
   {
     "asin": "B0HVKJZTH7",
     "brand": "Ilux",
-    "name": "Ilux دفاية 1200وات",
+    "name": "عام دفاية 1200وات",
     "specs": {
       "watt": "1200"
     },
@@ -542,7 +548,7 @@
   {
     "asin": "B09Q3LHY41",
     "brand": "Ilux",
-    "name": "Ilux دفاية 1200وات",
+    "name": "دفاية 1200وات",
     "specs": {
       "watt": "1200"
     },
@@ -588,13 +594,13 @@
   {
     "asin": "B0FXHFDJZS",
     "brand": "Sponsored",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاية سرير تيلة مقاس 160 * 240 سم – دفاية فاخرة السرير الكبيرة ناعمة دافئ لأقصى درجات التدفئة في الشتاء (1, رماصاصي غامق مقاس 160 * 240 سم)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 509.15,
+    "price": 599,
     "img": "https://m.media-amazon.com/images/I/31MOjKiwyhL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FXHFDJZS?tag=fineartslab-21",
     "active": true,
@@ -609,7 +615,7 @@
   {
     "asin": "B0FWT72VY6",
     "brand": "1000W",
-    "name": "1000W دفاية 1000وات",
+    "name": "دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -617,7 +623,7 @@
     "title": "1000W Portable Mini Electric PTC Ceramic Fan Heater | Small Plug In Film Heater",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 559,
+    "price": 499,
     "img": "https://m.media-amazon.com/images/I/317FoP0-3CL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FWT72VY6?tag=fineartslab-21",
     "active": true,
@@ -627,18 +633,19 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "ceramic"
+    "type": "ceramic",
+    "list": 530
   },
   {
     "asin": "B0FLQHGKGB",
     "brand": "Next",
-    "name": "Next دفاية",
+    "name": "Next store دفاية",
     "specs": {},
     "model": "",
     "title": "Next store Portable Electric Heater, Drink Warmer - Handy and Easy to Use on the Go",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 563.56,
+    "price": 556.27,
     "img": "https://m.media-amazon.com/images/I/41WKusldpVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FLQHGKGB?tag=fineartslab-21",
     "active": true,
@@ -653,7 +660,7 @@
   {
     "asin": "B07BSS9TKZ",
     "brand": "Electric",
-    "name": "دفاية 1500وات",
+    "name": "Akel دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -761,7 +768,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "list": 599
   },
   {
     "asin": "B0FP9TV6FN",
@@ -787,7 +795,7 @@
   {
     "asin": "B0GC79PWZJ",
     "brand": "Stove",
-    "name": "Stove دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -854,7 +862,7 @@
   {
     "asin": "B0G6SYNZD8",
     "brand": "Mini",
-    "name": "Mini دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -877,7 +885,7 @@
   {
     "asin": "B0BSNV6WR4",
     "brand": "كومتيل",
-    "name": "HI دفاية 2000وات",
+    "name": "كومتيل دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -900,13 +908,13 @@
   {
     "asin": "B0HQ92LSXV",
     "brand": "Sponsored",
-    "name": "دفاه دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاه فلايل كبير مقاس 220 * 240 مطبوع ١ق خامه ناعم جدا ملمس فروى | Soft Velvet Fabric, Floral Design, Suitable for Couch and Bed, Lightweight,Tied with Satin Ribbon",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 630,
+    "price": 615,
     "img": "https://m.media-amazon.com/images/I/51YovNV+54L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQ92LSXV?tag=fineartslab-21",
     "active": false,
@@ -937,9 +945,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0GW5NWLLP",
@@ -1055,7 +1065,7 @@
   {
     "asin": "B0DLV8SPN7",
     "brand": "EBASKET",
-    "name": "EBASKET دفاية",
+    "name": "EBASKT دفاية",
     "specs": {},
     "model": "",
     "title": "EBASKET Fan Heater with Real Fire LED Effect, Portable and Rotating 180 Degrees",
@@ -1076,7 +1086,7 @@
   {
     "asin": "B0H5894HZ5",
     "brand": "Space",
-    "name": "Space دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -1099,7 +1109,7 @@
   {
     "asin": "B0HTMHWG49",
     "brand": "دفاية",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاية سرير حفر ليزر",
@@ -1120,7 +1130,7 @@
   {
     "asin": "B0HQ92GTCM",
     "brand": "صغيرة",
-    "name": "صغيرة دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "صغيرة الحجم.. قوية الاداء! دفاية مروحة كهربائية 1000 واط لتدفئة فورية وآمنة للمنازل والمكاتب",
@@ -1150,13 +1160,13 @@
     "price": 699,
     "img": "https://m.media-amazon.com/images/I/71hEwAPEWWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WT1BN99?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-14",
     "source": "search-expand",
-    "missCount": 2,
+    "missCount": 3,
     "oosCount": 0,
-    "reason": null,
+    "reason": "not-found",
     "type": "other"
   },
   {
@@ -1199,7 +1209,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-15",
@@ -1208,7 +1218,7 @@
   {
     "asin": "B0HQ4RV6G4",
     "brand": "1000W",
-    "name": "1000W دفاية 1000وات",
+    "name": "دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -1231,7 +1241,7 @@
   {
     "asin": "B0HQ4SYBK6",
     "brand": "1000W",
-    "name": "1000W دفاية 1000وات",
+    "name": "دفاية 1000وات",
     "specs": {
       "watt": "1000"
     },
@@ -1254,7 +1264,7 @@
   {
     "asin": "B0HQ4H6HSQ",
     "brand": "صغيرة",
-    "name": "صغيرة دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "صغيرة الحجم.. قوية الأداء! دفاية مروحة كهربائية 1000 واط لتدفئة فورية وآمنة للمنازل والمكاتب",
@@ -1275,7 +1285,7 @@
   {
     "asin": "B0HVVGQ4TJ",
     "brand": "1200W",
-    "name": "1200W دفاية 1200وات",
+    "name": "دفاية 1200وات",
     "specs": {
       "watt": "1200"
     },
@@ -1298,7 +1308,7 @@
   {
     "asin": "B0HQDCWPQN",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Mini Portable Electric Heater with Digital Display and Timer 400 | Quick Heating Fan,Timer,Digital Display, Power Key,Compact Design",
@@ -1319,7 +1329,7 @@
   {
     "asin": "B0HVVBHD3D",
     "brand": "1200W",
-    "name": "1200W دفاية 1200وات",
+    "name": "دفاية 1200وات",
     "specs": {
       "watt": "1200"
     },
@@ -1411,7 +1421,7 @@
   {
     "asin": "B0922W5HLG",
     "brand": "Kumetal",
-    "name": "Kumetal دفاية 1800وات",
+    "name": "كومتيل دفاية 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -1478,7 +1488,7 @@
   {
     "asin": "B0GXVJJZVS",
     "brand": "Room",
-    "name": "Room دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -1547,7 +1557,7 @@
   {
     "asin": "B091H72V4R",
     "brand": "Nautical",
-    "name": "Nautical دفاية",
+    "name": "Nautical Decor & Gifts دفاية",
     "specs": {},
     "model": "LN120H",
     "title": "Nautical Halogen Heater 3 Candles - White, Nsb-Ln120h",
@@ -1568,7 +1578,7 @@
   {
     "asin": "B0DNW8ZSKC",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "WHITE",
     "title": "Mini Electric Heater, Desktop Fan Heater, Vertical Silent Design, Fast Heating, Perfect for Warm Winter in Bedroom, Living Room, Office (White)",
@@ -1589,7 +1599,7 @@
   {
     "asin": "B0DNWB1JMX",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "WHITE",
     "title": "Mini Electric Heater, Portable Electric Heater, Vertical Fan Heater, Silent Fast Heating, for Home, Bedroom, Living Room, Office, Winter Use, Black (White)",
@@ -1610,7 +1620,7 @@
   {
     "asin": "B0DNWCCCG8",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "WHITE",
     "title": "Mini Electric Fan Heater, Desktop Fan Heater with Vertical Silent Heating Technology, Perfect for Fast Warming in Winter for Bedroom, Living Room, Office (White)",
@@ -1639,7 +1649,7 @@
     "title": "Kumtel KH-2760 Ultra Halogen Heater 4 Fins, 2200 Watt",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 786,
+    "price": 785,
     "img": "https://m.media-amazon.com/images/I/61x98c92pvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B083XBBBQ4?tag=fineartslab-21",
     "active": true,
@@ -1654,7 +1664,7 @@
   {
     "asin": "B0G59KML3G",
     "brand": "Next",
-    "name": "Next دفاية 400وات",
+    "name": "Next store دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -1677,7 +1687,7 @@
   {
     "asin": "B07V45KCB1",
     "brand": "Electric",
-    "name": "دفاية",
+    "name": "Home Master دفاية",
     "specs": {},
     "model": "",
     "title": "Electric Heater by Home Master, Tow Operating, HM-383",
@@ -1721,7 +1731,7 @@
   {
     "asin": "B0GV8VCP5M",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -1809,7 +1819,7 @@
   {
     "asin": "B09B2ZV3G5",
     "brand": "luxel",
-    "name": "luxel دفاية",
+    "name": "Luxell دفاية",
     "specs": {},
     "model": "LX2831",
     "title": "luxel LX2831 Electric Heater 4Tube with Steam Fan",
@@ -1830,7 +1840,7 @@
   {
     "asin": "B0FLVVG6HB",
     "brand": "دفاية",
-    "name": "دفاية دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -1853,7 +1863,7 @@
   {
     "asin": "B0DQ5SSNPB",
     "brand": "First",
-    "name": "First دفاية 600وات",
+    "name": "FIRST دفاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -1864,13 +1874,13 @@
     "price": 850,
     "img": "https://m.media-amazon.com/images/I/51zMnQyxS0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DQ5SSNPB?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -1962,7 +1972,7 @@
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-16",
     "source": "search-expand",
-    "missCount": 0,
+    "missCount": 1,
     "oosCount": 0,
     "reason": null,
     "type": "other"
@@ -2016,7 +2026,7 @@
   {
     "asin": "B09QK36VLJ",
     "brand": "دفاية",
-    "name": "دفاية دفاية 1800وات",
+    "name": "دفاية 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -2039,7 +2049,7 @@
   {
     "asin": "B09QL2JQ2F",
     "brand": "Modern",
-    "name": "Modern دفاية 1800وات",
+    "name": "دفاية 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -2131,7 +2141,7 @@
   {
     "asin": "B0CBGF4RGN",
     "brand": "iHome",
-    "name": "iHome دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "iHome Electric Heater - Ki 276088594",
@@ -2152,7 +2162,7 @@
   {
     "asin": "B0HM3X9P3H",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2175,7 +2185,7 @@
   {
     "asin": "B0HM45HC5H",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2198,7 +2208,7 @@
   {
     "asin": "B0HM49X892",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2221,7 +2231,7 @@
   {
     "asin": "B0HM45TR6X",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2244,7 +2254,7 @@
   {
     "asin": "B0HM47KS8V",
     "brand": "Wall",
-    "name": "Wall دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2267,7 +2277,7 @@
   {
     "asin": "B0HM46BKQW",
     "brand": "Heater",
-    "name": "Heater دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2313,7 +2323,7 @@
   {
     "asin": "B0HM453CW6",
     "brand": "Mini",
-    "name": "Mini دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2403,7 +2413,7 @@
   {
     "asin": "B0H4VKKJ6F",
     "brand": "Space",
-    "name": "Space دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -2449,7 +2459,7 @@
   {
     "asin": "B0G5GJX229",
     "brand": "Next",
-    "name": "Next دفاية 800وات",
+    "name": "Next store دفاية 800وات",
     "specs": {
       "watt": "800"
     },
@@ -2504,13 +2514,13 @@
     "price": 999,
     "img": "https://m.media-amazon.com/images/I/41GnPrE5gTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098W71RKF?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "halogen",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -2518,7 +2528,7 @@
   {
     "asin": "B091CZZNY2",
     "brand": "Halogen",
-    "name": "Halogen دفاية 1600وات",
+    "name": "دفاية 1600وات",
     "specs": {
       "watt": "1600"
     },
@@ -2541,7 +2551,7 @@
   {
     "asin": "B0969BFPPZ",
     "brand": "Halogen",
-    "name": "I دفاية",
+    "name": "I Lux دفاية",
     "specs": {},
     "model": "",
     "title": "I Lux Halogen Heaters - KL-2835",
@@ -2596,13 +2606,13 @@
     "price": 1000,
     "img": "https://m.media-amazon.com/images/I/41YjJGk0IsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HSLQB2CN?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "ceramic",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -2633,7 +2643,7 @@
   {
     "asin": "B0HQFSBVR9",
     "brand": "Sonai",
-    "name": "Sonai دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -2644,15 +2654,14 @@
     "price": 1022,
     "img": "https://m.media-amazon.com/images/I/41BPPINwH3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQFSBVR9?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-14",
-    "lastGood": "2026-12-14",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "type": "fan",
-    "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -2674,9 +2683,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B08YNV4H4V",
@@ -2718,7 +2729,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "fan",
     "outOfStockSince": "2026-12-15",
@@ -2727,7 +2738,7 @@
   {
     "asin": "B0GM7KN6XX",
     "brand": "400W",
-    "name": "400W دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -2750,7 +2761,7 @@
   {
     "asin": "B0DJD6ZYWL",
     "brand": "Sonai",
-    "name": "Sonai دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -2773,7 +2784,7 @@
   {
     "asin": "B0DL399R92",
     "brand": "SONAI",
-    "name": "SONAI دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -2796,7 +2807,7 @@
   {
     "asin": "B0GHSZC8G6",
     "brand": "Sonai",
-    "name": "Sonai دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -2812,9 +2823,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "fan"
+    "type": "fan",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HM83MW2N",
@@ -2886,7 +2899,7 @@
   {
     "asin": "B0HVKV8TYK",
     "brand": "Mini",
-    "name": "Mini دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Mini Electric Space Heater, Portable Compact Desk Heater, Fast Heating Air Heater, 2 Heating Levels, Personal Use for Offices, Bedrooms, Small Spaces, Modern Space Saving",
@@ -2907,7 +2920,7 @@
   {
     "asin": "B0CNW9M3BV",
     "brand": "دفاه",
-    "name": "دفاه دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاه Handy Heater بالريموت الدفاية الفشة بالاضاءه الحراريه ترموستت قابل للتعديل",
@@ -2944,9 +2957,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HD85GBV4",
@@ -2974,7 +2989,7 @@
   {
     "asin": "B0HVJZ5MB5",
     "brand": "KI-2760",
-    "name": "KI-2760 دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "KI-2760 Electric Heater 4 Candles, Practical Winter Warm Home Heater, Four Heating Candles, Easy to Use, Suitable for Bedrooms, Living Rooms, Offices",
@@ -2995,7 +3010,7 @@
   {
     "asin": "B0HVK5QTKW",
     "brand": "Ki-2760",
-    "name": "Ki-2760 دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Ki-2760 Electric Heater 4 Candles – Home Heater for Fast Heating – Practical and Unique Design to Provide Warmth and Comfort During Winter – Suitable for Home and Office",
@@ -3016,7 +3031,7 @@
   {
     "asin": "B097T5DWSS",
     "brand": "Jac",
-    "name": "Jac دفاية",
+    "name": "JAC دفاية",
     "specs": {},
     "model": "",
     "title": "Jac Ngh-3030 Halogen Heater-3 Candels",
@@ -3025,13 +3040,13 @@
     "price": 1222,
     "img": "https://m.media-amazon.com/images/I/418Vo7iCFKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B097T5DWSS?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "halogen",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -3039,7 +3054,7 @@
   {
     "asin": "B091JYLBML",
     "brand": "3010",
-    "name": "Jac دفاية",
+    "name": "JAC دفاية",
     "specs": {},
     "model": "",
     "title": "Jac - 3010 Halogen Heater",
@@ -3060,7 +3075,7 @@
   {
     "asin": "B0H4R2W6PL",
     "brand": "Space",
-    "name": "Space دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -3083,7 +3098,7 @@
   {
     "asin": "B0FX5MXCLR",
     "brand": "Sonai",
-    "name": "Sonai دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3106,7 +3121,7 @@
   {
     "asin": "B0HVY361R5",
     "brand": "Sponsored",
-    "name": "Sonai دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3129,7 +3144,7 @@
   {
     "asin": "B0FKMN54JG",
     "brand": "Outdoor",
-    "name": "Outdoor دفاية 1500وات",
+    "name": "Karveden دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -3145,7 +3160,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-15",
@@ -3154,7 +3169,7 @@
   {
     "asin": "B091D14GV3",
     "brand": "Jac",
-    "name": "Jac دفاية",
+    "name": "JAC دفاية",
     "specs": {},
     "model": "",
     "title": "Jac NGH-3025 Halogen Heater - 3 Candles",
@@ -3163,13 +3178,13 @@
     "price": 1333,
     "img": "https://m.media-amazon.com/images/I/51t3999cH4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091D14GV3?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "halogen",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -3177,7 +3192,7 @@
   {
     "asin": "B0119IXWTC",
     "brand": "NGH-3040",
-    "name": "Jac دفاية",
+    "name": "JAC دفاية",
     "specs": {},
     "model": "",
     "title": "Jac NGH-3040 Halogen Heater - 4 Candles",
@@ -3199,7 +3214,7 @@
   {
     "asin": "B097F1MKVV",
     "brand": "Ngh-3030",
-    "name": "Jac دفاية",
+    "name": "JAC دفاية",
     "specs": {},
     "model": "",
     "title": "Jac Ngh-3030 Halogen Heater-3 Candels",
@@ -3220,7 +3235,7 @@
   {
     "asin": "B0CL9ZMNVS",
     "brand": "Ceramic",
-    "name": "Ceramic دفاية",
+    "name": "NIANE دفاية",
     "specs": {},
     "model": "",
     "title": "Ceramic Plug-In Fan Heater, Portable Warmool Ceramic Heater with 2 Heat Settings and Overheat Protection, Low Energy, Quiet, Small Space Heaters for Room, Sleep",
@@ -3278,10 +3293,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "fan",
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-16",
+    "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0G8L4HN8G",
@@ -3302,7 +3318,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "fan",
     "outOfStockSince": "2026-12-15",
@@ -3311,7 +3327,7 @@
   {
     "asin": "B09D3XR791",
     "brand": "Touch",
-    "name": "Touch دفاية 2000وات",
+    "name": "Touch Elzenouki دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3381,7 +3397,7 @@
   {
     "asin": "B0HV8G71WG",
     "brand": "Touch",
-    "name": "Touch دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Touch Electric Ceramic Heater with LED Screen, Shatterproof | Timer Setting, Multiple Cook Modes",
@@ -3402,7 +3418,7 @@
   {
     "asin": "B0HS4V4R9N",
     "brand": "Adjustable",
-    "name": "Adjustable دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Adjustable 4-Height Floor Standing Heater - دفاية أرضية قابلة للتعديل بـ 4 ارتفاعات",
@@ -3411,13 +3427,13 @@
     "price": 1800,
     "img": "https://m.media-amazon.com/images/I/11YqFHTCOFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HS4V4R9N?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -3448,7 +3464,7 @@
   {
     "asin": "B0H58P29L8",
     "brand": "Space",
-    "name": "Space دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -3471,7 +3487,7 @@
   {
     "asin": "B0GVGPPBMF",
     "brand": "Touch",
-    "name": "Touch دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3494,7 +3510,7 @@
   {
     "asin": "B0HRMYXYRY",
     "brand": "Ceramic",
-    "name": "Ceramic دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3517,7 +3533,7 @@
   {
     "asin": "B0H4QJP1ZG",
     "brand": "Space",
-    "name": "Space دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -3563,7 +3579,7 @@
   {
     "asin": "B0HRMR19R4",
     "brand": "Fan",
-    "name": "Fan دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3586,7 +3602,7 @@
   {
     "asin": "B0GVPL3ZQ2",
     "brand": "Small",
-    "name": "Small دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Small Space Heater | 180° Rotating Electric Heater with Remote Control, LED Display Warmer with Timer Function for Wall, Office, and Home Living Room",
@@ -3648,7 +3664,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "ceramic"
+    "type": "ceramic",
+    "list": 2675
   },
   {
     "asin": "B09L1QCSZV",
@@ -3671,7 +3688,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "ceramic"
+    "type": "ceramic",
+    "list": 2599
   },
   {
     "asin": "B0FM86QHFQ",
@@ -3720,7 +3738,7 @@
   {
     "asin": "B07N6PWTC1",
     "brand": "VERTICAL",
-    "name": "VERTICAL دفاية",
+    "name": "بلاك دفاية",
     "specs": {},
     "model": "",
     "title": "VERTICAL FAN HEATER WITH THERMOSTATIC CONTROL, COOLING FAN, LOW NOISE LEVEL",
@@ -3734,7 +3752,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "fan",
     "outOfStockSince": "2026-12-15",
@@ -3772,24 +3790,23 @@
     "title": "De'Longhi HFS50B20.GR Vertical Edge Fan Heater Sage Green/White with 3 power settings 2000 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3800,
+    "price": 3600,
     "img": "https://m.media-amazon.com/images/I/41qmW4QXO2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0742JBJMW?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-14",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
     "type": "fan",
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HJSWBX6L",
     "brand": "INFINITY",
-    "name": "INFINITY دفاية 2200وات",
+    "name": "INFINITY PLUS دفاية 2200وات",
     "specs": {
       "watt": "2200"
     },
@@ -3828,7 +3845,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "type": "other",
     "outOfStockSince": "2026-12-15",
@@ -3874,7 +3891,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "other",
     "outOfStockSince": "2026-12-15",
@@ -3894,13 +3911,13 @@
     "price": 3825,
     "img": "https://m.media-amazon.com/images/I/417rewAOQwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09QDGZN6J?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "ceramic",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -3908,7 +3925,7 @@
   {
     "asin": "B0HV2GGVB8",
     "brand": "EDISON",
-    "name": "EDISON دفاية 2000وات",
+    "name": "Edison دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -3980,24 +3997,23 @@
     "title": "De'Longhi Vertical Edge 1 Fan Heater Yellow",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3299,
+    "price": 4149,
     "img": "https://m.media-amazon.com/images/I/41ADzQwToyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0742FVGND?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-14",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
     "type": "fan",
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B09Q1D5T1D",
     "brand": "Fan",
-    "name": "Fan دفاية 2400وات",
+    "name": "دفاية 2400وات",
     "specs": {
       "watt": "2400"
     },
@@ -4063,7 +4079,7 @@
   {
     "asin": "B0DVZP2FZF",
     "brand": "Winning",
-    "name": "Winning دفاية",
+    "name": "Winning Star دفاية",
     "specs": {},
     "model": "",
     "title": "Winning Star Portable Space Heater St-4081",
@@ -4077,9 +4093,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B01KVB086S",
@@ -4100,14 +4118,16 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "other"
+    "type": "other",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HRC796FW",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4130,7 +4150,7 @@
   {
     "asin": "B0DJKTLY5K",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4221,7 +4241,7 @@
   {
     "asin": "B0CPM7JY75",
     "brand": "Oil",
-    "name": "Oil دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4229,7 +4249,7 @@
     "title": "Oil Heater 2000 Watt Timer Thermostat 9 Pick Up Tools White Gold (9 fin)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5490,
+    "price": 5590,
     "img": "https://m.media-amazon.com/images/I/410zSFNRZuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CPM7JY75?tag=fineartslab-21",
     "active": true,
@@ -4244,7 +4264,7 @@
   {
     "asin": "B0HV9S4K8H",
     "brand": "Ediison",
-    "name": "Ediison دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4290,7 +4310,7 @@
   {
     "asin": "B0DJKZ8VN9",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -4335,7 +4355,7 @@
   {
     "asin": "B0DJRP8MPD",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -4358,7 +4378,7 @@
   {
     "asin": "B0HRCG1GLT",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -4381,7 +4401,7 @@
   {
     "asin": "B09J93JLS4",
     "brand": "Single",
-    "name": "Single دفاية 3500وات",
+    "name": "دفاية 3500وات",
     "specs": {
       "watt": "3500"
     },
@@ -4439,13 +4459,12 @@
     "url": "https://www.amazon.eg/dp/B0HVV7HNC6?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-14",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
     "type": "oil",
-    "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -4467,7 +4486,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "ceramic",
     "outOfStockSince": "2026-12-15",
@@ -4492,7 +4511,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "type": "ceramic",
     "outOfStockSince": "2026-12-15",
@@ -4501,7 +4520,7 @@
   {
     "asin": "B0HV9HQT7K",
     "brand": "Ediison",
-    "name": "Ediison دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4524,7 +4543,7 @@
   {
     "asin": "B0HRC79QDS",
     "brand": "دفاية",
-    "name": "دفاية دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -4547,7 +4566,7 @@
   {
     "asin": "B0DSTB1HWR",
     "brand": "Oil",
-    "name": "Oil دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -4600,7 +4619,7 @@
     "title": "Delonghi Oil Radiator 1500W, 7 Fins TRRS0715",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8679,
+    "price": 8900,
     "img": "https://m.media-amazon.com/images/I/31BLVin35bL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00ZUUDT5S?tag=fineartslab-21",
     "active": true,
@@ -4615,7 +4634,7 @@
   {
     "asin": "B0HRMN4Y4V",
     "brand": "Horizontal",
-    "name": "Horizontal دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "Horizontal Fan Heaterhx230",
@@ -4650,9 +4669,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "oil"
+    "type": "oil",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B07QRB9XDD",
@@ -4698,12 +4719,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "oil"
+    "type": "oil",
+    "list": 8999
   },
   {
     "asin": "B0FX1FW491",
     "brand": "Oil",
-    "name": "Oil دفاية 1500وات",
+    "name": "دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -4714,13 +4736,13 @@
     "price": 9299,
     "img": "https://m.media-amazon.com/images/I/31teKbbVRuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FX1FW491?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-14",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "type": "oil",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-16"
@@ -4757,7 +4779,7 @@
     "title": "Black & Decker OR011FD-B5 Oil Radiator Heater, 11 Fin - 2500 Watt - Black - International warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10999,
+    "price": 10985,
     "img": "https://m.media-amazon.com/images/I/41i1Dpc2hlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B083XPD4LB?tag=fineartslab-21",
     "active": true,
@@ -4803,7 +4825,7 @@
     "title": "Black & Decker 2500W 11 Fin Oil Radiator Heater with Fan Forced Black OR011FD-B5 2 Years Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 10785,
+    "price": 10841,
     "img": "https://m.media-amazon.com/images/I/41O04Sb9K+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07QM244T9?tag=fineartslab-21",
     "active": true,
@@ -4824,7 +4846,7 @@
     "title": "De'Longhi Oil-Filled Radiator Space Heater, Full Room, 12 Fins, Quiet Adjustable Thermostat, 3 Heat Settings, Digital Timer, ECO Energy Saving Mode, Safety Features, Light Gray, Radia S TRRS1225",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12649,
+    "price": 12499,
     "img": "https://m.media-amazon.com/images/I/41ICDON8T9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00ZUUECLI?tag=fineartslab-21",
     "active": true,
@@ -4860,7 +4882,7 @@
   {
     "asin": "B0GD1LTGRK",
     "brand": "DeLongh",
-    "name": "DeLongh دفاية 1500وات",
+    "name": "EGA دفاية 1500وات",
     "specs": {
       "watt": "1500"
     },
@@ -4868,7 +4890,7 @@
     "title": "De'Longh Oil Heater - 1500 Watt, 12 Fins - TRRS1225",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12999,
+    "price": 12950,
     "img": "https://m.media-amazon.com/images/I/41f6TDKoeAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GD1LTGRK?tag=fineartslab-21",
     "active": true,
@@ -4891,18 +4913,17 @@
     "title": "De'Longhi Oil Heater - 1500 Watt, 12 Fins - TRRS1225",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13299,
+    "price": 12799,
     "img": "https://m.media-amazon.com/images/I/41GL6nbsVvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D2DL774Y?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-14",
-    "lastGood": "2026-12-14",
+    "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "type": "oil",
-    "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
   },
   {
@@ -4916,7 +4937,7 @@
     "title": "Black & decker or013fd-b9 oil radiator heater, 13 fin - 2500 watt - black - international warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13500,
+    "price": 12999,
     "img": "https://m.media-amazon.com/images/I/31kFzqreslL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0842H8JG8?tag=fineartslab-21",
     "active": true,
@@ -4931,7 +4952,7 @@
   {
     "asin": "B0GD5JXR9W",
     "brand": "De-Longhe",
-    "name": "De-Longhe دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -4947,9 +4968,11 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "type": "oil"
+    "type": "oil",
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0CNT4YK6Y",
@@ -5000,7 +5023,7 @@
   {
     "asin": "B0GVGGK5RC",
     "brand": "Heller",
-    "name": "Heller دفاية 2000وات",
+    "name": "دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -5023,7 +5046,7 @@
   {
     "asin": "B0D3M99896",
     "brand": "Pro",
-    "name": "Pro دفاية 2500وات",
+    "name": "Pro Breeze دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -5046,7 +5069,7 @@
   {
     "asin": "B0HRMNBSTP",
     "brand": "Oil",
-    "name": "Oil دفاية 2500وات",
+    "name": "دفاية 2500وات",
     "specs": {
       "watt": "2500"
     },
@@ -5085,8 +5108,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B098V1JMQ3",
@@ -5113,7 +5138,7 @@
   {
     "asin": "B0DQ5N493R",
     "brand": "FIRST",
-    "name": "First دفاية 600وات",
+    "name": "FIRST دفاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -5135,7 +5160,7 @@
   {
     "asin": "B0G25J14BT",
     "brand": "MediaTech",
-    "name": "Media دفاية 2000وات",
+    "name": "MediaTech دفاية 2000وات",
     "specs": {
       "watt": "2000"
     },
@@ -5146,14 +5171,15 @@
     "price": 4199,
     "img": "https://m.media-amazon.com/images/I/31Py+wYTjqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G25J14BT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B0BMZ5KD76",
@@ -5169,19 +5195,20 @@
     "price": 2199,
     "img": "https://m.media-amazon.com/images/I/31xszOtlt0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BMZ5KD76?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B0DJTBM42Y",
     "brand": "غير محدد",
-    "name": "United دفاية 600وات",
+    "name": "دفاية 600وات",
     "specs": {
       "watt": "600"
     },
@@ -5192,14 +5219,15 @@
     "price": 399,
     "img": "https://m.media-amazon.com/images/I/51buYaDB73L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJTBM42Y?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B0G262KG6C",
@@ -5215,14 +5243,15 @@
     "price": 3839,
     "img": "https://m.media-amazon.com/images/I/41z4o2B56KL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G262KG6C?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B0FMP8D9T8",
@@ -5265,8 +5294,10 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0HR7JXWVV",
@@ -5304,19 +5335,20 @@
     "price": 899,
     "img": "https://m.media-amazon.com/images/I/41q5noCEh+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09RN4C76Y?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B09KBVKK3F",
     "brand": "Spaceshoop",
-    "name": "Ziffer دفاية 400وات",
+    "name": "Spaceshoop دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -5360,13 +5392,13 @@
   {
     "asin": "B091J6JZ2V",
     "brand": "I Home",
-    "name": "iHome دفاية",
+    "name": "I Home دفاية",
     "specs": {},
     "model": "",
     "title": "iHome Electric Heater - Ki 2760",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 641.4,
+    "price": 799,
     "img": "https://m.media-amazon.com/images/I/51RHDtxy0cL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091J6JZ2V?tag=fineartslab-21",
     "active": true,
@@ -5380,7 +5412,7 @@
   {
     "asin": "B0CQQNR2RQ",
     "brand": "Spaceshoop",
-    "name": "دفاية",
+    "name": "Spaceshoop دفاية",
     "specs": {},
     "model": "",
     "title": "Portable Electric Heater",
@@ -5400,13 +5432,13 @@
   {
     "asin": "B098MYX9TY",
     "brand": "Natural Sky",
-    "name": "Natural دفاية",
+    "name": "Natural Sky دفاية",
     "specs": {},
     "model": "",
     "title": "Natural Sky Halogen Heaters - AS-16R",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 919,
+    "price": 899,
     "img": "https://m.media-amazon.com/images/I/41HS0yWKAcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098MYX9TY?tag=fineartslab-21",
     "active": true,
@@ -5434,13 +5466,15 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0D5P79RRH",
     "brand": "NATURAL SKY",
-    "name": "Natural دفاية",
+    "name": "NATURAL SKY دفاية",
     "specs": {},
     "model": "",
     "title": "Natural Sky halogen heater, 4 flames, with remote control",
@@ -5460,7 +5494,7 @@
   {
     "asin": "B009EJMDH6",
     "brand": "veito",
-    "name": "Veito دفاية",
+    "name": "veito دفاية",
     "specs": {},
     "model": "CH1200LT",
     "title": "Veito CH1200LT Free Standing Carbon Infrared Heater, White",
@@ -5475,12 +5509,13 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 7316.4
   },
   {
     "asin": "B0CQWQT4GJ",
     "brand": "غير محدد",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "",
     "title": "دفاية زيت 7ريشه اسود بممروحة توزيع للحرارة من جاك",
@@ -5500,7 +5535,7 @@
   {
     "asin": "B0HNTLHZ7C",
     "brand": "NOVIRA نوفيرا",
-    "name": "دفاية",
+    "name": "NOVIRA نوفيرا دفاية",
     "specs": {},
     "model": "",
     "title": "طقم دفاية حريمي شتوي مبطن قطعتين أسود تلبس حتى 90 كيلو فرى ساز من NOVIRA | Long Sleeve Blouse, Leggings, Fit Up To 90lbs, Winter Warm Design, Round Neck",
@@ -5509,19 +5544,20 @@
     "price": 360,
     "img": "https://m.media-amazon.com/images/I/41DQHuc97fL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HNTLHZ7C?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-15",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "reason": "out-of-stock"
   },
   {
     "asin": "B0G2SRZYGZ",
     "brand": "غير محدد",
-    "name": "دفاية دفاية",
+    "name": "دفاية",
     "specs": {},
     "model": "BEIGE",
     "title": "دفاية سرير سادة مقاس 220 * 240 تصميم فاخر وراقي جدا متعدد الالوان (Beige)",
@@ -5536,7 +5572,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 450
   },
   {
     "asin": "B0DT4G16K5",
@@ -5577,7 +5614,8 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   },
   {
     "asin": "B0BMYLRTDZ",
@@ -5598,12 +5636,14 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 1,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H8374HJY",
     "brand": "غير محدد",
-    "name": "400W دفاية 400وات",
+    "name": "دفاية 400وات",
     "specs": {
       "watt": "400"
     },
@@ -5619,7 +5659,9 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 1,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0FMXRY5BK",
@@ -5633,6 +5675,213 @@
     "price": 249,
     "img": "https://m.media-amazon.com/images/I/31pQjYrb8-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FMXRY5BK?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0,
+    "reason": null
+  },
+  {
+    "asin": "B08Y8X9KJD",
+    "brand": "أكاي",
+    "name": "أكاي دفاية 1600وات",
+    "specs": {
+      "watt": "1600"
+    },
+    "model": "",
+    "title": "Akai Electric Heater with 4 Candles, 1600 W Black AK-16",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 1000,
+    "img": "https://m.media-amazon.com/images/I/41MXg+E-USL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B08Y8X9KJD?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0DKC85RYT",
+    "brand": "ديلونجي",
+    "name": "ديلونجي دفاية 2500وات",
+    "specs": {
+      "watt": "2500"
+    },
+    "model": "",
+    "title": "De'Longhi Oil Filled Radiator Heater, 12 Fins, 2500W with Real Energy Technology, Silent Operation & Adjustable Thermostat - White [Model TRRSE1225] - Exclusive 2-Year Warranty by Raya",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 11999,
+    "img": "https://m.media-amazon.com/images/I/31eQfExEZ6L._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0DKC85RYT?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B09N5JXGJL",
+    "brand": "مينتا",
+    "name": "مينتا دفاية 2000وات",
+    "specs": {
+      "watt": "2000"
+    },
+    "model": "FH36336A",
+    "title": "Mienta - Fan Heater - FH36336A - 2000W",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 1599,
+    "img": "https://m.media-amazon.com/images/I/41ARwVeWBqL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B09N5JXGJL?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0993RCHDX",
+    "brand": "تورنيدو",
+    "name": "تورنيدو دفاية 2000وات",
+    "specs": {
+      "watt": "2000"
+    },
+    "model": "",
+    "title": "Tornado TPH-2000WF 2000 Watt Electric Ceramic Heater with Remote Control (16m, Black)",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 5850,
+    "img": "https://m.media-amazon.com/images/I/21bBxako0NL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0993RCHDX?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HVWB7JL9",
+    "brand": "جري",
+    "name": "جري دفاية 1000وات",
+    "specs": {
+      "watt": "1000"
+    },
+    "model": "",
+    "title": "Electric Heater - 1000W 180 Degree Rotating Heater with Remote for Home | Stylish Black Design, Leather Carrying Handle, Indoor Lighting, Home and Office,Built-in Air Diffuser",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 999,
+    "img": "https://m.media-amazon.com/images/I/41tm0z7xMIL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HVWB7JL9?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B00ZUUEBOQ",
+    "brand": "ديلونجي",
+    "name": "ديلونجي دفاية",
+    "specs": {},
+    "model": "TRRS0920",
+    "title": "DeLonghi TRRS TRRS0920 0920 Oil Filled Radiator",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 9990,
+    "img": "https://m.media-amazon.com/images/I/21Dduus7-ML._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B00ZUUEBOQ?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0DR5D4SBS",
+    "brand": "Touch Elzenouki",
+    "name": "Touch Elzenouki دفاية 2000وات",
+    "specs": {
+      "watt": "2000"
+    },
+    "model": "",
+    "title": "Touch Elzenouki 41111B Prestige Fan Heater, Black | Prestige 2000 Watts 3 Heating Levels Turbo Fan Overheat Protection Wall Mount",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 1539,
+    "img": "https://m.media-amazon.com/images/I/31AZh6g0n5L._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0DR5D4SBS?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0CNXYTW6Y",
+    "brand": "غير محدد",
+    "name": "غير محدد دفاية 800وات",
+    "specs": {
+      "watt": "800"
+    },
+    "model": "",
+    "title": "Portable Electric Heater, 800W 180° Rotating Heater with Remote Control, Decorative Heater for Home Office with Interior Light and Leather Handle, Hot Air Diffuser with 12 Hours Timer",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 999,
+    "img": "https://m.media-amazon.com/images/I/41jlqTnDdJL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0CNXYTW6Y?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HVY1WXGZ",
+    "brand": "غير محدد",
+    "name": "غير محدد دفاية 900وات",
+    "specs": {
+      "watt": "900"
+    },
+    "model": "",
+    "title": "900W Mini Ceramic Space Heater - دفاية ميني سيراميك 900 واط",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 2200,
+    "img": "https://m.media-amazon.com/images/I/41JBjCOS0XL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HVY1WXGZ?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-16",
+    "lastGood": "2026-12-16",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0DL69N97Y",
+    "brand": "غير محدد",
+    "name": "غير محدد دفاية",
+    "specs": {},
+    "model": "",
+    "title": "كوتون دفاية بناتي : الدفء والأناقة في كل لحظة مبطن (بيج ، مقاس 2)",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 169,
+    "img": "https://m.media-amazon.com/images/I/21Rx5PnyDmL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0DL69N97Y?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-16",
     "lastGood": "2026-12-16",

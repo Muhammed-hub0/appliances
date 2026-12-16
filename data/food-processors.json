@@ -19,7 +19,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -68,7 +68,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-15"
@@ -108,7 +108,7 @@
     "title": "Kenwood multipro expresstm food processor, 1000 watt, multicolor - fdp65.750wh (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6776.25,
+    "price": 6776.2,
     "img": "https://m.media-amazon.com/images/I/41ipNQOEwzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08P51VFF5?tag=fineartslab-21",
     "active": true,
@@ -134,13 +134,13 @@
     "price": 3899,
     "img": "https://m.media-amazon.com/images/I/41kY7VJd7eL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F6D8MM5W?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -164,7 +164,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4449
   },
   {
     "asin": "B08X63H6FW",
@@ -177,7 +178,7 @@
     "title": "Fresh Food Processor FP402 7 In 1 1000W,Assorted Colors",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3579,
+    "price": 3720,
     "img": "https://m.media-amazon.com/images/I/41JigJwagFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08X63H6FW?tag=fineartslab-21",
     "active": true,
@@ -273,7 +274,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-16"
@@ -298,7 +299,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -418,7 +419,7 @@
   {
     "asin": "B0H68BZDGQ",
     "brand": "غير محدد",
-    "name": "محضر محضرة 2لتر 1000وات",
+    "name": "محضرة 2لتر 1000وات",
     "specs": {
       "watt": "1000",
       "cap": "2"
@@ -483,7 +484,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-16"
@@ -508,7 +509,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-16"
@@ -733,7 +734,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-16"
@@ -755,7 +756,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-16"
@@ -873,7 +874,7 @@
   {
     "asin": "B0F2GJB134",
     "brand": "SXSWNSDLX",
-    "name": "Handheld محضرة",
+    "name": "SXSWNSDLX محضرة",
     "specs": {},
     "model": "",
     "title": "Handheld Cutter, Portable Vegetable Cutter, Manual Food Processor, Suitable for Vegetables, Ginger, Garlic, Fruits (Blue 500 ml)",
@@ -889,12 +890,13 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-30"
+    "lastSeenOut": "2026-11-30",
+    "list": 199
   },
   {
     "asin": "B0H7C5D7DY",
     "brand": "Next store",
-    "name": "Next محضرة",
+    "name": "Next store محضرة",
     "specs": {},
     "model": "",
     "title": "Next Store Stainless Steel Electric Meat Grinder Vegetable Onion Chopper Large Capacity Stainless Steel Food Processor Powerful Fast Food Processor for Your Modern Kitchen",
@@ -924,20 +926,20 @@
     "price": 4623.71,
     "img": "https://m.media-amazon.com/images/I/41TQnfaiD6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G1MXRMXY?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
   {
     "asin": "B0GWND4GX1",
     "brand": "غير محدد",
-    "name": "Mini محضرة",
+    "name": "محضرة",
     "specs": {},
     "model": "",
     "title": "Mini Chopper 250ml, USB Rechargeable Food Processor with 3 Stainless Steel Blades and BPA-Free Bowl for Garlic, Onion, Vegetables and Meal Prep",
@@ -957,7 +959,7 @@
   {
     "asin": "B0B9H5G3W1",
     "brand": "Spaceshoop",
-    "name": "محضرة",
+    "name": "Spaceshoop محضرة",
     "specs": {},
     "model": "",
     "title": "4 in 1 Portable Electric Vegetable Cutter Set,Wireless Food Processor for Garlic Pepper Chili Onion Celery Ginger Meat",
@@ -977,7 +979,7 @@
   {
     "asin": "B0GYLZZCZK",
     "brand": "ELMA",
-    "name": "All-in-one محضرة",
+    "name": "ELMA محضرة",
     "specs": {},
     "model": "A13018",
     "title": "All-in-one manual food processor - 12 in 1 - with drain basket and multiple blades - for quick salad and meal preparation A13018 BY EL MAYAN® HOME",
@@ -1013,7 +1015,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-12"
@@ -1059,7 +1061,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-16"
@@ -1194,7 +1196,7 @@
   {
     "asin": "B0GL7T5FPL",
     "brand": "Next store",
-    "name": "Next محضرة",
+    "name": "Next store محضرة",
     "specs": {},
     "model": "",
     "title": "Next Store Multifunctional Vegetable Slicer & Grater (9 in 1) with Washing Basket & Strainer, Manual Food Processor for Cutting Cubes and Slices Interchangeable Blades",
@@ -1214,7 +1216,7 @@
   {
     "asin": "B0GYLW8DY3",
     "brand": "ELMA",
-    "name": "Versatile محضرة",
+    "name": "ELMA محضرة",
     "specs": {},
     "model": "A1309",
     "title": "Versatile manual food processor - equipped with 3 interchangeable blades - for easy and quick chopping and grating of vegetables A1309 BY EL MAYAN® HOME",
@@ -1234,7 +1236,7 @@
   {
     "asin": "B0BGC852XG",
     "brand": "KitchenAid",
-    "name": "Kitchenaid محضرة 2.1لتر",
+    "name": "KitchenAid محضرة 2.1لتر",
     "specs": {
       "cap": "2.1"
     },
@@ -1270,7 +1272,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-16",
     "reason": "out-of-stock"
@@ -1298,7 +1300,7 @@
   {
     "asin": "B0B7HYJJG7",
     "brand": "Spaceshoop",
-    "name": "محضرة",
+    "name": "Spaceshoop محضرة",
     "specs": {},
     "model": "",
     "title": "4 in 1 Handheld Electric Vegetable Cutter Set Portable Wireless Garlic Mud Masher Garlic Press and Slicer Set Multifunctional Electric Mini Food Processor with Brush for Ginger Peppers Onions Garlic",
@@ -1313,7 +1315,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 311
   },
   {
     "asin": "B08PJGVFQL",
@@ -1340,7 +1343,7 @@
   {
     "asin": "B0DVBWPBY9",
     "brand": "Fashion Home",
-    "name": "FASHIONHOME محضرة",
+    "name": "محضرة",
     "specs": {},
     "model": "",
     "title": "FASHION.HOME Multifunctional Manual Food Processor 500ml - Quick Tension Vegetable Onion Chopper with Removable Stainless Steel Blades, Non-Slip Base - Essential Product",
@@ -1378,7 +1381,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 8636
   },
   {
     "asin": "B0BMVW1RF9",
@@ -1403,7 +1407,7 @@
   {
     "asin": "B0B93VVPWD",
     "brand": "DUOLAM",
-    "name": "محضرة",
+    "name": "DUOLAM محضرة",
     "specs": {},
     "model": "",
     "title": "4 in 1 Handheld Electric Vegetable Cutter Set, Portable Mini Wireless Food Processor with Brush, Gatling Vegetable Cutter Electric Garlic Chopper for Garlic Pepper Chili Onion Celery Ginger Meat",
@@ -1508,7 +1512,7 @@
   {
     "asin": "B0H1H1C238",
     "brand": "Winning Star",
-    "name": "Winning محضرة",
+    "name": "Winning Star محضرة",
     "specs": {},
     "model": "",
     "title": "Winning Star ST-5583 Multifunctional Electric Food Processor, 1.8 Liter Capacity",
@@ -1528,13 +1532,13 @@
   {
     "asin": "B0H854HT6T",
     "brand": "EBASKT",
-    "name": "Ebaskt محضرة",
+    "name": "EBASKT محضرة",
     "specs": {},
     "model": "",
     "title": "Ebaskt Stainless Steel Electric Food Processor and Meat Grinder, 3 Liter Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 660.5,
+    "price": 660.4,
     "img": "https://m.media-amazon.com/images/I/41X50OhFlRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H854HT6T?tag=fineartslab-21",
     "active": true,
@@ -1548,7 +1552,7 @@
   {
     "asin": "B0B93ZY5WY",
     "brand": "Yours Bath",
-    "name": "Yours محضرة",
+    "name": "Yours Bath محضرة",
     "specs": {},
     "model": "",
     "title": "Your's Bath Electric Mini Chopper Food Processor 4 in 1 Handheld USB Rechargeable Wireless Garlic Crusher Green",
@@ -1608,7 +1612,7 @@
   {
     "asin": "B0BPXLJC94",
     "brand": "Spaceshoop",
-    "name": "محضرة",
+    "name": "Spaceshoop محضرة",
     "specs": {},
     "model": "",
     "title": "4 in 1 Handheld Electric Cordless Vegetable Chopper - Mini Wireless Chopper Slicer Dicer Portable Garlic Masher Hand Held Food Processor for Kitchen - Garlic, Pepper, Onion",
@@ -1732,7 +1736,7 @@
   {
     "asin": "B0HM8DQP3J",
     "brand": "250ml",
-    "name": "250ml محضرة",
+    "name": "محضرة",
     "specs": {},
     "model": "",
     "title": "250ml Electric Baby Food Processor Baby Food Processor Vegetable Fruit Meat Garlic Ginger Fruit Juicer",
@@ -1752,7 +1756,7 @@
   {
     "asin": "B0GRR5DFVR",
     "brand": "Mini",
-    "name": "Mini محضرة",
+    "name": "محضرة",
     "specs": {},
     "model": "",
     "title": "Mini Electric Food Processor, USB Rechargeable, Transparent Bowl, White, Vegetables, Garlic, Spices, Herbs",
@@ -1876,7 +1880,7 @@
   {
     "asin": "B09TW93F55",
     "brand": "3L",
-    "name": "3L محضرة 3لتر",
+    "name": "محضرة 3لتر",
     "specs": {
       "cap": "3"
     },
@@ -2005,7 +2009,7 @@
   {
     "asin": "B0H3L7R6WV",
     "brand": "Sponsored",
-    "name": "LumaBella محضرة 2لتر 500وات",
+    "name": "Homagator محضرة 2لتر 500وات",
     "specs": {
       "watt": "500",
       "cap": "2"
@@ -2092,7 +2096,7 @@
   {
     "asin": "B0HDYNGVVP",
     "brand": "2L",
-    "name": "2L محضرة 2لتر",
+    "name": "Spaceshoop محضرة 2لتر",
     "specs": {
       "cap": "2"
     },
@@ -2220,7 +2224,7 @@
   {
     "asin": "B0HDLJ797V",
     "brand": "Food",
-    "name": "Food محضرة 2لتر 1000وات",
+    "name": "محضرة 2لتر 1000وات",
     "specs": {
       "watt": "1000",
       "cap": "2"
@@ -2281,14 +2285,14 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 9,
+    "missCount": 10,
     "oosCount": 0,
     "reason": "not-found"
   },
   {
     "asin": "B0H1GVK5PH",
     "brand": "Sponsored",
-    "name": "Professional محضرة 3لتر",
+    "name": "محضرة 3لتر",
     "specs": {
       "cap": "3"
     },
@@ -2304,7 +2308,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -2312,7 +2316,7 @@
   {
     "asin": "B0GVP7SN6Y",
     "brand": "800W",
-    "name": "800W محضرة 3لتر 800وات",
+    "name": "محضرة 3لتر 800وات",
     "specs": {
       "watt": "800",
       "cap": "3"
@@ -2329,8 +2333,10 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-16",
+    "lastSeenOut": "2026-12-16"
   },
   {
     "asin": "B0H6SVYZDQ",
@@ -2381,7 +2387,7 @@
   {
     "asin": "B0H1GXQ23H",
     "brand": "ST-5580",
-    "name": "Winning محضرة",
+    "name": "Winning Star محضرة",
     "specs": {},
     "model": "",
     "title": "Winning Star ST-5580 Multifunctional Electric Food Processor, 3 Liter Capacity",
@@ -2401,7 +2407,7 @@
   {
     "asin": "B0H1H8M5Z6",
     "brand": "ST-5581",
-    "name": "Winning محضرة",
+    "name": "Winning Star محضرة",
     "specs": {},
     "model": "",
     "title": "Winning Star ST-5581 Multifunctional Electric Food Processor, 2.5 Liter Capacity",
@@ -2466,7 +2472,7 @@
   {
     "asin": "B0H4P6QN5F",
     "brand": "Rack",
-    "name": "Rack محضرة 3لتر 1000وات",
+    "name": "Rack Stacker محضرة 3لتر",
     "specs": {
       "watt": "1000",
       "cap": "3"
@@ -2489,7 +2495,7 @@
   {
     "asin": "B0F94B5S43",
     "brand": "Sponsored",
-    "name": "TU محضرة 6لتر",
+    "name": "محضرة 6لتر",
     "specs": {
       "cap": "6"
     },
@@ -2505,7 +2511,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -2513,7 +2519,7 @@
   {
     "asin": "B0FSYF3Q4Z",
     "brand": "Meat",
-    "name": "Meat محضرة 2لتر 250وات",
+    "name": "محضرة 2لتر 250وات",
     "specs": {
       "watt": "250",
       "cap": "2"
@@ -2536,7 +2542,7 @@
   {
     "asin": "B07C91R18W",
     "brand": "SİNBO",
-    "name": "SİNBO محضرة",
+    "name": "سينبو محضرة",
     "specs": {},
     "model": "",
     "title": "SİNBO SHB-3111 FOOD PROCESSOR",
@@ -2631,7 +2637,7 @@
     "title": "Master Elektron Chopper Food Processor ME-FP-1000W, 1000W Copper Motor, 5L Stainless Steel Bowl, 3 Blades, 2 Speeds, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1500,
+    "price": 1700,
     "img": "https://m.media-amazon.com/images/I/319DgQ2pmAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HRB535F2?tag=fineartslab-21",
     "active": true,
@@ -2665,7 +2671,7 @@
   {
     "asin": "B0H18RC1VH",
     "brand": "ST-5560",
-    "name": "WINNING محضرة 6لتر 1000وات",
+    "name": "Winning Star محضرة 6لتر",
     "specs": {
       "watt": "1000",
       "cap": "6"
@@ -2746,7 +2752,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-16"
@@ -2776,7 +2782,7 @@
   {
     "asin": "B097M1M18T",
     "brand": "Smart",
-    "name": "Sonai محضرة 800وات",
+    "name": "SONAI محضرة 800وات",
     "specs": {
       "watt": "800"
     },
@@ -2820,7 +2826,7 @@
   {
     "asin": "B0GMCPBGD8",
     "brand": "Master",
-    "name": "Master محضرة 1600وات",
+    "name": "Master Elektron محضرة 1600وات",
     "specs": {
       "watt": "1600"
     },
@@ -2828,7 +2834,7 @@
     "title": "Master Electron Chef Pro 40 Food Processor 1600W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1900,
+    "price": 1600,
     "img": "https://m.media-amazon.com/images/I/41pTSk57JIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GMCPBGD8?tag=fineartslab-21",
     "active": true,
@@ -2842,7 +2848,7 @@
   {
     "asin": "B09DQ3KN7W",
     "brand": "Smart",
-    "name": "Sonai محضرة 800وات",
+    "name": "SONAI محضرة 800وات",
     "specs": {
       "watt": "800"
     },
@@ -2886,7 +2892,7 @@
   {
     "asin": "B0H65PVWWQ",
     "brand": "Food",
-    "name": "Food محضرة",
+    "name": "محضرة",
     "specs": {},
     "model": "",
     "title": "Food Processor | Stylish and practical design does not take up too much on the kitchen splendor and made of durable healthy plastic material",
@@ -2929,7 +2935,7 @@
   {
     "asin": "B0GK24K67H",
     "brand": "Sponsored",
-    "name": "Chopper محضرة 1800وات",
+    "name": "ALSAIF محضرة 1800وات",
     "specs": {
       "watt": "1800"
     },
@@ -3058,7 +3064,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4909
   },
   {
     "asin": "B0FXT27DS1",
@@ -3081,7 +3088,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5000
   },
   {
     "asin": "B01JPG30UQ",
@@ -3278,7 +3286,7 @@
   {
     "asin": "B0HSQD5HBD",
     "brand": "Food",
-    "name": "Food محضرة 800وات",
+    "name": "محضرة 800وات",
     "specs": {
       "watt": "800"
     },
@@ -3312,13 +3320,13 @@
     "price": 16305.9,
     "img": "https://m.media-amazon.com/images/I/41ARTuL0dnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FVB1JBFS?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-16",
     "outOfStockSince": "2026-12-16"
   },
@@ -3348,7 +3356,7 @@
   {
     "asin": "B0D897CV99",
     "brand": "كينوود",
-    "name": "كينوود محضرة 1.3لتر 650وات",
+    "name": "بوش محضرة 1.3لتر 650وات",
     "specs": {
       "watt": "650",
       "cap": "1.3"
@@ -3365,7 +3373,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-16"
