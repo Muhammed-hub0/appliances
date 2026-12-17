@@ -160,8 +160,10 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-17",
+    "lastSeenOut": "2026-12-17"
   },
   {
     "asin": "B0CL2FNBFY",
@@ -183,9 +185,10 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-17",
+    "outOfStockSince": "2026-12-17"
   },
   {
     "asin": "B0CQK9B1WX",
@@ -253,7 +256,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-17"
@@ -825,7 +828,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -1294,7 +1297,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-17"
@@ -1434,7 +1437,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-17"
@@ -1613,7 +1616,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -1637,7 +1640,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 2,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-17"
@@ -1727,7 +1730,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-17"
@@ -1969,7 +1972,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-16"
@@ -2185,7 +2188,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -2471,7 +2474,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-17"
@@ -2694,7 +2697,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-17"
@@ -2784,7 +2787,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-17"
@@ -2846,7 +2849,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-17"
@@ -2882,7 +2885,7 @@
     "title": "Nutricook Smart Pot 2,6 Liters,9 In 1 Electric Pressure Cooker, Slow Cooker,Rice Cooker, Steamer, Sauté Pot, Yogurt Maker & More, 12 Smart Programs With New Smart Lid\"Min 1 year manufacturer warranty\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5999,
+    "price": 5657.25,
     "img": "https://m.media-amazon.com/images/I/41YZ5rvls4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08W8QQLWD?tag=fineartslab-21",
     "active": true,
@@ -2892,7 +2895,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "type": "electric"
+    "type": "electric",
+    "list": 6024
   },
   {
     "asin": "B0HSL9MNGF",
@@ -2911,7 +2915,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "misclassified-audit-2026-12-09",
     "blocked": true,
     "outOfStockSince": "2026-12-09",
@@ -3146,7 +3150,7 @@
     "title": "Aluminium Pressure Cooker 7 Liter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1590,
+    "price": 1650,
     "img": "https://m.media-amazon.com/images/I/41A2gkpXO8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FGVQGZ66?tag=fineartslab-21",
     "active": true,
@@ -3351,7 +3355,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-17"
@@ -3375,7 +3379,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -3399,7 +3403,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-17"
@@ -3815,7 +3819,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -3840,7 +3844,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-17"

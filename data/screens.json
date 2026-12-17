@@ -126,7 +126,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -586,7 +586,7 @@
     "title": "Samsung 27\" Essential Monitor S3 S30GD Full HD Monitor, 100Hz Refresh Rate, Response Time 5 (GTG), IPS Panel, Game Mode, Eye Saver Mode - LS27D300GAMXUE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5950,
+    "price": 5750,
     "img": "https://m.media-amazon.com/images/I/31Yx-l93jzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DY1TF3GS?tag=fineartslab-21",
     "active": true,
@@ -736,7 +736,7 @@
     "title": "Redragon Azur GM24X5IPS 24-inch FHD (1920 x 1080), 180Hz Refresh Rate, 1ms MPRT, IPS Panel Gaming Monitor with AMD FreeSync, Blur-Free Gaming with Vibrant Colors, Local Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5602.34,
+    "price": 6451,
     "img": "https://m.media-amazon.com/images/I/41WCj5D0heL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CN5R7GF8?tag=fineartslab-21",
     "active": true,
@@ -1086,7 +1086,7 @@
     "title": "ATA 43 Inch Full HD Frameless Standard LED TV - ATA43FLN",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8120,
+    "price": 8110,
     "img": "https://m.media-amazon.com/images/I/41WliIDSvNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FH4WJGB2?tag=fineartslab-21",
     "active": true,
@@ -1135,7 +1135,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 15,
+    "missCount": 16,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1156,7 +1156,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-15"
@@ -1295,7 +1295,7 @@
   {
     "asin": "B08Z4BXZ9J",
     "brand": "SkyLine",
-    "name": "SkyLine شاشة 43بوصة",
+    "name": "Skyline شاشة 43بوصة",
     "specs": {
       "size": "43"
     },
@@ -1306,13 +1306,13 @@
     "price": 9099,
     "img": "https://m.media-amazon.com/images/I/412IQllYW+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z4BXZ9J?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-16",
+    "lastGood": "2026-12-17",
     "source": "search",
-    "missCount": 3,
+    "missCount": 0,
     "oosCount": 0,
-    "reason": "not-found"
+    "reason": null
   },
   {
     "asin": "B0CTJ1DBTD",
@@ -1378,7 +1378,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -1460,7 +1460,7 @@
     "title": "Samsung 32-Inch G55C, VA 2K QHD Curved Gaming Monitor, 165hz Refresh rate, 1ms MPRT, Supports AMD FreeSync, Local Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9550,
+    "price": 9447,
     "img": "https://m.media-amazon.com/images/I/41XzwSN4YFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D3MQ2LYW?tag=fineartslab-21",
     "active": true,
@@ -1580,7 +1580,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-17"
@@ -1839,7 +1839,7 @@
     "title": "JAC 43 Inch Frameless FHD Smart LED TV - 43JE6121F",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9898.9,
+    "price": 9899,
     "img": "https://m.media-amazon.com/images/I/51byVv1sKbS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119JUWPI?tag=fineartslab-21",
     "active": true,
@@ -1936,7 +1936,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-17"
@@ -1960,7 +1960,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-17"
@@ -2050,7 +2050,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -2074,7 +2074,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-17"
@@ -2117,7 +2117,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 15,
+    "missCount": 16,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2550,7 +2550,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -2896,7 +2896,7 @@
     "title": "JAC 58 Inch Frameless UHD 4K Smart LED TV - 58JC7132F",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18098.9,
+    "price": 18048.9,
     "img": "https://m.media-amazon.com/images/I/41z-iYdOAtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119KH76O?tag=fineartslab-21",
     "active": true,
@@ -3094,7 +3094,7 @@
     "title": "Hisense 55-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 55A6N",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18999,
+    "price": 18799,
     "img": "https://m.media-amazon.com/images/I/51ZS14PIc4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZWTBDW6?tag=fineartslab-21",
     "active": true,
@@ -3117,7 +3117,7 @@
     "title": "Haier 50 Inch 4K UHD Smart Google TV, QLED 60Hz Refresh Rate, MEMC, Dolby Digital Decoding, dbx-tv Sound Effect, Game Mode ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, Egypt Version - H50S80GUX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19999,
+    "price": 19900,
     "img": "https://m.media-amazon.com/images/I/41x4oHb89ZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68QXJWF?tag=fineartslab-21",
     "active": true,
@@ -3169,7 +3169,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-17"
@@ -3185,7 +3185,7 @@
     "title": "Haier 55 Inch 4K UHD Smart Google TV, QLED TV, 60Hz Refresh Rate, MEMC, Dolby Digital Decoding, dbx-tv Sound Effect, Game Mode ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, Egypt Version - H55S80GUX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 20579,
+    "price": 20420,
     "img": "https://m.media-amazon.com/images/I/41jPfo17m4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68PGQVJ?tag=fineartslab-21",
     "active": true,
@@ -3261,7 +3261,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-17"
@@ -3637,13 +3637,13 @@
     "price": 26990,
     "img": "https://m.media-amazon.com/images/I/41Fa4ZkX2nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5QDPH3G?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-17"
   },
@@ -3922,7 +3922,7 @@
     "title": "Samsung 55-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA55M70HAUXEG (2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23700,
+    "price": 23599,
     "img": "https://m.media-amazon.com/images/I/41yoCiIypvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRBXS25N?tag=fineartslab-21",
     "active": true,
@@ -3945,7 +3945,7 @@
     "title": "Haier 65 Inch 4K UHD Smart Google TV, 95% DCI-P3 Quantum Dot, MEMC, Dolby Digital, Game Mode ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, MEA Version - H65S80GUX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 28499,
+    "price": 28488,
     "img": "https://m.media-amazon.com/images/I/41QefNquO9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FFH59BM8?tag=fineartslab-21",
     "active": true,
@@ -4085,7 +4085,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-17"
@@ -4122,7 +4122,7 @@
     "title": "Hisense 65-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 65A6Q (Free Installation)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 30033,
+    "price": 25999,
     "img": "https://m.media-amazon.com/images/I/51vPjm2CWIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4DCJ7K6?tag=fineartslab-21",
     "active": true,
@@ -4131,7 +4131,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 27999
   },
   {
     "asin": "B0FKMZ2H4C",
@@ -4253,7 +4254,7 @@
     "title": "Samsung 65 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA65U8000HUXEG(2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 25999,
+    "price": 25499,
     "img": "https://m.media-amazon.com/images/I/31GXcoJTSiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWK5HWQB?tag=fineartslab-21",
     "active": true,
@@ -4329,7 +4330,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-17"
@@ -4593,7 +4594,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -4725,7 +4726,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-15"
@@ -4863,7 +4864,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -5344,7 +5345,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -5456,7 +5457,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-17"
@@ -5500,7 +5501,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -5741,7 +5742,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -5873,7 +5874,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-17"
@@ -5895,7 +5896,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -6050,7 +6051,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -6074,7 +6075,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -6208,7 +6209,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "list": 26999,
     "outOfStockSince": "2026-12-17",
@@ -6323,7 +6324,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -6383,7 +6384,7 @@
     "title": "Samsung 98 Inch Crystal UHD TV, U9000H, 4K, HDR 10+, Motion Xcelerator 144Hz, Adpative Sound+, Gaming Hub, FreeSync Premium, Knox Security, UA98U9000HUXEG (2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 95864.85,
+    "price": 94990,
     "img": "https://m.media-amazon.com/images/I/41Jc3dkwZ-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HFSP5X5R?tag=fineartslab-21",
     "active": true,
@@ -6413,9 +6414,10 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-17"
+    "lastSeenOut": "2026-12-17",
+    "outOfStockSince": "2026-12-17"
   },
   {
     "asin": "B0H17VMNFK",
@@ -6518,7 +6520,7 @@
     "title": "Oraimo Watch 6R (OSW-823) Smartwatch with Bluetooth Calling, 1.39\" HD Display, 24H Health Monitor (Heart Rate, SpO2), 100+ Sports Modes, IP68 Waterproof, 7-Day Battery",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1300,
+    "price": 1199,
     "img": "https://m.media-amazon.com/images/I/51JQKqlQkZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FXY86KMT?tag=fineartslab-21",
     "active": false,
@@ -6640,7 +6642,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-12",
@@ -6703,7 +6705,7 @@
     "title": "Dell-S2425H-Grey 60.47cm (23.8\") FHD Monitor 1920x1080 at 100Hz, Built-In 5w Dual Speaker, Response Time: 4ms (Extreme), 99% sRGB (typical), Ficker Free, Brightness: 250 cd/m2 (typical), Ports: 2xHDMI",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7320,
+    "price": 7100,
     "img": "https://m.media-amazon.com/images/I/41xmNqmXAmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZ1RNXCY?tag=fineartslab-21",
     "active": true,
@@ -6839,7 +6841,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-17"
@@ -7606,7 +7608,7 @@
     "title": "eufy Security eufy Baby Monitor E21 with 4K UHD Camera, 5'' 720p Display, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Pan-Tilt, 8× Zoom, Portable Camera with Built-in Battery, ANR",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 13975.86,
+    "price": 15467,
     "img": "https://m.media-amazon.com/images/I/31bqdwk+D+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDXCWMRK?tag=fineartslab-21",
     "active": true,
@@ -7615,8 +7617,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 14700
+    "reason": null
   },
   {
     "asin": "B0HKRYRWYT",
@@ -7884,7 +7885,7 @@
     "title": "Haier S80 QLED 4K 85 in H85S80GUX, Smart TV with Google TV, Chromecast, Dolby Audio, HDR10, MEMC, AI Image Quality, Bluetooth 5.1, Gaming Accelerator 120Hz DLG, USB 2.0x2, DBX TV",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 59999,
+    "price": 56990,
     "img": "https://m.media-amazon.com/images/I/413w3Qjd1gL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2FKCV97?tag=fineartslab-21",
     "active": true,
@@ -7914,7 +7915,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -8004,7 +8005,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17"
@@ -8070,7 +8071,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-17"
@@ -8178,7 +8179,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17",
     "reason": "out-of-stock"
@@ -8222,7 +8223,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-17",
     "reason": "out-of-stock"
@@ -8311,7 +8312,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-17"
@@ -8461,7 +8462,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-17"
@@ -8485,7 +8486,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-17"
@@ -8609,7 +8610,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17",
     "reason": "out-of-stock"
@@ -8633,7 +8634,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17",
     "reason": "out-of-stock"
@@ -8699,8 +8700,10 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-17",
+    "lastSeenOut": "2026-12-17"
   },
   {
     "asin": "B0HJWSQTLX",
