@@ -90,7 +90,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-17"
@@ -221,7 +221,7 @@
     "title": "SOKANY SK-JK-175 JUICER SUKANY 500W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1717.5,
+    "price": 1690,
     "img": "https://m.media-amazon.com/images/I/41MUqNvfSdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C1NZXCTQ?tag=fineartslab-21",
     "active": true,
@@ -363,7 +363,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-17"
@@ -433,7 +433,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-17"
@@ -843,9 +843,10 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-09"
+    "lastSeenOut": "2026-12-17",
+    "outOfStockSince": "2026-12-17"
   },
   {
     "asin": "B0HJ5TL15J",
@@ -1049,7 +1050,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-05"
@@ -1071,7 +1072,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -1278,7 +1279,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -1300,7 +1301,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-02"
@@ -1322,7 +1323,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -1406,7 +1407,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-17"
@@ -1428,7 +1429,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-05",
@@ -1451,7 +1452,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-15"
@@ -1605,7 +1606,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-17"
@@ -2274,13 +2275,13 @@
     "price": 229.99,
     "img": "https://m.media-amazon.com/images/I/61yPbKkwuHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GPKWY9TX?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-17"
   },
@@ -2301,7 +2302,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "filtered",
     "lastSeenOut": "2026-12-17",
     "outOfStockSince": "2026-12-11"
@@ -2405,7 +2406,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-17"
@@ -2507,7 +2508,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-17"
@@ -2850,7 +2851,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-17"
@@ -3003,7 +3004,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-17"
@@ -3071,7 +3072,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-17"
@@ -3131,18 +3132,17 @@
     "title": "Stainless Steel Juicer - Efficient Manual Citrus Juicer with Triangle Spout and Easy Grip Handle, Designed to Quickly and Easily Extract Juice from Fresh Fruits",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 237.21,
+    "price": 385,
     "img": "https://m.media-amazon.com/images/I/3195-lnQ7RL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DRZ9VK4W?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-16",
+    "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-17",
-    "outOfStockSince": "2026-12-16"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-17"
   },
   {
     "asin": "B0B1BGPD62",
@@ -3358,7 +3358,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-17"
@@ -3472,7 +3472,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-17"
@@ -3717,7 +3717,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "filtered",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-17"
@@ -3890,7 +3890,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-17"
@@ -4012,7 +4012,7 @@
     "lastGood": "2026-11-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-17"
@@ -4054,7 +4054,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-17"
@@ -4156,7 +4156,7 @@
     "title": "Xinlie Manual Citrus Juicer, Heavy Duty Lemon Lime Squeezer, Stainless Steel, Portable, Easy to Clean",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 200.82,
+    "price": 200.49,
     "img": "https://m.media-amazon.com/images/I/41Dqo1TnGAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08M657V5D?tag=fineartslab-21",
     "active": true,
@@ -4954,7 +4954,7 @@
     "title": "Hand squeezer,premium quality metal aluminum alloy lemon squeezer, manual citrus press juicer, lemon lime juice, orange juice, apple juice (color : silver)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 223.6,
+    "price": 224,
     "img": "https://m.media-amazon.com/images/I/41PMpWXB+dL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07XB6GM1Z?tag=fineartslab-21",
     "active": true,
@@ -6065,7 +6065,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-17"
@@ -6244,7 +6244,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-17"
@@ -6304,7 +6304,7 @@
     "title": "Home 300 Watt Electric Fruit Juicer with Handle, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4033.17,
+    "price": 3912.17,
     "img": "https://m.media-amazon.com/images/I/31cplKJJk0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GGZWF63K?tag=fineartslab-21",
     "active": true,
