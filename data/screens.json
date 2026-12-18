@@ -126,7 +126,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -285,9 +285,10 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-10"
+    "lastSeenOut": "2026-12-18",
+    "outOfStockSince": "2026-12-18"
   },
   {
     "asin": "B09NBYG5QM",
@@ -1135,7 +1136,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 18,
+    "missCount": 19,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1156,7 +1157,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-15"
@@ -1378,7 +1379,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -1439,7 +1440,7 @@
     "title": "Samsung 32 Inch Full HD Smart LED TV with Built-in Receiver - Black - UA32H5000FUXEG [2025 Model]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8900,
+    "price": 9298.95,
     "img": "https://m.media-amazon.com/images/I/41vey1yCtkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5B7PLMF?tag=fineartslab-21",
     "active": true,
@@ -1580,7 +1581,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -1936,7 +1937,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -1960,7 +1961,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -2050,7 +2051,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -2074,7 +2075,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -2117,7 +2118,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 18,
+    "missCount": 19,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2432,7 +2433,7 @@
     "title": "Samsung 43 Inch Full HD Smart LED TV with Built-in Receiver - Black - UA43F6000FUXEG [2025 Model]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14448.95,
+    "price": 14640,
     "img": "https://m.media-amazon.com/images/I/415gGEsuupL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5QM35FZ?tag=fineartslab-21",
     "active": true,
@@ -2550,7 +2551,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -3169,7 +3170,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -3261,7 +3262,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -3642,7 +3643,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -4085,7 +4086,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
@@ -4330,7 +4331,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -4594,7 +4595,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -4726,7 +4727,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-15"
@@ -4864,7 +4865,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -5161,7 +5162,7 @@
     "title": "Samsung 55 Inch OLED 4K TV, S85H, 4K, Neural Quantum Processor, Upscaling, Q-Symphony, Free contents by Samsung TV Plus, Secured by Knox, QA55S85HAEXEG(2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 49460.45,
+    "price": 49782.45,
     "img": "https://m.media-amazon.com/images/I/41JDgoEzzaL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWK5NL52?tag=fineartslab-21",
     "active": true,
@@ -5345,7 +5346,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -5457,7 +5458,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -5501,7 +5502,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -5742,7 +5743,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -5874,7 +5875,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -5896,7 +5897,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -6051,7 +6052,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -6075,7 +6076,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -6091,7 +6092,7 @@
     "title": "Xiaomi TV A 43\" 2026 FHD Smart TV, 43-Inch 1080p HDR LED Television, Google TV, Chromecast Built-in, Dolby Audio, DTS:X, Metal Finish, 2-Year Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 11999,
+    "price": 12025,
     "img": "https://m.media-amazon.com/images/I/41pmv91T7+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GYZ47JW4?tag=fineartslab-21",
     "active": true,
@@ -6100,7 +6101,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 12999
   },
   {
     "asin": "B0H185KP31",
@@ -6209,7 +6211,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "list": 26999,
     "outOfStockSince": "2026-12-17",
@@ -6324,7 +6326,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -6414,7 +6416,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -6545,7 +6547,7 @@
     "title": "Oraimo Watch 2R Bluetooth Smart Watch for Men and Women, 1.39\" HD Fitness Tracker with Stepping Meter, Heart Rate Monitor, 120+ Sports Modes & Quick SMS Reply",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1104.89,
+    "price": 1060.74,
     "img": "https://m.media-amazon.com/images/I/41auPb1fgAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CYT4PJP9?tag=fineartslab-21",
     "active": false,
@@ -6642,7 +6644,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-12",
@@ -6841,7 +6843,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-18"
@@ -7608,7 +7610,7 @@
     "title": "eufy Security eufy Baby Monitor E21 with 4K UHD Camera, 5'' 720p Display, Hybrid Wi-Fi and No Wi-Fi Connection, App and Monitor Control, Pan-Tilt, 8× Zoom, Portable Camera with Built-in Battery, ANR",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15327,
+    "price": 14300,
     "img": "https://m.media-amazon.com/images/I/31bqdwk+D+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDXCWMRK?tag=fineartslab-21",
     "active": true,
@@ -7617,7 +7619,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 14700
   },
   {
     "asin": "B0HKRYRWYT",
@@ -7916,7 +7919,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -8006,7 +8009,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -8072,7 +8075,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -8180,7 +8183,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock"
@@ -8224,7 +8227,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock"
@@ -8313,7 +8316,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -8463,7 +8466,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
@@ -8482,15 +8485,15 @@
     "price": 16299,
     "img": "https://m.media-amazon.com/images/I/41w-x7Yv5mL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJD581PP?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-12",
-    "lastGood": "2026-12-13",
+    "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-14",
-    "lastSeenOut": "2026-12-18"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-18",
+    "list": 17999
   },
   {
     "asin": "B0HKTRQ1HL",
@@ -8611,7 +8614,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock"
@@ -8635,7 +8638,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock"
@@ -8701,7 +8704,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -8729,7 +8732,7 @@
   {
     "asin": "B0GXZR1TL6",
     "brand": "غير محدد",
-    "name": "غير محدد شاشة 15.6بوصة",
+    "name": "شاشة 15.6بوصة",
     "specs": {
       "size": "15.6"
     },
@@ -8740,6 +8743,45 @@
     "price": 7499,
     "img": "https://m.media-amazon.com/images/I/41WeSHeTlyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GXZR1TL6?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-18",
+    "lastGood": "2026-12-18",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0,
+    "reason": null
+  },
+  {
+    "asin": "B0HM9XKJHT",
+    "brand": "Armadillo",
+    "name": "Armadillo شاشة",
+    "specs": {},
+    "model": "ARM32-",
+    "title": "Armadillo ARM32-RA310F-N 32 TV | Model ARM32-RA310F-N",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 4749,
+    "img": "https://m.media-amazon.com/images/I/31wt9JmifZL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HM9XKJHT?tag=fineartslab-21",
+    "active": true,
+    "firstSeen": "2026-12-18",
+    "lastGood": "2026-12-18",
+    "source": "search",
+    "missCount": 0,
+    "oosCount": 0
+  },
+  {
+    "asin": "B0HWRGHRP1",
+    "brand": "غير محدد",
+    "name": "غير محدد شاشة",
+    "specs": {},
+    "model": "",
+    "title": "Rectangular glasses with blue lenses and black metal frame | Blue Light Protection, Unisex Design, Premium Gold Logo, Suitable For Computer Monitors, Light Metal Frame",
+    "warranty": "15 يوم إرجاع مجاني من أمازون",
+    "ship": "مجاني",
+    "price": 349,
+    "img": "https://m.media-amazon.com/images/I/31b9rL0JcgL._SL500_.jpg",
+    "url": "https://www.amazon.eg/dp/B0HWRGHRP1?tag=fineartslab-21",
     "active": true,
     "firstSeen": "2026-12-18",
     "lastGood": "2026-12-18",

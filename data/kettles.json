@@ -14,13 +14,13 @@
     "price": 929,
     "img": "https://m.media-amazon.com/images/I/41tijwz8LjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CK8G58BP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-18"
   },
@@ -68,7 +68,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-13"
@@ -140,7 +140,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -189,9 +189,10 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-15"
+    "lastSeenOut": "2026-12-18",
+    "outOfStockSince": "2026-12-18"
   },
   {
     "asin": "B08CXTZF5H",
@@ -213,7 +214,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-03"
@@ -238,7 +239,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-10"
@@ -254,7 +255,7 @@
     "title": "Fresh EPK17051P Electric Kettle, 1.7 Liters, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 898.9,
+    "price": 850,
     "img": "https://m.media-amazon.com/images/I/319WbMYvnQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01L93HDUQ?tag=fineartslab-21",
     "active": true,
@@ -284,7 +285,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -325,16 +326,15 @@
     "price": 809,
     "img": "https://m.media-amazon.com/images/I/41LaXkaQBdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08X6DB7ZS?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-17",
+    "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-18",
-    "list": 924,
-    "outOfStockSince": "2026-12-17"
+    "list": 924
   },
   {
     "asin": "B0D6BVC9CQ",
@@ -347,7 +347,7 @@
     "title": "Mienta - Kettle - EK201837A - 2200W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1355.5,
+    "price": 1359,
     "img": "https://m.media-amazon.com/images/I/418RpEERMkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D6BVC9CQ?tag=fineartslab-21",
     "active": true,
@@ -586,7 +586,7 @@
     "title": "Black & Decker 1.7L Concealed Coil Kettle, Jc70-B5, White, Plastic Material",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1476,
+    "price": 1450,
     "img": "https://m.media-amazon.com/images/I/21TlEb985jL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MVSTKCV?tag=fineartslab-21",
     "active": true,
@@ -677,7 +677,7 @@
     "title": "Sokany (SK-09044) Stainless Coffee Kettle 800 ml 600 Watt - 12 Month Warratny",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 370,
+    "price": 367.5,
     "img": "https://m.media-amazon.com/images/I/21LHDJM9KiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F9SSJHDN?tag=fineartslab-21",
     "active": true,
@@ -700,7 +700,7 @@
     "title": "Sokany SK-09045 600 W Glass Electric Coffee Kettle, 800 Ml Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 419.4,
+    "price": 419.5,
     "img": "https://m.media-amazon.com/images/I/31DdjfNU0PL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLQRX22Q?tag=fineartslab-21",
     "active": true,
@@ -722,7 +722,7 @@
     "title": "Stanley Black & Decker Electric Kettle, 1.7 Litre, Stainless Steel, 2200W, Model JC455",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2500,
+    "price": 1508.2,
     "img": "https://m.media-amazon.com/images/I/511BgNkTr6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HK3Q99ZQ?tag=fineartslab-21",
     "active": true,
@@ -732,7 +732,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-11"
+    "lastSeenOut": "2026-12-11",
+    "list": 2500
   },
   {
     "asin": "B08J7QDWYN",
@@ -771,7 +772,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-18"
@@ -796,7 +797,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-12"
@@ -844,7 +845,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-14"
@@ -869,7 +870,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-16"
@@ -942,7 +943,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -1007,7 +1008,7 @@
     "title": "Flamngo FM3000 stainless steel electric kettle, 1.5 liters - silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 300.19,
+    "price": 309,
     "img": "https://m.media-amazon.com/images/I/41bOo7CbYvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093G3L8PT?tag=fineartslab-21",
     "active": true,
@@ -1385,7 +1386,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -1450,7 +1451,7 @@
     "title": "Braun WK300 Multiquick 3 Kettle 1.7 Liters, White – International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2250,
+    "price": 2100,
     "img": "https://m.media-amazon.com/images/I/41y5hkTrVgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B005013GXC?tag=fineartslab-21",
     "active": true,
@@ -1504,7 +1505,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-16"
@@ -1634,7 +1635,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-09"
@@ -1927,7 +1928,7 @@
     "title": "TECHZONE Premium Glass Electric Kettle with Digital Temperature Display – 1.5 L Fast Boil Water Kettle for Tea & Coffee, Precise Temperature Control, Safe & Stylish Kitchen Essential",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1056.5,
+    "price": 1059,
     "img": "https://m.media-amazon.com/images/I/41DNyHuHZtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G6FNQKC6?tag=fineartslab-21",
     "active": true,
@@ -2086,14 +2087,13 @@
     "price": 555,
     "img": "https://m.media-amazon.com/images/I/413rXdf7UOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQXTYK8R?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-01",
+    "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-02",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-18"
   },
   {
@@ -2373,7 +2373,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-11"
@@ -2527,7 +2527,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "list": 924.5,
@@ -2553,7 +2553,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-12"
@@ -2668,7 +2668,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -2693,7 +2693,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -2825,7 +2825,7 @@
     "title": "Kenwood 1.7 lit. Kettle Silver 2150 Watt - ZJM01.A0BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1625,
+    "price": 1605.45,
     "img": "https://m.media-amazon.com/images/I/41tWf3QablL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08538D6NH?tag=fineartslab-21",
     "active": true,
@@ -2946,7 +2946,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -3013,7 +3013,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-18"
@@ -3038,9 +3038,10 @@
     "lastGood": "2026-12-18",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-06"
+    "lastSeenOut": "2026-12-18",
+    "outOfStockSince": "2026-12-18"
   },
   {
     "asin": "B0GJPZCDZ1",
@@ -3085,7 +3086,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-18"
@@ -3110,7 +3111,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -3412,7 +3413,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-18"
@@ -3459,7 +3460,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-10"
@@ -3506,7 +3507,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -3551,7 +3552,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -3573,7 +3574,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-18"
@@ -3918,7 +3919,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "filtered",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-02"
@@ -3963,7 +3964,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -4348,7 +4349,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -4392,7 +4393,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-18"
@@ -4595,7 +4596,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "list": 10827.55,
@@ -4621,7 +4622,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -4691,7 +4692,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -4847,7 +4848,7 @@
     "title": "SOKANY Electric Kettle 1.7 Liter 1500 Watt Steel Body SOKANY SK-09046",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 963.35,
+    "price": 950,
     "img": "https://m.media-amazon.com/images/I/314vJ1MfJiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DQDXFVFV?tag=fineartslab-21",
     "active": true,
@@ -4875,7 +4876,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-18"
@@ -4943,7 +4944,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-12"
@@ -5164,7 +5165,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-18"
@@ -5234,7 +5235,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-18"
@@ -5258,7 +5259,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -5283,7 +5284,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -5328,7 +5329,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -5684,7 +5685,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -5896,15 +5897,15 @@
     "price": 249,
     "img": "https://m.media-amazon.com/images/I/41qMcrz0CpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098TZ29X5?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-15",
+    "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-16",
-    "lastSeenOut": "2026-12-18"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-18",
+    "list": 331.5
   },
   {
     "asin": "B0D2XN5QSW",
@@ -6059,7 +6060,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -6318,7 +6319,7 @@
     "title": "Luma Bella - Electric Kettle 2.3L, 1500W - B-3015",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 406,
+    "price": 424.08,
     "img": "https://m.media-amazon.com/images/I/314vsQvhQAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L95DBN?tag=fineartslab-21",
     "active": true,
@@ -6434,7 +6435,7 @@
     "title": "Luma Bella - Electric Kettle – 2.3L, 1500W - B-3013",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 558,
+    "price": 445.02,
     "img": "https://m.media-amazon.com/images/I/41ftcjOm6FL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4647NH9?tag=fineartslab-21",
     "active": true,
@@ -6683,7 +6684,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-18"
@@ -6731,7 +6732,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -6889,7 +6890,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -6934,7 +6935,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -7096,7 +7097,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-18"
@@ -7144,7 +7145,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -7410,13 +7411,13 @@
     "price": 737.1,
     "img": "https://m.media-amazon.com/images/I/31lRF9WqE0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CVW7LHWF?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-18"
   },
@@ -7440,7 +7441,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -7612,7 +7613,7 @@
     "title": "Castle Electric Kettle EK2218P 2200W, 1.8L, 360 Degree Base, Black | 2200W powerful boiling with 1.8L capacity, durable plastic body, auto shut-off, and boil-dry protection for safe daily use.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 710,
+    "price": 795,
     "img": "https://m.media-amazon.com/images/I/31rcMS7bxmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HBZC99XV?tag=fineartslab-21",
     "active": true,
@@ -7621,8 +7622,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 795
+    "reason": null
   },
   {
     "asin": "B0FRYF35SW",
@@ -7925,7 +7925,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -8017,7 +8017,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-18"
@@ -8150,7 +8150,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -8441,7 +8441,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -8596,13 +8596,13 @@
     "price": 1299,
     "img": "https://m.media-amazon.com/images/I/31SgVkF2pGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07RC9QNSJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-18"
   },
@@ -9134,7 +9134,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -9266,8 +9266,10 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-18",
+    "lastSeenOut": "2026-12-18"
   },
   {
     "asin": "B0FM45X56V",
@@ -9401,7 +9403,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-18"
@@ -9463,13 +9465,13 @@
     "price": 2499,
     "img": "https://m.media-amazon.com/images/I/419Qy9H2G7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08WJMJVDR?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-18"
   },
@@ -9797,7 +9799,7 @@
     "title": "Electric Water Kettle 20L - Large Capacity and Practical Design for Easy Hot Water - Suitable for Drinks and Hot Water",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4300,
+    "price": 3219.11,
     "img": "https://m.media-amazon.com/images/I/31hQWPXb73L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HCJQK7K4?tag=fineartslab-21",
     "active": true,
@@ -9806,7 +9808,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 4300
   },
   {
     "asin": "B0F3V8BDBB",
