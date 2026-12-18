@@ -88,15 +88,14 @@
     "price": 29999,
     "img": "https://m.media-amazon.com/images/I/31ZL6+zVcyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DT2M7YWW?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-16",
+    "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-18",
-    "outOfStockSince": "2026-12-17"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-18"
   },
   {
     "asin": "B09TSM2JMC",
@@ -219,9 +218,10 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-13"
+    "lastSeenOut": "2026-12-18",
+    "outOfStockSince": "2026-12-18"
   },
   {
     "asin": "B0GHS61LBR",
@@ -666,7 +666,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -684,17 +684,16 @@
     "title": "Haier Split Air Conditioner 2.25 HP Cooling only, 19663W Cooling Capacity, 1100m³/h Air Flow, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 29735,
+    "price": 29283.45,
     "img": "https://m.media-amazon.com/images/I/118KsPxt3qL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F6V4H5FL?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-05",
+    "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-05",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-18"
   },
   {
@@ -766,7 +765,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -933,7 +932,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -958,7 +957,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-18"
@@ -1333,7 +1332,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
@@ -1359,7 +1358,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -1435,7 +1434,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -1559,7 +1558,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -1585,7 +1584,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-13"
@@ -1686,7 +1685,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-18"
@@ -1836,7 +1835,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -1861,7 +1860,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -1981,7 +1980,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-18"
@@ -2170,7 +2169,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-18"
@@ -2337,7 +2336,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-18"
@@ -2381,7 +2380,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "split",
     "outOfStockSince": "2026-12-05",
@@ -2651,7 +2650,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -2924,7 +2923,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3047,7 +3046,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -3194,7 +3193,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-18"
@@ -3242,7 +3241,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-11-29"
@@ -3389,7 +3388,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3695,7 +3694,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-18"
@@ -3908,7 +3907,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-18"
@@ -4141,7 +4140,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-08"
@@ -4166,7 +4165,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-18"
@@ -4377,7 +4376,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-18"
@@ -4492,7 +4491,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-15"
@@ -4778,7 +4777,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -4828,7 +4827,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-18"
@@ -5434,7 +5433,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -5568,7 +5567,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "type": "portable",
     "outOfStockSince": "2026-12-06",
@@ -5659,7 +5658,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-18"
@@ -5725,7 +5724,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "filtered",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-18"
@@ -5769,7 +5768,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-16"
@@ -5813,7 +5812,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-04",
@@ -5861,7 +5860,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-18"
@@ -5971,7 +5970,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-18"
@@ -6606,7 +6605,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -6725,7 +6724,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -7150,7 +7149,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -7315,7 +7314,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -7499,7 +7498,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 46700,
     "outOfStockSince": "2026-12-17",
@@ -7883,7 +7882,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"

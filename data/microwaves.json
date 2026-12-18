@@ -20,7 +20,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "type": "grill",
@@ -72,7 +72,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-04"
@@ -98,7 +98,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-12"
@@ -150,7 +150,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-15"
@@ -176,7 +176,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-07"
@@ -226,7 +226,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-10"
@@ -243,7 +243,7 @@
     "title": "Fresh FMW-20MC-S Microwave Oven, 700 W, 20 Liters - Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4600.8,
+    "price": 3966,
     "img": "https://m.media-amazon.com/images/I/31rqBpoVV4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093FT4SHL?tag=fineartslab-21",
     "active": true,
@@ -276,7 +276,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
@@ -349,7 +349,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-17"
@@ -394,7 +394,7 @@
     "lastGood": "2026-12-08",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08"
@@ -462,7 +462,7 @@
     "lastGood": "2026-12-04",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "filtered",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-05"
@@ -482,13 +482,13 @@
     "price": 4471.13,
     "img": "https://m.media-amazon.com/images/I/31IThq1YLBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2B58BK6?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-19",
     "lastGood": "2026-12-17",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "list": 5125,
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-18"
@@ -655,7 +655,7 @@
     "lastGood": "2026-12-16",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17"
@@ -727,7 +727,7 @@
     "lastGood": "2026-12-02",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -823,7 +823,7 @@
     "lastGood": "2026-12-07",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-08",
@@ -921,7 +921,7 @@
     "lastGood": "2026-12-02",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-18"
@@ -1156,7 +1156,7 @@
     "lastGood": "2026-11-23",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-18"
@@ -1275,7 +1275,7 @@
     "lastGood": "2026-12-15",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-18"
@@ -1372,7 +1372,7 @@
     "lastGood": "2026-11-29",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-11-29"
@@ -1517,7 +1517,7 @@
     "lastGood": "2026-12-04",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-18"
@@ -1588,7 +1588,7 @@
     "lastGood": "2026-11-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock"
@@ -1680,7 +1680,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -1797,7 +1797,7 @@
     "lastGood": "2026-12-03",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-04",
@@ -1872,7 +1872,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -1995,7 +1995,7 @@
     "lastGood": "2026-12-08",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "lastSeenOut": "2026-12-18",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08"
@@ -2392,7 +2392,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-18"
@@ -2652,7 +2652,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-18"
@@ -2770,7 +2770,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-18"
@@ -2866,7 +2866,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-18"
@@ -3032,7 +3032,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-18"
@@ -3290,7 +3290,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-13"
@@ -3338,7 +3338,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-18"
@@ -3433,7 +3433,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-03"
@@ -3668,7 +3668,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-18"
@@ -3865,7 +3865,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "type": "grill",
     "outOfStockSince": "2026-12-05",
@@ -3950,7 +3950,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-16",
@@ -4037,7 +4037,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "filtered",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -4059,7 +4059,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "filtered",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-16"
@@ -4487,7 +4487,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -4593,7 +4593,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 4199,
     "outOfStockSince": "2026-12-17",
@@ -4780,7 +4780,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-18"
@@ -4847,16 +4847,15 @@
     "price": 6749,
     "img": "https://m.media-amazon.com/images/I/214RkJUXwXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GQVCRLJQ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-17",
+    "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-18",
-    "list": 6999,
-    "outOfStockSince": "2026-12-17"
+    "list": 6999
   },
   {
     "asin": "B0C1NQ36NT",
@@ -4879,7 +4878,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-18"
@@ -4950,7 +4949,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
@@ -5143,7 +5142,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-18"
@@ -5239,7 +5238,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-18",
     "outOfStockSince": "2026-12-16"
@@ -5264,7 +5263,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-18"
@@ -5289,7 +5288,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-18"
