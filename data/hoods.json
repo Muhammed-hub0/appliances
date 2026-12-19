@@ -224,7 +224,7 @@
     "title": "TORNADO Kitchen Ventilating Fan 30 cm, Black x Grey TVH-30BG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1850,
+    "price": 1599,
     "img": "https://m.media-amazon.com/images/I/41V5oR9wG5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BLZ8ZG7S?tag=fineartslab-21",
     "active": true,
@@ -234,7 +234,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-19"
+    "lastSeenOut": "2026-12-19",
+    "list": 1725
   },
   {
     "asin": "B0F4PNK9WV",
@@ -251,13 +252,13 @@
     "price": 1999,
     "img": "https://m.media-amazon.com/images/I/51SND7qw5rL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PNK9WV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-26",
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-19"
   },
@@ -281,7 +282,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-12"
@@ -306,7 +307,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-17"
@@ -415,7 +416,7 @@
     "title": "Beko Built-in Cooker Hood - 90 cm - Chimney Cooker - 3 Speeds - Touch Control – Black Glass - BHCA99642BHE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12309,
+    "price": 12306,
     "img": "https://m.media-amazon.com/images/I/21Rr3QZ7LgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GQBQ8BSC?tag=fineartslab-21",
     "active": true,
@@ -493,7 +494,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-19"
@@ -518,7 +519,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-19"
@@ -750,7 +751,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-12"
@@ -869,7 +870,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -886,17 +887,16 @@
     "title": "Castle VF3015R Ventilating Fan - 15 cm",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 678,
+    "price": 750,
     "img": "https://m.media-amazon.com/images/I/41Gcj+0Bo5S._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09237J3LT?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-26",
-    "lastGood": "2026-12-17",
+    "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-17",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-19"
   },
   {
@@ -966,7 +966,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -1109,7 +1109,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-19"
@@ -1273,7 +1273,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-19"
@@ -1345,7 +1345,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-12"
@@ -1416,7 +1416,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-19"
@@ -1813,7 +1813,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-19"
@@ -2257,13 +2257,13 @@
     "price": 5930,
     "img": "https://m.media-amazon.com/images/I/21ArAIlWEiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FYGNR4RJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-27",
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "list": 6098,
     "outOfStockSince": "2026-12-19"
@@ -2355,7 +2355,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-19"
@@ -2490,7 +2490,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -2593,7 +2593,7 @@
     "title": "TORNADO Kitchen Ventilating Fan Diameter 20 cm, Oil Drawer, Installing Frame Dimensions 25 x 25 cm, 2 Directions, Silent Action, Body Metal (5 Years Full Free Warranty) Creamy TVH-20CM",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1790,
+    "price": 1799,
     "img": "https://m.media-amazon.com/images/I/41Kcg0c9QTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4PMXFLD?tag=fineartslab-21",
     "active": true,
@@ -2624,7 +2624,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "lastSeenOut": "2026-12-19",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17"
@@ -2786,7 +2786,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-19"
@@ -2906,7 +2906,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-19"
@@ -2954,7 +2954,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-15"
@@ -2978,7 +2978,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -3025,7 +3025,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-19",
     "reason": "out-of-stock"
@@ -3119,7 +3119,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-19"
@@ -3143,7 +3143,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-19"
@@ -3168,7 +3168,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-19",
     "outOfStockSince": "2026-12-16"
@@ -3215,7 +3215,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-19"
@@ -3304,7 +3304,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-19"
@@ -3488,7 +3488,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-19"
@@ -4284,7 +4284,7 @@
     "title": "Purity Kitchen Cooker Hood, 90 cm Wall-Mount, 450 m³/h Suction Power, 3-Speed Flat Design, LED Lighting & Remote Control, Black (PTSLIM 90 BL PLUS)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5849,
+    "price": 5950,
     "img": "https://m.media-amazon.com/images/I/21CsnjuFSWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DXC1X6NQ?tag=fineartslab-21",
     "active": true,
@@ -4315,7 +4315,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-19"
@@ -4594,7 +4594,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-19"
@@ -4688,7 +4688,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-19"
@@ -4946,7 +4946,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-19"
@@ -4971,7 +4971,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-19"
@@ -5019,7 +5019,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-19"
@@ -5067,7 +5067,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-19"
@@ -5115,7 +5115,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-19"
@@ -5279,7 +5279,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-19"
@@ -5511,7 +5511,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-19"
@@ -5620,7 +5620,7 @@
     "title": "Fresh Glass Ventilation Fan, 20 Cm - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 945,
+    "price": 940,
     "img": "https://m.media-amazon.com/images/I/31CcgUWi8SL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CJ7ZKGD8?tag=fineartslab-21",
     "active": true,
@@ -5739,7 +5739,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-19"
@@ -5764,7 +5764,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-19"
