@@ -126,7 +126,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -1135,7 +1135,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 25,
+    "missCount": 26,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1156,7 +1156,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-15"
@@ -1170,7 +1170,7 @@
     "title": "ASUS TUF Gaming Series 5 VG279Q5R Gaming Monitor: 27-inch, Full HD(1920x1080), 200Hz, Fast IPS, ELMB, 0.3ms GTG (min.), Stereo speaker, DisplayWidget Center, AI Visual - Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8463.4,
+    "price": 8477.32,
     "img": "https://m.media-amazon.com/images/I/41lrwdOdw1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FFNGZM53?tag=fineartslab-21",
     "active": true,
@@ -1423,7 +1423,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-19"
@@ -1580,7 +1580,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-20"
@@ -1936,7 +1936,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-20"
@@ -1960,7 +1960,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-20"
@@ -2050,7 +2050,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -2074,7 +2074,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-20"
@@ -2117,7 +2117,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 25,
+    "missCount": 26,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2152,7 +2152,7 @@
     "title": "Hisense 43-Inch Full HD VIDAA Smart LED TV, Bezel-Less Design, DTS Virtual X, Built-in Wi-Fi - 43A4Q",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 11996.28,
+    "price": 11996.21,
     "img": "https://m.media-amazon.com/images/I/4169WbHAWNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY5P465N?tag=fineartslab-21",
     "active": true,
@@ -2432,7 +2432,7 @@
     "title": "Samsung 43 Inch Full HD Smart LED TV with Built-in Receiver - Black - UA43F6000FUXEG [2025 Model]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14640,
+    "price": 14799,
     "img": "https://m.media-amazon.com/images/I/415gGEsuupL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5QM35FZ?tag=fineartslab-21",
     "active": true,
@@ -2545,14 +2545,13 @@
     "price": 15950,
     "img": "https://m.media-amazon.com/images/I/41c5K-BlCSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0119KKUPE?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-16",
+    "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-16",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-20"
   },
   {
@@ -3094,7 +3093,7 @@
     "title": "Hisense 55-Inch 4K UHD VIDAA Smart TV, Dolby Vision, HDR10+, 4K AI Upscaler, Game Mode Plus, DTS Virtual X - 55A6N",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18775,
+    "price": 18959.79,
     "img": "https://m.media-amazon.com/images/I/51ZS14PIc4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZWTBDW6?tag=fineartslab-21",
     "active": true,
@@ -3169,7 +3168,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-20"
@@ -3261,7 +3260,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-20"
@@ -3456,7 +3455,7 @@
     "title": "Samsung 50 Inch Crystal UHD TV, U8000H, 4K, Crystal Processor, 4K Upscaling, Q-Symphony,Samsung TV Plus, Secured by Knox, UA50U8000HUXEG (2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 18818.3,
+    "price": 18799,
     "img": "https://m.media-amazon.com/images/I/31FaCik1JRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRBJTM54?tag=fineartslab-21",
     "active": true,
@@ -3529,8 +3528,10 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-20",
+    "lastSeenOut": "2026-12-20"
   },
   {
     "asin": "B0HN2P7HPR",
@@ -3611,7 +3612,7 @@
     "title": "Haier 65 Inch 4K UHD Smart Google TV, Dolby Digital, Game Mode VRR/ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, Arabic/English, Egypt Version, Black - H65K80EU",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 22999,
+    "price": 23375,
     "img": "https://m.media-amazon.com/images/I/410jfP3qGyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5MNXCTV?tag=fineartslab-21",
     "active": true,
@@ -3641,7 +3642,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-17"
@@ -3679,7 +3680,7 @@
     "title": "TORNADO TV 65 Inch 4K Smart Frameless Built-In Receiver DLED, Dolby Vision, HDR10, Dolby Atmos,ALLM 65US3500E",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23900,
+    "price": 24654.57,
     "img": "https://m.media-amazon.com/images/I/414d0xRkz3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101V2R8K?tag=fineartslab-21",
     "active": true,
@@ -3812,7 +3813,7 @@
     "title": "Toshiba 65-Inch C350RP 4K Ultra HD Smart VIDAA TV, Dolby Vision Atmos, AI HDR Enhancer, Game Mode",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23899,
+    "price": 25999,
     "img": "https://m.media-amazon.com/images/I/41tcH5qUAYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FSYP46GY?tag=fineartslab-21",
     "active": true,
@@ -3821,8 +3822,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 25999
+    "reason": null
   },
   {
     "asin": "B0HDD9S9ZN",
@@ -3921,7 +3921,7 @@
     "title": "Samsung 55-inch Mini LED 4K Smart TV, Advanced AI Picture Engine, HDR10+, Smart Tizen OS, UA55M70HAUXEG (2026 Model)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 23489.95,
+    "price": 23200,
     "img": "https://m.media-amazon.com/images/I/41yoCiIypvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GRBXS25N?tag=fineartslab-21",
     "active": true,
@@ -4084,7 +4084,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-20"
@@ -4100,7 +4100,7 @@
     "title": "TORNADO 4K Smart DLED TV 70 Inch, Wi-Fi Connection - 70US1500E",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 28999,
+    "price": 29999,
     "img": "https://m.media-amazon.com/images/I/41QiNJbxp7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BRH9QZ3F?tag=fineartslab-21",
     "active": true,
@@ -4153,7 +4153,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-20"
@@ -4287,7 +4287,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-20"
@@ -4334,7 +4334,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-20"
@@ -4598,7 +4598,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -4725,15 +4725,15 @@
     "price": 39499,
     "img": "https://m.media-amazon.com/images/I/31gprZk4eiL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HSNMZ7TK?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-14",
+    "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-20",
-    "outOfStockSince": "2026-12-15"
+    "list": 43098
   },
   {
     "asin": "B0BVWCXMLH",
@@ -4868,7 +4868,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -5349,7 +5349,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -5461,7 +5461,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-19"
@@ -5505,7 +5505,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -5746,7 +5746,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -5878,9 +5878,10 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-20"
+    "lastSeenOut": "2026-12-20",
+    "outOfStockSince": "2026-12-20"
   },
   {
     "asin": "B0CDTW2CNR",
@@ -5899,7 +5900,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -6029,13 +6030,13 @@
     "price": 277599,
     "img": "https://m.media-amazon.com/images/I/41DZk1n1ubL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D1R8N1KS?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-20"
   },
@@ -6056,7 +6057,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -6080,7 +6081,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -6141,7 +6142,7 @@
     "title": "LG 55NU830B6LA 55 inch NANO 4K AI NU83 Smart TV AI Without Magic Remote webOS26 [2026]",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 22399,
+    "price": 23049,
     "img": "https://m.media-amazon.com/images/I/41erWCFZRwL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HPKL1H9X?tag=fineartslab-21",
     "active": true,
@@ -6193,7 +6194,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-20"
@@ -6217,7 +6218,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "list": 26999,
     "outOfStockSince": "2026-12-17",
@@ -6332,7 +6333,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -6417,13 +6418,13 @@
     "price": 26390,
     "img": "https://m.media-amazon.com/images/I/41nqAjzMK0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HPKFJTKT?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-20"
   },
@@ -6649,7 +6650,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-12",
@@ -6765,7 +6766,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-20",
@@ -6850,7 +6851,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-20"
@@ -7194,7 +7195,7 @@
     "title": "Ifurniture Multi TV Unit Table (White and Beige, 2725618472824)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4021,
+    "price": 3500,
     "img": "https://m.media-amazon.com/images/I/41OllL+rD8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B099DLDVBJ?tag=fineartslab-21",
     "active": true,
@@ -7926,7 +7927,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -8016,7 +8017,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -8040,8 +8041,10 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-20",
+    "lastSeenOut": "2026-12-20"
   },
   {
     "asin": "B0FVM4LLRF",
@@ -8082,7 +8085,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-20"
@@ -8213,8 +8216,10 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-20",
+    "lastSeenOut": "2026-12-20"
   },
   {
     "asin": "B0CW9HZKYW",
@@ -8233,7 +8238,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20",
     "reason": "out-of-stock"
@@ -8360,7 +8365,7 @@
     "title": "Madesa Modern TV Cabinet with 1 Drawer, 4 Shelves for TVs up to 65 Inches, 150 x 38 x 58 cm, Wood, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3350,
+    "price": 3530,
     "img": "https://m.media-amazon.com/images/I/41-FQwkyu4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BVWJ7YV2?tag=fineartslab-21",
     "active": true,
@@ -8472,7 +8477,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-20"
@@ -8620,7 +8625,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20",
     "reason": "out-of-stock"
@@ -8644,7 +8649,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20",
     "reason": "out-of-stock"
@@ -8710,7 +8715,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-20"
@@ -8808,7 +8813,7 @@
     "title": "Grouhy 43 Inch Frameless FHD Standard LED TV - GLD43NAV2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7899,
+    "price": 8099,
     "list": 8200,
     "img": "https://m.media-amazon.com/images/I/41FTUY6DhBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DS6N2B94?tag=fineartslab-21",
@@ -8902,6 +8907,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0
+    "oosCount": 0,
+    "reason": null
   }
 ]
