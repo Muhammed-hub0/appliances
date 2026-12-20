@@ -218,7 +218,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "filtered",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-18"
@@ -666,7 +666,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-20"
@@ -708,7 +708,7 @@
     "title": "Haier Air Conditioner 1.5 HP Smart ECO Inverter cooling only - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19190,
+    "price": 19180,
     "img": "https://m.media-amazon.com/images/I/115wCYiQHRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DFCMFD8J?tag=fineartslab-21",
     "active": true,
@@ -932,7 +932,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-20"
@@ -957,7 +957,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-20"
@@ -1047,7 +1047,7 @@
     "title": "Midea 2026 (R32) Xtream Pro NEW 2.25 HP Fixed Cool Only Split AC – M1SEFT-18CRN8F-Q8",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 31299,
+    "price": 31300,
     "img": "https://m.media-amazon.com/images/I/21DsEU4+XTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2BJ19DV?tag=fineartslab-21",
     "active": true,
@@ -1126,7 +1126,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-20"
@@ -1334,7 +1334,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-20"
@@ -1360,7 +1360,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-20"
@@ -1403,7 +1403,7 @@
     "title": "TORNADO Split Air Conditioner 4 HP Cool - Heat Inverter Digital Plasma Shield, Turbo Function, Defrost Function, Auto Restart, Self Diagnose, Tropical Rotary Compressor, Self Diagnose White TY-X30CEE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 66500,
+    "price": 53240.53,
     "img": "https://m.media-amazon.com/images/I/21+I5HyT15L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FPJRVW58?tag=fineartslab-21",
     "active": true,
@@ -1436,7 +1436,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -1560,7 +1560,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-19"
@@ -1581,13 +1581,13 @@
     "price": 27980,
     "img": "https://m.media-amazon.com/images/I/21jCjE8IK-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Y8YTQGP?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "list": 33124.99,
     "outOfStockSince": "2026-12-20"
@@ -1662,7 +1662,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "list": 25236.74,
@@ -1689,7 +1689,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-20"
@@ -1740,10 +1740,11 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-01",
-    "list": 58861.11
+    "lastSeenOut": "2026-12-20",
+    "list": 58861.11,
+    "outOfStockSince": "2026-12-20"
   },
   {
     "asin": "B098TWC52S",
@@ -1839,7 +1840,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -1864,7 +1865,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-20"
@@ -1984,7 +1985,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-20"
@@ -2173,7 +2174,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-20"
@@ -2340,7 +2341,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-20"
@@ -2384,7 +2385,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "type": "split",
     "outOfStockSince": "2026-12-05",
@@ -2448,7 +2449,7 @@
     "title": "Arctic Air Portable Air Conditioner Less Than 3000 Btu - AirC01",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 500,
+    "price": 474.99,
     "img": "https://m.media-amazon.com/images/I/514w0OOG10L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07MW44JP3?tag=fineartslab-21",
     "active": false,
@@ -2654,7 +2655,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-20"
@@ -2722,7 +2723,7 @@
     "title": "Midea 2026 (R32) Xtream Pro NEW 1.5 HP Fixed Heat & Cool Split AC – M1SEFT-12HRN8F-Q8",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 21999,
+    "price": 21900,
     "img": "https://m.media-amazon.com/images/I/21DsEU4+XTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2BJXGDF?tag=fineartslab-21",
     "active": true,
@@ -2927,7 +2928,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "lastSeenOut": "2026-12-20",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3050,7 +3051,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-20"
@@ -3197,7 +3198,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-20"
@@ -3245,7 +3246,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-11-29"
@@ -3392,7 +3393,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "lastSeenOut": "2026-12-20",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3698,7 +3699,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-20"
@@ -3911,7 +3912,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-20"
@@ -4144,7 +4145,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-08"
@@ -4169,7 +4170,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-20"
@@ -4380,7 +4381,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-20"
@@ -4495,7 +4496,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-15"
@@ -4781,7 +4782,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-20"
@@ -4831,7 +4832,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-20"
@@ -5437,7 +5438,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-20"
@@ -5571,7 +5572,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "type": "portable",
     "outOfStockSince": "2026-12-06",
@@ -5662,7 +5663,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-20"
@@ -5861,7 +5862,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-20"
@@ -5971,7 +5972,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-20"
@@ -6606,7 +6607,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-20",
     "outOfStockSince": "2026-12-17"
@@ -6725,7 +6726,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -7150,7 +7151,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
@@ -7315,7 +7316,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-20"
@@ -7499,7 +7500,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "list": 46700,
     "outOfStockSince": "2026-12-17",
@@ -7883,7 +7884,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-20"
