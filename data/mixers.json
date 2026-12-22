@@ -113,7 +113,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-13"
@@ -207,7 +207,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-22"
@@ -324,7 +324,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-22"
@@ -370,7 +370,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-22"
@@ -395,7 +395,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-22"
@@ -439,7 +439,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-07"
@@ -550,7 +550,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 1848,
     "outOfStockSince": "2026-12-22",
@@ -993,7 +993,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-22"
@@ -1009,7 +1009,7 @@
     "title": "Braun Multiquick Hand Mixer 1000 Watt with ActiveBlade Technology, Black / Stainless Steel, International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5547,
+    "price": 5540,
     "img": "https://m.media-amazon.com/images/I/319UeDiBAgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07YNBNB7V?tag=fineartslab-21",
     "active": true,
@@ -1397,7 +1397,7 @@
     "title": "USB Hand Stick Mixer & Egg Beater - Black/White - (LB-201A)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 189,
+    "price": 269,
     "img": "https://m.media-amazon.com/images/I/31CsOTG2mOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09T4N43WQ?tag=fineartslab-21",
     "active": true,
@@ -1506,7 +1506,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-11-28"
@@ -1528,7 +1528,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-22"
@@ -2022,7 +2022,7 @@
     "title": "Black Matte Water Filter Faucet – Hand Mixer – Easy Installation | حنفية فلتر مياه أسود مطفي بتصميم عصري أنيق، خامات عالية الجودة، تدفق مياه مستقر، سهلة التركيب والاستخدام للمطابخ الحديثة.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 360,
+    "price": 400,
     "img": "https://m.media-amazon.com/images/I/21voJouvfvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G7LQX88J?tag=fineartslab-21",
     "active": false,
@@ -2031,8 +2031,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered",
-    "list": 400
+    "reason": "filtered"
   },
   {
     "asin": "B00D3L3BCC",
@@ -2217,7 +2216,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-22"
@@ -2261,7 +2260,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -2537,7 +2536,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -2624,7 +2623,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-22"
@@ -2670,7 +2669,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-22"
@@ -2780,7 +2779,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -2845,7 +2844,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -2861,7 +2860,7 @@
     "title": "مضرب بيض يدوى بلاستيك الوان JMK-6003 300W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 338.13,
+    "price": 334.13,
     "img": "https://m.media-amazon.com/images/I/11aWS8BfY+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F74LQCHM?tag=fineartslab-21",
     "active": true,
@@ -2889,7 +2888,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -3311,7 +3310,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-19"
@@ -3333,7 +3332,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-22"
@@ -3439,7 +3438,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-22"
@@ -3567,7 +3566,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-22"
@@ -3927,7 +3926,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-22"
@@ -4865,7 +4864,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -5236,7 +5235,7 @@
     "title": "Braun MultiMix 3 Handmixer 500 Watt, White, With Stainless Steel Whisks, Dough Hooks, a Purée Stick, and a 600 ml Mixing and Measuring Cup – HM3105",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3109.85,
+    "price": 3099,
     "img": "https://m.media-amazon.com/images/I/31bQIgYPOWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00U91FTSS?tag=fineartslab-21",
     "active": true,
@@ -5466,7 +5465,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -5593,7 +5592,7 @@
     "title": "Hosaki Mixer 7 liter 1600W - Flower Pro",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7900,
+    "price": 10105.08,
     "img": "https://m.media-amazon.com/images/I/31WAjDm6TNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G154C2X3?tag=fineartslab-21",
     "active": true,
@@ -5645,7 +5644,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-22"
@@ -5731,7 +5730,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-22"
@@ -5769,17 +5768,16 @@
     "title": "Tesla STAND MIXER 1000W 8.5L TSL-SM400 BLACK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 11040,
+    "price": 11294.23,
     "img": "https://m.media-amazon.com/images/I/41jxv9yRUqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FJ69XNQ6?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-17",
+    "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-17",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-22"
   },
   {
@@ -5824,7 +5822,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-22"
@@ -5848,7 +5846,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-22"
@@ -5871,7 +5869,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 28,
+    "missCount": 29,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6010,7 +6008,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-22"
@@ -6102,7 +6100,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-22"
@@ -6452,7 +6450,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-14"
@@ -6787,7 +6785,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-22"
@@ -6853,7 +6851,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-22"
@@ -6877,7 +6875,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-22"
@@ -6966,7 +6964,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -7010,7 +7008,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-16"
@@ -7055,7 +7053,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-22"
@@ -7079,7 +7077,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-22"
@@ -7315,7 +7313,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-22"
@@ -7764,8 +7762,10 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-22",
+    "lastSeenOut": "2026-12-22"
   },
   {
     "asin": "B00BQXNPNY",
@@ -7856,7 +7856,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-22"
@@ -7943,7 +7943,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-22"
@@ -7985,13 +7985,13 @@
     "price": 12000,
     "img": "https://m.media-amazon.com/images/I/51G-TqwZ0SL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKYFT69K?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-22"
   },
@@ -8015,7 +8015,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-22"
@@ -8173,7 +8173,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-22"
@@ -8239,7 +8239,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-22"
@@ -8263,7 +8263,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-22"

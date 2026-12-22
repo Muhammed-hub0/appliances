@@ -251,7 +251,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-22"
@@ -379,7 +379,7 @@
     "title": "KENWOOD Rice Cooker 2 in 1 2.8L 16 Cup with Food Steamer Basket, Non-Stick Cooker, Tempered Glass Cover, Hot & Baking Indicator Lights, Spatula Holder, Handle",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2645.2,
+    "price": 2644,
     "img": "https://m.media-amazon.com/images/I/41a+GtUyaXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GCNMWTLQ?tag=fineartslab-21",
     "active": false,
@@ -432,7 +432,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -567,7 +567,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-22"
@@ -592,7 +592,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-22"
@@ -617,7 +617,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-22"
@@ -641,7 +641,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -679,7 +679,7 @@
     "title": "Heinrich´s Steamer, 3-Layer Stackable Tiers Bowls, BPA-Free, Dishwasher Safe, 9 Litre Capacity, Includes Rice Bowl/Rice Cooker, Steam Cooker with 0-60 Min Timer Function, 800 Watt, Stainless Steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3523,
+    "price": 3149.1,
     "img": "https://m.media-amazon.com/images/I/41AG2USHfcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C9DZYZTD?tag=fineartslab-21",
     "active": false,
@@ -688,7 +688,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 3523
   },
   {
     "asin": "B0DJ97WMNM",
@@ -900,7 +901,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-22"
@@ -925,7 +926,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -971,7 +972,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-22"
@@ -1077,7 +1078,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1179,7 +1180,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1221,7 +1222,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1246,7 +1247,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1289,7 +1290,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1311,7 +1312,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1333,7 +1334,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1355,7 +1356,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1377,7 +1378,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1399,7 +1400,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1421,7 +1422,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1463,7 +1464,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1485,7 +1486,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1507,7 +1508,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1529,7 +1530,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1612,7 +1613,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-13",
