@@ -251,7 +251,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-22"
@@ -432,7 +432,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-22"
@@ -567,7 +567,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-22"
@@ -592,7 +592,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-22"
@@ -617,7 +617,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-22"
@@ -641,7 +641,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-08"
@@ -900,7 +900,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-22"
@@ -925,7 +925,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -971,7 +971,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-22"
@@ -1077,7 +1077,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1179,7 +1179,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1221,7 +1221,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1246,7 +1246,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1289,7 +1289,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1311,7 +1311,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1333,7 +1333,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1355,7 +1355,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1377,7 +1377,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1399,7 +1399,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1421,7 +1421,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1463,7 +1463,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1485,7 +1485,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1507,7 +1507,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1529,7 +1529,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "lastSeenOut": "2026-12-22",
     "outOfStockSince": "2026-12-20"
@@ -1612,7 +1612,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-13",
