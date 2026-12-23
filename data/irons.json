@@ -19,7 +19,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
@@ -92,7 +92,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-02"
@@ -117,7 +117,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-23"
@@ -166,7 +166,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-09"
@@ -215,7 +215,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 2799,
@@ -304,7 +304,7 @@
     "title": "Philips 5000 Series Steam Iron Dst5010/16,2400W, 2 Years Warranty Uae Version",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3333.47,
+    "price": 2875,
     "img": "https://m.media-amazon.com/images/I/41ojFm4jmNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09R9MXJ9K?tag=fineartslab-21",
     "active": true,
@@ -327,7 +327,7 @@
     "title": "Philips Steam Iron - Continuous Steam Flow of 25 Grams per minute and 90 g/min with the boost for thin/light fabrics - 2000W - 220ml - 50/60Hz - EasySpeed GC1742/46- International warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1687.35,
+    "price": 1649,
     "img": "https://m.media-amazon.com/images/I/41FkO6GJgzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086KFNMG3?tag=fineartslab-21",
     "active": true,
@@ -359,7 +359,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-22"
@@ -431,7 +431,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-30",
     "lastSeenOut": "2026-12-23"
@@ -504,7 +504,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-23"
@@ -576,7 +576,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 3600,
@@ -626,7 +626,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -643,7 +643,7 @@
     "title": "Philips Steam Iron, 3000W, Blue/Yellow",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5512.4,
+    "price": 5818.2,
     "img": "https://m.media-amazon.com/images/I/41+yJtg8Z0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BYF82L1C?tag=fineartslab-21",
     "active": true,
@@ -860,7 +860,7 @@
     "title": "TORNADO Steam Iron 2200 Watt Ceramic Soleplate, Tank Capacity 300 Ml, Anti-Drip, Adjustable Steam Dark Blue - Green TST-2200NC ( Multi Color )",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1899,
+    "price": 1830,
     "img": "https://m.media-amazon.com/images/I/41cy8pPZWnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FR2MFW1H?tag=fineartslab-21",
     "active": true,
@@ -1425,13 +1425,13 @@
     "price": 862,
     "img": "https://m.media-amazon.com/images/I/51T4w28ZDSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DMTFBYBN?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 948.66,
     "outOfStockSince": "2026-12-23"
@@ -1571,7 +1571,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -1666,7 +1666,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -1707,7 +1707,7 @@
     "title": "TORNADO Stand Steam Iron 2200-2600 Watt, White x Black TST- SS2600",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8979,
+    "price": 8199,
     "img": "https://m.media-amazon.com/images/I/219V0rClseL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09K6RKQM8?tag=fineartslab-21",
     "active": true,
@@ -1717,7 +1717,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 8499
   },
   {
     "asin": "B079Q9SBDC",
@@ -1739,7 +1740,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -1834,10 +1835,11 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-22",
-    "list": 1899
+    "lastSeenOut": "2026-12-23",
+    "list": 1899,
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0HM4JFHHX",
@@ -2228,7 +2230,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-23"
@@ -2367,7 +2369,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-23"
@@ -2391,7 +2393,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -2558,7 +2560,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-01",
     "source": "search",
-    "missCount": 44,
+    "missCount": 45,
     "oosCount": 0,
     "reason": "filtered"
   },
@@ -2605,7 +2607,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-12"
@@ -2622,7 +2624,7 @@
     "title": "Tornado TST-HS1300 Portable Steam Iron, 1100 Watts - White and Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3449,
+    "price": 3276.55,
     "img": "https://m.media-amazon.com/images/I/41b1cdGjlTL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0976G53HF?tag=fineartslab-21",
     "active": true,
@@ -2632,7 +2634,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-28"
+    "lastSeenOut": "2026-11-28",
+    "list": 3449
   },
   {
     "asin": "B0F199GFHV",
@@ -2646,7 +2649,7 @@
     "title": "TORNADO Stand Steam Iron 1650-1960 Watt, Built In Ironing Table, 35 g/min, Self Cleaning, White × Gold TST-SS1900T",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5909,
+    "price": 5609,
     "img": "https://m.media-amazon.com/images/I/41lUx52aEmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F199GFHV?tag=fineartslab-21",
     "active": true,
@@ -2655,7 +2658,8 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 5909
   },
   {
     "asin": "B0CNNSN87H",
@@ -2701,7 +2705,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-23"
@@ -2726,7 +2730,7 @@
     "lastGood": "2026-12-22",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "list": 2555.93,
     "outOfStockSince": "2026-12-22",
@@ -2919,7 +2923,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-23"
@@ -3107,7 +3111,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-23"
@@ -3216,7 +3220,7 @@
     "title": "sokani Steam Iron for Clothes Vertical 2000 Watt Capacity 3.5 Liter Fast Heating SK-4012",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4060.28,
+    "price": 4053.59,
     "img": "https://m.media-amazon.com/images/I/41HoRGcbpGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CY965J6J?tag=fineartslab-21",
     "active": true,
@@ -3426,13 +3430,13 @@
     "price": 3388,
     "img": "https://m.media-amazon.com/images/I/417hsSthotL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDM8KWLC?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-23"
   },
@@ -3456,7 +3460,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -3595,7 +3599,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -3732,9 +3736,10 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-23",
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B083X1YGX9",
@@ -3756,7 +3761,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-23"
@@ -3943,7 +3948,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -4055,7 +4060,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
@@ -4171,7 +4176,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 11299,
@@ -4261,7 +4266,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-23"
@@ -4558,7 +4563,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -4605,7 +4610,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -4630,7 +4635,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -4677,7 +4682,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -4724,7 +4729,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-23"
@@ -5007,7 +5012,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -5215,7 +5220,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -5571,7 +5576,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -5596,7 +5601,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-23"
@@ -5690,7 +5695,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -5714,7 +5719,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -5760,7 +5765,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -5854,7 +5859,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-23"
@@ -5918,7 +5923,7 @@
     "title": "Steam Iron with Ceramic Soleplate, 2000W, 240ml Water Tank, Fast Heating, Green",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 719,
+    "price": 750,
     "img": "https://m.media-amazon.com/images/I/412-fHoeAlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GTR3NZNR?tag=fineartslab-21",
     "active": true,
@@ -6041,9 +6046,10 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-20"
+    "lastSeenOut": "2026-12-23",
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0G42B8VJ9",
@@ -6318,7 +6324,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -6451,7 +6457,7 @@
     "title": "LumaBella LB-61016 Steam Iron 2600W with Ceramic Soleplate - A1-508",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1150,
+    "price": 997.38,
     "img": "https://m.media-amazon.com/images/I/412xCvraoqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L8RGGC?tag=fineartslab-21",
     "active": true,
@@ -6461,7 +6467,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-21"
+    "lastSeenOut": "2026-12-21",
+    "list": 1055.75
   },
   {
     "asin": "B0H3L8D5HC",
@@ -6478,15 +6485,14 @@
     "price": 1373.7,
     "img": "https://m.media-amazon.com/images/I/41YZKBAhohL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L8D5HC?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-22",
+    "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-23",
-    "outOfStockSince": "2026-12-22"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B0FQC3CLB3",
@@ -6737,7 +6743,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -6785,7 +6791,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -6850,13 +6856,13 @@
     "price": 1290,
     "img": "https://m.media-amazon.com/images/I/51z1Z2U608L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GV193CH5?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-23"
   },
@@ -6948,7 +6954,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -6965,7 +6971,7 @@
     "title": "Black&White SI-2300 Steam Iron, 3100 Watts",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1450,
+    "price": 1350,
     "img": "https://m.media-amazon.com/images/I/218+LCUZNDL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D2DPTQ66?tag=fineartslab-21",
     "active": true,
@@ -7066,7 +7072,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -7231,10 +7237,11 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-21",
-    "list": 1708.86
+    "lastSeenOut": "2026-12-23",
+    "list": 1708.86,
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0CWM6F4HV",
@@ -7440,10 +7447,11 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-22",
-    "list": 1999
+    "lastSeenOut": "2026-12-23",
+    "list": 1999,
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0GN3G25WZ",
@@ -7906,7 +7914,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -7931,7 +7939,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -7955,7 +7963,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -7980,7 +7988,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -8095,7 +8103,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-23"
@@ -8120,7 +8128,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -8145,7 +8153,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -8170,7 +8178,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"

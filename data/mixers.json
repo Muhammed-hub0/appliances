@@ -113,7 +113,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-13"
@@ -207,7 +207,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-23"
@@ -324,7 +324,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-23"
@@ -395,7 +395,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -439,7 +439,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-07"
@@ -550,7 +550,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "list": 1848,
     "outOfStockSince": "2026-12-22",
@@ -615,7 +615,7 @@
     "title": "Touch Elzenouki 40552N Hand Mixer, 600 W | 600W electric egg racket for easily and efficiently prepare and mix ingredients, mough and whisk in the kitchen.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 909,
+    "price": 855,
     "img": "https://m.media-amazon.com/images/I/414OpOdju+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08GL9L56X?tag=fineartslab-21",
     "active": true,
@@ -625,7 +625,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "list": 909
   },
   {
     "asin": "B0H469VBXP",
@@ -780,10 +781,9 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-23",
-    "outOfStockSince": "2026-12-23"
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B0HKG51VL3",
@@ -962,7 +962,7 @@
     "title": "Black & Decker Multifunction Stand Mixer Kitchen Machine, 1000W, 6L, 10 Speed, White - MKM100-B5, by Black+Decker",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19005.47,
+    "price": 19037.66,
     "img": "https://m.media-amazon.com/images/I/41q+1KdXXNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CHHM87K8?tag=fineartslab-21",
     "active": true,
@@ -994,7 +994,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-23"
@@ -1507,7 +1507,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "filtered",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-11-28"
@@ -1529,7 +1529,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-23"
@@ -2217,7 +2217,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "filtered",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-23"
@@ -2261,7 +2261,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -2537,7 +2537,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -2669,7 +2669,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-23"
@@ -2779,7 +2779,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "filtered",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-08"
@@ -2844,7 +2844,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-20"
@@ -2888,7 +2888,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-20"
@@ -3310,7 +3310,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
@@ -3332,7 +3332,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -3438,7 +3438,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -3566,7 +3566,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -3880,13 +3880,13 @@
     "price": 742.5,
     "img": "https://m.media-amazon.com/images/I/41zBUQyvWRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FH1PQQDJ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-23"
   },
@@ -4865,7 +4865,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -5128,7 +5128,7 @@
     "title": "Kenwood hand mixer, 450w, hmp32.a0wh (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3649,
+    "price": 3286.92,
     "img": "https://m.media-amazon.com/images/I/41akEfcqqZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z8BPLKJ?tag=fineartslab-21",
     "active": true,
@@ -5466,7 +5466,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -5645,7 +5645,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-23"
@@ -5731,7 +5731,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -5823,7 +5823,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -5847,7 +5847,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -5870,7 +5870,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 31,
+    "missCount": 32,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6009,7 +6009,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -6101,7 +6101,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-23"
@@ -6451,7 +6451,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-14"
@@ -6786,7 +6786,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -6852,7 +6852,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-23"
@@ -6876,7 +6876,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-23"
@@ -6965,7 +6965,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -6981,7 +6981,7 @@
     "title": "Kenwood Stand Mixer Kitchen Machine HOMEBAKE 1400W, 5L Brushed Steel Bowl, K-Beater, Whisk, Dough Hook, Splash Guard, Variable Speed, Compact Design, KHH01.000SI, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8390,
+    "price": 8299,
     "img": "https://m.media-amazon.com/images/I/41rDGSqbxZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DZ27KXB4?tag=fineartslab-21",
     "active": true,
@@ -7009,7 +7009,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-16"
@@ -7054,7 +7054,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-23"
@@ -7078,7 +7078,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -7159,7 +7159,7 @@
     "title": "Rafal 7L Stand Mixer, 1800W, Rose Gold, 6 Speeds",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8711,
+    "price": 8719,
     "img": "https://m.media-amazon.com/images/I/41QIJsWoPdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HT2DDYTY?tag=fineartslab-21",
     "active": true,
@@ -7314,7 +7314,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-23"
@@ -7763,7 +7763,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -7835,8 +7835,10 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-23",
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B0CR6ZZ5R9",
@@ -7857,7 +7859,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-23"
@@ -7944,7 +7946,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -7991,7 +7993,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -8016,7 +8018,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -8174,7 +8176,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-23"
@@ -8240,7 +8242,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -8264,7 +8266,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"

@@ -218,9 +218,10 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "lastSeenOut": "2026-12-23"
+    "lastSeenOut": "2026-12-23",
+    "outOfStockSince": "2026-12-23"
   },
   {
     "asin": "B0GHS61LBR",
@@ -458,7 +459,7 @@
     "title": "Midea AI Eco Master 3 HP Inverter Cool Only Split AC – M1SEFT-24CRDN8F-Q8",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 42639,
+    "price": 42613,
     "img": "https://m.media-amazon.com/images/I/21wuhy4EeWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FQBZG498?tag=fineartslab-21",
     "active": true,
@@ -665,7 +666,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -884,7 +885,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "list": 21849,
     "outOfStockSince": "2026-12-21",
@@ -933,7 +934,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-23"
@@ -958,7 +959,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-23"
@@ -1127,7 +1128,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-23"
@@ -1360,7 +1361,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-23"
@@ -1436,7 +1437,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -1555,15 +1556,14 @@
     "price": 22070,
     "img": "https://m.media-amazon.com/images/I/21C6ujU0MyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B8X7WCW4?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-22",
+    "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-23",
-    "outOfStockSince": "2026-12-22"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B08Y8YTQGP",
@@ -1586,7 +1586,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 33124.99,
@@ -1605,7 +1605,7 @@
     "title": "TORNADO Split Air Conditioner 5 HP Cool - Heat Inverter Digital Plasma Shield, Turbo Function, Defrost Function, Auto Restart, Self Diagnose, Tropical Rotary Compressor, Self Diagnose White TY-X36CEE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 76613.12,
+    "price": 61467,
     "img": "https://m.media-amazon.com/images/I/21Pbl1bhN8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H9Z8ZGZH?tag=fineartslab-21",
     "active": true,
@@ -1614,7 +1614,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 68499
   },
   {
     "asin": "B09BTSD7C4",
@@ -1662,7 +1663,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "list": 25236.74,
@@ -1689,7 +1690,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-23"
@@ -1839,7 +1840,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -1864,7 +1865,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -1952,7 +1953,7 @@
     "title": "HISENSE 2.25 HP SPLIT AIR CONDITIONER COLD ONLY AS-18CW4SXP00",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 26200,
+    "price": 26500,
     "img": "https://m.media-amazon.com/images/I/21ikWxnqciL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H42P3DHH?tag=fineartslab-21",
     "active": true,
@@ -1960,10 +1961,9 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-23",
-    "outOfStockSince": "2026-12-23"
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B0DBQVX2MX",
@@ -1985,7 +1985,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-23"
@@ -2174,7 +2174,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-23"
@@ -2341,7 +2341,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-23"
@@ -2385,7 +2385,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "type": "split",
     "outOfStockSince": "2026-12-05",
@@ -2655,7 +2655,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -2871,7 +2871,7 @@
     "title": "SHARP Split Air Conditioner 2.25 HP 18000 (BTU/H) Inverter, Cool - Heat, Digital, Plasmacluster, ECO Mode, Dry Mode, Fast Cooling, Auto Swing, Self Clean, Tropical Compressor, White AY-XP18BME",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 41625,
+    "price": 40403,
     "img": "https://m.media-amazon.com/images/I/21MXL8PU9nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F9X5KCK9?tag=fineartslab-21",
     "active": true,
@@ -2928,7 +2928,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "lastSeenOut": "2026-12-23",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3051,7 +3051,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-23"
@@ -3198,7 +3198,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-23"
@@ -3246,7 +3246,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-11-29"
@@ -3393,7 +3393,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "lastSeenOut": "2026-12-23",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03"
@@ -3699,7 +3699,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -3912,7 +3912,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-23"
@@ -4145,7 +4145,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-08"
@@ -4170,7 +4170,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-23"
@@ -4381,7 +4381,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-23"
@@ -4496,7 +4496,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-15"
@@ -4726,7 +4726,7 @@
     "title": "SHARP Split Air Conditioner 1.5 HP 12000 (BTU/H) Inverter, Cool - Heat, Digital, Plasmacluster, ECO Mode, Dry Mode, Fast Cooling, Auto Swing, Self Clean, Tropical Compressor, White AY-XP12BME",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 31940,
+    "price": 31699,
     "img": "https://m.media-amazon.com/images/I/31ZL6+zVcyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F4XXJNJV?tag=fineartslab-21",
     "active": true,
@@ -4782,7 +4782,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-23"
@@ -4832,7 +4832,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-23"
@@ -5161,7 +5161,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-22"
@@ -5440,7 +5440,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-23"
@@ -5574,7 +5574,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "type": "portable",
     "outOfStockSince": "2026-12-06",
@@ -5665,7 +5665,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-23"
@@ -5864,7 +5864,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-23"
@@ -5974,7 +5974,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-23"
@@ -6609,7 +6609,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-17"
@@ -6728,7 +6728,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -7153,7 +7153,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -7318,7 +7318,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -7502,7 +7502,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "list": 46700,
     "outOfStockSince": "2026-12-17",
@@ -7528,7 +7528,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -7734,7 +7734,7 @@
     "title": "LG S-PLUS DUALCOOL 3 HP Inverter Split Air Conditioner- Cooling and Heating - Dual Inverter Compressor- Without Holder - UV Nano - Plasma Ionizer- Wi-Fi- LG ThinQ- Energy Saving - S4-W24K22ME",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 50399,
+    "price": 50349,
     "img": "https://m.media-amazon.com/images/I/21PFfp7lXSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQJ55XB6?tag=fineartslab-21",
     "active": true,
@@ -7864,7 +7864,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "list": 53099,
     "outOfStockSince": "2026-12-22",
@@ -7891,7 +7891,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -8078,7 +8078,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 62500,
     "outOfStockSince": "2026-12-23",
