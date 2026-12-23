@@ -68,7 +68,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
@@ -155,7 +155,7 @@
     "title": "Braun PureEase Food Processor, 800 Watts, Black – International Warranty – FP3132BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4899,
+    "price": 4900,
     "img": "https://m.media-amazon.com/images/I/410glWp-TJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086Q435F4?tag=fineartslab-21",
     "active": true,
@@ -199,7 +199,7 @@
     "title": "Braun FX3030 Tribute Collection Food Processor, 600 Watt - White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8435,
+    "price": 8888,
     "img": "https://m.media-amazon.com/images/I/41E1VtseCNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00IXCG03S?tag=fineartslab-21",
     "active": true,
@@ -273,7 +273,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-23"
@@ -483,7 +483,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-23"
@@ -500,17 +500,16 @@
     "title": "Philips Avance Collection Food processor 1300W, Compact 4 in 1 setup, 3.4 L bowl, One touch auto buttons - HR7778",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 14200,
+    "price": 13050,
     "img": "https://m.media-amazon.com/images/I/41nhVDe9KUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07C335CKW?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-11-29",
+    "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 47,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-11-29",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-23"
   },
   {
@@ -622,8 +621,10 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-23",
+    "lastSeenOut": "2026-12-23"
   },
   {
     "asin": "B0H42D1XRR",
@@ -734,7 +735,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-23"
@@ -756,7 +757,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-23"
@@ -1013,7 +1014,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-12"
@@ -1059,7 +1060,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-23"
@@ -1124,7 +1125,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-23"
@@ -1272,7 +1273,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-23",
     "reason": "out-of-stock"
@@ -1874,7 +1875,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-19"
@@ -2020,7 +2021,7 @@
     "title": "LumaBella LB-56019 Wonder Chopper 2L 500W Food Processor - A1-533",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 655,
+    "price": 780,
     "img": "https://m.media-amazon.com/images/I/41kUpfarguL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L7R6WV?tag=fineartslab-21",
     "active": true,
@@ -2288,7 +2289,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 31,
+    "missCount": 32,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2311,7 +2312,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -2336,7 +2337,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-23"
@@ -2514,7 +2515,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -2624,7 +2625,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-23",
     "outOfStockSince": "2026-12-17"
@@ -2756,7 +2757,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-23"
@@ -2824,7 +2825,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-23"
@@ -2957,7 +2958,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-23"
@@ -3287,7 +3288,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 10999,
     "outOfStockSince": "2026-12-22",
@@ -3359,7 +3360,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-23"
@@ -3384,7 +3385,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-23"
