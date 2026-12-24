@@ -12,7 +12,7 @@
     "title": "PHILIPS Air Fryer NA231/00 with touch panel, uses up to 90% less fat, 1700W, 6.2 Liter, with Rapid Air Technology (Black),Cooking window, Extra Large-International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6170.9,
+    "price": 6170.33,
     "img": "https://m.media-amazon.com/images/I/41ptUlLhXUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D1474ZT6?tag=fineartslab-21",
     "active": true,
@@ -163,7 +163,7 @@
     "title": "Kenwood HFP72.000BK Air fryer without oil 1800 watts with a capacity of 7 liters and automatic programs for cooking and grilling - digital - black color",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5899,
+    "price": 5890,
     "img": "https://m.media-amazon.com/images/I/41jCYsCraVL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJQXKM7L?tag=fineartslab-21",
     "active": true,
@@ -271,7 +271,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-08"
@@ -296,8 +296,10 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-24",
+    "lastSeenOut": "2026-12-24"
   },
   {
     "asin": "B0CWP7WXB6",
@@ -311,7 +313,7 @@
     "title": "Philips Air Fryer 2000 Series 6.2L – Healthy Frying with RapidAir Technology, 13 Cooking Programs, Touchscreen, Viewing Window, Up to 90% Less Fat, Dishwasher Safe (NA230/09)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6190.9,
+    "price": 6179.78,
     "img": "https://m.media-amazon.com/images/I/41A5vRHHj+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CWP7WXB6?tag=fineartslab-21",
     "active": false,
@@ -344,7 +346,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-16"
@@ -395,7 +397,7 @@
     "lastGood": "2026-12-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "lastSeenOut": "2026-12-24",
     "reason": "out-of-stock",
     "list": 3299,
@@ -421,7 +423,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-24"
@@ -514,7 +516,7 @@
     "lastGood": "2026-12-09",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-09"
@@ -634,7 +636,7 @@
     "lastGood": "2026-12-15",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -770,7 +772,7 @@
     "title": "Tefal Easy Fry Classic 2in1 Air Fryer and Grill 4.2 Litre Capacity 8 Programs Black EY501, 1,550W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4458.05,
+    "price": 4458.1,
     "img": "https://m.media-amazon.com/images/I/41ZLXJMh7CL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09CQCF1FH?tag=fineartslab-21",
     "active": true,
@@ -944,7 +946,7 @@
     "lastGood": "2026-12-14",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-15"
@@ -1133,7 +1135,7 @@
     "lastGood": "2026-12-20",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-20"
@@ -1157,10 +1159,11 @@
     "lastGood": "2026-12-24",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 0,
-    "lastSeenOut": "2026-12-14",
+    "oosCount": 1,
+    "lastSeenOut": "2026-12-24",
     "reason": null,
-    "list": 5972.97
+    "list": 5972.97,
+    "outOfStockSince": "2026-12-24"
   },
   {
     "asin": "B0FFHMBKCL",
@@ -1394,7 +1397,7 @@
     "lastGood": "2026-11-22",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-24",
     "reason": "out-of-stock"
@@ -1419,7 +1422,7 @@
     "lastGood": "2026-12-06",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-06"
@@ -1515,7 +1518,7 @@
     "lastGood": "2026-12-13",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-14"
@@ -1540,7 +1543,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-24"
@@ -1707,7 +1710,7 @@
     "lastGood": "2026-11-19",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-24",
     "reason": "out-of-stock"
@@ -2043,7 +2046,7 @@
     "title": "Philips Airfryer 1000 Series - 3.2L, 1300W, Rapid Air Technology, Analogue, Connected to HomeID App, Black - NA110/00",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4439,
+    "price": 4399,
     "img": "https://m.media-amazon.com/images/I/31VvveKuiGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DCNXSY24?tag=fineartslab-21",
     "active": true,
@@ -2165,7 +2168,7 @@
     "title": "Philips Airfryer 3000 Series 7.2L, Cooking Window, 16-In-1 Airfryer, Rapidair Plus Technology, Fat Removal, Homeid Recipe App, Easy To Clean (Na342/09), Black Body/Copper Handle",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 9840,
+    "price": 9899,
     "img": "https://m.media-amazon.com/images/I/31H4ECNXAjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D9W76ZDV?tag=fineartslab-21",
     "active": true,
@@ -2245,7 +2248,7 @@
     "lastGood": "2026-11-26",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-24"
@@ -2571,7 +2574,7 @@
     "lastGood": "2026-12-12",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-24"
@@ -2619,7 +2622,7 @@
     "lastGood": "2026-11-27",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-24"
@@ -2643,7 +2646,7 @@
     "lastGood": "2026-11-25",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-24"
@@ -2690,7 +2693,7 @@
     "lastGood": "2026-12-01",
     "source": "legacy",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-02"
@@ -2895,7 +2898,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-11-28"
@@ -2945,7 +2948,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-16"
@@ -3047,7 +3050,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-16"
@@ -3146,7 +3149,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-14"
@@ -3292,7 +3295,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -3309,7 +3312,7 @@
     "title": "Philips Essential Air Fryer With Rapid Air Technology, 4.1L Capacity, Analogue, 12-in-1 Cooking Functions, 1400 W, 220V Supply Voltage, 50Hz, Black, HD9200/90 - International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5732.43,
+    "price": 5499,
     "img": "https://m.media-amazon.com/images/I/31oCyAk-9pL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C1J53X89?tag=fineartslab-21",
     "active": true,
@@ -3495,7 +3498,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-24"
@@ -3561,7 +3564,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-24"
@@ -3587,7 +3590,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-24"
@@ -3638,7 +3641,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-24"
@@ -3779,7 +3782,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-24"
@@ -3970,7 +3973,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-10"
@@ -4134,7 +4137,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "filtered",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-24"
@@ -4185,8 +4188,10 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-24",
+    "lastSeenOut": "2026-12-24"
   },
   {
     "asin": "B0CFYCKHTS",
@@ -4208,7 +4213,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-24"
@@ -4423,7 +4428,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-24"
@@ -4587,7 +4592,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-24"
@@ -4657,7 +4662,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-24"
@@ -4727,7 +4732,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -4797,7 +4802,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 67,
+    "oosCount": 68,
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-24",
     "reason": "out-of-stock"
@@ -4840,7 +4845,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-24"
@@ -4910,7 +4915,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -5138,7 +5143,7 @@
     "lastGood": "2026-12-22",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -5212,7 +5217,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -5285,7 +5290,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-24"
@@ -5305,13 +5310,13 @@
     "price": 6488,
     "img": "https://m.media-amazon.com/images/I/41ePqXGX1+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09GKSSH91?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-24"
   },
@@ -5383,7 +5388,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-24"
@@ -5764,7 +5769,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-20"
@@ -6039,7 +6044,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "type": "large",
     "outOfStockSince": "2026-12-03",
@@ -6140,7 +6145,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "type": "compact",
     "outOfStockSince": "2026-12-15",
@@ -6214,7 +6219,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-24"
@@ -6238,7 +6243,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 34,
+    "missCount": 35,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6254,7 +6259,7 @@
     "title": "Air Fryer 5L Electric Air Fryer/5L Large Capacity 1200W | Home Use",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1197,
+    "price": 1198,
     "img": "https://m.media-amazon.com/images/I/41MX8YSJezL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5JV89KP?tag=fineartslab-21",
     "active": true,
@@ -6277,7 +6282,7 @@
     "title": "Dollar Air Fryer L - 2500W, 50Hz, 6L, 1kg, Analog, Rapid Air Technology, HomeID Connected, Black - HD9200/90",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1189,
+    "price": 1188,
     "img": "https://m.media-amazon.com/images/I/41MX8YSJezL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5JVMLDP?tag=fineartslab-21",
     "active": true,
@@ -6552,7 +6557,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -6628,7 +6633,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-24"
@@ -6891,7 +6896,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-24"
@@ -7071,7 +7076,7 @@
     "title": "Luma Bella - Digital Air Fryer 8L, 2000W - A1-28",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3629,
+    "price": 3689,
     "img": "https://m.media-amazon.com/images/I/41y0ijxmsdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H46LKWTY?tag=fineartslab-21",
     "active": true,
@@ -7356,7 +7361,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-24"
@@ -7568,7 +7573,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-24"
@@ -7592,7 +7597,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-24"
@@ -7916,7 +7921,7 @@
     "title": "Nutricook Air Fryer 2, 5.5 Liters, 1700 Watts, Digital Control Panel Display, 10 Preset Programs With Built-In Preheat Function, Stainless Steel + CRED Chopper 650 ml, 2yrs Warranty, Amazon exclusive",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5499,
+    "price": 5399,
     "img": "https://m.media-amazon.com/images/I/413gHfTzElL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C5MC7S1Z?tag=fineartslab-21",
     "active": true,
@@ -7947,7 +7952,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-23"
@@ -8087,7 +8092,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-24"
@@ -8229,7 +8234,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-24"
@@ -8314,7 +8319,7 @@
     "title": "Philips Essential Air Fryer XL 1.2KG, 6.2L Capacity, Digital Screen,Black – International Warranty – HD9270/90",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7699,
+    "price": 7499,
     "img": "https://m.media-amazon.com/images/I/31VUn4wHkOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09RHXD4T6?tag=fineartslab-21",
     "active": true,
@@ -8435,7 +8440,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "list": 7976,
     "outOfStockSince": "2026-12-23",
@@ -8507,7 +8512,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-24"
@@ -8738,7 +8743,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-24"
@@ -8810,7 +8815,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -8836,7 +8841,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-24"
@@ -8883,7 +8888,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -8953,7 +8958,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-24"
@@ -8978,7 +8983,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-24"
@@ -9049,7 +9054,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-24"
@@ -9073,7 +9078,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
