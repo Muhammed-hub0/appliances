@@ -19,7 +19,7 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 929,
@@ -45,7 +45,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "list": 2868,
     "outOfStockSince": "2026-12-23",
@@ -71,7 +71,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-13"
@@ -111,7 +111,7 @@
     "title": "Braun PurShine Water Kettle, 2200 Watts, 1.7L Capacity, Stainless Steel/Black – International Warranty – WK 1500 Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2125,
+    "price": 2075,
     "img": "https://m.media-amazon.com/images/I/41bWS1j3ZsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BSF9Q7Y9?tag=fineartslab-21",
     "active": true,
@@ -135,18 +135,18 @@
     "title": "KENWOOD Glass Kettle 1.7L Cordless Electric Kettle 2200W with Auto Shut-Off & Removable Mesh Filter ZJG08.000CL Clear/Silver/Black - (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2179,
+    "price": 1996.35,
     "img": "https://m.media-amazon.com/images/I/41HX32RB0ML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08J868N1S?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-17",
+    "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-24",
-    "outOfStockSince": "2026-12-17"
+    "list": 2126.88
   },
   {
     "asin": "B08J7PCCCX",
@@ -168,7 +168,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-19"
@@ -193,7 +193,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-21"
@@ -218,7 +218,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-03"
@@ -243,7 +243,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-10"
@@ -359,10 +359,12 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
     "type": "glass",
-    "list": 1599
+    "list": 1599,
+    "outOfStockSince": "2026-12-24",
+    "lastSeenOut": "2026-12-24"
   },
   {
     "asin": "B08XJSCJYW",
@@ -551,7 +553,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-19"
@@ -636,7 +638,7 @@
     "title": "PHILIPS Daily Collection Stainless Steel Kettle with Spring Lid, Light Indicator, 1.7L - HD9350",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2474.9,
+    "price": 2449,
     "img": "https://m.media-amazon.com/images/I/31arjApjiSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07NDZMRCP?tag=fineartslab-21",
     "active": true,
@@ -658,7 +660,7 @@
     "title": "Braun Breakfast1 Collection WK1100WH Kettle, 360° Removable Rotating Base, Limescale Filter, 1.7 Litres Capacity, BPA Free, 2200W, Plastic, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1695,
+    "price": 1690,
     "img": "https://m.media-amazon.com/images/I/31qebw-r-sL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B093ZW7MXQ?tag=fineartslab-21",
     "active": true,
@@ -731,13 +733,13 @@
     "price": 1508.25,
     "img": "https://m.media-amazon.com/images/I/511BgNkTr6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HK3Q99ZQ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 2500,
     "outOfStockSince": "2026-12-24"
@@ -751,7 +753,7 @@
     "title": "Kenwood ZJP00.000BK Electric Kettle International warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1528.55,
+    "price": 1426,
     "img": "https://m.media-amazon.com/images/I/41-CuU9iG6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08J7QDWYN?tag=fineartslab-21",
     "active": true,
@@ -779,7 +781,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-24"
@@ -804,10 +806,11 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-23",
-    "list": 1353
+    "lastSeenOut": "2026-12-24",
+    "list": 1353,
+    "outOfStockSince": "2026-12-24"
   },
   {
     "asin": "B0GSRM9LQN",
@@ -853,7 +856,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-14"
@@ -878,7 +881,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-16"
@@ -953,7 +956,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -1270,7 +1273,7 @@
     "title": "Kenwood Kettle 1.7L Cordless Electric Kettle 2200W With Auto Shut-Off & Removable Mesh Filter Zjp00.000Wh White - (International Warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1433.3,
+    "price": 1427,
     "img": "https://m.media-amazon.com/images/I/31033ESYL7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08J7NGZVL?tag=fineartslab-21",
     "active": true,
@@ -1350,7 +1353,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-20"
@@ -1398,7 +1401,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-17"
@@ -1517,7 +1520,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-16"
@@ -1648,7 +1651,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-09"
@@ -1941,7 +1944,7 @@
     "title": "TECHZONE Premium Glass Electric Kettle with Digital Temperature Display – 1.5 L Fast Boil Water Kettle for Tea & Coffee, Precise Temperature Control, Safe & Stylish Kitchen Essential",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1053.5,
+    "price": 1031.5,
     "img": "https://m.media-amazon.com/images/I/41DNyHuHZtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G6FNQKC6?tag=fineartslab-21",
     "active": true,
@@ -2039,7 +2042,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -2387,7 +2390,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-11"
@@ -2518,9 +2521,10 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-01"
+    "lastSeenOut": "2026-12-24",
+    "outOfStockSince": "2026-12-24"
   },
   {
     "asin": "B0C19HMH71",
@@ -2566,7 +2570,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-12"
@@ -2591,7 +2595,7 @@
     "lastGood": "2026-12-18",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "list": 2535,
     "outOfStockSince": "2026-12-19",
@@ -2675,17 +2679,16 @@
     "title": "Black & Decker Less than 1 Liter Travel Kettle - TR250JA-B",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1549.95,
+    "price": 1550,
     "img": "https://m.media-amazon.com/images/I/31fGV7wbtzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07B6TZNWT?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-02",
+    "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 46,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-03",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-24"
   },
   {
@@ -2848,7 +2851,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "list": 1825,
     "outOfStockSince": "2026-12-20",
@@ -2896,7 +2899,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "list": 2424,
     "outOfStockSince": "2026-12-24",
@@ -3032,7 +3035,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-24"
@@ -3057,7 +3060,7 @@
     "lastGood": "2026-12-18",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-18"
@@ -3105,7 +3108,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-24"
@@ -3130,7 +3133,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-23"
@@ -3432,7 +3435,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-24"
@@ -3479,7 +3482,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-10"
@@ -3503,7 +3506,7 @@
     "lastGood": "2026-12-22",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-22"
@@ -3527,7 +3530,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-24"
@@ -3572,7 +3575,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-24"
@@ -3594,7 +3597,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-24"
@@ -3616,7 +3619,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-21"
@@ -3687,7 +3690,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 852,
@@ -3941,7 +3944,7 @@
     "lastGood": "2026-12-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "filtered",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-02"
@@ -3986,7 +3989,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -4034,7 +4037,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-24"
@@ -4282,7 +4285,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-19"
@@ -4375,7 +4378,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-24"
@@ -4419,7 +4422,7 @@
     "lastGood": "2026-12-04",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-24"
@@ -4622,7 +4625,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 10827.55,
@@ -4648,7 +4651,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-24"
@@ -4718,7 +4721,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 772.93,
@@ -4815,7 +4818,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-24"
@@ -4905,7 +4908,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 61,
+    "oosCount": 62,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-24"
@@ -4974,7 +4977,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-12"
@@ -5079,7 +5082,7 @@
     "title": "Russell Hobbs 26050-70 kettle `Honeycomb`, 1,7 Liter white",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4055.36,
+    "price": 4054.48,
     "img": "https://m.media-amazon.com/images/I/31xVKRgi31L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08L1YMRG2?tag=fineartslab-21",
     "active": true,
@@ -5099,7 +5102,7 @@
     "title": "SMEG KLF03 Retro Style Electric Kettle Variable Temperature Green",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 12999.99,
+    "price": 13200,
     "img": "https://m.media-amazon.com/images/I/41hqwGPh--L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B077PMH82M?tag=fineartslab-21",
     "active": true,
@@ -5195,7 +5198,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-24"
@@ -5264,7 +5267,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-24"
@@ -5288,7 +5291,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-24"
@@ -5313,7 +5316,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-17"
@@ -5423,7 +5426,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-20"
@@ -5574,7 +5577,7 @@
     "title": "Alcatel - kettle - electric silicone - foldable",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 282.92,
+    "price": 265.82,
     "img": "https://m.media-amazon.com/images/I/314HVW3qtqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09J198VL9?tag=fineartslab-21",
     "active": true,
@@ -5583,7 +5586,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 282.92
   },
   {
     "asin": "B0CBZRCR1S",
@@ -5695,7 +5699,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-23"
@@ -5717,7 +5721,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-21"
@@ -5821,7 +5825,7 @@
     "title": "0.5L Stainless Steel Mini Electric Kettle Portable Travel Water Kettle",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 416.06,
+    "price": 305,
     "img": "https://m.media-amazon.com/images/I/31ZMVutzI8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FWZ39S7T?tag=fineartslab-21",
     "active": true,
@@ -6086,15 +6090,14 @@
     "price": 424.08,
     "img": "https://m.media-amazon.com/images/I/31Z76V+Z5nL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3LBGCK9?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-23",
+    "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-24",
-    "outOfStockSince": "2026-12-24"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-24"
   },
   {
     "asin": "B0G34X25MT",
@@ -6473,8 +6476,10 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-24",
+    "lastSeenOut": "2026-12-24"
   },
   {
     "asin": "B0F7HXLLL9",
@@ -6517,7 +6522,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-24"
@@ -6716,7 +6721,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-24"
@@ -6764,7 +6769,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-24"
@@ -6922,7 +6927,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -6967,7 +6972,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -7129,7 +7134,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-24"
@@ -7472,7 +7477,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -7629,7 +7634,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-24"
@@ -7936,7 +7941,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "outOfStockSince": "2026-12-20"
@@ -7960,7 +7965,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-24"
@@ -8051,7 +8056,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-24"
@@ -8184,7 +8189,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-24"
@@ -8475,7 +8480,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-24"
@@ -8567,7 +8572,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-24"
@@ -8637,7 +8642,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-24"
@@ -8770,7 +8775,7 @@
     "title": "DSP Electric Kettle - Fast Boil, Automatic Shut-Off, Boil-Dry Protection, LED Indicator Light, Stainless Steel Water Boiler (KK1137, 1.7 L)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1385.15,
+    "price": 1329.05,
     "img": "https://m.media-amazon.com/images/I/4120oSJjNlL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DWKTJJB1?tag=fineartslab-21",
     "active": true,
@@ -9172,7 +9177,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-24"
@@ -9305,7 +9310,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-24"
@@ -9410,7 +9415,7 @@
     "title": "Braun Essentials PurShine Kettle WK1500WH, 1.7L Stainless Steel Rapid Boil Kettle with 360° Rotating Base, 2200W, Stainless Steel/White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2300,
+    "price": 2075,
     "img": "https://m.media-amazon.com/images/I/31ZTs5Igq3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D2XPNSYL?tag=fineartslab-21",
     "active": true,
@@ -9420,7 +9425,8 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2026-12-16",
+    "list": 2249.5
   },
   {
     "asin": "B0CCDJMX6V",
@@ -9508,7 +9514,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-24"
@@ -9533,7 +9539,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-24",
     "list": 2599,
@@ -9666,7 +9672,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-24"
@@ -9806,7 +9812,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-24"
@@ -9850,7 +9856,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "list": 4300,
     "outOfStockSince": "2026-12-22",
@@ -9899,7 +9905,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-24"
