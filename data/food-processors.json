@@ -36,7 +36,7 @@
     "title": "Braun FP 3235 SI PurEase 12 in 1 Food processor, 800W, 2.1L Bowl, Metal Design, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7550,
+    "price": 7047.17,
     "img": "https://m.media-amazon.com/images/I/41YC0D0Wd1L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08V11HCW8?tag=fineartslab-21",
     "active": true,
@@ -68,7 +68,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-19"
@@ -155,7 +155,7 @@
     "title": "Braun PureEase Food Processor, 800 Watts, Black – International Warranty – FP3132BK",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4900,
+    "price": 4926.08,
     "img": "https://m.media-amazon.com/images/I/410glWp-TJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086Q435F4?tag=fineartslab-21",
     "active": true,
@@ -249,9 +249,10 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-25"
+    "lastSeenOut": "2026-12-25",
+    "outOfStockSince": "2026-12-25"
   },
   {
     "asin": "B0BC1YZK6H",
@@ -273,7 +274,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-25"
@@ -483,7 +484,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-25"
@@ -621,7 +622,7 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-25"
@@ -637,7 +638,7 @@
     "title": "Fresh 2 Litre Electric Food Processor Black with Egg Whisk,600 Watts, Stainless Steel, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1138.13,
+    "price": 1350,
     "img": "https://m.media-amazon.com/images/I/313qke2wsAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H42D1XRR?tag=fineartslab-21",
     "active": true,
@@ -646,8 +647,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 1299
+    "reason": null
   },
   {
     "asin": "B01L93HG8K",
@@ -735,7 +735,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-25"
@@ -1013,7 +1013,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-24"
@@ -1059,7 +1059,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-25"
@@ -1124,7 +1124,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-25"
@@ -1517,7 +1517,7 @@
     "title": "Winning Star ST-5583 Multifunctional Electric Food Processor, 1.8 Liter Capacity",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4162.06,
+    "price": 4522.14,
     "img": "https://m.media-amazon.com/images/I/319B5bzW5gL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1H1C238?tag=fineartslab-21",
     "active": true,
@@ -1689,8 +1689,10 @@
     "lastGood": "2026-12-25",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-25",
+    "lastSeenOut": "2026-12-25"
   },
   {
     "asin": "B0B7H55ZRR",
@@ -1873,7 +1875,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-19"
@@ -2127,7 +2129,7 @@
     "title": "Electric Mini Chopper Food Processor 2/3L, 4 Blades Dual Level 2 Speeds, Stainless Steel Bowl, Kitchen Food Processor for Mincing and Mixing Meat, Vegetable, Fruit, Onion, 3L Stainless Steel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 650.43,
+    "price": 585.39,
     "img": "https://m.media-amazon.com/images/I/51rzaFMEeOL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DCZR1NRS?tag=fineartslab-21",
     "active": true,
@@ -2287,7 +2289,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 38,
+    "missCount": 39,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2310,7 +2312,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-25"
@@ -2335,7 +2337,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-25"
@@ -2513,7 +2515,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-25"
@@ -2623,7 +2625,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-25",
     "outOfStockSince": "2026-12-17"
@@ -2755,7 +2757,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-25"
@@ -2823,7 +2825,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-25"
@@ -2948,7 +2950,7 @@
     "title": "Chopper Hyper Jumbo Electric Food Processor & Meat Grinder, 10-Liter Capacity, 1800W Powerful Motor, Durable Stainless Steel Bowl - Model ALSAIF E02430",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4190,
+    "price": 4940,
     "img": "https://m.media-amazon.com/images/I/41EYcmnW7QL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GK24K67H?tag=fineartslab-21",
     "active": true,
@@ -3285,7 +3287,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "list": 10999,
     "outOfStockSince": "2026-12-22",
@@ -3357,7 +3359,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-25"
@@ -3382,7 +3384,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-25"
