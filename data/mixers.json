@@ -113,7 +113,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-13"
@@ -179,16 +179,15 @@
     "price": 1240,
     "img": "https://m.media-amazon.com/images/I/31jCzx23UbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GKHH98RW?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-26",
+    "lastGood": "2026-12-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "list": 1299,
-    "lastSeenOut": "2026-12-27",
-    "outOfStockSince": "2026-12-27"
+    "lastSeenOut": "2026-12-27"
   },
   {
     "asin": "B0CQYSDC7C",
@@ -209,7 +208,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-27"
@@ -294,7 +293,7 @@
     "title": "Mienta - hand mixer easy plus - bt-bm1-200w - white",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 710,
+    "price": 745,
     "img": "https://m.media-amazon.com/images/I/31mc12q7oML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08XS1H42D?tag=fineartslab-21",
     "active": true,
@@ -303,8 +302,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 739.5
+    "reason": null
   },
   {
     "asin": "B0HLD4K6D8",
@@ -325,7 +323,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-27"
@@ -396,7 +394,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-27"
@@ -440,7 +438,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-07"
@@ -551,7 +549,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "list": 1848,
     "outOfStockSince": "2026-12-22",
@@ -949,7 +947,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "filtered",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-27"
@@ -998,7 +996,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-27"
@@ -1213,7 +1211,7 @@
     "title": "7speeds Stainless Steel Electric Hand Mixer Chitomax 7-Speed Electric Hand Mixer Hand-Held Mixers To Make Cakes Egg Beater Mixing Machine",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 281.14,
+    "price": 290.56,
     "img": "https://m.media-amazon.com/images/I/31MVMtrcHPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07P91YX22?tag=fineartslab-21",
     "active": true,
@@ -1321,7 +1319,7 @@
     "title": "Winning Star Hand Mixer St-5534",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 661.97,
+    "price": 595.77,
     "img": "https://m.media-amazon.com/images/I/41IVPj4h3hL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DVTKGX4T?tag=fineartslab-21",
     "active": true,
@@ -1511,7 +1509,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "filtered",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-11-28"
@@ -1533,7 +1531,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-27"
@@ -2218,12 +2216,11 @@
     "url": "https://www.amazon.eg/dp/B0HBBCK2KW?tag=fineartslab-21",
     "active": false,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-06",
+    "lastGood": "2026-12-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 0,
     "reason": "filtered",
-    "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-27"
   },
   {
@@ -2265,7 +2262,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-16"
@@ -2485,7 +2482,7 @@
     "title": "Fresh Stand mixer 8Litres 1900 W, Beige",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6299,
+    "price": 6325.35,
     "img": "https://m.media-amazon.com/images/I/41nFOMiD-VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01L1UBT8E?tag=fineartslab-21",
     "active": true,
@@ -2509,7 +2506,7 @@
     "title": "7 Speed Electric Hand Mixer Kitchen Tools",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 242,
+    "price": 229,
     "img": "https://m.media-amazon.com/images/I/31-xCoh8BoL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09NNMGXTK?tag=fineartslab-21",
     "active": true,
@@ -2519,7 +2516,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "list": 260.45
+    "list": 242.9
   },
   {
     "asin": "B093L3QGD6",
@@ -2541,7 +2538,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-27"
@@ -2673,7 +2670,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-27"
@@ -2783,7 +2780,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "filtered",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-08"
@@ -2805,7 +2802,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-27"
@@ -2850,7 +2847,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "filtered",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-20"
@@ -2866,7 +2863,7 @@
     "title": "مضرب بيض يدوى بلاستيك الوان JMK-6003 300W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 334.13,
+    "price": 289,
     "img": "https://m.media-amazon.com/images/I/11aWS8BfY+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F74LQCHM?tag=fineartslab-21",
     "active": true,
@@ -2894,7 +2891,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-20"
@@ -2961,9 +2958,11 @@
     "lastGood": "2026-12-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": "filtered",
-    "type": "hand"
+    "type": "hand",
+    "outOfStockSince": "2026-12-27",
+    "lastSeenOut": "2026-12-27"
   },
   {
     "asin": "B088PXPDJ9",
@@ -3032,7 +3031,7 @@
     "lastGood": "2026-12-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "type": "hand",
     "list": 1310.36,
@@ -3318,7 +3317,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-19"
@@ -3340,7 +3339,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-27"
@@ -3446,7 +3445,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -3574,7 +3573,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-27"
@@ -3892,7 +3891,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-27"
@@ -3935,7 +3934,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-26"
@@ -4405,8 +4404,10 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-27",
+    "lastSeenOut": "2026-12-27"
   },
   {
     "asin": "B0D5ZZ1M9Q",
@@ -4662,7 +4663,7 @@
     "title": "Black & White dough mixer, H-3500, 4L, 5 speed, 400w, Black (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1512,
+    "price": 1624,
     "img": "https://m.media-amazon.com/images/I/31YQpgLxISL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00K5FKDKM?tag=fineartslab-21",
     "active": true,
@@ -4874,7 +4875,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-16"
@@ -5231,7 +5232,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-27"
@@ -5477,7 +5478,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-27"
@@ -5741,7 +5742,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-27"
@@ -5803,7 +5804,7 @@
     "title": "BLACK&WHITE Black & White 1300W 5.5L 6 Speeds Dough Mixer, Silver, SC-217",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5445,
+    "price": 5400,
     "img": "https://m.media-amazon.com/images/I/41EupskmYsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D77TRP3P?tag=fineartslab-21",
     "active": true,
@@ -5833,7 +5834,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -5857,7 +5858,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-27"
@@ -5880,7 +5881,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 43,
+    "missCount": 44,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -6019,7 +6020,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-27"
@@ -6106,13 +6107,13 @@
     "price": 6350,
     "img": "https://m.media-amazon.com/images/I/418eJ4XgjHL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJ53R7CQ?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-27"
   },
@@ -6462,7 +6463,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-14"
@@ -6797,7 +6798,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-27"
@@ -6863,7 +6864,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-27"
@@ -6887,7 +6888,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-27"
@@ -6976,7 +6977,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-27"
@@ -7065,7 +7066,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-27"
@@ -7089,7 +7090,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-27"
@@ -7170,7 +7171,7 @@
     "title": "Rafal 7L Stand Mixer, 1800W, Rose Gold, 6 Speeds",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8719,
+    "price": 8698,
     "img": "https://m.media-amazon.com/images/I/41QIJsWoPdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HT2DDYTY?tag=fineartslab-21",
     "active": true,
@@ -7263,7 +7264,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-27"
@@ -7327,7 +7328,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-27"
@@ -7606,7 +7607,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-27"
@@ -7697,7 +7698,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-27"
@@ -7850,7 +7851,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-27"
@@ -7874,7 +7875,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-27"
@@ -7930,7 +7931,7 @@
     "title": "Black&White Silvo SV-1222D Digital Stainless Steel Stand Mixer with Full Metal Attachments, 12.5 Liter Capacity, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7999,
+    "price": 8124,
     "img": "https://m.media-amazon.com/images/I/31X2qQO5J2L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G4MJ2YGM?tag=fineartslab-21",
     "active": true,
@@ -7961,7 +7962,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-27"
@@ -7985,7 +7986,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-27"
@@ -8010,7 +8011,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-27"
@@ -8035,7 +8036,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -8128,7 +8129,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-27"
@@ -8195,7 +8196,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-27"
@@ -8261,7 +8262,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-27"
@@ -8285,7 +8286,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-27"
