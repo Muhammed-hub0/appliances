@@ -68,7 +68,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-19"
@@ -84,7 +84,7 @@
     "title": "Mienta Food processor 1000W- 28 Functions- FP141535A",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3307.85,
+    "price": 3250,
     "img": "https://m.media-amazon.com/images/I/41VH+AYoJ4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FHQPN7XY?tag=fineartslab-21",
     "active": true,
@@ -177,7 +177,7 @@
     "title": "Fresh Food Processor FP402 7 In 1 1000W,Assorted Colors",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3720,
+    "price": 3710,
     "img": "https://m.media-amazon.com/images/I/41JigJwagFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08X63H6FW?tag=fineartslab-21",
     "active": true,
@@ -249,7 +249,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-25"
@@ -274,7 +274,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 68,
+    "oosCount": 69,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-27"
@@ -484,7 +484,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-27"
@@ -622,7 +622,7 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-27"
@@ -735,7 +735,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-27"
@@ -880,7 +880,7 @@
     "title": "Handheld Cutter, Portable Vegetable Cutter, Manual Food Processor, Suitable for Vegetables, Ginger, Garlic, Fruits (Blue 500 ml)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 250,
+    "price": 199,
     "img": "https://m.media-amazon.com/images/I/41AhCt7JQcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F2GJB134?tag=fineartslab-21",
     "active": true,
@@ -1013,7 +1013,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-24"
@@ -1059,7 +1059,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-27"
@@ -1124,7 +1124,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-27"
@@ -1742,7 +1742,7 @@
     "title": "250ml Electric Baby Food Processor Baby Food Processor Vegetable Fruit Meat Garlic Ginger Fruit Juicer",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 365,
+    "price": 328.5,
     "img": "https://m.media-amazon.com/images/I/41LiguGXADL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HM8DQP3J?tag=fineartslab-21",
     "active": true,
@@ -1751,7 +1751,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 365
   },
   {
     "asin": "B0GRR5DFVR",
@@ -1874,7 +1875,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-19"
@@ -1954,7 +1955,7 @@
     "title": "Electric Food Processor with Stainless Steel Bowl, 3L Capacity, Meat Grinder Chopper with Safety Lock",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 552,
+    "price": 444,
     "img": "https://m.media-amazon.com/images/I/21S6fj9dbtL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0G35112HZ?tag=fineartslab-21",
     "active": true,
@@ -2288,7 +2289,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 43,
+    "missCount": 44,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2311,7 +2312,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -2336,7 +2337,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-27"
@@ -2514,7 +2515,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -2624,7 +2625,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-27",
     "outOfStockSince": "2026-12-17"
@@ -2756,7 +2757,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-27"
@@ -2824,7 +2825,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-27"
@@ -2912,7 +2913,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-27"
@@ -3288,7 +3289,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "list": 10999,
     "outOfStockSince": "2026-12-22",
@@ -3360,7 +3361,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-27"
@@ -3385,7 +3386,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-27"
