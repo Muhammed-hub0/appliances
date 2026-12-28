@@ -113,7 +113,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-13"
@@ -129,7 +129,7 @@
     "title": "Kenwood Hand Mixer, 450 Watt, White - HMP30.A0SI",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1916.9,
+    "price": 1922.43,
     "img": "https://m.media-amazon.com/images/I/31UcANT9DqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B083JKYLZK?tag=fineartslab-21",
     "active": true,
@@ -208,7 +208,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-28"
@@ -323,7 +323,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-28"
@@ -394,7 +394,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-28"
@@ -438,7 +438,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-07"
@@ -549,7 +549,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "list": 1848,
     "outOfStockSince": "2026-12-22",
@@ -780,9 +780,10 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-23"
+    "lastSeenOut": "2026-12-28",
+    "outOfStockSince": "2026-12-28"
   },
   {
     "asin": "B0HKG51VL3",
@@ -877,7 +878,7 @@
     "title": "DSP 25 Watt 800ml Nescafe Electric Milk Mixer KA3069",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 414.5,
+    "price": 485,
     "img": "https://m.media-amazon.com/images/I/218k+fItDrL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BVLX8QR1?tag=fineartslab-21",
     "active": false,
@@ -886,8 +887,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered",
-    "list": 476
+    "reason": "filtered"
   },
   {
     "asin": "B093D19TJ5",
@@ -947,7 +947,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-28"
@@ -996,7 +996,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-28"
@@ -1012,7 +1012,7 @@
     "title": "Braun Multiquick Hand Mixer 1000 Watt with ActiveBlade Technology, Black / Stainless Steel, International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4898.95,
+    "price": 5198.95,
     "img": "https://m.media-amazon.com/images/I/319UeDiBAgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07YNBNB7V?tag=fineartslab-21",
     "active": true,
@@ -1509,7 +1509,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "filtered",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-11-28"
@@ -1531,7 +1531,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 58,
+    "oosCount": 59,
     "reason": "filtered",
     "outOfStockSince": "2026-12-02",
     "lastSeenOut": "2026-12-28"
@@ -2262,7 +2262,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-16"
@@ -2416,7 +2416,7 @@
     "title": "Magico Home MF-7000 Multifunctional Mixer Robot – 7000 W, 15-Speed Stand Mixer with 2 L Bowl & 8-Tooth Stainless-Steel “Kibbh” & “Weapon” Blades, Multicolor",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 799,
+    "price": 820,
     "img": "https://m.media-amazon.com/images/I/41OnJc0ju7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DY59C85J?tag=fineartslab-21",
     "active": true,
@@ -2482,7 +2482,7 @@
     "title": "Fresh Stand mixer 8Litres 1900 W, Beige",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6325.35,
+    "price": 6299,
     "img": "https://m.media-amazon.com/images/I/41nFOMiD-VL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01L1UBT8E?tag=fineartslab-21",
     "active": true,
@@ -2538,7 +2538,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 67,
+    "oosCount": 68,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-28"
@@ -2670,7 +2670,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-07",
     "lastSeenOut": "2026-12-28"
@@ -2727,7 +2727,7 @@
     "title": "مضرب نسكافيه كهربائي لرغوة الكابتشينو والحليب المخفوق واللاتيه والمشروبات الساخنة مع خفاقة يدوية للرغوة بقوة 30 وات وسعة 80 مل",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 370,
+    "price": 475,
     "img": "https://m.media-amazon.com/images/I/41zJCLnPSPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FPKGKJVP?tag=fineartslab-21",
     "active": true,
@@ -2780,7 +2780,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "filtered",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-08"
@@ -2802,7 +2802,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-28"
@@ -2847,7 +2847,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "filtered",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-20"
@@ -2891,7 +2891,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-20"
@@ -2958,7 +2958,7 @@
     "lastGood": "2026-12-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "filtered",
     "type": "hand",
     "outOfStockSince": "2026-12-27",
@@ -3031,7 +3031,7 @@
     "lastGood": "2026-12-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "filtered",
     "type": "hand",
     "list": 1310.36,
@@ -3247,7 +3247,7 @@
     "title": "Electric Hand Mixer 7 Speeds for Baking and Cooking, Black and White 7 Speeds Multi, Steel Whisks, Suitable for Kneading and Beating, Ergonomic Design, Electric Power Supply",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 323,
+    "price": 293,
     "img": "https://m.media-amazon.com/images/I/51EHp85xqgL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HT3MSPSQ?tag=fineartslab-21",
     "active": true,
@@ -3317,7 +3317,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-19"
@@ -3331,7 +3331,7 @@
     "title": "Super Hand Mixer, White, 7-Speed Electric Whisk with Dough Hook, Egg Beater for Baking, Kitchen Hand Mixer",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 315.72,
+    "price": 339.82,
     "img": "https://m.media-amazon.com/images/I/51LONpeJ+7L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FNBK1Y5G?tag=fineartslab-21",
     "active": true,
@@ -3445,7 +3445,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-28"
@@ -3573,7 +3573,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-28"
@@ -3891,7 +3891,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-28"
@@ -3934,7 +3934,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-26"
@@ -4404,7 +4404,7 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-27",
     "lastSeenOut": "2026-12-28"
@@ -4663,7 +4663,7 @@
     "title": "Black & White dough mixer, H-3500, 4L, 5 speed, 400w, Black (international warranty)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1624,
+    "price": 1599,
     "img": "https://m.media-amazon.com/images/I/31YQpgLxISL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00K5FKDKM?tag=fineartslab-21",
     "active": true,
@@ -4875,7 +4875,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-16"
@@ -5232,7 +5232,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-28"
@@ -5248,7 +5248,7 @@
     "title": "Braun MultiMix 3 Handmixer 500 Watt, White, With Stainless Steel Whisks, Dough Hooks, a Purée Stick, and a 600 ml Mixing and Measuring Cup – HM3105",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3600,
+    "price": 3550,
     "img": "https://m.media-amazon.com/images/I/31bQIgYPOWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B00U91FTSS?tag=fineartslab-21",
     "active": true,
@@ -5478,7 +5478,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-28"
@@ -5742,7 +5742,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-28"
@@ -5834,7 +5834,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-28"
@@ -5858,7 +5858,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-28"
@@ -5881,7 +5881,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 45,
+    "missCount": 46,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -5943,7 +5943,7 @@
     "title": "Touch Elzenouki 40566 Stand Mixer Stainless steel bowl 5 Liters 1200 Watt Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5789,
+    "price": 6102.38,
     "img": "https://m.media-amazon.com/images/I/41Va6vDUtAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09P439878?tag=fineartslab-21",
     "active": true,
@@ -6020,7 +6020,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-28"
@@ -6112,7 +6112,7 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-27"
@@ -6463,7 +6463,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-14"
@@ -6798,7 +6798,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-28"
@@ -6864,7 +6864,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-28"
@@ -6888,7 +6888,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-28"
@@ -6977,7 +6977,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-28"
@@ -6993,7 +6993,7 @@
     "title": "Kenwood Stand Mixer Kitchen Machine HOMEBAKE 1400W, 5L Brushed Steel Bowl, K-Beater, Whisk, Dough Hook, Splash Guard, Variable Speed, Compact Design, KHH01.000SI, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8099,
+    "price": 8049,
     "img": "https://m.media-amazon.com/images/I/41rDGSqbxZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DZ27KXB4?tag=fineartslab-21",
     "active": true,
@@ -7066,7 +7066,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-28"
@@ -7090,7 +7090,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-28"
@@ -7264,7 +7264,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-28"
@@ -7328,7 +7328,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-28"
@@ -7607,7 +7607,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-28",
     "outOfStockSince": "2026-12-27"
@@ -7698,7 +7698,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-28"
@@ -7851,7 +7851,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-28"
@@ -7875,7 +7875,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-28"
@@ -7962,7 +7962,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-28"
@@ -7986,7 +7986,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-28"
@@ -8011,7 +8011,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-28"
@@ -8036,7 +8036,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-28"
@@ -8129,7 +8129,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-28"
@@ -8196,7 +8196,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-28"
@@ -8262,7 +8262,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-28"
@@ -8286,7 +8286,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-28"
