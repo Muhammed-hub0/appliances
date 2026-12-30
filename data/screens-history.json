@@ -2464,9 +2464,9 @@
     }
   ],
   "_meta": {
-    "lastRun": "2026-12-29T23:42:53.574Z",
-    "activeCount": 315,
-    "totalCount": 424,
+    "lastRun": "2026-12-30T05:45:14.969Z",
+    "activeCount": 316,
+    "totalCount": 425,
     "seenAsins": [
       "B0GYZ47JW4",
       "B0H185KP31",
@@ -2616,7 +2616,8 @@
       "B0FNLMFM8X",
       "B0GPN1DKB1",
       "B0HSCGG2QK",
-      "B0CH9WLFTP"
+      "B0CH9WLFTP",
+      "B0F9Z1SS65"
     ],
     "manualSeen": [
       "B0HKRYRWYT",
@@ -4476,6 +4477,12 @@
     {
       "t": "2026-12-29T15:03:29.910Z",
       "p": 14999
+    }
+  ],
+  "B0F9Z1SS65": [
+    {
+      "t": "2026-12-30T05:40:55.438Z",
+      "p": 6999
     }
   ]
 }
