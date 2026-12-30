@@ -126,7 +126,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -365,7 +365,7 @@
     "title": "Xiaomi Monitor A24i 2026, 23.8-Inch FHD IPS Monitor, 144Hz Refresh Rate, 99% sRGB, Delta E < 1 Color Accuracy, HDR10 Support, 3-Side Borderless Design",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5111,
+    "price": 5226.47,
     "img": "https://m.media-amazon.com/images/I/413kiotI0eL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GT67337H?tag=fineartslab-21",
     "active": true,
@@ -417,7 +417,7 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-30"
@@ -618,8 +618,10 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0CQ2YLVJR",
@@ -635,13 +637,13 @@
     "price": 6099,
     "img": "https://m.media-amazon.com/images/I/41zjvG0HmYL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQ2YLVJR?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-30",
     "lastSeenOut": "2026-12-30"
   },
@@ -835,7 +837,7 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -962,14 +964,13 @@
     "price": 7799,
     "img": "https://m.media-amazon.com/images/I/51g2bjrYKbL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FKC4DRWJ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-22",
+    "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-22",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-30"
   },
   {
@@ -991,7 +992,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-30"
@@ -1145,7 +1146,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 54,
+    "missCount": 55,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1434,7 +1435,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -1502,7 +1503,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "list": 9619,
     "outOfStockSince": "2026-12-26",
@@ -1593,7 +1594,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-30"
@@ -1617,7 +1618,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-30",
     "lastSeenOut": "2026-12-30"
@@ -1952,7 +1953,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -1976,7 +1977,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -2044,7 +2045,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -2068,7 +2069,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -2092,7 +2093,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-30"
@@ -2135,7 +2136,7 @@
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-08",
     "source": "search",
-    "missCount": 54,
+    "missCount": 55,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2350,7 +2351,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -2396,7 +2397,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -2476,7 +2477,7 @@
     "title": "LG LED Smart TV 43 inch LM6370 Series Full HD HDR Smart LED TV - 43LM6370PVA",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15499,
+    "price": 15555,
     "img": "https://m.media-amazon.com/images/I/51FDcEHVsXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09BDFDFFS?tag=fineartslab-21",
     "active": true,
@@ -2726,7 +2727,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -2745,14 +2746,13 @@
     "price": 17499,
     "img": "https://m.media-amazon.com/images/I/41YOWzVfbML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F5BL3SCL?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-22",
+    "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-22",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-30"
   },
   {
@@ -3011,7 +3011,7 @@
     "title": "Haier 50 Inch 4K UHD Smart Google TV, 60Hz Refresh Rate, HDR10/HLG, Dolby Digital Decoding, dbx-tv Sound Effect, WiFi Bluetooth 5.1, Netflix/YouTube, Egypt Version - H50K85GUX",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15690,
+    "price": 15200,
     "img": "https://m.media-amazon.com/images/I/41CDsROt+dL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68K79S7?tag=fineartslab-21",
     "active": true,
@@ -3043,7 +3043,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -3109,7 +3109,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2026-12-30"
@@ -3168,17 +3168,16 @@
     "title": "Lenovo monitor Legion 34W-2C (68F6GACBEU) 34\" WQHD 2.5K Curved VA 400nits, up to 240HZ, 0.5MS, Eclipse Black, 3 Years Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19999,
+    "price": 19400.1,
     "img": "https://m.media-amazon.com/images/I/417DhV-YmvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HHPTHC7V?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-08",
-    "lastGood": "2026-12-20",
+    "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 27,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-21",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-30"
   },
   {
@@ -3200,7 +3199,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -3292,7 +3291,7 @@
     "lastGood": "2026-12-08",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-30"
@@ -3405,7 +3404,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -3621,7 +3620,7 @@
     "title": "Haier 32 Inch HD LED TV with Built-in Receiver - H32K70G Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5949,
+    "price": 5900,
     "img": "https://m.media-amazon.com/images/I/41Cubsy2J+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H68JT4HK?tag=fineartslab-21",
     "active": true,
@@ -3674,7 +3673,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-17"
@@ -3831,7 +3830,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 25699,
@@ -4008,7 +4007,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4075,7 +4074,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -4122,7 +4121,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -4146,7 +4145,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 30549,
@@ -4192,7 +4191,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -4237,7 +4236,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4278,13 +4277,13 @@
     "price": 31800,
     "img": "https://m.media-amazon.com/images/I/41JpyjhS+ML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D5QX3LVV?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-08",
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-30",
     "lastSeenOut": "2026-12-30"
   },
@@ -4330,7 +4329,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -4354,7 +4353,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "list": 34889,
     "outOfStockSince": "2026-12-28",
@@ -4379,7 +4378,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -4424,7 +4423,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4580,7 +4579,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4646,7 +4645,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -4690,9 +4689,11 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "list": 42829
+    "list": 42829,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0C1MTRWDF",
@@ -4733,7 +4734,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4887,7 +4888,7 @@
     "title": "MSI Modern 15 Core 5 8GB 512GB FHD Laptop + Samsung 32\" 4K UHD Monitor | Core 5 120U, 8GB DDR4, 512GB SSD, 15.6\" FHD, Wi-Fi 6E + 32\" 4K UHD ViewFinity S7 monitor, HDR10",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 42798.23,
+    "price": 42999,
     "img": "https://m.media-amazon.com/images/I/41L89uTUlcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HSNHKKC2?tag=fineartslab-21",
     "active": true,
@@ -4918,7 +4919,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -4956,7 +4957,7 @@
     "title": "KAJITO Television 65 Inch Smart TV 4K Frameless Mini-Led 144 Hz,Built-In Receiver, HDR10, Dolby Vision IQ, Google TV, Local Dimming, MEMC, Ai-Upscaling, Dolby Atmos, (ELARABY WARRANTY) K65MA500D",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 35031.69,
+    "price": 49999,
     "img": "https://m.media-amazon.com/images/I/31JPFbpEaJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FRGRD1NB?tag=fineartslab-21",
     "active": true,
@@ -5006,7 +5007,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5203,7 +5204,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5248,7 +5249,7 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -5315,7 +5316,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5407,7 +5408,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -5454,7 +5455,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5521,7 +5522,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -5565,7 +5566,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -5609,7 +5610,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5631,7 +5632,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-21"
@@ -5722,7 +5723,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5746,7 +5747,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5768,7 +5769,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5792,7 +5793,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5816,7 +5817,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -5884,7 +5885,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5898,7 +5899,7 @@
     "title": "Samsung Odyssey Ark 2nd Gen, 55-Inch QLED, 4K Smart curved Gaming Monitor,Refresh Rate 165hz & Response Time 1ms (GtG), Supports AMD FreeSync Premium Pro",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 130384.11,
+    "price": 123864.9,
     "img": "https://m.media-amazon.com/images/I/41BpDNzbiNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CDTSL435?tag=fineartslab-21",
     "active": true,
@@ -5928,7 +5929,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5952,7 +5953,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-20"
@@ -5974,7 +5975,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -6064,7 +6065,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -6088,7 +6089,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -6112,7 +6113,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-30"
@@ -6134,7 +6135,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -6158,7 +6159,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -6295,7 +6296,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "list": 26999,
     "outOfStockSince": "2026-12-17",
@@ -6499,7 +6500,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -6726,7 +6727,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": null,
     "blocked": true,
     "outOfStockSince": "2026-12-12",
@@ -7556,9 +7557,11 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "blocked": true
+    "blocked": true,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0FDKYMKSN",
@@ -7854,7 +7857,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7878,7 +7881,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7945,7 +7948,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7967,7 +7970,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8013,7 +8016,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -8037,7 +8040,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8083,7 +8086,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8107,7 +8110,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -8174,7 +8177,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -8260,7 +8263,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8284,7 +8287,7 @@
     "lastGood": "2026-12-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "lastSeenOut": "2026-12-30",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-25"
@@ -8308,7 +8311,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-30"
@@ -8568,7 +8571,7 @@
     "lastGood": "2026-12-13",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -8718,7 +8721,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30",
     "reason": "out-of-stock"
@@ -8742,7 +8745,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30",
     "reason": "out-of-stock"
@@ -8808,7 +8811,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-30"
@@ -8979,7 +8982,7 @@
     "lastGood": "2026-12-22",
     "source": "search",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -9026,7 +9029,7 @@
     "lastGood": "2026-12-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-27",
     "lastSeenOut": "2026-12-30"

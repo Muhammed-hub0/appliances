@@ -42,7 +42,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-03"
@@ -87,7 +87,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 6205.2,
@@ -180,7 +180,7 @@
     "lastGood": "2026-12-03",
     "source": "search",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-04",
     "lastSeenOut": "2026-12-30"
@@ -204,7 +204,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-30"
@@ -251,8 +251,10 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0FNF4CP18",
@@ -265,7 +267,7 @@
     "title": "Xiaomi Robot Vacuum S40 | 10,000Pa Suction Power | LDS Laser Navigation | 2-in-1 Tank 520ml/270ml | 3 Water Levels | Anti-noding | App Control | Alexa/Google",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 16184.17,
+    "price": 16244.17,
     "img": "https://m.media-amazon.com/images/I/21XDDJ-yydL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FNF4CP18?tag=fineartslab-21",
     "active": true,
@@ -432,7 +434,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-30"
@@ -456,7 +458,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-06"
@@ -494,7 +496,7 @@
     "title": "Shark PowerDetect Clean Cordless Auto-Empty System, Powerful Suction, HEPA Filtration, Carpet & Hard Floor, Portable, Stick Vacuum for Pet Hair, Dark Gray, IP3251, Compact",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 64400,
+    "price": 63400,
     "img": "https://m.media-amazon.com/images/I/41y5I0n--sL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DBVW1RFW?tag=fineartslab-21",
     "active": true,
@@ -543,7 +545,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 76,
+    "oosCount": 77,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-30"
@@ -602,7 +604,7 @@
     "title": "Xiaomi Robot Vacuum H50, White, 1Y Local Warranty | Dual Anti-Tangle System, Automatic Dust Collection, Mop Pad Cleaning and Air Drying, Integrated Self-Cleaning Washboard",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 24999,
+    "price": 26000,
     "img": "https://m.media-amazon.com/images/I/31KDQIYl8GL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GDXL6G5L?tag=fineartslab-21",
     "active": true,
@@ -611,8 +613,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 25754.23
+    "reason": null
   },
   {
     "asin": "B0B1PCD8SN",
@@ -655,7 +656,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-30"
@@ -858,7 +859,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-30"
@@ -882,7 +883,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 79,
+    "oosCount": 80,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-30"
@@ -906,7 +907,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 76,
+    "oosCount": 77,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-30"
@@ -930,7 +931,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -976,7 +977,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -1242,7 +1243,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-19",
     "source": "search-expand",
-    "missCount": 32,
+    "missCount": 33,
     "oosCount": 1,
     "reason": "not-found",
     "lastSeenOut": "2026-12-19",
@@ -1425,7 +1426,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-22",
     "source": "search-expand",
-    "missCount": 23,
+    "missCount": 24,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -1593,7 +1594,7 @@
     "title": "DENX DX2923 Cordless Vacuum Cleaner – Lightweight Handheld & Stick Vacuum for Home, Carpet, Sofa & Car | Powerful Suction, Rechargeable, Bagless, Multi-Surface Cleaning, White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2335.1,
+    "price": 2458,
     "img": "https://m.media-amazon.com/images/I/21MGj9zWEvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GZHFPSZC?tag=fineartslab-21",
     "active": true,
@@ -1760,7 +1761,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -1893,7 +1894,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -1909,7 +1910,7 @@
     "title": "DENX DX2922 Cordless Vacuum Cleaner – Lightweight Handheld & Stick Vacuum for Home, Carpet, Sofa & Car | Powerful Suction, Rechargeable, Bagless, Multi-Surface Cleaning",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2242,
+    "price": 2331.38,
     "img": "https://m.media-amazon.com/images/I/31AkIuv22zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GW9BWNX1?tag=fineartslab-21",
     "active": true,
@@ -2358,7 +2359,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -2399,7 +2400,7 @@
     "title": "AKANE A.80856 Vacuum Cleaner 600W 2 in 1 Stick Vacuum Cleaner with Strong Suction, Cyclone Filtration, Washable Filter, 1000ml Dust Box, Dual Use Handheld Vacuum for Home and Car",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2956.4,
+    "price": 3112,
     "img": "https://m.media-amazon.com/images/I/4123DIinelL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GYLWYXHC?tag=fineartslab-21",
     "active": true,
@@ -2443,7 +2444,7 @@
     "title": "DENX DX2921 Cordless Vacuum Cleaner – 2-in-1 Stick & Handheld Vacuum, Lightweight, Powerful Suction, Rechargeable, Bagless, Multi-Surface Cleaner for Home, Carpet, Sofa & Car",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3120.04,
+    "price": 3144.37,
     "img": "https://m.media-amazon.com/images/I/21PxTm9UtNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GWF6VFDK?tag=fineartslab-21",
     "active": true,
@@ -2517,7 +2518,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -2684,7 +2685,7 @@
     "title": "BISSELL Featherweight, 2-in-1 Vaccum Cleaner, Multi-purpose, Powerful and Lightweight Vacuum, Corded, 2024E",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3203,
+    "price": 3197,
     "img": "https://m.media-amazon.com/images/I/31iOM7Px+zL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B072XPQ5XJ?tag=fineartslab-21",
     "active": true,
@@ -2714,7 +2715,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -3442,7 +3443,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -3482,7 +3483,7 @@
     "title": "AKANE Mini Handheld Car Vacuum Cleaner 800W A.8736 – Cordless & Wired Dual Use, Powerful Suction Portable Vacuum for Car & Home, Lightweight Compact Cleaner with Reusable Filter, white",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3800,
+    "price": 4000,
     "img": "https://m.media-amazon.com/images/I/41EMqeSGtyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GY4SJ8ZW?tag=fineartslab-21",
     "active": true,
@@ -3491,8 +3492,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 4000
+    "reason": null
   },
   {
     "asin": "B0FFH6Q81N",
@@ -3721,7 +3721,7 @@
     "title": "Sokany SK-13003 3600W Vacuum Cleaner, 3.5 Liter Capacity, Red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4035,
+    "price": 4034,
     "img": "https://m.media-amazon.com/images/I/41NVIaVcr3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQYTRW92?tag=fineartslab-21",
     "active": true,
@@ -4075,7 +4075,7 @@
     "title": "Tornado vacuum cleaner 1600 watt, anti-bacteria filter, black tvc-160sp",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4688,
+    "price": 4683,
     "img": "https://m.media-amazon.com/images/I/21IpsoP4VyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BYWKD3FS?tag=fineartslab-21",
     "active": true,
@@ -4416,7 +4416,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-30"
@@ -4478,17 +4478,16 @@
     "title": "Castle VC1624/R 2400W Vacuum Cleaner, 5.5 Liter Capacity Red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4999,
+    "price": 5663,
     "img": "https://m.media-amazon.com/images/I/41IZ2i9276L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091D8MJL3?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-24",
+    "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-24",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-30"
   },
   {
@@ -4667,7 +4666,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -4714,7 +4713,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5160,7 +5159,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -5254,7 +5253,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -5270,7 +5269,7 @@
     "title": "LG - Bagless Vacuum Cleaner - 2000 Watt - Fantasy Silver - VC5420NHTS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6113.6,
+    "price": 6098.9,
     "img": "https://m.media-amazon.com/images/I/31esdBjy6HL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6HX6KCJ?tag=fineartslab-21",
     "active": true,
@@ -5320,7 +5319,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -5344,7 +5343,7 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-27"
@@ -5433,7 +5432,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -5449,7 +5448,7 @@
     "title": "SOKANY SK-3391N Vacuum Cleaner 2Speed 2000W + 2 Battery",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6799,
+    "price": 6798,
     "img": "https://m.media-amazon.com/images/I/31TyQcanXWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CG16K6JN?tag=fineartslab-21",
     "active": true,
@@ -5523,7 +5522,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -5614,8 +5613,10 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B07PDYNT2F",
@@ -5837,7 +5838,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -5960,7 +5961,7 @@
     "title": "Kenwood VBP80.000GB Bagless Vacuum Cleaner - 2200 Watt - Black (BY RAYA)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6999,
+    "price": 6949,
     "img": "https://m.media-amazon.com/images/I/31YN4wFwKPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CTNH1ZLN?tag=fineartslab-21",
     "active": true,
@@ -6316,7 +6317,7 @@
     "title": "Bosch Serie | 4 Bagless vacuum cleaner ProHygienic 2000 Watt, White - BGS21WHYG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8690,
+    "price": 8625,
     "img": "https://m.media-amazon.com/images/I/31MWHgk0SnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B756JPRY?tag=fineartslab-21",
     "active": true,
@@ -6347,7 +6348,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -6456,7 +6457,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "list": 8845,
     "outOfStockSince": "2026-12-20",
@@ -6496,7 +6497,7 @@
     "title": "Series 6, 2000W, Bagless vacuum cleaner,HEPA hygienic filter, Blueازرق",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8160,
+    "price": 8195,
     "img": "https://m.media-amazon.com/images/I/31GhnDpQn0L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09BDM96NC?tag=fineartslab-21",
     "active": true,
@@ -6570,7 +6571,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -6638,7 +6639,7 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-27",
     "lastSeenOut": "2026-12-30"
@@ -6795,7 +6796,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "list": 9789,
     "outOfStockSince": "2026-12-17",
@@ -6820,7 +6821,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -6864,7 +6865,7 @@
     "lastGood": "2026-12-25",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-25"
@@ -6932,7 +6933,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-30"
@@ -6956,7 +6957,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2026-12-30"
@@ -6978,7 +6979,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -7002,7 +7003,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -7158,7 +7159,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "list": 11087.41,
     "outOfStockSince": "2026-12-28",
@@ -7400,7 +7401,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -7794,7 +7795,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-30"
@@ -7900,7 +7901,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7924,7 +7925,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7970,7 +7971,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-26"
@@ -8231,7 +8232,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 19786.99
   },
   {
     "asin": "B0997XPB49",
@@ -8247,13 +8249,13 @@
     "price": 17999,
     "img": "https://m.media-amazon.com/images/I/31b-L+x1JWL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0997XPB49?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-30"
   },
@@ -8385,7 +8387,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -8407,7 +8409,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8428,7 +8430,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-29",
     "source": "search-expand",
-    "missCount": 4,
+    "missCount": 5,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -8471,7 +8473,7 @@
     "lastGood": "2026-12-25",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-25"
@@ -8505,7 +8507,7 @@
     "title": "Hoover Streamline Wet & Dry Floor Cleaner, Wash & Vacuum Function, Dual Tank System, Self-Cleaning & LED Display, For Tile & Laminate Floors (CDHF-SLME)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19440,
+    "price": 19300,
     "img": "https://m.media-amazon.com/images/I/31dPfmj75AL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DZH4VDS6?tag=fineartslab-21",
     "active": true,
@@ -8536,7 +8538,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -8560,7 +8562,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8584,7 +8586,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-21"
@@ -8697,7 +8699,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -8743,7 +8745,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8834,7 +8836,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -8858,7 +8860,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -8904,7 +8906,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -8926,7 +8928,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -8951,7 +8953,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9085,7 +9087,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-30"
@@ -9152,7 +9154,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9176,7 +9178,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9200,7 +9202,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9244,7 +9246,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9313,7 +9315,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -9357,7 +9359,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -9373,7 +9375,7 @@
     "title": "Tineco Floor ONE S7 Stretch Cordless Wet Dry Vacuum Cleaner, 180°Lay-Flat Anti-Tangle Design, 50 Minutes Runtime, 185℉ Flashdry Self-Cleaning, Dual-Sided Edge Cleaning Floor Cleaner",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 36137.4,
+    "price": 37839.74,
     "img": "https://m.media-amazon.com/images/I/31etuY6FBLL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPPLWYGX?tag=fineartslab-21",
     "active": true,
@@ -9448,7 +9450,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -9462,7 +9464,7 @@
     "title": "Tineco Floor One S9 Artist Dry and Wet Vacuum Cleaners, 22 kPa, SmartDrive 360°, Anti-Tangle, Self-Cleaning, Working Time 50 min, Two-Edge Cleaning, 180°-Lay-Flat, 85℃ Flashdry",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 31100,
+    "price": 31000,
     "img": "https://m.media-amazon.com/images/I/31EpoZ0iMML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DPP6C5YP?tag=fineartslab-21",
     "active": true,
@@ -9494,7 +9496,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9515,7 +9517,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-10",
     "source": "search-expand",
-    "missCount": 50,
+    "missCount": 51,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -9606,7 +9608,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9630,7 +9632,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -9652,7 +9654,7 @@
     "lastGood": "2026-12-27",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-27"
@@ -9674,7 +9676,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9741,7 +9743,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9755,19 +9757,18 @@
     "title": "Dyson V15s Detect Submarine Vacuum Cleaner | 2 years Dyson warranty | 448799-01 |",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 44950.9,
+    "price": 35431.25,
     "img": "https://m.media-amazon.com/images/I/21rHS9cLemL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CJTYTWSZ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-24",
+    "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
-    "reason": "out-of-stock",
+    "oosCount": 0,
+    "reason": null,
     "list": 45999,
-    "lastSeenOut": "2026-12-30",
-    "outOfStockSince": "2026-12-24"
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0BS1Q7RG5",
@@ -9809,7 +9810,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-13"
@@ -9831,7 +9832,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -9942,7 +9943,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -9964,7 +9965,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -9988,7 +9989,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -10012,7 +10013,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -10078,7 +10079,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -10102,7 +10103,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -10148,7 +10149,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -10172,7 +10173,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -10196,7 +10197,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -10240,7 +10241,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -10264,7 +10265,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -10286,7 +10287,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -10310,7 +10311,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"

@@ -44,9 +44,11 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "list": 8999
+    "list": 8999,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0HGGGRS4L",
@@ -68,7 +70,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -273,7 +275,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-30"
@@ -315,7 +317,7 @@
     "title": "AKANE A.81659 Food Processor 1100W 6.0L Large Capacity Food Chopper with 360° Mixing System, Multifunction Kitchen Processor for Meat, Vegetables and Daily Food Preparation",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1799.1,
+    "price": 1999,
     "img": "https://m.media-amazon.com/images/I/31tBLaqeN9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GZ4FT1L7?tag=fineartslab-21",
     "active": true,
@@ -483,7 +485,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2026-12-30"
@@ -733,7 +735,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-30"
@@ -1011,7 +1013,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-24"
@@ -1057,7 +1059,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2026-12-30"
@@ -1122,7 +1124,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -1872,7 +1874,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -2018,7 +2020,7 @@
     "title": "LumaBella LB-56019 Wonder Chopper 2L 500W Food Processor - A1-533",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 780,
+    "price": 611.64,
     "img": "https://m.media-amazon.com/images/I/41kUpfarguL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H3L7R6WV?tag=fineartslab-21",
     "active": true,
@@ -2070,8 +2072,10 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0F9TJSXYV",
@@ -2286,7 +2290,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 52,
+    "missCount": 53,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2309,7 +2313,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -2334,7 +2338,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -2437,7 +2441,7 @@
     "title": "Master Elektron Chopper Food Processor ME-FP-800W, 800W Copper Motor, 3L Stainless Steel Bowl, 6 Blades, 2 Speeds, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1900,
+    "price": 1300,
     "img": "https://m.media-amazon.com/images/I/31Hss64TJvL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR9TKXGS?tag=fineartslab-21",
     "active": true,
@@ -2512,7 +2516,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -2622,7 +2626,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-17"
@@ -2639,7 +2643,7 @@
     "title": "Master Elektron Chopper Food Processor ME-FP-1000W, 1000W Copper Motor, 5L Stainless Steel Bowl, 3 Blades, 2 Speeds, Silver",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2400,
+    "price": 1600,
     "img": "https://m.media-amazon.com/images/I/319DgQ2pmAL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HRB535F2?tag=fineartslab-21",
     "active": true,
@@ -2754,7 +2758,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -2822,7 +2826,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2026-12-30"
@@ -2838,7 +2842,7 @@
     "title": "Master Electron Chef Pro 40 Food Processor 1600W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3990,
+    "price": 1500,
     "img": "https://m.media-amazon.com/images/I/41pTSk57JIL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GMCPBGD8?tag=fineartslab-21",
     "active": true,
@@ -2910,7 +2914,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -3048,7 +3052,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2026-12-30"
@@ -3288,7 +3292,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "list": 10999,
     "outOfStockSince": "2026-12-22",
@@ -3360,7 +3364,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -3385,7 +3389,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-30"

@@ -45,7 +45,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-28"
@@ -95,7 +95,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 51,
+    "oosCount": 52,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-10"
@@ -160,7 +160,7 @@
     "title": "Fresh Grand 75L Electric Oven, 2200W, Full Size – Model FR-7502RCL | 55 Litre Capacity, Model FR-5504RCL, Electric Powered, Black Finish",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5975,
+    "price": 5949,
     "img": "https://m.media-amazon.com/images/I/41mqKRoazqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQ4MJ75Z?tag=fineartslab-21",
     "active": true,
@@ -233,13 +233,13 @@
     "price": 6415.57,
     "img": "https://m.media-amazon.com/images/I/41ZOye-amUL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07QL2K1TR?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-30"
   },
@@ -287,7 +287,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 87,
+    "oosCount": 88,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-30"
@@ -335,7 +335,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -476,7 +476,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "lastSeenOut": "2026-12-30",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24"
@@ -568,7 +568,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-16"
@@ -636,8 +636,10 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0DJF7QRZQ",
@@ -749,7 +751,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-13"
@@ -846,7 +848,7 @@
     "lastGood": "2026-11-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 69,
+    "oosCount": 70,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-30"
@@ -942,7 +944,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 59,
+    "oosCount": 60,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-05"
@@ -1194,7 +1196,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 59,
+    "oosCount": 60,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-05"
@@ -1242,7 +1244,7 @@
     "lastGood": "2026-12-05",
     "source": "search",
     "missCount": 0,
-    "oosCount": 59,
+    "oosCount": 60,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-30"
@@ -1267,7 +1269,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 84,
+    "oosCount": 85,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-30"
@@ -1387,7 +1389,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "list": 34329.38,
     "outOfStockSince": "2026-12-29",
@@ -1434,7 +1436,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2026-12-30"
@@ -1503,7 +1505,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -1567,7 +1569,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-26"
@@ -1589,7 +1591,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-01"
@@ -1651,7 +1653,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -1665,7 +1667,7 @@
     "title": "Ninja 12-in-1 Multi-Cooker Combi, Oven & Fryer, 12 Cooking Functions, Family Size Meal in 15 Minutes*, with Baking Tray, Pan and Recipe Guide, Grey, SFP700EU.",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 19850,
+    "price": 19255,
     "img": "https://m.media-amazon.com/images/I/31oDXRS0fdL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZPKSGFV?tag=fineartslab-21",
     "active": false,
@@ -1674,7 +1676,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered"
+    "reason": "filtered",
+    "list": 19900
   },
   {
     "asin": "B09HSBV93T",
@@ -1693,7 +1696,7 @@
     "lastGood": "2026-11-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 68,
+    "oosCount": 69,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-30"
@@ -1715,7 +1718,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-02"
@@ -1853,7 +1856,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -1926,7 +1929,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -1943,7 +1946,7 @@
     "title": "Argosta AR-GO6060SBlack 60cm Built-In Gas Oven with Grill, Turbo Fan & Rotisserie – Black (82L, LPG/Natural Gas)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15249,
+    "price": 13200,
     "img": "https://m.media-amazon.com/images/I/21Qwxy3+ocL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HBYXBXLR?tag=fineartslab-21",
     "active": true,
@@ -2042,7 +2045,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -2112,7 +2115,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-30"
@@ -2136,7 +2139,7 @@
     "lastGood": "2026-11-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 75,
+    "oosCount": 76,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-30"
@@ -2380,7 +2383,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2026-12-30"
@@ -2517,7 +2520,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "lastSeenOut": "2026-12-30",
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01"
@@ -2585,7 +2588,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-30"
@@ -2676,7 +2679,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-04"
@@ -2701,7 +2704,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -2718,7 +2721,7 @@
     "title": "Winning Star - 60L Electric Oven 2000W - A1-656",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8433.92,
+    "price": 8416.2,
     "img": "https://m.media-amazon.com/images/I/41J7JMWj+EL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H583T874?tag=fineartslab-21",
     "active": true,
@@ -2770,7 +2773,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-30"
@@ -2787,7 +2790,7 @@
     "title": "Purity Full Electric Digital Built-in Oven 60cm, 72L Capacity, 2170W Power, 6 Functions, Soft Close Door, Self-Cleaning, Black (Made in Turkey) – OPT60PRO DARK EED",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15670,
+    "price": 15679,
     "img": "https://m.media-amazon.com/images/I/31ldW3kVGuL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FSXMFSZK?tag=fineartslab-21",
     "active": true,
@@ -2795,10 +2798,9 @@
     "lastGood": "2026-12-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 1,
+    "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-30",
-    "outOfStockSince": "2026-12-30"
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0D9WDDHLJ",
@@ -2842,7 +2844,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-03"
@@ -2867,7 +2869,7 @@
     "lastGood": "2026-12-02",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-03"
@@ -2912,7 +2914,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-30"
@@ -2958,7 +2960,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -3028,7 +3030,7 @@
     "lastGood": "2026-12-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-27",
     "lastSeenOut": "2026-12-30"
@@ -3140,7 +3142,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -3162,7 +3164,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -3359,7 +3361,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -3373,7 +3375,7 @@
     "title": "Tefal XL Intense Round Oven Tray, Size 26, Brown - 403841203",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1116.45,
+    "price": 1116.08,
     "img": "https://m.media-amazon.com/images/I/31xVBv2UWEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F9LM7YM9?tag=fineartslab-21",
     "active": false,
@@ -3404,7 +3406,7 @@
     "lastGood": "2026-12-07",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 55,
+    "oosCount": 56,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-08"
@@ -3530,7 +3532,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 19,
+    "oosCount": 20,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-24"
@@ -3677,7 +3679,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-30"
@@ -4037,7 +4039,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -4062,7 +4064,7 @@
     "lastGood": "2026-12-15",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-16"
@@ -4127,7 +4129,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -4149,7 +4151,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "filtered",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2026-12-30"
@@ -4191,7 +4193,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "filtered",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-30"
@@ -4345,7 +4347,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-11"
@@ -4496,7 +4498,7 @@
     "lastGood": "2026-12-10",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-11"
@@ -4540,7 +4542,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "reason": "filtered",
     "outOfStockSince": "2026-11-28",
     "lastSeenOut": "2026-12-30"
@@ -4565,7 +4567,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-12"
@@ -4735,7 +4737,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "filtered",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -4777,7 +4779,7 @@
     "lastGood": "2026-12-03",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-04"
@@ -4799,7 +4801,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 17,
+    "oosCount": 18,
     "reason": "filtered",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -4861,7 +4863,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 75,
+    "oosCount": 76,
     "reason": "filtered",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-30"
@@ -4996,7 +4998,7 @@
     "title": "Air Fryer Tray, Oven Baking Pan, Nonstick Air Fryer Basket with Raised Mesh Insert and Handles for 360° Even Heat Circulation and Perfectly Crispy Oil-Free Cooking",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 290,
+    "price": 350,
     "img": "https://m.media-amazon.com/images/I/510bEe1niKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GDDHPQLX?tag=fineartslab-21",
     "active": false,
@@ -5005,8 +5007,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": "filtered",
-    "list": 350
+    "reason": "filtered"
   },
   {
     "asin": "B08WJN6CWX",
@@ -5025,7 +5026,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-30"
@@ -5169,7 +5170,7 @@
     "lastGood": "2026-11-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "filtered",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-11-27"
@@ -5251,7 +5252,7 @@
     "lastGood": "2026-11-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 69,
+    "oosCount": 70,
     "reason": "filtered",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2026-12-30"
@@ -5295,7 +5296,7 @@
     "lastGood": "2026-11-25",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 76,
+    "oosCount": 77,
     "reason": "filtered",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2026-12-30"
@@ -5538,7 +5539,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -5608,7 +5609,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -5830,7 +5831,7 @@
     "lastGood": "2026-12-13",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -5847,17 +5848,16 @@
     "title": "Castle EO 4055R 2400W Electric Oven with Grill, Light and Double Glass, 55 Liter Capcity, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3499,
+    "price": 3740,
     "img": "https://m.media-amazon.com/images/I/31QhZbnYHpL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HBYSXDL6?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-12-09",
-    "lastGood": "2026-12-24",
+    "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 18,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-24",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-30"
   },
   {
@@ -5879,7 +5879,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-30"
@@ -5949,7 +5949,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -5972,7 +5972,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-18",
     "source": "search-expand",
-    "missCount": 37,
+    "missCount": 38,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -5996,7 +5996,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-30"
@@ -6020,7 +6020,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -6153,7 +6153,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -6283,7 +6283,7 @@
     "title": "Argosta AR-GO6060S Stainless 60cm Built-In Gas Oven with Grill, Turbo Fan & Rotisserie – Silver (82L, LPG/Natural Gas)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 15249,
+    "price": 13200,
     "img": "https://m.media-amazon.com/images/I/21WPsjKdP+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HBYSVMXG?tag=fineartslab-21",
     "active": true,
@@ -6491,7 +6491,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -6535,7 +6535,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -6651,7 +6651,7 @@
     "lastGood": "2026-12-12",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -6713,7 +6713,7 @@
     "title": "Meneghetti Built-in Gas Oven 60cm 58L OMGG D65 C T LI - With Full Safety System & Two Fans - Stainless",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 26812.63,
+    "price": 26812.54,
     "img": "https://m.media-amazon.com/images/I/21sWWxkT-3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DDYC6G57?tag=fineartslab-21",
     "active": true,
@@ -6812,7 +6812,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-30"
@@ -6836,7 +6836,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -6907,7 +6907,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -6997,7 +6997,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7021,7 +7021,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7045,7 +7045,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -7070,7 +7070,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
