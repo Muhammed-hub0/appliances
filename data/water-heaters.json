@@ -43,7 +43,7 @@
     "lastGood": "2026-12-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-27"
@@ -138,7 +138,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-16"
@@ -162,7 +162,7 @@
     "lastGood": "2026-11-27",
     "source": "search",
     "missCount": 0,
-    "oosCount": 71,
+    "oosCount": 72,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-11-27"
@@ -224,18 +224,17 @@
     "title": "ARISTON Electric Water Heater 80 Liters RUBIS PRO 80 V EG",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4649,
+    "price": 4651,
     "img": "https://m.media-amazon.com/images/I/31W6GBXzygL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DWXL6KTN?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-11",
+    "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 48,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2026-12-30",
-    "outOfStockSince": "2026-12-12"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B089W4STPT",
@@ -279,7 +278,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -467,7 +466,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -491,7 +490,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -515,7 +514,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2026-12-30"
@@ -561,7 +560,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 10,
+    "oosCount": 11,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -585,7 +584,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-18"
@@ -623,7 +622,7 @@
     "title": "Fresh natural Gas Water Heater 10 liter - Silver/with Adapter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6598.6,
+    "price": 6598.5,
     "img": "https://m.media-amazon.com/images/I/31KzFk7MhFL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HLN9R6P?tag=fineartslab-21",
     "active": true,
@@ -695,7 +694,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 41,
+    "oosCount": 42,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-17"
@@ -760,7 +759,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -777,13 +776,13 @@
     "price": 3999,
     "img": "https://m.media-amazon.com/images/I/31OqZP6hW9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B01KVAXDX4?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-30"
   },
@@ -825,7 +824,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 12,
+    "oosCount": 13,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-26"
@@ -874,7 +873,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-21"
@@ -914,7 +913,7 @@
     "title": "Electric Water Heater, 1500 watt, horizental O’pro pro - (80 Liter)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7998,
+    "price": 7999,
     "img": "https://m.media-amazon.com/images/I/21mtVHnvPyL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H4DP9ZHZ?tag=fineartslab-21",
     "active": true,
@@ -967,7 +966,7 @@
     "lastGood": "2026-12-21",
     "source": "search",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 3295,
@@ -1082,7 +1081,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -1129,7 +1128,7 @@
     "lastGood": "2026-12-07",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-08"
@@ -1192,8 +1191,10 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": "filtered"
+    "oosCount": 1,
+    "reason": "filtered",
+    "outOfStockSince": "2026-12-30",
+    "lastSeenOut": "2026-12-30"
   },
   {
     "asin": "B0DNMTTMRG",
@@ -1335,7 +1336,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-19"
@@ -1374,7 +1375,7 @@
     "title": "Ariston Water Heater 6 Liter Natural Gas With adaptor Speed EVO 6 NG ADPT White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5977.9,
+    "price": 5849.9,
     "img": "https://m.media-amazon.com/images/I/41NQRwHHGGL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GS79LBDF?tag=fineartslab-21",
     "active": true,
@@ -1405,7 +1406,7 @@
     "lastGood": "2026-12-17",
     "source": "search",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-17"
@@ -1513,7 +1514,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-20"
@@ -1538,7 +1539,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-25",
     "lastSeenOut": "2026-12-30"
@@ -1601,7 +1602,7 @@
     "title": "Purity P101 7kW Digital Instant Water Heater with Remote (GRAY) | ECO Mode, Memory Function, Freeze Protection, 30°C–55°C Range, 5 L/min Flow Rate",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7399,
+    "price": 7398,
     "img": "https://m.media-amazon.com/images/I/21SvUDM6P-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HJ14X7BR?tag=fineartslab-21",
     "active": true,
@@ -1675,7 +1676,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-25",
     "lastSeenOut": "2026-12-30"
@@ -1699,7 +1700,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-30"
@@ -1723,7 +1724,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-28"
@@ -1747,7 +1748,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-20"
@@ -1816,7 +1817,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -1860,7 +1861,7 @@
     "lastGood": "2026-11-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -1924,7 +1925,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "filtered",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -1967,7 +1968,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-06"
@@ -1989,7 +1990,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -2074,7 +2075,7 @@
     "lastGood": "2026-12-14",
     "source": "search",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-30"
@@ -2198,7 +2199,7 @@
     "lastGood": "2026-12-10",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-11"
@@ -2394,7 +2395,7 @@
     "title": "Purity Digital Instant Electric Water Heater - 7 kW - Remote Control - P101 7 KW GR",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7399,
+    "price": 7398,
     "img": "https://m.media-amazon.com/images/I/21KfZhDwRZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP9WT1HL?tag=fineartslab-21",
     "active": true,
@@ -2545,9 +2546,10 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-26"
+    "lastSeenOut": "2026-12-30",
+    "outOfStockSince": "2026-12-30"
   },
   {
     "asin": "B0HL3YFH4N",
@@ -2669,7 +2671,7 @@
     "title": "TORNADO Electric Water Heater 30 L Enamel LED lamp Silver TEEE-30MS",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 5529,
+    "price": 5519,
     "img": "https://m.media-amazon.com/images/I/41r9uVliz5L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0101S995W?tag=fineartslab-21",
     "active": true,
@@ -2699,7 +2701,7 @@
     "lastGood": "2026-12-28",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 4,
+    "oosCount": 5,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -2787,7 +2789,7 @@
     "lastGood": "2026-12-27",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "list": 10100,
     "lastSeenOut": "2026-12-30",
@@ -2866,7 +2868,7 @@
     "title": "80 liter Electric Water Heater, Horizontal, 1500 watt, 3X Fast Heating, O’pro pro 8530940 White",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7998,
+    "price": 7999,
     "img": "https://m.media-amazon.com/images/I/310RfWeGreL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJL4LL32?tag=fineartslab-21",
     "active": true,
@@ -2897,7 +2899,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-20"
@@ -2939,7 +2941,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-23",
     "lastSeenOut": "2026-12-30"
@@ -3344,7 +3346,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -3386,7 +3388,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-30"
@@ -3532,7 +3534,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 72,
+    "oosCount": 73,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-30"
@@ -3574,7 +3576,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -3616,7 +3618,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -3658,7 +3660,7 @@
     "lastGood": "2026-12-22",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -3890,7 +3892,7 @@
     "title": "Fresh natural Gas Water Heater 10 liter Crystal - Black/with Adapter",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 7850,
+    "price": 7825,
     "img": "https://m.media-amazon.com/images/I/31HCjSMzy-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B09HKZBCVD?tag=fineartslab-21",
     "active": true,
@@ -3919,7 +3921,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 73,
+    "oosCount": 74,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-30"
@@ -3944,7 +3946,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-30"
@@ -3966,7 +3968,7 @@
     "lastGood": "2026-12-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-26"
@@ -3990,7 +3992,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-08"
@@ -4054,7 +4056,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -4225,7 +4227,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-30"
@@ -4247,7 +4249,7 @@
     "lastGood": "2026-12-12",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "filtered",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-30"
@@ -4311,7 +4313,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "filtered",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-30"
@@ -4394,7 +4396,7 @@
     "lastGood": "2026-12-09",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-10"
@@ -4461,7 +4463,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-30"
@@ -4571,7 +4573,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "filtered",
     "outOfStockSince": "2026-12-23",
     "lastSeenOut": "2026-12-30"
@@ -4659,7 +4661,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -4707,7 +4709,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -4776,7 +4778,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-16"
@@ -4801,7 +4803,7 @@
     "lastGood": "2026-12-25",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-25",
     "lastSeenOut": "2026-12-30"
@@ -4826,7 +4828,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-25",
     "lastSeenOut": "2026-12-30"
@@ -4935,13 +4937,13 @@
     "price": 4725,
     "img": "https://m.media-amazon.com/images/I/31NuNC3vVAS._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08Z47Q7H8?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "outOfStockSince": "2026-12-30",
     "lastSeenOut": "2026-12-30"
   },
@@ -4964,7 +4966,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "list": 4985,
     "lastSeenOut": "2026-12-30",
@@ -5213,7 +5215,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-30"
@@ -5237,7 +5239,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 5558.35,
@@ -5262,7 +5264,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "list": 5488,
     "outOfStockSince": "2026-12-22",
@@ -5332,7 +5334,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -5513,7 +5515,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-29"
@@ -5537,7 +5539,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 24,
+    "oosCount": 25,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-22"
@@ -5575,7 +5577,7 @@
     "title": "TORNADO Electric Water Heater 60 L Enamel LED lamp White TEEE-60MW",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6250,
+    "price": 6390,
     "img": "https://m.media-amazon.com/images/I/21RBCBYu1GL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B9NSX1XS?tag=fineartslab-21",
     "active": true,
@@ -5697,7 +5699,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 3,
+    "oosCount": 4,
     "reason": "out-of-stock",
     "list": 7450,
     "outOfStockSince": "2026-12-29",
@@ -5764,7 +5766,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "list": 7699,
@@ -5897,7 +5899,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -5964,7 +5966,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 43,
+    "oosCount": 44,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-30"
@@ -6008,7 +6010,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-30"
@@ -6030,7 +6032,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-30"
@@ -6112,7 +6114,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-30",
     "outOfStockSince": "2026-12-28"
@@ -6177,7 +6179,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "list": 16852.38
+    "list": 16840.49
   },
   {
     "asin": "B0H4NHQLR7",
@@ -6196,7 +6198,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-30"
@@ -6381,7 +6383,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "blocked": false,
     "list": 3999,
