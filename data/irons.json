@@ -19,7 +19,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-19"
@@ -36,7 +36,7 @@
     "title": "Tefal Steam Iron Express Steam Plus 2500 W, 45g/min, Auto-off, Blue Salt - FV2868E2",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1899,
+    "price": 1998,
     "img": "https://m.media-amazon.com/images/I/414t2pyI6UL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BS44VSKD?tag=fineartslab-21",
     "active": true,
@@ -60,7 +60,7 @@
     "title": "Philips Steam Iron Series 5000, 2600 W power, 45 g/min Continuous Steam, 200 g Steam Boost, SteamGlide Plus, DST5040/86, Black",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3299,
+    "price": 3795,
     "img": "https://m.media-amazon.com/images/I/41F3SZkE3LL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08ZT3235D?tag=fineartslab-21",
     "active": true,
@@ -92,7 +92,7 @@
     "lastGood": "2026-12-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 67,
+    "oosCount": 68,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-02"
@@ -213,7 +213,7 @@
     "lastGood": "2026-12-20",
     "source": "search",
     "missCount": 0,
-    "oosCount": 32,
+    "oosCount": 33,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "list": 2799,
@@ -326,7 +326,7 @@
     "title": "Philips Steam Iron - Continuous Steam Flow of 25 Grams per minute and 90 g/min with the boost for thin/light fabrics - 2000W - 220ml - 50/60Hz - EasySpeed GC1742/46- International warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1534.85,
+    "price": 1649,
     "img": "https://m.media-amazon.com/images/I/41FkO6GJgzL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B086KFNMG3?tag=fineartslab-21",
     "active": true,
@@ -406,7 +406,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "list": 1619,
     "outOfStockSince": "2026-12-27",
@@ -432,7 +432,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 6,
+    "oosCount": 7,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-29"
@@ -505,10 +505,11 @@
     "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-26",
-    "list": 1769
+    "lastSeenOut": "2026-12-31",
+    "list": 1769,
+    "outOfStockSince": "2026-12-31"
   },
   {
     "asin": "B011CYAIB8",
@@ -627,7 +628,7 @@
     "lastGood": "2026-12-16",
     "source": "search",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-16"
@@ -787,7 +788,7 @@
     "title": "Tefal Easygliss Plus (Made in France), Steam Iron, 2500 W, (Amazon Exclusive), Red/White - FV5717E0",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2208.52,
+    "price": 2208.5,
     "img": "https://m.media-amazon.com/images/I/41hMCOx31CL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B083GXDBPN?tag=fineartslab-21",
     "active": true,
@@ -811,7 +812,7 @@
     "title": "Panasonic 2400W Ceramic Soleolate Steam Iron, Violet",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1698.21,
+    "price": 1889,
     "img": "https://m.media-amazon.com/images/I/41EHiS7gc3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H2416QWM?tag=fineartslab-21",
     "active": true,
@@ -1102,7 +1103,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-31"
@@ -1219,7 +1220,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "type": "steam",
     "outOfStockSince": "2026-12-29",
@@ -1292,7 +1293,7 @@
     "lastGood": "2026-12-28",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-29"
@@ -1387,7 +1388,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "list": 1040.58,
     "outOfStockSince": "2026-12-25",
@@ -1429,7 +1430,7 @@
     "title": "ATA Steam Iron 2200 Watt Red White HJ-8030B",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 862,
+    "price": 948.66,
     "img": "https://m.media-amazon.com/images/I/51T4w28ZDSL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DMTFBYBN?tag=fineartslab-21",
     "active": true,
@@ -1439,8 +1440,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-12-29",
-    "list": 948.66
+    "lastSeenOut": "2026-12-29"
   },
   {
     "asin": "B08GL9B9ZC",
@@ -1764,7 +1764,7 @@
     "title": "Black & Decker 2400W Steam Iron with Auto Shutoff and Ceramic Plate X2450-B5",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1899,
+    "price": 2599,
     "img": "https://m.media-amazon.com/images/I/41vAyVSmE8S._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B098TXH53V?tag=fineartslab-21",
     "active": true,
@@ -1773,8 +1773,7 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 2199
+    "reason": null
   },
   {
     "asin": "B0GZ35V417",
@@ -1837,13 +1836,13 @@
     "price": 1562,
     "img": "https://m.media-amazon.com/images/I/315nY0iedZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H24B5C3D?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "list": 1899,
     "outOfStockSince": "2026-12-31"
@@ -2020,7 +2019,7 @@
     "title": "Sokany Electric Steam Iron Portable Multifunction Garment",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1054,
+    "price": 1050,
     "img": "https://m.media-amazon.com/images/I/41WHDVVHlKL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BKYFPPW5?tag=fineartslab-21",
     "active": true,
@@ -2183,7 +2182,7 @@
     "title": "Carnival 2600W Teflon Base Steam Iron, Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1035,
+    "price": 735,
     "img": "https://m.media-amazon.com/images/I/41fpupnlq3L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GLHQPSZM?tag=fineartslab-21",
     "active": true,
@@ -2237,7 +2236,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-31"
@@ -2300,7 +2299,7 @@
     "title": "Next store Compact Lightweight Portable Steam Iron for Trips and Travel, Built-in Water Tank and Hot Steam Technology for Clothes and Upholstery",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 308,
+    "price": 285.71,
     "img": "https://m.media-amazon.com/images/I/3111zJAuk9L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H8JP9W1J?tag=fineartslab-21",
     "active": true,
@@ -2309,7 +2308,8 @@
     "source": "search",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 308
   },
   {
     "asin": "B0D2X9PG7Y",
@@ -2322,7 +2322,7 @@
     "title": "CABTY Stainless Steel Mini Ironing Machine, Garment Steamer, Professional Handheld Portable Micro Steam Iron For Fabric Clothes,Good For Home And Travel, Wrinkles Removing Lightweight Steamer",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 362.64,
+    "price": 360,
     "img": "https://m.media-amazon.com/images/I/31nu7YeOFqL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D2X9PG7Y?tag=fineartslab-21",
     "active": true,
@@ -2376,7 +2376,7 @@
     "lastGood": "2026-12-12",
     "source": "search",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-13",
     "lastSeenOut": "2026-12-31"
@@ -2395,14 +2395,13 @@
     "price": 899.9,
     "img": "https://m.media-amazon.com/images/I/41Jf58AmApL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0GMCM1TLZ?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-13",
+    "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
-    "reason": "out-of-stock",
-    "outOfStockSince": "2026-12-14",
+    "oosCount": 0,
+    "reason": null,
     "lastSeenOut": "2026-12-31"
   },
   {
@@ -2567,7 +2566,7 @@
     "firstSeen": "2026-11-23",
     "lastGood": "2026-12-01",
     "source": "search",
-    "missCount": 67,
+    "missCount": 68,
     "oosCount": 0,
     "reason": "filtered"
   },
@@ -2614,7 +2613,7 @@
     "lastGood": "2026-12-11",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-12"
@@ -2712,7 +2711,7 @@
     "lastGood": "2026-12-08",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-08",
     "lastSeenOut": "2026-12-31"
@@ -2737,7 +2736,7 @@
     "lastGood": "2026-12-22",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 27,
+    "oosCount": 28,
     "reason": "out-of-stock",
     "list": 2555.93,
     "outOfStockSince": "2026-12-22",
@@ -2755,7 +2754,7 @@
     "title": "Panasonic 2400W Ceramic Soleolate Steam Iron, Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1698.21,
+    "price": 1889,
     "img": "https://m.media-amazon.com/images/I/31IOLrt9afL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H245BSP4?tag=fineartslab-21",
     "active": true,
@@ -2898,7 +2897,7 @@
     "title": "Penguin 2600W Steam Iron with Ceramic Soleplate, 350 ml Tank Capacity, Green",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1312.33,
+    "price": 1195,
     "img": "https://m.media-amazon.com/images/I/41QhL1qJg8L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D87R2B8N?tag=fineartslab-21",
     "active": true,
@@ -3115,7 +3114,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 77,
+    "oosCount": 78,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-26",
     "lastSeenOut": "2026-12-31"
@@ -3154,7 +3153,7 @@
     "title": "GUDMART Portable Handheld Micro Steam Iron Garment Steamer Mini Ironing Clothes Hine Fast Removal for Household Dormitory Travel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 250.57,
+    "price": 275.64,
     "img": "https://m.media-amazon.com/images/I/310rbhX1EXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0D45PCVSW?tag=fineartslab-21",
     "active": true,
@@ -3163,8 +3162,7 @@
     "source": "manual",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 270
+    "reason": null
   },
   {
     "asin": "B0B2DHVD81",
@@ -3209,7 +3207,7 @@
     "lastGood": "2026-12-24",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 20,
+    "oosCount": 21,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-24",
     "lastSeenOut": "2026-12-31"
@@ -3275,7 +3273,7 @@
     "title": "RAF Stand Steam Iron R.3036, 1800 Watt, 220v, 50Hz, Rose",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3696.71,
+    "price": 4226.66,
     "img": "https://m.media-amazon.com/images/I/21eHZVbQbkL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZDP1YJ9?tag=fineartslab-21",
     "active": true,
@@ -3466,7 +3464,7 @@
     "lastGood": "2026-12-14",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-31"
@@ -3605,7 +3603,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-31"
@@ -3688,7 +3686,7 @@
     "title": "Epicgear MINI STEAM IRON HANDHELD GARMENT STEAMER FOR CLOTHES - PORTABLE TRAVEL HOUSEHOLD IRONING MACHINE FAST HEAT UP, POWERFUL STEAM, COMPACT DESIGN FOR TRAVEL AND HOME QUILTING SEWING (1 PC)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 291.48,
+    "price": 293.33,
     "img": "https://m.media-amazon.com/images/I/41QsTwDLp6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQYD5BCQ?tag=fineartslab-21",
     "active": true,
@@ -3742,7 +3740,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-23"
@@ -3953,7 +3951,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-31"
@@ -3969,7 +3967,7 @@
     "title": "Techking Mini Iron Portable Travel Iron Support Dry Wet Ironing for Clothes Handheld Household Steam Iron Folding Ironing Machine for All Kinds of Clothes for Family and Travel",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 299.25,
+    "price": 311.03,
     "img": "https://m.media-amazon.com/images/I/410w5VR1FsL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C46JQBCG?tag=fineartslab-21",
     "active": true,
@@ -4065,7 +4063,7 @@
     "lastGood": "2026-12-19",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "filtered",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-19"
@@ -4182,7 +4180,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "list": 11299,
@@ -4272,7 +4270,7 @@
     "lastGood": "2026-11-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 81,
+    "oosCount": 82,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-24",
     "lastSeenOut": "2026-12-31"
@@ -4569,7 +4567,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-31"
@@ -4616,7 +4614,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-31"
@@ -4641,7 +4639,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-31"
@@ -4688,7 +4686,7 @@
     "lastGood": "2026-12-13",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-14",
     "lastSeenOut": "2026-12-31"
@@ -4735,7 +4733,7 @@
     "lastGood": "2026-11-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 68,
+    "oosCount": 69,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-01",
     "lastSeenOut": "2026-12-31"
@@ -4894,7 +4892,7 @@
     "title": "Philips Steam Iron, 2000W, Dark Slate Grey/Gold",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 8850,
+    "price": 9299,
     "img": "https://m.media-amazon.com/images/I/21fdDvQ2fZL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BYF967Y9?tag=fineartslab-21",
     "active": true,
@@ -4904,8 +4902,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "lastSeenOut": "2026-11-30",
-    "list": 9280
+    "lastSeenOut": "2026-11-30"
   },
   {
     "asin": "B0CXQ4KK6Y",
@@ -4949,7 +4946,7 @@
     "lastGood": "2026-12-30",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-31"
@@ -5020,7 +5017,7 @@
     "lastGood": "2026-11-26",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 76,
+    "oosCount": 77,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2026-12-31"
@@ -5228,7 +5225,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-05",
     "lastSeenOut": "2026-12-31"
@@ -5244,7 +5241,7 @@
     "title": "Portable Steam Iron Mini Steam Iron for Travel Outdoor Home Use Support Dry and Wet Ironing",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 252.33,
+    "price": 252.32,
     "img": "https://m.media-amazon.com/images/I/41btWK9FgjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H1ZCQFXL?tag=fineartslab-21",
     "active": true,
@@ -5584,7 +5581,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-31"
@@ -5609,7 +5606,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-31"
@@ -5648,7 +5645,7 @@
     "title": "RAF Steam Iron R.1231B, 2400 Watt, 220v, 50Hz, Blue",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 461.16,
+    "price": 640,
     "img": "https://m.media-amazon.com/images/I/41n9NZFnwjL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZDDT9MW?tag=fineartslab-21",
     "active": true,
@@ -5657,8 +5654,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 607.5
+    "reason": null
   },
   {
     "asin": "B0F4PT8CT5",
@@ -5704,7 +5700,7 @@
     "lastGood": "2026-12-11",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 52,
+    "oosCount": 53,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-12",
     "lastSeenOut": "2026-12-31"
@@ -5773,7 +5769,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2026-12-31"
@@ -5821,7 +5817,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 9,
+    "oosCount": 10,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2026-12-31"
@@ -5869,7 +5865,7 @@
     "lastGood": "2026-12-10",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 53,
+    "oosCount": 54,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-11",
     "lastSeenOut": "2026-12-31"
@@ -5917,7 +5913,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 13,
+    "oosCount": 14,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-27"
@@ -5942,7 +5938,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 7,
+    "oosCount": 8,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2026-12-31"
@@ -6059,7 +6055,7 @@
     "lastGood": "2026-12-23",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 23,
+    "oosCount": 24,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-23"
@@ -6084,7 +6080,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 14,
+    "oosCount": 15,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2026-12-31"
@@ -6285,7 +6281,7 @@
     "title": "RAF R.2004 Electric Dry Iron with Metal Soleplate and Adjustable Temperature, 1000 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 979.99,
+    "price": 829.92,
     "img": "https://m.media-amazon.com/images/I/419TCugS1XL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR23D6TC?tag=fineartslab-21",
     "active": true,
@@ -6339,7 +6335,7 @@
     "lastGood": "2026-12-15",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-31"
@@ -6364,7 +6360,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 21,
+    "oosCount": 22,
     "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "outOfStockSince": "2026-12-24"
@@ -6435,8 +6431,10 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-31",
+    "lastSeenOut": "2026-12-31"
   },
   {
     "asin": "B0HCM6JNYR",
@@ -6458,8 +6456,10 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-31",
+    "lastSeenOut": "2026-12-31"
   },
   {
     "asin": "B0H3L8RGGC",
@@ -6545,7 +6545,7 @@
     "title": "DSP Portable Steam Iron, 1400W, Colors, KD1079",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1092,
+    "price": 1093,
     "img": "https://m.media-amazon.com/images/I/41SrNLriToL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0B519XJ6W?tag=fineartslab-21",
     "active": true,
@@ -6644,8 +6644,10 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2026-12-31",
+    "lastSeenOut": "2026-12-31"
   },
   {
     "asin": "B0HR1QQM49",
@@ -6659,7 +6661,7 @@
     "title": "RAF Steam Iron R.1216B Ceramic Soleplate Vertical Steam Self Cleaning 1600W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1107.99,
+    "price": 823,
     "img": "https://m.media-amazon.com/images/I/41OaXCtYFNL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR1QQM49?tag=fineartslab-21",
     "active": true,
@@ -6668,7 +6670,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 1107.99
   },
   {
     "asin": "B0DPLM76NZ",
@@ -6759,7 +6762,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-31"
@@ -6807,7 +6810,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2026-12-31"
@@ -6824,7 +6827,7 @@
     "title": "RAF R.1245R Steam Iron with Ceramic Soleplate, Vertical Steam and Self-Cleaning, 1800 W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1228.99,
+    "price": 883.72,
     "img": "https://m.media-amazon.com/images/I/41RQfZK6ofL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HR229ZG1?tag=fineartslab-21",
     "active": true,
@@ -6833,7 +6836,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 913
   },
   {
     "asin": "B0H23YY4G7",
@@ -6969,7 +6973,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-31"
@@ -7087,7 +7091,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2026-12-31"
@@ -7456,13 +7460,13 @@
     "price": 1709,
     "img": "https://m.media-amazon.com/images/I/31lViFUI7LL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BS43H1DM?tag=fineartslab-21",
-    "active": true,
+    "active": false,
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 1,
-    "reason": null,
+    "oosCount": 2,
+    "reason": "out-of-stock",
     "lastSeenOut": "2026-12-31",
     "list": 1999,
     "outOfStockSince": "2026-12-31"
@@ -7525,7 +7529,7 @@
     "title": "Panasonic 2300W Ceramic Soleolate Steam Iron, Green",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1707.2,
+    "price": 1899,
     "img": "https://m.media-amazon.com/images/I/41DbeJ7DzRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0H248GZK7?tag=fineartslab-21",
     "active": true,
@@ -7534,8 +7538,7 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null,
-    "list": 1899
+    "reason": null
   },
   {
     "asin": "B09DQ28H8P",
@@ -7805,7 +7808,7 @@
     "title": "Philips Steam Iron 5000 Series - 40 g/min continuous steam, 160 g steam boost, SteamGlide Plus, Vertical steaming for hanging fabrics - DST5010/10-2 Years Local warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2999,
+    "price": 3098.95,
     "img": "https://m.media-amazon.com/images/I/41Kvo7+NRnL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B08TJ2PPFR?tag=fineartslab-21",
     "active": true,
@@ -7930,7 +7933,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -7955,7 +7958,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2026-12-31"
@@ -7979,7 +7982,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -8004,7 +8007,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -8021,7 +8024,7 @@
     "title": "Tefal GV5266 Steam Iron Station, Plastic, 1 litres,1950-2320W, White/Purble \"International Warranty\"",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 6764.19,
+    "price": 6087.77,
     "img": "https://m.media-amazon.com/images/I/31+JZakGn+L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CNNCXYDX?tag=fineartslab-21",
     "active": true,
@@ -8120,7 +8123,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2026-12-31"
@@ -8145,7 +8148,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -8170,7 +8173,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
@@ -8195,7 +8198,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 29,
+    "oosCount": 30,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2026-12-31"
