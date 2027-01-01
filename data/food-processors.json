@@ -44,7 +44,7 @@
     "lastGood": "2026-12-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "list": 8999,
     "outOfStockSince": "2026-12-30",
@@ -70,7 +70,7 @@
     "lastGood": "2026-12-18",
     "source": "search",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-19"
@@ -86,7 +86,7 @@
     "title": "Mienta Food processor 1000W- 28 Functions- FP141535A",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3276.24,
+    "price": 2799,
     "img": "https://m.media-amazon.com/images/I/41VH+AYoJ4L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FHQPN7XY?tag=fineartslab-21",
     "active": true,
@@ -275,7 +275,7 @@
     "lastGood": "2026-11-24",
     "source": "search",
     "missCount": 0,
-    "oosCount": 82,
+    "oosCount": 83,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-25",
     "lastSeenOut": "2027-01-01"
@@ -485,7 +485,7 @@
     "lastGood": "2026-12-09",
     "source": "search",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "filtered",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2027-01-01"
@@ -735,7 +735,7 @@
     "lastGood": "2026-12-06",
     "source": "search",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2027-01-01"
@@ -880,7 +880,7 @@
     "title": "Handheld Cutter, Portable Vegetable Cutter, Manual Food Processor, Suitable for Vegetables, Ginger, Garlic, Fruits (Blue 500 ml)",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 199,
+    "price": 250,
     "img": "https://m.media-amazon.com/images/I/41AhCt7JQcL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0F2GJB134?tag=fineartslab-21",
     "active": true,
@@ -1058,7 +1058,7 @@
     "lastGood": "2026-12-06",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 62,
+    "oosCount": 63,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-06",
     "lastSeenOut": "2027-01-01"
@@ -1123,7 +1123,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 30,
+    "oosCount": 31,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-22",
     "lastSeenOut": "2027-01-01"
@@ -1658,7 +1658,7 @@
     "title": "KB Food Processor Jar Model Fp-7371 Odacio - Imported - N",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 375,
+    "price": 420,
     "img": "https://m.media-amazon.com/images/I/31AoS+JwI6L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091J72WB3?tag=fineartslab-21",
     "active": false,
@@ -1729,8 +1729,10 @@
     "lastGood": "2027-01-01",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
-    "reason": null
+    "oosCount": 1,
+    "reason": null,
+    "outOfStockSince": "2027-01-01",
+    "lastSeenOut": "2027-01-01"
   },
   {
     "asin": "B0HM8DQP3J",
@@ -1873,7 +1875,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 38,
+    "oosCount": 39,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-19"
@@ -2041,7 +2043,7 @@
     "title": "Multifunctional Electric Food Processor 3L | Six blades, 3 speed",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 650,
+    "price": 600,
     "img": "https://m.media-amazon.com/images/I/41hTqPZEBPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HQWXD47C?tag=fineartslab-21",
     "active": true,
@@ -2050,7 +2052,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 650
   },
   {
     "asin": "B0FWKMX2VH",
@@ -2071,7 +2074,7 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-30",
     "lastSeenOut": "2027-01-01"
@@ -2288,7 +2291,7 @@
     "firstSeen": "2026-12-09",
     "lastGood": "2026-12-09",
     "source": "search-expand",
-    "missCount": 57,
+    "missCount": 58,
     "oosCount": 0,
     "reason": "not-found"
   },
@@ -2311,7 +2314,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2027-01-01"
@@ -2336,7 +2339,7 @@
     "lastGood": "2026-12-16",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 48,
+    "oosCount": 49,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-16",
     "lastSeenOut": "2027-01-01"
@@ -2514,7 +2517,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2027-01-01"
@@ -2624,7 +2627,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-17"
@@ -2756,7 +2759,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2027-01-01"
@@ -2824,7 +2827,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 37,
+    "oosCount": 38,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2027-01-01"
@@ -2912,7 +2915,7 @@
     "lastGood": "2026-12-26",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 16,
+    "oosCount": 17,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2027-01-01"
@@ -3050,7 +3053,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2027-01-01"
@@ -3290,7 +3293,7 @@
     "lastGood": "2026-12-22",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 28,
+    "oosCount": 29,
     "reason": "out-of-stock",
     "list": 10999,
     "outOfStockSince": "2026-12-22",
@@ -3338,9 +3341,10 @@
     "lastGood": "2027-01-01",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-16"
+    "lastSeenOut": "2027-01-01",
+    "outOfStockSince": "2027-01-01"
   },
   {
     "asin": "B088TW4B5R",
@@ -3362,7 +3366,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "filtered",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -3387,7 +3391,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-09",
     "lastSeenOut": "2027-01-01"

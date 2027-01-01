@@ -66,7 +66,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-16"
@@ -154,18 +154,17 @@
     "title": "Sokany SK-2225 3000W Hair Dryer with Diffuser",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 724.5,
+    "price": 724,
     "img": "https://m.media-amazon.com/images/I/31rXnpS-lML._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQYVRM7X?tag=fineartslab-21",
-    "active": false,
+    "active": true,
     "firstSeen": "2026-11-23",
-    "lastGood": "2026-12-31",
+    "lastGood": "2027-01-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
-    "reason": "out-of-stock",
-    "lastSeenOut": "2027-01-01",
-    "outOfStockSince": "2026-12-31"
+    "oosCount": 0,
+    "reason": null,
+    "lastSeenOut": "2027-01-01"
   },
   {
     "asin": "B08BGHSL14",
@@ -202,7 +201,7 @@
     "title": "SK-8808 Sukany Hair Dryer 2600 Watt",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 629.16,
+    "price": 629.26,
     "img": "https://m.media-amazon.com/images/I/31R5JEK1zEL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0DJN6C9L7?tag=fineartslab-21",
     "active": true,
@@ -282,7 +281,7 @@
     "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-31"
@@ -306,7 +305,7 @@
     "lastGood": "2026-12-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 15,
+    "oosCount": 16,
     "reason": null,
     "blocked": true,
     "lastSeenOut": "2027-01-01",
@@ -321,7 +320,7 @@
     "title": "Sokany hair dryer sk-2200",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 315.9,
+    "price": 307.3,
     "img": "https://m.media-amazon.com/images/I/31D58UhvHQL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0992X7RJT?tag=fineartslab-21",
     "active": true,
@@ -533,7 +532,7 @@
     "lastGood": "2026-12-23",
     "source": "search",
     "missCount": 0,
-    "oosCount": 25,
+    "oosCount": 26,
     "reason": "out-of-stock",
     "list": 639.52,
     "outOfStockSince": "2026-12-23",
@@ -568,7 +567,7 @@
     "title": "Sokany SK-2217 Bathroom Hair Dryer",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 1046.43,
+    "price": 997,
     "img": "https://m.media-amazon.com/images/I/310-YLLd3tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CQYV96R3?tag=fineartslab-21",
     "active": true,
@@ -640,7 +639,7 @@
     "lastGood": "2026-12-19",
     "source": "search",
     "missCount": 0,
-    "oosCount": 36,
+    "oosCount": 37,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-20",
     "lastSeenOut": "2027-01-01"
@@ -825,9 +824,10 @@
     "lastGood": "2027-01-01",
     "source": "search",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-27"
+    "lastSeenOut": "2027-01-01",
+    "outOfStockSince": "2027-01-01"
   },
   {
     "asin": "B091J45TB9",
@@ -840,7 +840,7 @@
     "title": "Max 9933 Hair Dryer 3000W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 600,
+    "price": 599,
     "img": "https://m.media-amazon.com/images/I/41H6tNZDKBL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B091J45TB9?tag=fineartslab-21",
     "active": true,
@@ -850,7 +850,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "list": 622.95
+    "list": 623
   },
   {
     "asin": "B07W72T3T3",
@@ -885,7 +885,7 @@
     "title": "Enzo 1500 Watt Wall Mount Hair Dryer for Bathroom Hotel White * Gold EN-6622",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 880,
+    "price": 888,
     "img": "https://m.media-amazon.com/images/I/314PIELHzJL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0BT51CTPG?tag=fineartslab-21",
     "active": true,
@@ -907,7 +907,7 @@
     "title": "Babyliss 6709DE Smooth Pro Hair dryer - 2100W",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2593.96,
+    "price": 2593.91,
     "img": "https://m.media-amazon.com/images/I/31AYB1RamPL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B07YMPM4T6?tag=fineartslab-21",
     "active": true,
@@ -917,7 +917,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "list": 2798.43
+    "list": 2764.5
   },
   {
     "asin": "B0BFXKV82T",
@@ -938,7 +938,7 @@
     "lastGood": "2026-12-04",
     "source": "search",
     "missCount": 0,
-    "oosCount": 65,
+    "oosCount": 66,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-05"
@@ -962,7 +962,7 @@
     "lastGood": "2026-12-31",
     "source": "search",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-31",
     "lastSeenOut": "2027-01-01"
@@ -1027,7 +1027,7 @@
     "lastGood": "2026-12-11",
     "source": "search",
     "missCount": 0,
-    "oosCount": 54,
+    "oosCount": 55,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-12"
@@ -1069,7 +1069,7 @@
     "lastGood": "2026-12-02",
     "source": "search",
     "missCount": 0,
-    "oosCount": 68,
+    "oosCount": 69,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-03",
     "lastSeenOut": "2027-01-01"
@@ -1206,7 +1206,7 @@
     "lastGood": "2026-12-25",
     "source": "search",
     "missCount": 0,
-    "oosCount": 18,
+    "oosCount": 19,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-26",
     "lastSeenOut": "2027-01-01"
@@ -1453,7 +1453,7 @@
     "lastGood": "2026-11-26",
     "source": "search",
     "missCount": 0,
-    "oosCount": 78,
+    "oosCount": 79,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-27",
     "lastSeenOut": "2027-01-01"
@@ -1604,7 +1604,7 @@
     "lastGood": "2026-12-15",
     "source": "search",
     "missCount": 0,
-    "oosCount": 49,
+    "oosCount": 50,
     "reason": null,
     "blocked": true,
     "lastSeenOut": "2027-01-01",
@@ -1627,7 +1627,7 @@
     "lastGood": "2026-11-30",
     "source": "search",
     "missCount": 0,
-    "oosCount": 70,
+    "oosCount": 71,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-01"
@@ -1649,7 +1649,7 @@
     "lastGood": "2026-12-29",
     "source": "search",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": null,
     "lastSeenOut": "2027-01-01",
     "blocked": true,
@@ -2260,7 +2260,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 64,
+    "oosCount": 65,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-05"
@@ -2551,7 +2551,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 44,
+    "oosCount": 45,
     "reason": null,
     "lastSeenOut": "2027-01-01",
     "blocked": true,
@@ -2576,7 +2576,7 @@
     "lastGood": "2026-12-05",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 63,
+    "oosCount": 64,
     "reason": null,
     "blocked": true,
     "lastSeenOut": "2027-01-01",
@@ -2624,7 +2624,7 @@
     "lastGood": "2026-12-20",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 33,
+    "oosCount": 34,
     "reason": null,
     "blocked": true,
     "list": 5240.12,
@@ -2759,7 +2759,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -2784,7 +2784,7 @@
     "lastGood": "2026-12-16",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 47,
+    "oosCount": 48,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2027-01-01"
@@ -2830,7 +2830,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -2854,7 +2854,7 @@
     "lastGood": "2026-12-23",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 26,
+    "oosCount": 27,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-23"
@@ -2899,7 +2899,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-21"
@@ -3072,7 +3072,7 @@
     "lastGood": "2026-12-31",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-31"
@@ -3207,7 +3207,7 @@
     "lastGood": "2026-12-17",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 45,
+    "oosCount": 46,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-17"
@@ -3295,9 +3295,10 @@
     "lastGood": "2027-01-01",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "lastSeenOut": "2026-12-29"
+    "lastSeenOut": "2027-01-01",
+    "outOfStockSince": "2027-01-01"
   },
   {
     "asin": "B09H63WM8P",
@@ -3336,7 +3337,7 @@
     "lastGood": "2026-11-29",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 73,
+    "oosCount": 74,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-11-29",
     "lastSeenOut": "2027-01-01"
@@ -3486,7 +3487,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -3613,7 +3614,7 @@
     "lastGood": "2026-12-31",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-31",
     "lastSeenOut": "2027-01-01"
@@ -3657,7 +3658,7 @@
     "lastGood": "2026-12-21",
     "source": "manual",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -3766,7 +3767,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2027-01-01"
@@ -3876,7 +3877,7 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-31",
     "lastSeenOut": "2027-01-01"
@@ -4008,7 +4009,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 35,
+    "oosCount": 36,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-20"
@@ -4160,7 +4161,7 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-31"
@@ -4225,7 +4226,7 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-30"
@@ -4447,7 +4448,7 @@
     "lastGood": "2026-12-20",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 34,
+    "oosCount": 35,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-20"
@@ -4579,7 +4580,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2027-01-01"
@@ -4625,7 +4626,7 @@
     "lastGood": "2026-12-30",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 5,
+    "oosCount": 6,
     "reason": "out-of-stock",
     "lastSeenOut": "2027-01-01",
     "outOfStockSince": "2026-12-30"
@@ -4872,7 +4873,7 @@
     "title": "HOME GOLD Hair Dryer 3000W - Superior Drying Performance with Multiple Settings, Ionic Care, and Overheat Protection (HG-699 (Black))",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 330,
+    "price": 389,
     "img": "https://m.media-amazon.com/images/I/41mOmdcT0tL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CZ1W6SMP?tag=fineartslab-21",
     "active": true,
@@ -5271,7 +5272,7 @@
     "lastGood": "2026-12-29",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 8,
+    "oosCount": 9,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-29",
     "lastSeenOut": "2027-01-01"
@@ -5675,7 +5676,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 40,
+    "oosCount": 41,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2027-01-01"
@@ -5741,7 +5742,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 57,
+    "oosCount": 58,
     "reason": "out-of-stock",
     "blocked": false,
     "outOfStockSince": "2026-12-09",
@@ -5789,7 +5790,7 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-31",
     "lastSeenOut": "2027-01-01"
@@ -5806,7 +5807,7 @@
     "title": "SOKANY Hair Dryer SK-14039, 2400W Blow Dryer with 2 Concentrator Nozzles, 2 Speeds, Hot and Cold Air, Purple",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 818.6,
+    "price": 816.4,
     "img": "https://m.media-amazon.com/images/I/31gFrGaK6cL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0HP82Y7TD?tag=fineartslab-21",
     "active": true,
@@ -5839,7 +5840,7 @@
     "lastGood": "2026-12-24",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 22,
+    "oosCount": 23,
     "reason": "out-of-stock",
     "blocked": false,
     "list": 880,
@@ -5865,7 +5866,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2027-01-01"
@@ -5912,9 +5913,11 @@
     "lastGood": "2027-01-01",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 0,
+    "oosCount": 1,
     "reason": null,
-    "blocked": false
+    "blocked": false,
+    "outOfStockSince": "2027-01-01",
+    "lastSeenOut": "2027-01-01"
   },
   {
     "asin": "B0DV4G74S7",
@@ -5937,7 +5940,7 @@
     "missCount": 0,
     "oosCount": 0,
     "reason": null,
-    "list": 992.14
+    "list": 950.96
   },
   {
     "asin": "B0CB3ZC216",
@@ -5980,7 +5983,7 @@
     "lastGood": "2026-12-31",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 2,
+    "oosCount": 3,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-31",
     "lastSeenOut": "2027-01-01"
@@ -6174,7 +6177,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "blocked": false,
     "list": 1300,
@@ -6479,7 +6482,7 @@
     "title": "BaByliss 2000W Ionic Hair Dryer for quick drying, smooth results and no frizz, powerful motor, 2 heat/speed settings, compact and lightweight design with concentrator nozzle",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2620,
+    "price": 2520,
     "img": "https://m.media-amazon.com/images/I/31tSQ6oKJ-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FFGSXSJG?tag=fineartslab-21",
     "active": true,
@@ -6532,7 +6535,7 @@
     "lastGood": "2026-12-28",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 11,
+    "oosCount": 12,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-28",
     "lastSeenOut": "2027-01-01"
@@ -6556,7 +6559,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -6616,7 +6619,7 @@
     "title": "VGR V-401 Professional Hair Dryer, 70000-110000 RPM BLDC Motor, 40 Temperature Levels, LED Display, red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 3049.43,
+    "price": 2745,
     "img": "https://m.media-amazon.com/images/I/41jgH2sQuXL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0FC5YQFXQ?tag=fineartslab-21",
     "active": true,
@@ -6625,7 +6628,8 @@
     "source": "search-expand",
     "missCount": 0,
     "oosCount": 0,
-    "reason": null
+    "reason": null,
+    "list": 3050
   },
   {
     "asin": "B0C6R1JH1W",
@@ -6638,7 +6642,7 @@
     "title": "Babyliss 6604RPE Professional AC Motor Hair Dryer 2000 Watts - Red",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2825,
+    "price": 2755,
     "img": "https://m.media-amazon.com/images/I/419hRzjPCmL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0C6R1JH1W?tag=fineartslab-21",
     "active": true,
@@ -6714,7 +6718,7 @@
     "lastGood": "2026-12-17",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 46,
+    "oosCount": 47,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-17",
     "lastSeenOut": "2027-01-01"
@@ -6731,7 +6735,7 @@
     "title": "Babyliss Professional AC Motor Hair Dryer With Smooth Pro 1 Nozzle & Curl Enhancing Diffuser, 2 Heat & 2 Speed Settings with Cool Shot, 2000 Watts, Made in Italy, Red – 6604RPE",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 2775,
+    "price": 2755,
     "img": "https://m.media-amazon.com/images/I/41hxVxGhJRL._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B017WD5H46?tag=fineartslab-21",
     "active": true,
@@ -6803,7 +6807,7 @@
     "lastGood": "2026-12-09",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 56,
+    "oosCount": 57,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-10",
     "lastSeenOut": "2027-01-01"
@@ -6827,7 +6831,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -6851,7 +6855,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -6873,7 +6877,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "list": 5040,
     "outOfStockSince": "2026-12-21",
@@ -6898,7 +6902,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -6922,7 +6926,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -6938,7 +6942,7 @@
     "title": "Babyliss 6715DE Compact Pro 2400 Hair Dryer - 2400 Watts, AC Motor, Italian Made, Ionic, Ceramic, 2 Ultra-thin Concentrator Nozzle, Diffuser, Black - International Warranty",
     "warranty": "15 يوم إرجاع مجاني من أمازون",
     "ship": "مجاني",
-    "price": 4899,
+    "price": 4799,
     "img": "https://m.media-amazon.com/images/I/41TPzLcuK-L._SL500_.jpg",
     "url": "https://www.amazon.eg/dp/B0CP4GGC5N?tag=fineartslab-21",
     "active": true,
@@ -7009,7 +7013,7 @@
     "lastGood": "2026-12-18",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 42,
+    "oosCount": 43,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-18",
     "lastSeenOut": "2027-01-01"
@@ -7031,7 +7035,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -7095,7 +7099,7 @@
     "lastGood": "2026-12-19",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 39,
+    "oosCount": 40,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-19",
     "lastSeenOut": "2027-01-01"
@@ -7157,7 +7161,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -7199,7 +7203,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -7221,7 +7225,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -7243,7 +7247,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
@@ -7265,7 +7269,7 @@
     "lastGood": "2026-12-14",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 50,
+    "oosCount": 51,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-15",
     "lastSeenOut": "2027-01-01"
@@ -7287,7 +7291,7 @@
     "lastGood": "2026-12-21",
     "source": "search-expand",
     "missCount": 0,
-    "oosCount": 31,
+    "oosCount": 32,
     "reason": "out-of-stock",
     "outOfStockSince": "2026-12-21",
     "lastSeenOut": "2027-01-01"
